@@ -1,0 +1,30 @@
+{
+  "rule": "main_effects on 224 no-switch configs (n>=15, risk layer on)",
+  "chosen": {
+    "n": 15,
+    "weight": "dv",
+    "buffer": 0,
+    "switch": [
+      "none"
+    ],
+    "recheck": "M",
+    "dest": "cash",
+    "risk": [
+      0.2,
+      false
+    ]
+  },
+  "config": "R4_n15_dv_b0_none_M_cash_vt20",
+  "candidate_ok": true,
+  "pct_of_eligible": 0.9955357142857143,
+  "IS": {
+    "cagr": 0.20199,
+    "sharpe": 1.13621,
+    "max_dd": 0.21582,
+    "ann_vol": 0.16536,
+    "avg_exposure": 0.92382,
+    "trade_days_per_year": 18.62957,
+    "sharpe_h1": 1.29361,
+    "sharpe_h2": 1.00362
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "risk_research": {
+    "qc_project_id": 38855133,
+    "name": "Final Presentation/Round 5 Risk Research",
+    "code": "qc/round5/main.py",
+    "backtests": {
+      "v41": "218104717ef21c8c20bf77cf2a4eb708",
+      "dvt15": "9a4e0551ca8a0eb99f3acb2a9225766a",
+      "tvt15-12": "9cce9b17cf6e058448a66cf366256d9d",
+      "tvt20-12": "352518da9b7809749b02a685f8f4c0a5",
+      "avt25_band10": "34d156ead8807597da7649683fd19508",
+      "avt25_band5": "47abf7239dadd2a8e5ea427f685427fa",
+      "cvt80": "edca053e21e4f081f9c7eb6403c7d991",
+      "trail15": "1840dd9abb7855e81b7d510edd4c1df5",
+      "v41_pre": "6f4ff8750457e94a3b0aae81622cc3c4",
+      "avt25_pre": "25f71e311233d341643dd8207418643f",
+      "cvt80_pre": "e4328c7e7751f0bb19252f7c02a151ae"
+    }
+  },
+  "trend_sleeve": {
+    "qc_project_id": 38855259,
+    "name": "Final Presentation/Round 5 Trend Sleeve",
+    "code": "qc/round5/trend_sleeve.py",
+    "backtests": {
+      "mop_ls": "4319f998ccc804e736cb4eade87c2e08",
+      "mop_lo": "b9f3831cc4b0ee0d0c108ee24c9b401e",
+      "hop_ls": "254fc742f520e74f3d39bcdd86613b3b",
+      "hop_lo": "9e52c822d3bc21255da3c95a1d97ac3d"
+    }
+  },
+  "v41_reference": {
+    "qc_project_id": 38849428,
+    "backtest_IS": "297d25d74e3211741690c12709fa2f55"
+  },
+  "stress_2000_2009_coarse_universe": {
+    "qc_project_id": 38855133,
+    "status": "running when recorded (2026-11-03)",
+    "params": "uni=coarse, start 2000-01-03, end 2009-12-31",
+    "backtests": {
+      "v41_coarse@IS": "e2512ef64069ddc5b55cd1492fa93ba4",
+      "v41@S": "7f6fa5eb0992bbb7522370bc0f8fc86f",
+      "none@S": "edb6c3c8490aa8277e5388841fbd49fd",
+      "cvt80@S": "3fdff8c9ab16cfdfff52b8069133dd93",
+      "avt25@S": "4f5cf35916c789ae68a3282a49696420",
+      "tvt15-12@S": "57a7fcc3cbf562ae99728e6829f03b31",
+      "tvt20-12@S": "eb473ac629b67372d8aa09687a303fbf",
+      "dvt15@S": "5c2710060fd627f7504e0c97920432ba",
+      "trail15@S": "824f3ba55ad60b97f941324a8da46c6f"
+    }
+  }
+}

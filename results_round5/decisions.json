@@ -1,0 +1,27 @@
+{
+  "decisions": {
+    "estimator": "total",
+    "trend": false,
+    "win": 21,
+    "stop": "('none',)",
+    "tp": "('none',)"
+  },
+  "risk_kind": "vt",
+  "pbo_pick_best_16": 0.6138306138306139,
+  "pick": {
+    "config": "R5_vt15_21_L1_nostop_notp",
+    "cagr": 0.16595,
+    "sharpe": 1.05226,
+    "max_dd": 0.19199,
+    "sharpe_h1": 1.16594,
+    "sharpe_h2": 0.95229,
+    "avg_exposure": 0.8467,
+    "max_exposure": 1.0,
+    "trade_days_per_year": 23.63752,
+    "cagr_stress": 0.03727,
+    "sharpe_stress": 0.19718,
+    "max_dd_stress": 0.44751
+  },
+  "candidates_meeting_constraints": 4,
+  "candidates": 9
+}

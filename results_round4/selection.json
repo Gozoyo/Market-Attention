@@ -1,0 +1,28 @@
+{
+  "chosen": {
+    "n": 15,
+    "weight": "dv",
+    "buffer": 1,
+    "switch": [
+      "hyst",
+      252,
+      0.05
+    ],
+    "recheck": "2W",
+    "dest": "redistribute",
+    "risk": [
+      0.15,
+      false
+    ]
+  },
+  "name": "R4_n15_dv_b1_hy252_2W_redistribute_vt15",
+  "rule": "main_effects",
+  "IS": {
+    "cagr": 0.16063001774836194,
+    "sharpe": 1.0215413837774228,
+    "max_dd": 0.1905729724400168,
+    "ann_vol": 0.14678705143495172,
+    "trade_days_per_year": 32.251192368839426,
+    "avg_exposure": 0.8130921228200978
+  }
+}

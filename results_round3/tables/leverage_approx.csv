@@ -1,0 +1,7 @@
+strategy,leverage,cagr,sharpe,max_dd
+A_MegaCap10_EW_M,1.0x,0.2859,1.0216,0.5122
+A_MegaCap10_EW_M,1.2x,0.3321,1.0070,0.5886
+B_MegaCap10_Mom126_M,1.0x,0.2422,1.1140,0.2650
+B_MegaCap10_Mom126_M,1.2x,0.2834,1.0945,0.3133
+C_MegaCap10_Sector_M,1.0x,0.2020,0.9183,0.3717
+C_MegaCap10_Sector_M,1.2x,0.2329,0.8999,0.4305

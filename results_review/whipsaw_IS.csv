@@ -1,0 +1,3 @@
+design,closed_spells,spell_median_days,spells_under_21d,reentries_within_63d,reentry_vs_exit_median,reentry_higher_share,reentry_vs_exit_mean
+v1_50day_exit,275,29.0000,0.4655,103,0.0591,0.9126,0.0652
+B_mom126_switch,62,64.0000,0.1129,27,0.0635,0.8889,0.0764

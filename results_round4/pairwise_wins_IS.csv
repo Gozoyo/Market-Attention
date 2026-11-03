@@ -1,0 +1,167 @@
+dim,level,vs,win_share,mean_diff
+n,15,20,0.7926,0.0526
+n,15,25,0.9045,0.0958
+n,15,30,0.9104,0.0939
+n,20,15,0.2074,-0.0526
+n,20,25,0.7720,0.0432
+n,20,30,0.7545,0.0413
+n,25,15,0.0955,-0.0958
+n,25,20,0.2280,-0.0432
+n,25,30,0.5256,-0.0019
+n,30,15,0.0896,-0.0939
+n,30,20,0.2455,-0.0413
+n,30,25,0.4744,0.0019
+weight,ew,sqrtdv,0.0134,-0.0982
+weight,ew,dv,0.0003,-0.1870
+weight,ew,ivol,0.9071,0.0774
+weight,sqrtdv,ew,0.9866,0.0982
+weight,sqrtdv,dv,0.0256,-0.0888
+weight,sqrtdv,ivol,0.9979,0.1756
+weight,dv,ew,0.9997,0.1870
+weight,dv,sqrtdv,0.9744,0.0888
+weight,dv,ivol,1.0000,0.2645
+weight,ivol,ew,0.0929,-0.0774
+weight,ivol,sqrtdv,0.0021,-0.1756
+weight,ivol,dv,0.0000,-0.2645
+buffer,0,1,0.4685,-0.0020
+buffer,1,0,0.5315,0.0020
+switch,"('tsmom', 63, 'zero')","('tsmom', 126, 'zero')",0.0424,-0.1848
+switch,"('tsmom', 63, 'zero')","('tsmom', 252, 'zero')",0.0179,-0.2034
+switch,"('tsmom', 63, 'zero')","('tsmom', 126, 'tbill')",0.0402,-0.1872
+switch,"('tsmom', 63, 'zero')","('tsmom', 252, 'tbill')",0.0097,-0.1947
+switch,"('tsmom', 63, 'zero')","('13612w',)",0.5632,0.0204
+switch,"('tsmom', 63, 'zero')","('vote',)",0.1190,-0.0803
+switch,"('tsmom', 63, 'zero')","('sma10m',)",0.1451,-0.0865
+switch,"('tsmom', 63, 'zero')","('hyst', 126, 0.05)",0.0216,-0.2302
+switch,"('tsmom', 63, 'zero')","('hyst', 252, 0.05)",0.0290,-0.2340
+switch,"('tsmom', 126, 'zero')","('tsmom', 63, 'zero')",0.9576,0.1848
+switch,"('tsmom', 126, 'zero')","('tsmom', 252, 'zero')",0.3542,-0.0187
+switch,"('tsmom', 126, 'zero')","('tsmom', 126, 'tbill')",0.4881,-0.0025
+switch,"('tsmom', 126, 'zero')","('tsmom', 252, 'tbill')",0.4479,-0.0099
+switch,"('tsmom', 126, 'zero')","('13612w',)",0.9859,0.2052
+switch,"('tsmom', 126, 'zero')","('vote',)",0.8988,0.1045
+switch,"('tsmom', 126, 'zero')","('sma10m',)",0.9286,0.0982
+switch,"('tsmom', 126, 'zero')","('hyst', 126, 0.05)",0.1548,-0.0454
+switch,"('tsmom', 126, 'zero')","('hyst', 252, 0.05)",0.2091,-0.0493
+switch,"('tsmom', 252, 'zero')","('tsmom', 63, 'zero')",0.9821,0.2034
+switch,"('tsmom', 252, 'zero')","('tsmom', 126, 'zero')",0.6458,0.0187
+switch,"('tsmom', 252, 'zero')","('tsmom', 126, 'tbill')",0.6310,0.0162
+switch,"('tsmom', 252, 'zero')","('tsmom', 252, 'tbill')",0.6987,0.0087
+switch,"('tsmom', 252, 'zero')","('13612w',)",0.9978,0.2239
+switch,"('tsmom', 252, 'zero')","('vote',)",0.9635,0.1231
+switch,"('tsmom', 252, 'zero')","('sma10m',)",0.9479,0.1169
+switch,"('tsmom', 252, 'zero')","('hyst', 126, 0.05)",0.3177,-0.0267
+switch,"('tsmom', 252, 'zero')","('hyst', 252, 0.05)",0.3036,-0.0306
+switch,"('tsmom', 126, 'tbill')","('tsmom', 63, 'zero')",0.9598,0.1872
+switch,"('tsmom', 126, 'tbill')","('tsmom', 126, 'zero')",0.5119,0.0025
+switch,"('tsmom', 126, 'tbill')","('tsmom', 252, 'zero')",0.3690,-0.0162
+switch,"('tsmom', 126, 'tbill')","('tsmom', 252, 'tbill')",0.4561,-0.0074
+switch,"('tsmom', 126, 'tbill')","('13612w',)",0.9896,0.2077
+switch,"('tsmom', 126, 'tbill')","('vote',)",0.8951,0.1070
+switch,"('tsmom', 126, 'tbill')","('sma10m',)",0.9182,0.1007
+switch,"('tsmom', 126, 'tbill')","('hyst', 126, 0.05)",0.1756,-0.0429
+switch,"('tsmom', 126, 'tbill')","('hyst', 252, 0.05)",0.2173,-0.0468
+switch,"('tsmom', 252, 'tbill')","('tsmom', 63, 'zero')",0.9903,0.1947
+switch,"('tsmom', 252, 'tbill')","('tsmom', 126, 'zero')",0.5521,0.0099
+switch,"('tsmom', 252, 'tbill')","('tsmom', 252, 'zero')",0.3013,-0.0087
+switch,"('tsmom', 252, 'tbill')","('tsmom', 126, 'tbill')",0.5439,0.0074
+switch,"('tsmom', 252, 'tbill')","('13612w',)",0.9993,0.2151
+switch,"('tsmom', 252, 'tbill')","('vote',)",0.9449,0.1144
+switch,"('tsmom', 252, 'tbill')","('sma10m',)",0.9412,0.1082
+switch,"('tsmom', 252, 'tbill')","('hyst', 126, 0.05)",0.2842,-0.0355
+switch,"('tsmom', 252, 'tbill')","('hyst', 252, 0.05)",0.2857,-0.0393
+switch,"('13612w',)","('tsmom', 63, 'zero')",0.4368,-0.0204
+switch,"('13612w',)","('tsmom', 126, 'zero')",0.0141,-0.2052
+switch,"('13612w',)","('tsmom', 252, 'zero')",0.0022,-0.2239
+switch,"('13612w',)","('tsmom', 126, 'tbill')",0.0104,-0.2077
+switch,"('13612w',)","('tsmom', 252, 'tbill')",0.0007,-0.2151
+switch,"('13612w',)","('vote',)",0.0818,-0.1007
+switch,"('13612w',)","('sma10m',)",0.0990,-0.1069
+switch,"('13612w',)","('hyst', 126, 0.05)",0.0045,-0.2506
+switch,"('13612w',)","('hyst', 252, 0.05)",0.0119,-0.2544
+switch,"('vote',)","('tsmom', 63, 'zero')",0.8810,0.0803
+switch,"('vote',)","('tsmom', 126, 'zero')",0.1012,-0.1045
+switch,"('vote',)","('tsmom', 252, 'zero')",0.0365,-0.1231
+switch,"('vote',)","('tsmom', 126, 'tbill')",0.1049,-0.1070
+switch,"('vote',)","('tsmom', 252, 'tbill')",0.0551,-0.1144
+switch,"('vote',)","('13612w',)",0.9182,0.1007
+switch,"('vote',)","('sma10m',)",0.4442,-0.0062
+switch,"('vote',)","('hyst', 126, 0.05)",0.0357,-0.1499
+switch,"('vote',)","('hyst', 252, 0.05)",0.0506,-0.1537
+switch,"('sma10m',)","('tsmom', 63, 'zero')",0.8549,0.0865
+switch,"('sma10m',)","('tsmom', 126, 'zero')",0.0714,-0.0982
+switch,"('sma10m',)","('tsmom', 252, 'zero')",0.0521,-0.1169
+switch,"('sma10m',)","('tsmom', 126, 'tbill')",0.0818,-0.1007
+switch,"('sma10m',)","('tsmom', 252, 'tbill')",0.0588,-0.1082
+switch,"('sma10m',)","('13612w',)",0.9010,0.1069
+switch,"('sma10m',)","('vote',)",0.5558,0.0062
+switch,"('sma10m',)","('hyst', 126, 0.05)",0.0253,-0.1436
+switch,"('sma10m',)","('hyst', 252, 0.05)",0.0647,-0.1475
+switch,"('hyst', 126, 0.05)","('tsmom', 63, 'zero')",0.9784,0.2302
+switch,"('hyst', 126, 0.05)","('tsmom', 126, 'zero')",0.8452,0.0454
+switch,"('hyst', 126, 0.05)","('tsmom', 252, 'zero')",0.6823,0.0267
+switch,"('hyst', 126, 0.05)","('tsmom', 126, 'tbill')",0.8244,0.0429
+switch,"('hyst', 126, 0.05)","('tsmom', 252, 'tbill')",0.7158,0.0355
+switch,"('hyst', 126, 0.05)","('13612w',)",0.9955,0.2506
+switch,"('hyst', 126, 0.05)","('vote',)",0.9643,0.1499
+switch,"('hyst', 126, 0.05)","('sma10m',)",0.9747,0.1436
+switch,"('hyst', 126, 0.05)","('hyst', 252, 0.05)",0.4665,-0.0039
+switch,"('hyst', 252, 0.05)","('tsmom', 63, 'zero')",0.9710,0.2340
+switch,"('hyst', 252, 0.05)","('tsmom', 126, 'zero')",0.7909,0.0493
+switch,"('hyst', 252, 0.05)","('tsmom', 252, 'zero')",0.6964,0.0306
+switch,"('hyst', 252, 0.05)","('tsmom', 126, 'tbill')",0.7827,0.0468
+switch,"('hyst', 252, 0.05)","('tsmom', 252, 'tbill')",0.7143,0.0393
+switch,"('hyst', 252, 0.05)","('13612w',)",0.9881,0.2544
+switch,"('hyst', 252, 0.05)","('vote',)",0.9494,0.1537
+switch,"('hyst', 252, 0.05)","('sma10m',)",0.9353,0.1475
+switch,"('hyst', 252, 0.05)","('hyst', 126, 0.05)",0.5335,0.0039
+recheck,M,2W,0.2685,-0.0526
+recheck,2W,M,0.7315,0.0526
+dest,cash,redistribute,0.4790,-0.0041
+dest,cash,spy,0.6955,0.0311
+dest,redistribute,cash,0.5210,0.0041
+dest,redistribute,spy,0.7212,0.0352
+dest,spy,cash,0.3045,-0.0311
+dest,spy,redistribute,0.2788,-0.0352
+risk,"(0.2, False)","(0.15, False)",0.3052,-0.0151
+risk,"(0.2, False)","(0.12, False)",0.4901,-0.0009
+risk,"(0.2, False)","(None, True)",0.7839,0.0598
+risk,"(0.2, False)","(0.2, True)",0.9005,0.0843
+risk,"(0.2, False)","(0.15, True)",0.7958,0.0569
+risk,"(0.2, False)","(0.12, True)",0.8562,0.0687
+risk,"(0.15, False)","(0.2, False)",0.6948,0.0151
+risk,"(0.15, False)","(0.12, False)",0.6453,0.0142
+risk,"(0.15, False)","(None, True)",0.8354,0.0749
+risk,"(0.15, False)","(0.2, True)",0.9391,0.0994
+risk,"(0.15, False)","(0.15, True)",0.9042,0.0721
+risk,"(0.15, False)","(0.12, True)",0.9406,0.0838
+risk,"(0.12, False)","(0.2, False)",0.5099,0.0009
+risk,"(0.12, False)","(0.15, False)",0.3547,-0.0142
+risk,"(0.12, False)","(None, True)",0.7396,0.0607
+risk,"(0.12, False)","(0.2, True)",0.8406,0.0852
+risk,"(0.12, False)","(0.15, True)",0.7542,0.0578
+risk,"(0.12, False)","(0.12, True)",0.9365,0.0696
+risk,"(None, True)","(0.2, False)",0.2161,-0.0598
+risk,"(None, True)","(0.15, False)",0.1646,-0.0749
+risk,"(None, True)","(0.12, False)",0.2604,-0.0607
+risk,"(None, True)","(0.2, True)",0.6594,0.0245
+risk,"(None, True)","(0.15, True)",0.4740,-0.0029
+risk,"(None, True)","(0.12, True)",0.5479,0.0089
+risk,"(0.2, True)","(0.2, False)",0.0995,-0.0843
+risk,"(0.2, True)","(0.15, False)",0.0609,-0.0994
+risk,"(0.2, True)","(0.12, False)",0.1594,-0.0852
+risk,"(0.2, True)","(None, True)",0.3406,-0.0245
+risk,"(0.2, True)","(0.15, True)",0.3177,-0.0274
+risk,"(0.2, True)","(0.12, True)",0.4307,-0.0156
+risk,"(0.15, True)","(0.2, False)",0.2042,-0.0569
+risk,"(0.15, True)","(0.15, False)",0.0958,-0.0721
+risk,"(0.15, True)","(0.12, False)",0.2458,-0.0578
+risk,"(0.15, True)","(None, True)",0.5260,0.0029
+risk,"(0.15, True)","(0.2, True)",0.6823,0.0274
+risk,"(0.15, True)","(0.12, True)",0.6000,0.0117
+risk,"(0.12, True)","(0.2, False)",0.1437,-0.0687
+risk,"(0.12, True)","(0.15, False)",0.0594,-0.0838
+risk,"(0.12, True)","(0.12, False)",0.0635,-0.0696
+risk,"(0.12, True)","(None, True)",0.4521,-0.0089
+risk,"(0.12, True)","(0.2, True)",0.5693,0.0156
+risk,"(0.12, True)","(0.15, True)",0.4000,-0.0117

@@ -1,0 +1,44 @@
+batch,config,sharpe,cagr
+grid,MEGA_pool30_k10_L63_2W,0.4746,0.0596
+grid,MEGA_pool30_k10_L63_M,0.4681,0.0605
+grid,MEGA_pool30_k10_L126_2W,0.5741,0.0760
+grid,MEGA_pool30_k10_L126_M,0.4708,0.0624
+grid,MEGA_pool30_k15_L63_2W,0.4136,0.0453
+grid,MEGA_pool30_k15_L63_M,0.2685,0.0277
+grid,MEGA_pool30_k15_L126_2W,0.5323,0.0617
+grid,MEGA_pool30_k15_L126_M,0.3008,0.0323
+grid,MEGA_pool50_k10_L63_2W,0.7286,0.1032
+grid,MEGA_pool50_k10_L63_M,0.6912,0.1006
+grid,MEGA_pool50_k10_L126_2W,0.8038,0.1187
+grid,MEGA_pool50_k10_L126_M,0.7108,0.1065
+grid,MEGA_pool50_k15_L63_2W,0.5808,0.0732
+grid,MEGA_pool50_k15_L63_M,0.5218,0.0657
+grid,MEGA_pool50_k15_L126_2W,0.6471,0.0847
+grid,MEGA_pool50_k15_L126_M,0.5108,0.0657
+diag,TopDV10,1.1577,0.2444
+diag,TopDV20,1.0476,0.1840
+diag,no_sector_rank,0.7415,0.1064
+v2,v2_,0.8037,0.1360
+v2,v2_riskFalse,0.9374,0.1788
+v2,v2_posmomFalse,0.7894,0.1357
+v2,v2_sectorTrue,0.8041,0.1347
+v2,v2_resizeFalse,0.8001,0.1363
+v2,v2_sched2W,0.7556,0.1226
+v2,v2_look252,0.8051,0.1350
+v2,v2_look252_skip21_riskFalse,0.9310,0.1763
+v2,v2_pool_n30,0.7198,0.1193
+v2,v2_pool_n30_hold_pool45,0.6695,0.1072
+v2,v2_k8_hold_k12,0.8888,0.1584
+v2,v2_pool_n15_k8_hold_k12_hold_pool25,0.9441,0.1706
+topdv,T7 top10 hold15,1.0600,0.2044
+topdv,T5 top8,1.1932,0.2681
+topdv,T5 top15,1.0386,0.1944
+topdv,T5 top15 hold22,1.0268,0.1871
+topdv,T2 top10 absmom252,0.9503,0.1638
+topdv,T2 top10 absmom126,1.0547,0.1751
+topdv,trend200,0.9120,0.1429
+topdv,trend200 hold15,0.8860,0.1353
+topdv,T3 risk,1.0411,0.1955
+topdv,T6 sector,1.0665,0.1846
+topdv,T4 sqrtdv wt,1.1618,0.2462
+topdv,2W hold15,1.0624,0.2068

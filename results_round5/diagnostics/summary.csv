@@ -1,0 +1,3 @@
+period,cagr,max_dd,worst_day,worst_single_name_day,share_of_worst_20_days_from_one_name
+train_2015_2019,0.1659,0.1920,-0.0492,-0.0164,0.1887
+stress_2000_2014,0.0373,0.4475,-0.0475,-0.0198,0.2418

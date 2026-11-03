@@ -1,0 +1,11 @@
+{
+  "frozen": {
+    "pool_n": 50,
+    "k": 10,
+    "look": 126,
+    "schedule": "2W"
+  },
+  "name": "MEGA_pool50_k10_L126_2W",
+  "robust_score": 0.6928862741294276,
+  "tie_band": 0.02
+}

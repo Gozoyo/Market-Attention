@@ -1,0 +1,214 @@
+# Math 585 final project: rotation among the most-traded S&P 500 large caps
+
+Daily-bar backtests. The universe is each day's S&P 500 constituents at that time. Signals use the close of day t and trades fill at the close of day t+1. Parameters are set using only the 2015–2019 training period, and the strategy runs unchanged from 2020 onward.
+
+**The main version is the Round 5 final version:** Version 4.1 plus a total-volatility target, with no leverage.
+
+How the project got here: the main strategy of Rounds 1–3 was Round 3 Version B; Round 4 switched to choosing parameters by rules written in advance; Version 4.1 removed the per-stock switch and moved all numbers to QuantConnect backtests; Round 5 tried, on top of Version 4.1, new signals and portfolio models for the equity sleeve, futures and options hedges, trend sleeves, and a total-volatility target.
+
+## Working in this repository
+
+`main` holds the Round 5 final version, and the tag `round5-final` marks it. Please leave `main` as it is:
+
+1. Create your own branch from `main`.
+2. Add your work there. New files are best. If you change an existing file, say why in the commit message.
+3. Open a pull request when you would like it reviewed or merged into `main`.
+
+## Round 5 (main version)
+
+Round 5 tried four kinds of improvement on top of Version 4.1, using the course's momentum, portfolio models, futures and options. The rules for each were written before it ran ([16](docs/16_round5_execution_protocol.md)), the full report is in [17](docs/17_round5_report.md), and all numbers come from QuantConnect backtests.
+
+| Improvement | Approach | Result |
+|---|---|---|
+| Equity sleeve | Residual momentum + Black–Litterman (Ledoit–Wolf covariance) | Training-period Sharpe 0.76–0.87, below Version 4.1's 1.02; not adopted |
+| Risk-cutting tools | Selling stocks, shorting ES futures, buying SPY put spreads | Selling stocks is the best value; kept |
+| Trend sleeve | Time-series momentum on 11 ETFs or 28 futures, long-only or long-short | Too weak in 2015–2019; all six candidates failed the retention criteria |
+| Total-volatility target | σ\* from 8% to 20%, leverage cap 1.0–1.4x | Leverage raises the training-period return, but stress-period drawdowns are all deeper than SPY's; the rule picks σ\* = 18.5% with no leverage |
+
+- **Final version:** Version 4.1, plus one more layer that cuts exposure when Version 4.1's realized volatility exceeds 18.5%, with no leverage. QC project 38862989, code `qc/round5/final.py`.
+- **Interactive chart:** [figures/round5_vol_target.html](figures/round5_vol_target.html) (a single HTML file; download it and open it in a browser). Drag σ\* and switch the leverage cap to see return and drawdown in the training period, 2009–2014 and 2000–2009.
+- **Long bear market:** Version 4.1 drew down 51% in 2000–2002. None of this round's risk-layer changes can stop this, and the trend sleeve, which can, was not selected because it was too weak in 2015–2019. This is left for the next round.
+
+| 2015-01 to 2026-10 (QC, 10 bp per side) | Annualized | Sharpe | Max drawdown |
+|---|---:|---:|---:|
+| Round 5 final version | 17.1% | 1.00 | 20.6% |
+| Version 4.1 | 17.7% | 0.99 | 22.4% |
+| SPY | 13.5% | 0.70 | 33.7% |
+
+Test period run once only after the freeze (2020-01 to 2026-10, started at the beginning of 2020): final version 18.0% / 0.95 / 23.4%, Version 4.1 18.4% / 0.94 / 23.2%, SPY 14.9% / 0.66 / 33.7%. The results of Version 4.1 and earlier rounds on this period had been seen before Round 5, so it is not a clean out-of-sample test of the whole strategy; see [17](docs/17_round5_report.md), section 9.
+
+## Version 4.1
+
+The Round 4 frozen version's per-stock trend switch added no value even in the training period. Version 4.1 removes only the switch and leaves the other rules alone, with the selection rule written in advance; see [12](docs/12_version_4_1_drop_the_switch.md).
+
+- **Rules:** each month, hold the 15 SPY constituents with the highest 63-day average dollar volume, weighted by dollar volume (20% cap per stock), sold only after dropping out of the top 30; 15% portfolio volatility cap, no leverage.
+- **Data:** all data and backtests are from QuantConnect, QC project ID 38849428.
+- **Training period (QC, 2015–2019):** Sharpe 1.016 without the switch, 1.013 for the frozen version; order days per year fall from 31 to 24.
+
+| 2015-01 to 2026-10 (QC, 10 bp per side) | Annualized | Sharpe | Max drawdown |
+|---|---:|---:|---:|
+| Version 4.1 | 17.7% | 0.99 | 22.4% |
+| Round 4 frozen version | 14.7% | 0.84 | 19.2% |
+| SPY | 13.5% | 0.70 | 33.7% |
+
+The Sharpe here is the annualized daily return minus the daily BIL return. Max drawdown is within 10% in course windows A, B, C and Liberation Day.
+
+## Round 4
+
+Three things changed from Round 3:
+- **All parameters are chosen by rules written in advance, using only the 2015–2019 training period.** The protocol was written before any training-period grid ran; see [09](docs/09_round4_protocol.md).
+- **The universe widens to 15 or more stocks**, chosen by dollar volume, rather than a fixed 10.
+- **Implementation problems are fixed:** multiple share classes of one company count as one stock, and cash earns the T-bill rate daily.
+
+Approach:
+- All combinations of 8 dimensions, 19,520 configurations, run on the training period only.
+- Selection is by dimension, not by taking the top result: combinatorially symmetric cross-validation within the training period shows a 55% probability of overfitting for taking the top result and 28% for main-effects selection.
+- Within the training period there were also first-half and second-half comparisons, the deflated Sharpe ratio, the SPA test, parameter neighbourhoods and rebalance-date luck.
+
+| 2015-01 to 2026-10 (continuous, 10 bp) | Annualized | Sharpe | Max drawdown |
+|---|---:|---:|---:|
+| Frozen version | 15.6% | 0.89 | 18.7% |
+| Revised version (switch removed after the freeze, reselected by the original rule) | 21.6% | 1.01 | 31.7% |
+| Switch removed only (comparison) | 18.6% | 1.03 | 22.8% |
+| Round 3 Version B (corrected) | 23.8% | 1.02 | 26.3% |
+| QQQ | 18.9% | 0.81 | 35.1% |
+| SPY | 13.9% | 0.72 | 33.7% |
+
+The Sharpe here is net of the T-bill rate.
+
+- **Frozen version:** top 15 by dollar volume, weighted by dollar volume (20% cap per stock), sold only after dropping out of the top 30, a 12-month ±5% per-stock trend switch, and a 15% portfolio volatility cap.
+- **Revised version:** the per-stock switch added no value even in the training period (in pairwise comparison, the best of 10 switch types beat "no switch" at most 18% of the time). Reselecting by the original rule after removing it gives "top 15 by dollar volume, weighted by dollar volume, no buffer, 20% volatility cap".
+- **Lesson from the revision:** after the switch was removed, the rule chose a wider volatility cap in the training period, and the 2022 drawdown grew as a result. The volatility cap is a risk preference. It should be set in advance from a risk budget, not picked by training-period Sharpe. See [10](docs/10_round4_results.md), section 9.
+- **QuantConnect check:** after porting the frozen version to QC, the training period shows 15.7% annualized and a 19.2% max drawdown; the local engine shows 16.4% and 18.7%.
+
+## Round 3 Version B
+
+- At each month end, take the 10 S&P 500 constituents with the highest average dollar volume over the past 63 trading days, 10% each.
+- If a stock's return over the past 126 trading days is ≤ 0, its 10% goes to cash until the next check.
+- 2015–2026: 24.2% / Sharpe 1.11 / max drawdown 26.5% (not net of the risk-free rate). It fails in 2000–2014 (0.8% annualized, 53% drawdown).
+
+## Documents
+
+| File | Content |
+|---|---|
+| [17_round5_report.md](docs/17_round5_report.md) | Full Round 5 report: equity sleeve, risk tools, shorting tools, trend sleeve, total-volatility target, final version |
+| [16_round5_execution_protocol.md](docs/16_round5_execution_protocol.md) | Round 5 execution protocol, written before the new components ran |
+| [15_round5_risk_research_results.md](docs/15_round5_risk_research_results.md) | Round 5 risk research: stop-loss, take-profit, downside volatility, trend switching, leverage, and the 2000–2009 stress test |
+| [14_round5_risk_research_protocol.md](docs/14_round5_risk_research_protocol.md) | Protocol for the Round 5 risk research |
+| [13_round5_proposal.md](docs/13_round5_proposal.md) | Round 5 proposal |
+| [figures/round5_vol_target.html](figures/round5_vol_target.html) | Interactive chart of the total-volatility target |
+| [12_version_4_1_drop_the_switch.md](docs/12_version_4_1_drop_the_switch.md) | Version 4.1: protocol, QC training-period comparison, windows after the freeze |
+| [11_full_story_presentation.md](docs/11_full_story_presentation.md) | The full Round 4 story: idea, theory, how each parameter was chosen in the training period, results after the freeze, failure scenarios |
+| [10_round4_results.md](docs/10_round4_results.md) | Round 4 results: training-period selection and validation, windows after the freeze, QC check, one traced trade; section 9 is the revision after the freeze |
+| [09_round4_protocol.md](docs/09_round4_protocol.md) | Round 4 protocol, written before any training-period grid ran |
+| [08_round3_review_and_upgrade_plan.md](docs/08_round3_review_and_upgrade_plan.md) | Round 3 review: the 44 configurations tried in the training period, overfitting tests, sources of return in 2025–2026 |
+| [07_round3_results_megacap_rotation.md](docs/07_round3_results_megacap_rotation.md) | Round 3 results: Version B beats SPY and QQQ after 2015 and fails in 2000–2014 |
+| [06_round3_protocol_megacap_momentum.md](docs/06_round3_protocol_megacap_momentum.md) | Round 3 protocol and revision record |
+| [05_innovation_experiment_protocol.md](docs/05_innovation_experiment_protocol.md) | Round 2 "rank buffer for winners" experiment: protocol first, results after |
+| [04_conclusions_and_walkthroughs.md](docs/04_conclusions_and_walkthroughs.md) | Conclusions of Rounds 1 and 2: the strategies worth continuing, each explained through one trade |
+| [03_replication_results.md](docs/03_replication_results.md) | All numbers for the 22 Round 1 configurations: three cost levels, course windows, turnover |
+| [02_public_strategy_catalog.md](docs/02_public_strategy_catalog.md) | Public strategies replicated: sources, rules, deviations from the originals |
+| [figures/](figures/) | Figures |
+
+## Directory
+
+```
+docs/                 The documents listed above
+code/                 Engine and strategies (pure Python: numpy, pandas, duckdb, scikit-learn)
+  build_snapshot.py   Downloads public data and builds the point-in-time constituent panel (checks SHA-256)
+  engine.py           Daily engine: signal at the close of t, fill at the close of t+1, dollar accounting, delistings, optional daily interest on cash
+  strategies.py       Strategy classes of Rounds 1 and 2; class comments give sources and deviations
+  registry.py         The 22 Round 1 configurations; build_innovation() is the 9 of Round 2
+  metrics.py          Return, risk and turnover metrics and window definitions
+  check_engine.py     Engine checks: SPY reconciliation, independent momentum recomputation, costs, future-data truncation test
+  run_all.py          Batch runs (0/10/25 bp)
+  analyze.py          Summary tables
+  diagnostics.py      Sell diagnostics for the buffer experiment
+  trade_story.py      Traces a single trade: why bought, why kept, why sold
+  make_charts.py      Charts (Round 3 charts are in make_charts_round3.py)
+  megamomentum.py     Round 3 strategies: MegaMomentum (original design), MegaCapRotation (A/B/C)
+  round3.py           Round 3: training-period grid → selection → freeze → course windows and appendix
+  analyze_round3.py   Round 3 summary tables
+  review_round3.py    Round 3 review: alpha by period, break tests, switch accuracy, stock contributions, deflated Sharpe ratio
+  round3_trials.py    Reruns the 43 Round 3 training-period configurations and computes overfitting metrics
+  universe.py         Dedupes multiple share classes of one company; daily T-bill rate
+  rotation4.py        Round 4 strategy class Rotation4 (each grid dimension is a parameter)
+  round4.py           Round 4: training-period grid → selection by dimension → in-training validation → windows after the freeze
+  analyze_round4.py   Round 4 tables, charts and per-check decision log
+  overfit.py          Probability of backtest overfitting (CSCV), deflated Sharpe ratio, effective number of trials, SPA test
+  switch_check.py     Check for the Round 4 revision: did the per-stock switch help in the training period and in 2000–2014
+  revise_round4.py    Round 4 revision: remove the switch, reselect by the original rule, freeze, run once only
+  qc41_report.py      Version 4.1: tables and charts from the QC backtest results
+  rotation5.py        Strategy class for the Round 5 risk research (stop-loss, take-profit, downside volatility, trend switching, leverage)
+  round5_grid.py      Local grid for the Round 5 risk research; analyze_round5*.py do the pairwise comparisons
+  diag_round5.py      How the volatility cap behaves in sharp rallies, sharp drops and slow declines; event_study_round5.py is the event study after single-stock crashes
+  replicate_vol_management.py  Replicates total and downside volatility management on Ken French data
+  combo_round5.py     Stage 0: monthly mix of the ETF trend sleeve and Version 4.1
+  round5_portfolio.py Round 5 portfolio layer: equal risk contribution, total-volatility target, leverage cap, financing cost (from each sleeve's daily QC NAV)
+  build_round5_viz.py Builds the interactive chart figures/round5_vol_target.html (template round5_viz_template.html)
+  vast_*.sh           Scripts for the full cloud runs
+results/              Round 1 results (summary.csv, turnover.csv, tables/)
+results_innovation/   Round 2 buffer experiment results
+results_round3/       Round 3 results: training-period grid, window runs, 2000–2014 appendix, tables/
+results_review/       Output of the Round 3 review, including the training-period trial ledger trial_ledger_IS.csv
+results_round4/       Round 4 results: grid_IS.csv (19,520 configurations), main_effects_IS.csv, validation_IS.json,
+                      selection.json, runs.csv, tables/; the revision is in switch_check/ and revision/
+vast_logs/            Logs, environments and hashes of the cloud runs
+qc/main.py            QuantConnect version of Rounds 1 and 2
+qc/round4/main.py     QuantConnect version of the Round 4 frozen version
+qc/round4_1/main.py   QuantConnect code for Version 4.1; the parameter run selects the version and window
+results_round4_1/     QC backtest results for Version 4.1: qc_runs.csv, qc_backtests.json, monthly NAV, calendar-year returns
+qc/round5/            Round 5 QuantConnect code: equity_sleeve.py (equity sleeve and hedging tools), futures_trend.py,
+                      trend_sleeve_v2.py, cash_series.py, final.py (final version); main.py and trend_sleeve.py are the risk research and stage 0
+results_round5/       Round 5 results: risk-research grids and pairwise tables, diagnostics/, literature/, QC summaries of each sleeve,
+                      daily/ (daily QC NAV of each sleeve), qc_backtests_round5*.json (QC backtest IDs)
+```
+
+Trade-by-trade fills (`fills/`), daily return matrices and the Round 4 grid's daily returns (about 100 MB) are not in the repository. The commands below regenerate them.
+
+The figures in this repository were redrawn with English labels from saved results. In `fig6` the RSP line comes from the Round 1 buy-and-hold series, which starts one trading day after RSP's first close, so its end value reads 3.6x rather than the 3.7x that `code/make_charts_round3.py` gives from the price panel.
+
+## Reproduction
+
+The data source is the public [Johnbrick123/sp500-data](https://github.com/Johnbrick123/sp500-data) release `data` (updated nightly by the publisher). This project uses the 2026-10-31 version. The SHA-256 of `prices.parquet` is `65d2a2df…7d26`, and the hashes of all files are in `results/snapshot.json`. Results rebuilt after the publisher updates the data may differ; use the hashes to tell whether it is the same version. Fama-French factors come from the Ken French data library, and the file hash is in `vast_logs/ff_sha256.txt`.
+
+```bash
+cd code
+python -B build_snapshot.py --raw ../work/raw --out ../work/data
+python -B check_engine.py ../work/data ../work/ff/F-F_Research_Data_Factors.csv
+python -B run_all.py --data ../work/data --ff ../work/ff/F-F_Research_Data_Factors.csv --out ../results --costs 0 10 25
+python -B run_all.py --registry build_innovation --data ../work/data --ff ../work/ff/F-F_Research_Data_Factors.csv --out ../results_innovation --costs 0 10 25
+python -B analyze.py ../results
+python -B diagnostics.py ../work/data ../work/ff/F-F_Research_Data_Factors.csv ../results_innovation 10
+python -B round3.py --data ../work/data --out ../results_round3
+python -B analyze_round3.py ../results_round3 ../work/ff/F-F_Research_Data_Factors.csv
+python -B review_round3.py ../results_round3 ../work/data ../work/ff/F-F_Research_Data_Factors.csv ../results_review ../figures
+python -B round3_trials.py ../work/data ../results_review
+python -B round4.py --data ../work/data --ff ../work/ff/F-F_Research_Data_Factors.csv --out ../results_round4 --work ../work/r4 --workers 16
+python -B analyze_round4.py ../results_round4 ../work/data ../work/ff/F-F_Research_Data_Factors.csv ../figures
+python -B switch_check.py ../results_round4 ../work/data ../work/ff/F-F_Research_Data_Factors.csv
+python -B revise_round4.py ../results_round4 ../work/data ../work/ff/F-F_Research_Data_Factors.csv
+```
+
+The official results of Rounds 1–3 ran on a cloud instance: Python 3.12, numpy 2.3.5, pandas 2.3.3, scikit-learn 1.7.2, with the data downloaded afresh on the instance. Round 4 ran locally on Windows (Python 3.14), and the raw data hashes match on both sides.
+
+Version 4.1's numbers come from QC: put `qc/round4_1/main.py` in a QC project and set the parameter `run` to `frozen@IS`, `off_b2@IS` and `off_b1@IS` in turn. After the choice, run `off_b2@A`, `@B`, `@C`, `@covid`, `@liberation` and `@cont` (the same for the frozen version). At the end of each backtest the algorithm writes its statistics to the top of the results page. Collect them in `results_round4_1/qc_runs.csv`, then run:
+
+```bash
+cd code
+python -B qc41_report.py ../results_round4_1 ../figures
+```
+
+Round 5's numbers also come from QC: put each file in `qc/round5/` in a QC project (as `main.py`). The parameters are in the comments at the top of each file, and the parameters and ID of each backtest are recorded in `results_round5/qc_backtests_round5b.json`. Each sleeve's daily NAV is stored in `results_round5/daily/`. Regenerate the portfolio layer and the interactive chart with:
+
+```bash
+cd code
+python -B round5_portfolio.py ../results_round5 E0cont none r5_eqonly v41S none
+python -B build_round5_viz.py ../results_round5 ../figures/round5_vol_target.html ../results_round5/viz_variants.json
+```
+
+## How to read the result files
+
+- `summary.csv`, `runs.csv`: return, Sharpe, max drawdown, longest underwater days, daily VaR95, monthly hit rate and average exposure for each configuration × cost × window.
+- `turnover.csv`: actual order days per year, annual traded value ÷ NAV, share of the book cleared at each rebalance, and the median and mean holding days.
+- `tables/`: comparison tables generated by each round's analysis scripts.

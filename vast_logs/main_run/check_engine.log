@@ -1,0 +1,26 @@
+[1] SPY buy-and-hold max daily error 1.11e-16
+[2] JT momentum vs independent month-by-month calc: max NAV gap 1.11e-15 over 356 months
+[3] log NAV drag 0.2285 vs traded/avgNAV x 10bp 0.2220
+[4] BH_SPY: targets identical on truncated panel at 3 random month/week ends
+[4] BH_RSP: targets identical on truncated panel at 3 random month/week ends
+[4] JT_MOM12_1_top50_M: targets identical on truncated panel at 3 random month/week ends
+[4] JT_MOM12_1_top50_Q: targets identical on truncated panel at 3 random month/week ends
+[4] NM_MOM12_7_top50_M: targets identical on truncated panel at 3 random month/week ends
+[4] GH_52wHigh_top30pct_K6: targets identical on truncated panel at 3 random month/week ends
+[4] BHM_ResidMom_top50_M: targets identical on truncated panel at 3 random month/week ends
+[4] GV_QuantMom_FIP_top25_Qs: targets identical on truncated panel at 3 random month/week ends
+[4] Clenow_SOTM: targets identical on truncated panel at 3 random month/week ends
+[4] BSC_VolTarget_MOM12_1_top50_M: targets identical on truncated panel at 3 random month/week ends
+[4] Faber_SPYfilter_MOM12_1_top50_M: targets identical on truncated panel at 3 random month/week ends
+[4] CGH_State36_MOM6_K6: targets identical on truncated panel at 3 random month/week ends
+[4] AKS_MAD21_200_top50_M: targets identical on truncated panel at 3 random month/week ends
+[4] NMV_Buffer_MOM12_1_buy50_hold100_M: targets identical on truncated panel at 3 random month/week ends
+[4] MG_SectorLeaders_3x10_M: targets identical on truncated panel at 3 random month/week ends
+[4] WC_Breakout_ATH_10ATR42: targets identical on truncated panel at 3 random month/week ends
+[4] GKX_Ridge_top50_M: targets identical on truncated panel at 3 random month/week ends
+[4] GKX_GBRT_top50_M: targets identical on truncated panel at 3 random month/week ends
+[4] Faber_SectorRS_top3_M: targets identical on truncated panel at 3 random month/week ends
+[4] Antonacci_GEM_M: targets identical on truncated panel at 3 random month/week ends
+[4] Keller_VAA_G4_M: targets identical on truncated panel at 3 random month/week ends
+[4] Faber_SectorTrend_SMA10_M: targets identical on truncated panel at 3 random month/week ends
+all checks passed

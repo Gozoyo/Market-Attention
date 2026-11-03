@@ -1,0 +1,24 @@
+look-ahead check passed: MEGA_pool30_k10_L63_2W at 4 dates
+look-ahead check passed: MEGA_pool50_k15_L126_M at 4 dates
+look-ahead check passed: A_MegaCap10_EW_M at 4 dates
+look-ahead check passed: B_MegaCap10_Mom126_M at 4 dates
+look-ahead check passed: C_MegaCap10_Sector_M at 4 dates
+frozen: MEGA_pool50_k10_L126_2W
+                   strategy  sharpe  robust_score   cagr  max_dd  trade_days_per_year
+0   MEGA_pool50_k10_L126_2W   0.804         0.693  0.119   0.195               23.638
+1    MEGA_pool50_k10_L63_2W   0.729         0.656  0.103   0.191               23.638
+2    MEGA_pool50_k10_L126_M   0.711         0.637  0.107   0.224               11.819
+3     MEGA_pool50_k10_L63_M   0.691         0.624  0.101   0.215               12.019
+4   MEGA_pool50_k15_L126_2W   0.647         0.615  0.085   0.188               24.238
+5    MEGA_pool50_k15_L63_2W   0.581         0.578  0.073   0.187               24.038
+6   MEGA_pool30_k10_L126_2W   0.574         0.571  0.076   0.215               23.437
+7    MEGA_pool50_k15_L126_M   0.511         0.538  0.066   0.200               11.819
+8    MEGA_pool30_k10_L63_2W   0.475         0.532  0.060   0.198               22.436
+9     MEGA_pool50_k15_L63_M   0.522         0.515  0.066   0.191               12.019
+10   MEGA_pool30_k10_L126_M   0.471         0.505  0.062   0.203               11.418
+11  MEGA_pool30_k15_L126_2W   0.532         0.494  0.062   0.200               25.240
+12    MEGA_pool30_k10_L63_M   0.468         0.475  0.060   0.170               11.618
+13   MEGA_pool30_k15_L63_2W   0.414         0.454  0.045   0.204               25.040
+14   MEGA_pool30_k15_L126_M   0.301         0.417  0.032   0.210               11.819
+15    MEGA_pool30_k15_L63_M   0.269         0.395  0.028   0.213               11.819
+done

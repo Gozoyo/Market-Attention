@@ -1,0 +1,350 @@
+{
+  "command": "code/run_all.py --data work/data --ff work/ff/F-F_Research_Data_Factors.csv --out results --costs 0 10 25 --workers 16",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.3.3",
+  "host": "94d6778caf33",
+  "finished": "2026-11-01 21:37:13",
+  "data": {
+    "source": "https://github.com/Johnbrick123/sp500-data/releases/download/data",
+    "sha256": {
+      "prices.parquet": "65d2a2df81f23db4ccf40e52023b0fd853f486ff4aa4ef477acd207df0217d26",
+      "membership_intervals.parquet": "1e22ffca5e15d52872912413c55e64ead85bbb835e2148f5bbaaf84f33ea7cd0",
+      "no_trade_days.csv": "e6ce9efaeea91b3e3e8198a6a3b20bf56d217e82fe83c83b133fab27492de2f1",
+      "exit_gaps.csv": "7fd978df63316793d0b9c7497ba13aa48789f71c02b2db919e884fb0f215364a",
+      "recycled_tickers.csv": "58cf35bc54c5c7d93c5ea60039965bc4293cf8fdfb29bedef0b8aac369c16375",
+      "renames.csv": "e571766f6f362e38d61d7c24d16e5d99db3776b7faea1b94d0c7b0e202d327a0",
+      "verification_report.txt": "1e2db68fb9b8cba8a21a32df626bf76e46edbde17d27831557070d5efa87b34d"
+    },
+    "start": "1996-01-02",
+    "end": "2026-10-29",
+    "shape": [
+      7758,
+      1260
+    ],
+    "stocks": 1229,
+    "etfs": [
+      "SPY",
+      "RSP",
+      "QQQ",
+      "IWM",
+      "MDY",
+      "XLB",
+      "XLE",
+      "XLF",
+      "XLI",
+      "XLK",
+      "XLP",
+      "XLU",
+      "XLV",
+      "XLY",
+      "XLRE",
+      "XLC",
+      "EFA",
+      "EEM",
+      "VNQ",
+      "TLT",
+      "IEF",
+      "SHY",
+      "BIL",
+      "LQD",
+      "HYG",
+      "GLD",
+      "DBC",
+      "AGG",
+      "VEA",
+      "VWO",
+      "BND"
+    ],
+    "tradable_member_coverage": {
+      "min": 0.996,
+      "median": 1.0
+    },
+    "price_basis": "open/high/low scaled by adj_close/close; close = adj_close (splits+dividends)",
+    "panel_sha256": "f6eb76aa193599287a762ecc2b820ba6e006105d5134160d9ec606eef1a86a15"
+  },
+  "start": "1997-01-02",
+  "windows": {
+    "full_1998": [
+      "1998-01-01",
+      null
+    ],
+    "since_2005": [
+      "2005-01-01",
+      null
+    ],
+    "since_2015": [
+      "2015-01-01",
+      null
+    ],
+    "IS_2015_2019": [
+      "2015-01-01",
+      "2020-01-01"
+    ],
+    "OOS_A_2024H1": [
+      "2024-01-01",
+      "2024-07-01"
+    ],
+    "OOS_B_2021": [
+      "2021-03-01",
+      "2021-10-01"
+    ],
+    "OOS_C_2026": [
+      "2026-05-01",
+      null
+    ],
+    "stress_covid": [
+      "2020-02-01",
+      "2020-08-01"
+    ],
+    "stress_liberation": [
+      "2025-04-01",
+      "2025-06-01"
+    ],
+    "dotcom_2000_2002": [
+      "2000-03-24",
+      "2002-10-10"
+    ],
+    "gfc_2007_2009": [
+      "2007-10-09",
+      "2009-03-10"
+    ],
+    "bear_2022": [
+      "2022-01-03",
+      "2022-10-13"
+    ],
+    "post_2009": [
+      "2009-03-10",
+      null
+    ]
+  },
+  "costs_bps_per_side": [
+    0.0,
+    10.0,
+    25.0
+  ],
+  "strategies": {
+    "BH_SPY": {
+      "name": "BH_SPY",
+      "family": "benchmark",
+      "source": "",
+      "reproduction": "benchmark",
+      "rules": "Buy SPY once and hold"
+    },
+    "BH_RSP": {
+      "name": "BH_RSP",
+      "family": "benchmark",
+      "source": "",
+      "reproduction": "benchmark",
+      "rules": "Buy RSP once and hold"
+    },
+    "JT_MOM12_1_top50_M": {
+      "name": "JT_MOM12_1_top50_M",
+      "family": "stock momentum",
+      "source": "Jegadeesh & Titman (1993) J. Finance 48(1); 12-1 formation as in Fama-French UMD",
+      "reproduction": "public rules",
+      "rules": "Month end: rank by return t-252..t-21; hold top 50 (~10%) equal weight; reset monthly."
+    },
+    "JT_MOM12_1_top50_Q": {
+      "name": "JT_MOM12_1_top50_Q",
+      "family": "stock momentum",
+      "source": "Jegadeesh & Titman (1993) J. Finance 48(1); 12-1 formation as in Fama-French UMD",
+      "reproduction": "public rules",
+      "rules": "Same score; rebalance only at quarter end."
+    },
+    "NM_MOM12_7_top50_M": {
+      "name": "NM_MOM12_7_top50_M",
+      "family": "stock momentum",
+      "source": "Novy-Marx (2012) J. Fin. Econ. 103(3), 'Is momentum really momentum?'",
+      "reproduction": "public rules",
+      "rules": "Month end: rank by return t-252..t-147 (months 12 to 7); top 50 equal weight."
+    },
+    "GH_52wHigh_top30pct_K6": {
+      "name": "GH_52wHigh_top30pct_K6",
+      "family": "stock momentum",
+      "source": "George & Hwang (2004) J. Finance 59(5), '52-week high and momentum investing'",
+      "reproduction": "public rules",
+      "rules": "Month end: rank by close / max close of the last 252 days; new cohort = top 150 (~30%) EW, each cohort held 6 months (overlapping, K=6)."
+    },
+    "BHM_ResidMom_top50_M": {
+      "name": "BHM_ResidMom_top50_M",
+      "family": "stock momentum",
+      "source": "Blitz, Huij & Martens (2011) J. Empirical Finance 18(3), 'Residual momentum'; Ken French factors",
+      "reproduction": "public rules",
+      "rules": "Month end: FF3 regression on 36 monthly returns; score = sum/std of residuals in months t-12..t-2; top 50 EW."
+    },
+    "GV_QuantMom_FIP_top25_Qs": {
+      "name": "GV_QuantMom_FIP_top25_Qs",
+      "family": "stock momentum",
+      "source": "Gray & Vogel (2016) 'Quantitative Momentum'; Da, Gurun & Warachka (2014) RFS 27(11) 'Frog in the pan'",
+      "reproduction": "public rules; 500-stock universe so 50 -> 25 instead of 100 -> 50",
+      "rules": "End of Feb/May/Aug/Nov: top 50 (10%) by 12-1 return, keep the 25 with lowest information discreteness; EW."
+    },
+    "Clenow_SOTM": {
+      "name": "Clenow_SOTM",
+      "family": "stock trend",
+      "source": "Clenow, Stocks on the Move (2015), ch. 'The strategy'; rules as summarised in public Zipline ports",
+      "reproduction": "public rules (book); ATR from closes only",
+      "rules": "Andreas Clenow, 'Stocks on the Move' (2015): regression momentum with risk-parity sizing.\n\n    Weekly: rank by annualised exponential-regression slope (90d) x R^2. Only names above their\n    100-day average and without a >15% one-day move in 90 days qualify. New buys only when SPY is\n    above its 200-day average. Sell a holding when it drops out of the top 20% of the ranking,\n    falls below its 100-day average, has a >15% gap, or leaves the index. Size = 0.1% of equity\n    per daily ATR (here: 20-day mean absolute close-to-close change, because delisted names lack\n    highs/lows). Position sizes are reset every other week."
+    },
+    "BSC_VolTarget_MOM12_1_top50_M": {
+      "name": "BSC_VolTarget_MOM12_1_top50_M",
+      "family": "stock momentum",
+      "source": "Barroso & Santa-Clara (2015) J. Fin. Econ. 116(1), 'Momentum has its moments' (12% target, 6-month realised vol)",
+      "reproduction": "approximation: long-only basket scaled instead of long-short WML",
+      "rules": "JT basket; invested fraction = min(1, 12% / realised 126-day vol of the basket); rest cash."
+    },
+    "Faber_SPYfilter_MOM12_1_top50_M": {
+      "name": "Faber_SPYfilter_MOM12_1_top50_M",
+      "family": "stock momentum",
+      "source": "Faber (2007) J. Wealth Mgmt 'A quantitative approach to tactical asset allocation' (10-month SMA) on the JT basket",
+      "reproduction": "composite of two public rules",
+      "rules": "JT basket when SPY >= its 10-month SMA at month end, otherwise all cash."
+    },
+    "CGH_State36_MOM6_K6": {
+      "name": "CGH_State36_MOM6_K6",
+      "family": "stock momentum",
+      "source": "Cooper, Gutierrez & Hameed (2004) J. Finance 59(3) 'Market states and momentum'; QC Strategy Library #37",
+      "reproduction": "long-only adaptation: winners only; DOWN state = cash (0%)",
+      "rules": "Month end: if SPY total return over the past 36 months >= 0, add a top-50 cohort by 6-1 momentum held 6 months (overlapping); otherwise all cash."
+    },
+    "AKS_MAD21_200_top50_M": {
+      "name": "AKS_MAD21_200_top50_M",
+      "family": "stock momentum",
+      "source": "Avramov, Kaplanski & Subrahmanyam (2021) Management Science 67(11) 'Moving average distance as a predictor of equity returns'",
+      "reproduction": "public rules",
+      "rules": "Month end: rank by 21-day MA / 200-day MA; top 50 (~10%) EW."
+    },
+    "NMV_Buffer_MOM12_1_buy50_hold100_M": {
+      "name": "NMV_Buffer_MOM12_1_buy50_hold100_M",
+      "family": "stock momentum",
+      "source": "Novy-Marx & Velikov (2016) RFS 29(1) 'A taxonomy of anomalies and their trading costs' (buy/hold spread)",
+      "reproduction": "public rules",
+      "rules": "JT score; buy top 50, keep a holding while it ranks in the top 100; reset to equal weight monthly."
+    },
+    "MG_SectorLeaders_3x10_M": {
+      "name": "MG_SectorLeaders_3x10_M",
+      "family": "sector strength + stock momentum",
+      "source": "Moskowitz & Grinblatt (1999) J. Finance 54(4) 'Do industries explain momentum?' + within-industry 12-1 momentum",
+      "reproduction": "approximation: sectors inferred from return co-movement with SPDR ETFs",
+      "rules": "Month end: top 3 SPDR sectors by mean 3/6/12-month return; in each, the 10 stocks with best 12-1 momentum; 30 names EW."
+    },
+    "WC_Breakout_ATH_10ATR42": {
+      "name": "WC_Breakout_ATH_10ATR42",
+      "family": "stock trend",
+      "source": "Wilcox & Crittenden (2005) 'Does trend following work on stocks?'; ATR 42 from Zarattini, Pagani & Wilcox (2025) SSRN 5084316",
+      "reproduction": "public rules on S&P 500 members; ATR from closes; 30 equal slots instead of undisclosed/vol-target sizing; fills at next close not open",
+      "rules": "Daily: buy a member closing at its all-time high (history since 1996) if one of 30 slots is free; exit when the close falls 10 x ATR(42) below its peak since entry, or it leaves the index."
+    },
+    "GKX_Ridge_top50_M": {
+      "name": "GKX_Ridge_top50_M",
+      "family": "machine learning",
+      "source": "Gu, Kelly & Xiu (2020) RFS 33(5) 'Empirical asset pricing via machine learning' (price-feature subset)",
+      "reproduction": "approximation: 10 price features, ridge, annual expanding refit",
+      "rules": "Cross-sectional return forecasting with price features (Gu, Kelly & Xiu 2020 style, small).\n\n    Month-end features, each rank-scaled to [-0.5, 0.5] across eligible names: 1-month return,\n    6-1 and 12-1 momentum, 36-13 reversal, 52-week-high ratio, 63-day volatility, 252-day beta,\n    21-day max daily return, 63-day dollar volume, information discreteness. Label: rank of the\n    return from the next close to the close after the next month end (the holding period the\n    engine actually trades). Every January the model is refit on all labelled months that ended\n    before the signal day (expanding window); top `n` predictions held equally. Until 60 months\n    of training data exist it falls back to plain 12-1 momentum."
+    },
+    "GKX_GBRT_top50_M": {
+      "name": "GKX_GBRT_top50_M",
+      "family": "machine learning",
+      "source": "Gu, Kelly & Xiu (2020) RFS 33(5); gradient-boosted trees",
+      "reproduction": "approximation: same features as GKX_Ridge, sklearn HistGradientBoosting",
+      "rules": "Cross-sectional return forecasting with price features (Gu, Kelly & Xiu 2020 style, small).\n\n    Month-end features, each rank-scaled to [-0.5, 0.5] across eligible names: 1-month return,\n    6-1 and 12-1 momentum, 36-13 reversal, 52-week-high ratio, 63-day volatility, 252-day beta,\n    21-day max daily return, 63-day dollar volume, information discreteness. Label: rank of the\n    return from the next close to the close after the next month end (the holding period the\n    engine actually trades). Every January the model is refit on all labelled months that ended\n    before the signal day (expanding window); top `n` predictions held equally. Until 60 months\n    of training data exist it falls back to plain 12-1 momentum."
+    },
+    "Faber_SectorRS_top3_M": {
+      "name": "Faber_SectorRS_top3_M",
+      "family": "ETF rotation",
+      "source": "Faber (2010) 'Relative Strength Strategies for Investing' (SSRN 1585517)",
+      "reproduction": "public rules; 9 SPDR sector ETFs instead of 10 Fama-French sectors",
+      "rules": "Month end: rank 9 SPDR sectors by mean of 1,3,6,9,12-month returns; hold top 3 EW."
+    },
+    "Antonacci_GEM_M": {
+      "name": "Antonacci_GEM_M",
+      "family": "ETF rotation",
+      "source": "Antonacci (2014) 'Dual Momentum Investing' (Global Equities Momentum), p.101 flowchart",
+      "reproduction": "public rules; EFA instead of ACWX (longer history); SHY as T-bill before BIL exists (2007)",
+      "rules": "Month end: if SPY 12m return > T-bill 12m return, hold the better of SPY/EFA by 12m return, else AGG."
+    },
+    "Keller_VAA_G4_M": {
+      "name": "Keller_VAA_G4_M",
+      "family": "ETF rotation",
+      "source": "Keller & Keuning (2017) SSRN 3002624 'Breadth momentum and vigilant asset allocation' (VAA-G4)",
+      "reproduction": "public rules",
+      "rules": "Month end: 13612W momentum; if all 4 risky > 0 hold the best risky, else the best of LQD/IEF/SHY."
+    },
+    "Faber_SectorTrend_SMA10_M": {
+      "name": "Faber_SectorTrend_SMA10_M",
+      "family": "ETF rotation",
+      "source": "Faber (2007) 10-month SMA timing applied to the 9 SPDR sectors",
+      "reproduction": "public rules",
+      "rules": "Month end: each sector gets 1/9 if above its 10-month SMA, otherwise that 1/9 sits in SHY."
+    }
+  },
+  "log": [
+    "BH_SPY 0bp 1.0s",
+    "BH_SPY 10bp 1.0s",
+    "BH_SPY 25bp 1.0s",
+    "BH_RSP 0bp 1.1s",
+    "BH_RSP 10bp 1.0s",
+    "BH_RSP 25bp 1.0s",
+    "JT_MOM12_1_top50_M 0bp 11.4s",
+    "JT_MOM12_1_top50_M 10bp 7.9s",
+    "JT_MOM12_1_top50_M 25bp 8.6s",
+    "JT_MOM12_1_top50_Q 0bp 2.8s",
+    "JT_MOM12_1_top50_Q 10bp 5.4s",
+    "JT_MOM12_1_top50_Q 25bp 6.9s",
+    "NM_MOM12_7_top50_M 0bp 12.4s",
+    "NM_MOM12_7_top50_M 10bp 8.2s",
+    "NM_MOM12_7_top50_M 25bp 7.7s",
+    "GH_52wHigh_top30pct_K6 0bp 20.5s",
+    "GH_52wHigh_top30pct_K6 10bp 25.7s",
+    "GH_52wHigh_top30pct_K6 25bp 26.5s",
+    "BHM_ResidMom_top50_M 0bp 200.5s",
+    "BHM_ResidMom_top50_M 10bp 200.7s",
+    "BHM_ResidMom_top50_M 25bp 199.5s",
+    "GV_QuantMom_FIP_top25_Qs 0bp 6.7s",
+    "GV_QuantMom_FIP_top25_Qs 10bp 8.2s",
+    "GV_QuantMom_FIP_top25_Qs 25bp 5.8s",
+    "Clenow_SOTM 0bp 25.7s",
+    "Clenow_SOTM 10bp 31.8s",
+    "Clenow_SOTM 25bp 38.5s",
+    "BSC_VolTarget_MOM12_1_top50_M 0bp 9.1s",
+    "BSC_VolTarget_MOM12_1_top50_M 10bp 8.9s",
+    "BSC_VolTarget_MOM12_1_top50_M 25bp 19.5s",
+    "Faber_SPYfilter_MOM12_1_top50_M 0bp 8.2s",
+    "Faber_SPYfilter_MOM12_1_top50_M 10bp 12.9s",
+    "Faber_SPYfilter_MOM12_1_top50_M 25bp 14.4s",
+    "CGH_State36_MOM6_K6 0bp 14.6s",
+    "CGH_State36_MOM6_K6 10bp 9.1s",
+    "CGH_State36_MOM6_K6 25bp 10.3s",
+    "AKS_MAD21_200_top50_M 0bp 12.1s",
+    "AKS_MAD21_200_top50_M 10bp 13.1s",
+    "AKS_MAD21_200_top50_M 25bp 18.0s",
+    "NMV_Buffer_MOM12_1_buy50_hold100_M 0bp 8.9s",
+    "NMV_Buffer_MOM12_1_buy50_hold100_M 10bp 9.1s",
+    "NMV_Buffer_MOM12_1_buy50_hold100_M 25bp 11.8s",
+    "MG_SectorLeaders_3x10_M 0bp 62.4s",
+    "MG_SectorLeaders_3x10_M 10bp 79.3s",
+    "MG_SectorLeaders_3x10_M 25bp 65.8s",
+    "WC_Breakout_ATH_10ATR42 0bp 14.5s",
+    "WC_Breakout_ATH_10ATR42 10bp 14.3s",
+    "WC_Breakout_ATH_10ATR42 25bp 16.7s",
+    "GKX_Ridge_top50_M 0bp 52.4s",
+    "GKX_Ridge_top50_M 10bp 53.7s",
+    "GKX_Ridge_top50_M 25bp 50.0s",
+    "GKX_GBRT_top50_M 0bp 200.1s",
+    "GKX_GBRT_top50_M 10bp 199.6s",
+    "GKX_GBRT_top50_M 25bp 195.7s",
+    "Faber_SectorRS_top3_M 0bp 5.2s",
+    "Faber_SectorRS_top3_M 10bp 13.4s",
+    "Faber_SectorRS_top3_M 25bp 5.9s",
+    "Antonacci_GEM_M 0bp 5.0s",
+    "Antonacci_GEM_M 10bp 5.3s",
+    "Antonacci_GEM_M 25bp 5.2s",
+    "Keller_VAA_G4_M 0bp 10.2s",
+    "Keller_VAA_G4_M 10bp 9.7s",
+    "Keller_VAA_G4_M 25bp 5.4s",
+    "Faber_SectorTrend_SMA10_M 0bp 7.9s",
+    "Faber_SectorTrend_SMA10_M 10bp 6.5s",
+    "Faber_SectorTrend_SMA10_M 25bp 6.7s"
+  ]
+}

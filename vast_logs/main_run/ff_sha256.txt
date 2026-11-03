@@ -1,0 +1,2 @@
+b03d39e4bb253dda0f14893db3b78e64b40b8d6549a0fc0fd4111dae84c98618  work/ff/ff3.zip
+a3894d74d553cab812eabbe706bdbf443c97eb20b24b05e3e5f3ce47e46b90bb  work/ff/F-F_Research_Data_Factors.csv

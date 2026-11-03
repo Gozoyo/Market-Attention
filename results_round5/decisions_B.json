@@ -1,0 +1,20 @@
+{
+  "risk": "('vt', 0.15, 21)|-",
+  "band": 0.1,
+  "cap": 0.2,
+  "meets_drawdown_constraints": true,
+  "pick": {
+    "config": "R5B_vt15_band10_cap20",
+    "cagr": 0.16595,
+    "sharpe": 1.05226,
+    "max_dd": 0.19199,
+    "sharpe_h1": 1.16594,
+    "sharpe_h2": 0.95229,
+    "avg_exposure": 0.8467,
+    "trade_days_per_year": 23.63752,
+    "annual_traded_x_nav": 2.88282,
+    "cagr_stress": 0.03727,
+    "sharpe_stress": 0.19718,
+    "max_dd_stress": 0.44751
+  }
+}

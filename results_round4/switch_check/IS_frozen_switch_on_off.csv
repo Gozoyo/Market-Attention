@@ -1,0 +1,3 @@
+k,config,cagr,sharpe,max_dd,ann_vol,avg_exposure,trade_days_per_year,annual_traded_x_nav,n,weight,buffer,switch,recheck,dest,risk,switch_name,risk_name,eligible,sharpe_h1,sharpe_h2,robust_score
+6810,R4_n15_dv_b1_hy252_2W_redistribute_vt15,0.1606,1.0215,0.1906,0.1468,0.8131,32.2512,4.4409,15,dv,1,"('hyst', 252, 0.05)",2W,redistribute,"(0.15, False)",hy252,vt15,True,1.0085,1.0352,
+6826,R4_n15_dv_b1_none_M_cash_vt15,0.1659,1.0523,0.1920,0.1469,0.8467,23.6375,2.8828,15,dv,1,"('none',)",M,cash,"(0.15, False)",none,vt15,False,1.1659,0.9523,

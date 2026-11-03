@@ -1,0 +1,24 @@
+{
+  "qc_project_id": 38849428,
+  "qc_project_name": "Final Presentation/Round 4-1 Most-Traded Vol Cap",
+  "lean": "2.5.0.0.18222",
+  "code": "qc/round4_1/main.py",
+  "parameter": "run",
+  "backtests": {
+    "frozen@IS": "434e5621bcd245b8b5f92e1662135312",
+    "off_b2@IS": "297d25d74e3211741690c12709fa2f55",
+    "off_b1@IS": "2fa4a0cdddccc670d5c7cb557f43b417",
+    "off_b2@A": "1c3fc30770001b12eaefc1044df03e6e",
+    "frozen@A": "c02ca1c50963d98c4c2cc96b21850b19",
+    "off_b2@B": "e3d9fa40579e9e4f88e064a36d6d6084",
+    "frozen@B": "bc69d8ce9636355361eb57a7c636d564",
+    "off_b2@C": "b579065a642ea9e1c97b89f6abe86889",
+    "frozen@C": "e7951d611ccb3447d3e87eacb235064f",
+    "off_b2@covid": "677ab721b6dacf97f4d854fcb530667d",
+    "frozen@covid": "5bea66d3b64906e72109be9d2e9a1a1e",
+    "off_b2@liberation": "a6906c2cae68c2a1165d63a8102af61f",
+    "frozen@liberation": "8261ee419986a535dfe187a8473f591a",
+    "off_b2@cont": "3540a4a2b3e9d5c2393bc0a96a99401d",
+    "frozen@cont": "1a18683455f47607089a49c23dcefb4b"
+  }
+}

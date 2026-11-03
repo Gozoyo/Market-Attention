@@ -1,0 +1,4 @@
+strategy,cagr_cash0,cagr_cash_tbill,sharpe_cash0,sharpe_cash_tbill,max_dd_cash_tbill
+A_MegaCap10_EW_M,0.2859,0.2859,1.0216,1.0216,0.5122
+B_MegaCap10_Mom126_M,0.2422,0.2489,1.1140,1.1388,0.2649
+C_MegaCap10_Sector_M,0.2020,0.2064,0.9183,0.9346,0.3717

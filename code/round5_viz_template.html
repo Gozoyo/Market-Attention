@@ -1,0 +1,398 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Round 5 Vol Target</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;700&family=IBM+Plex+Serif:wght@600&display=swap">
+<style>
+/* Layout: one reading column; controls in one row above everything they scope; charts stacked, two small multiples side by side when wide. */
+:root {
+  --bg: #f7f7f4; --surface: #fcfcfb; --ink: #0b0b0b; --ink-2: #52514e; --muted: #898781;
+  --grid: #e1e0d9; --axis: #c3c2b7; --ring: rgba(11,11,11,0.10);
+  --p-is: #2a78d6; --p-pre: #eb6834; --p-s: #1baf7a; --spy: #898781;
+  --l1: #86b6ef; --l2: #3987e5; --l3: #1c5cab; --l4: #0d366b;
+  --good: #0ca30c; --bad: #d03b3b; --accent: #2a78d6;
+  --f-text: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --f-head: "IBM Plex Serif", "Songti SC", "SimSun", serif;
+  --f-num: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #111110; --surface: #1a1a19; --ink: #f0efec; --ink-2: #c3c2b7; --muted: #898781;
+    --grid: #2c2c2a; --axis: #383835; --ring: rgba(255,255,255,0.10);
+    --p-is: #3987e5; --p-pre: #d95926; --p-s: #199e70; --spy: #898781;
+    --l1: #184f95; --l2: #256abf; --l3: #5598e7; --l4: #9ec5f4;
+    --good: #0ca30c; --bad: #e66767; --accent: #3987e5; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #111110; --surface: #1a1a19; --ink: #f0efec; --ink-2: #c3c2b7; --muted: #898781;
+  --grid: #2c2c2a; --axis: #383835; --ring: rgba(255,255,255,0.10);
+  --p-is: #3987e5; --p-pre: #d95926; --p-s: #199e70; --spy: #898781;
+  --l1: #184f95; --l2: #256abf; --l3: #5598e7; --l4: #9ec5f4;
+  --good: #0ca30c; --bad: #e66767; --accent: #3987e5; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font-family: var(--f-text); font-size: 15px; line-height: 1.6; }
+.wrap { max-width: 1040px; margin: 0 auto; padding-block: 28px 56px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 22px; }
+h1 { font-family: var(--f-head); font-weight: 600; font-size: clamp(24px, 4vw, 32px); line-height: 1.25; margin: 0; text-wrap: balance; }
+h2 { font-size: 16px; font-weight: 700; margin: 0; text-wrap: balance; }
+p { margin: 0; max-width: 68ch; color: var(--ink-2); }
+.lede { display: grid; gap: 10px; }
+.num { font-family: var(--f-num); font-variant-numeric: tabular-nums; }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: center; padding: 14px 16px; background: var(--surface);
+  border: 1px solid var(--ring); border-radius: 10px; position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+.ctl { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; min-width: 0; }
+.ctl label.lab { font-size: 13px; color: var(--ink-2); letter-spacing: 0.02em; }
+#t { width: min(320px, 62vw); accent-color: var(--accent); }
+#tval { font-size: 18px; font-weight: 500; min-width: 6.5ch; }
+.seg { display: inline-flex; border: 1px solid var(--axis); border-radius: 8px; overflow: hidden; }
+.seg input { position: absolute; opacity: 0; pointer-events: none; }
+.seg label { padding: 4px 12px; font-size: 14px; cursor: pointer; color: var(--ink-2); user-select: none; }
+.seg label:not(:first-of-type) { border-left: 1px solid var(--axis); }
+.seg input:checked + label { background: var(--accent); color: #ffffff; }
+.seg input:focus-visible + label { outline: 2px solid var(--accent); outline-offset: -2px; }
+.seg input:disabled + label { opacity: 0.45; cursor: not-allowed; }
+.tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.tile { background: var(--surface); border: 1px solid var(--ring); border-radius: 10px; padding: 14px 16px; display: grid; gap: 6px; min-width: 0; }
+.tile .per { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--ink-2); }
+.key { width: 14px; height: 2px; border-radius: 1px; display: inline-block; }
+.tile .big { font-size: 26px; font-weight: 500; line-height: 1.2; }
+.tile .row { display: flex; justify-content: space-between; gap: 8px; font-size: 13px; color: var(--ink-2); }
+.tile .row b { color: var(--ink); font-weight: 500; }
+.verdict { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 13px; }
+.chip { display: inline-flex; align-items: center; gap: 6px; padding: 2px 10px; border-radius: 999px; border: 1px solid var(--ring); background: var(--surface); color: var(--ink-2); }
+.chip .ic { font-weight: 700; }
+.chip.ok .ic { color: var(--good); } .chip.no .ic { color: var(--bad); }
+.card { background: var(--surface); border: 1px solid var(--ring); border-radius: 10px; padding: 16px 16px 10px; display: grid; gap: 8px; min-width: 0; }
+.card .sub { font-size: 13px; color: var(--muted); }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 13px; color: var(--ink-2); }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.chart { position: relative; width: 100%; }
+.chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+.chart text { fill: var(--muted); font-size: 11px; font-family: var(--f-num); }
+.chart .lbl { fill: var(--ink-2); font-family: var(--f-text); font-size: 12px; }
+.tip { position: absolute; pointer-events: none; background: var(--surface); border: 1px solid var(--ring); border-radius: 8px;
+  padding: 8px 10px; font-size: 12px; box-shadow: 0 4px 14px rgba(0,0,0,0.12); min-width: 150px; z-index: 3; }
+.tip .h { color: var(--muted); margin-bottom: 4px; font-family: var(--f-num); }
+.tip .r { display: flex; align-items: center; gap: 8px; justify-content: space-between; }
+.tip .r .v { font-family: var(--f-num); color: var(--ink); font-weight: 500; }
+.tip .r .n { color: var(--ink-2); display: inline-flex; align-items: center; gap: 6px; }
+.pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+details { background: var(--surface); border: 1px solid var(--ring); border-radius: 10px; padding: 12px 16px; }
+summary { cursor: pointer; font-weight: 500; }
+.tbl { overflow-x: auto; margin-top: 10px; }
+table { border-collapse: collapse; font-size: 13px; width: 100%; }
+th, td { padding: 4px 8px; text-align: right; border-bottom: 1px solid var(--grid); white-space: nowrap; font-variant-numeric: tabular-nums; }
+th { color: var(--ink-2); font-weight: 500; }
+td:first-child, th:first-child { text-align: left; }
+tr.sel td { background: color-mix(in srgb, var(--accent) 12%, transparent); }
+.notes { display: grid; gap: 8px; font-size: 13px; }
+.notes p { font-size: 13px; }
+@media (max-width: 720px) { .tiles, .pair { grid-template-columns: minmax(0, 1fr); } .controls { position: static; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+<div class="wrap">
+  <header class="lede">
+    <h1>How the total-volatility target σ* changes the results</h1>
+    <p>The equity sleeve is Version 4.1: the top 15 stocks by dollar volume, weighted by dollar volume, with its own 15% volatility cap. A total-volatility target sits on top of it: each day the whole portfolio is scaled up or down to σ*, up to L times NAV, and anything above NAV is borrowed at the T-bill return plus 1%. Drag σ* or switch L and every number below recalculates.</p>
+    <p>All curves are built from the daily NAVs of QuantConnect backtests and stop at 2019. Data from 2020 onward plays no part in the choice, so it is not drawn here.</p>
+    <p>The rule written in advance picks <b class="num">σ* = 18.5%, L = 1.0</b>: no leveraged combination robustly meets "return at least 2 points above SPY, drawdown no worse than SPY" across the three periods, so the rule falls back to no leverage. The page opens on this point.</p>
+  </header>
+
+  <div class="controls" role="group" aria-label="Parameters">
+    <div class="ctl">
+      <label class="lab" for="t">Total-volatility target σ*</label>
+      <input type="range" id="t" min="8" max="20" step="0.25" value="18.5">
+      <span id="tval" class="num">18.50%</span>
+    </div>
+    <div class="ctl">
+      <span class="lab" id="lev-lab">Leverage cap L</span>
+      <div class="seg" role="radiogroup" aria-labelledby="lev-lab" id="lev"></div>
+    </div>
+    <div class="ctl">
+      <span class="lab" id="var-lab">Portfolio</span>
+      <div class="seg" role="radiogroup" aria-labelledby="var-lab" id="variant"></div>
+    </div>
+  </div>
+
+  <section class="tiles" id="tiles" aria-live="polite"></section>
+  <div class="verdict" id="verdict"></div>
+
+  <section class="card">
+    <h2>Training-period annualized return (2015–2019)</h2>
+    <div class="sub">One line per leverage cap. The grey line is SPY's annualized return over the same period, and the light grey line is the rule's "SPY + 2 percentage points". You can also click anywhere on the chart to pick σ*.</div>
+    <div class="legend" id="leg-cagr"></div>
+    <div class="chart" id="c-cagr"></div>
+  </section>
+
+  <section class="card">
+    <h2>Max drawdown (selected leverage cap)</h2>
+    <div class="sub">One line per period. The thin horizontal line of the same colour is SPY's max drawdown in that period, and the rule requires staying within it. Long-bear drawdowns are much larger, so they have their own chart on the right.</div>
+    <div class="legend" id="leg-mdd"></div>
+    <div class="pair">
+      <div class="chart" id="c-mdd1"></div>
+      <div class="chart" id="c-mdd2"></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Rule check (selected leverage cap, 0.5% steps)</h2>
+    <div class="sub">A filled dot means the condition is met. The rule also requires the neighbours 1% on each side to pass, so the "Eligible" row lights up only when three steps in a row pass.</div>
+    <div class="chart" id="c-rule"></div>
+  </section>
+
+  <section class="card">
+    <h2>NAV at the selected point</h2>
+    <div class="sub">Blue is the portfolio and grey is SPY. Both start at 1.</div>
+    <div class="pair">
+      <div><div class="sub" id="eq1-t"></div><div class="chart" id="c-eq1"></div></div>
+      <div><div class="sub" id="eq2-t"></div><div class="chart" id="c-eq2"></div></div>
+    </div>
+  </section>
+
+  <details>
+    <summary>Table (selected leverage cap)</summary>
+    <div class="tbl" id="tbl"></div>
+  </details>
+
+  <section class="notes" id="notes"></section>
+</div>
+
+<script>
+const DATA = /*__DATA__*/null;
+const AL = '0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ';
+const LEVS = [1.0, 1.2, 1.3, 1.4];
+const LCOL = ['--l1', '--l2', '--l3', '--l4'];
+const PER = {IS: ['2015-01-01', '2019-12-31'], pre: ['2009-08-01', '2014-12-31'], S: ['2000-01-01', '2009-12-31']};
+const PNAME = {IS: 'Training 2015–2019', pre: '2009-08 to 2014-12', S: 'Long bear 2000–2009'};
+const PCOL = {IS: '--p-is', pre: '--p-pre', S: '--p-s'};
+const css = (v) => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const pct = (x, d = 1) => (x * 100).toFixed(d) + '%';
+
+// ---- data -------------------------------------------------------------------------------
+function calendar(gaps, d0) { const out = [d0]; let t = Date.parse(d0 + 'T12:00:00Z'); for (const ch of gaps) { t += parseInt(ch, 36) * 864e5; out.push(new Date(t).toISOString().slice(0, 10)); } return out; }
+function dec62(s, scale) { const r = new Float64Array(s.length / 2); for (let i = 0; i < r.length; i++) r[i] = (AL.indexOf(s[2 * i]) * 62 + AL.indexOf(s[2 * i + 1]) - 1922) / scale; return r; }
+const CAL = calendar(DATA.cal, DATA.d0);
+const IDX = new Map(CAL.map((d, i) => [d, i]));
+function series(key) { const o = DATA.series[key]; if (!o) return null; const i0 = IDX.get(o.d0); const r = dec62(o.s, o.scale || 1e4); const d = CAL.slice(i0, i0 + r.length + 1); const v = new Float64Array(d.length); v[0] = 1; for (let i = 0; i < r.length; i++) v[i + 1] = v[i] * (1 + r[i]);
+  const e = o.e ? Float64Array.from(o.e, ch => AL.indexOf(ch) * (o.et || 1.5) / 61) : null; const g = o.g ? Float64Array.from(o.g, ch => AL.indexOf(ch) * 4.0 / 61) : null; return {d, v, e, g}; }
+const S = {}; for (const k of Object.keys(DATA.series)) S[k] = series(k);
+function asof(sr, d) { const out = new Float64Array(d.length); const m = new Map(sr.d.map((x, i) => [x, i])); let last = sr.v[0]; for (let i = 0; i < d.length; i++) { const j = m.get(d[i]); if (j !== undefined) last = sr.v[j]; out[i] = last; } return out; }
+function stepAt(sr, arr, d, dflt) { const out = new Float64Array(d.length); const m = new Map(sr.d.map((x, i) => [x, i])); let last = dflt; for (let i = 0; i < d.length; i++) { const j = m.get(d[i]); if (j !== undefined) last = arr[j]; out[i] = last; } return out; }
+function rets(v) { const r = new Float64Array(v.length); for (let i = 1; i < v.length; i++) r[i] = v[i] / v[i - 1] - 1; return r; }
+function panel(eqKey, trKey) {
+  const E = S[eqKey], T = trKey ? S[trKey] : null;
+  const lo = T && T.d[0] > E.d[0] ? T.d[0] : E.d[0];
+  const hi = T && T.d[T.d.length - 1] < E.d[E.d.length - 1] ? T.d[T.d.length - 1] : E.d[E.d.length - 1];
+  const d = CAL.filter(x => x >= lo && x <= hi);
+  const cash = asof(S.CASH, d); const c = rets(cash);
+  const P = {d, c, rE: rets(asof(E, d)), eE: stepAt(E, E.e, d, 1.0), spy: asof(S.SPY, d)};
+  if (T) { P.rT = rets(asof(T, d)); P.gT = stepAt(T, T.g, d, 0); P.eT = T.e ? stepAt(T, T.e, d, 0) : new Float64Array(d.length);
+    for (let i = 0; i < d.length; i++) P.rT[i] -= c[i] * Math.max(0, P.eT[i] - 1); }
+  return P;
+}
+
+// ---- the portfolio layer (same rules as code/round5_portfolio.py) -------------------------
+function sd(a, i0, i1) { let s = 0; const n = i1 - i0 + 1; for (let i = i0; i <= i1; i++) s += a[i]; const m = s / n; let v = 0; for (let i = i0; i <= i1; i++) v += (a[i] - m) * (a[i] - m); return Math.sqrt(v / (n - 1)); }
+function simulate(P, target, lev, kindT) {
+  const COST = {equity: 10e-4, etf: 10e-4, futures: 3e-4}, SPREAD = 0.01, BAND_K = 0.10, DRIFT = 0.20, VW = 21, WW = 63;
+  const n = P.d.length, two = !!P.rT;
+  let hE = 0, hT = 0, k = 0, wE = two ? 0.5 : 1, wT = two ? 0.5 : 0, pending = null, started = false, cur = 1;
+  const nav = new Float64Array(n), ks = new Float64Array(n), u = new Float64Array(n);
+  for (let t = 0; t < n; t++) {
+    const me = t === n - 1 || P.d[t + 1].slice(0, 7) !== P.d[t].slice(0, 7);
+    const rT = two ? P.rT[t] : 0, eT = two ? P.eT[t] : 0, gT = two ? P.gT[t] : 0;
+    const r = P.c[t] + hE * (P.rE[t] - P.c[t]) + hT * (rT - P.c[t]) - SPREAD / 252 * Math.max(0, hE * P.eE[t] + hT * eT - 1);
+    hE = hE * (1 + P.rE[t]) / (1 + r); hT = hT * (1 + rT) / (1 + r);
+    let cost = 0;
+    if (pending) { cost = Math.abs(pending[0] - hE) * P.eE[t] * COST.equity + Math.abs(pending[1] - hT) * gT * COST[kindT]; hE = pending[0]; hT = pending[1]; pending = null; }
+    cur *= 1 + r - cost; nav[t] = cur; ks[t] = k;
+    if (t + 1 < WW) continue;
+    if (two && (me || !started)) { const sE = sd(P.rE, t - WW + 1, t), sT = sd(P.rT, t - WW + 1, t); wE = (1 / sE) / (1 / sE + 1 / sT); wT = 1 - wE; }
+    for (let j = t - VW + 1; j <= t; j++) u[j] = wE * P.rE[j] + wT * (two ? P.rT[j] : 0);
+    const sp = sd(u, t - VW + 1, t) * Math.sqrt(252);
+    const kn = sp > 0 ? Math.min(lev, target / sp) : lev;
+    let trade = !started || Math.abs(kn - k) > BAND_K;
+    if (two && started && me && hE + hT > 0) { const s = hE / (hE + hT); if (Math.abs(s - wE) / wE > DRIFT || Math.abs((1 - s) - wT) / wT > DRIFT) trade = true; }
+    if (trade) { k = kn; started = true; pending = [k * wE, k * wT]; }
+  }
+  return {nav, ks};
+}
+function metrics(d, nav, c, a, b) {
+  let i0 = d.findIndex(x => x >= a); let i1 = d.length - 1; while (i1 >= 0 && d[i1] > b) i1--;
+  if (i0 < 0 || i1 - i0 < 60) return null;
+  const base = i0 > 0 ? nav[i0 - 1] : nav[i0]; const v = [base]; for (let i = i0; i <= i1; i++) v.push(nav[i]);
+  let sx = 0, sxx = 0, n = 0, pk = -1e18, mdd = 0;
+  for (let i = 1; i < v.length; i++) { const x = v[i] / v[i - 1] - 1 - c[i0 + i - 1]; sx += x; sxx += x * x; n++; }
+  for (const x of v) { if (x > pk) pk = x; mdd = Math.max(mdd, 1 - x / pk); }
+  const m = sx / n, s = Math.sqrt((sxx - n * m * m) / (n - 1));
+  const yrs = (Date.parse(d[i1]) - Date.parse(d[i0])) / 864e5 / 365.25;
+  return {cagr: Math.pow(v[v.length - 1] / v[0], 1 / yrs) - 1, sharpe: m / s * Math.sqrt(252), mdd, i0, i1};
+}
+
+// ---- grid -------------------------------------------------------------------------------
+const VARS = DATA.variants;
+const TG = []; for (let x = 8; x <= 20.0001; x += 0.25) TG.push(+(x / 100).toFixed(4));
+const GRID = {}, SPYM = {};
+for (const vk of Object.keys(VARS)) {
+  const vv = VARS[vk];
+  const Pm = panel(vv.eq, vv.tr), Ps = panel(vv.eqS, vv.trS);
+  GRID[vk] = {Pm, Ps, rows: {}};
+  for (const L of LEVS) {
+    GRID[vk].rows[L] = TG.map(t => { const a = simulate(Pm, t, L, vv.kind), b = simulate(Ps, t, L, vv.kindS);
+      return {t, IS: metrics(Pm.d, a.nav, Pm.c, ...PER.IS), pre: metrics(Pm.d, a.nav, Pm.c, ...PER.pre), S: metrics(Ps.d, b.nav, Ps.c, ...PER.S)}; });
+  }
+  SPYM[vk] = {IS: metrics(Pm.d, Pm.spy, Pm.c, ...PER.IS), pre: metrics(Pm.d, Pm.spy, Pm.c, ...PER.pre), S: metrics(Ps.d, Ps.spy, Ps.c, ...PER.S)};
+  GRID[vk].preName = Pm.d[0] > '2009-12-31' ? '2010-07 to 2014-12' : '2009-08 to 2014-12';
+}
+const SP = () => SPYM[state.v];
+const pass = (r) => { const s = SP(); return {a: r.IS.cagr >= s.IS.cagr + 0.02, b: r.IS.mdd <= s.IS.mdd, c1: r.pre.mdd <= s.pre.mdd, c2: r.S.mdd <= s.S.mdd}; };
+const allOk = (r) => { const p = pass(r); return p.a && p.b && p.c1 && p.c2; };
+
+// ---- state & controls -------------------------------------------------------------------
+const state = {t: 0.185, L: 1.0, v: Object.keys(VARS)[0]};
+try { const s = JSON.parse(localStorage.getItem('r5viz') || 'null'); if (s && VARS[s.v]) Object.assign(state, s); } catch (e) {}
+function seg(el, name, items, cur, onPick) {
+  el.textContent = '';
+  items.forEach((it, i) => { const id = name + '-' + i; const inp = document.createElement('input'); inp.type = 'radio'; inp.name = name; inp.id = id; inp.value = String(it.value); inp.checked = it.value === cur; inp.disabled = !!it.disabled;
+    inp.addEventListener('change', () => onPick(it.value)); const lab = document.createElement('label'); lab.htmlFor = id; lab.textContent = it.label; el.append(inp, lab); });
+}
+const tIn = document.getElementById('t');
+tIn.value = String(state.t * 100);
+tIn.addEventListener('input', () => { state.t = +(+tIn.value / 100).toFixed(4); render(); });
+seg(document.getElementById('lev'), 'lev', LEVS.map(L => ({value: L, label: L.toFixed(1)})), state.L, (L) => { state.L = L; render(); });
+seg(document.getElementById('variant'), 'variant', Object.entries(VARS).map(([k, v]) => ({value: k, label: v.label})), state.v, (v) => { state.v = v; render(); });
+
+// ---- svg helpers ------------------------------------------------------------------------
+const NS = 'http://www.w3.org/2000/svg';
+function el(tag, attrs, parent) { const e = document.createElementNS(NS, tag); for (const [k, v] of Object.entries(attrs || {})) e.setAttribute(k, v); if (parent) parent.appendChild(e); return e; }
+function text(parent, x, y, s, attrs) { const t = el('text', Object.assign({x, y}, attrs || {}), parent); t.textContent = s; return t; }
+function niceTicks(lo, hi, n) { const span = hi - lo, step0 = span / n, mag = Math.pow(10, Math.floor(Math.log10(step0))); const err = step0 / mag; const step = (err >= 7.5 ? 10 : err >= 3 ? 5 : err >= 1.5 ? 2 : 1) * mag;
+  const out = []; for (let x = Math.ceil(lo / step) * step; x <= hi + 1e-12; x += step) out.push(+x.toFixed(10)); return out; }
+
+function lineChart(host, cfg) {
+  host.textContent = '';
+  const W = cfg.w || 960, H = cfg.h || 300, m = {l: 48, r: cfg.mr || 112, t: 14, b: 30};
+  const svg = el('svg', {viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': cfg.aria}, host);
+  const xs = cfg.x, x0 = xs[0], x1 = xs[xs.length - 1];
+  const all = cfg.series.flatMap(s => s.values).concat((cfg.refs || []).map(r => r.y)).filter(Number.isFinite);
+  let ylo = cfg.ylo ?? Math.min(...all), yhi = cfg.yhi ?? Math.max(...all); const pad = (yhi - ylo) * 0.08 || 0.01; ylo -= cfg.ylo !== undefined ? 0 : pad; yhi += pad;
+  const X = (v) => m.l + (v - x0) / (x1 - x0) * (W - m.l - m.r), Y = (v) => m.t + (1 - (v - ylo) / (yhi - ylo)) * (H - m.t - m.b);
+  for (const tk of niceTicks(ylo, yhi, 5)) { el('line', {x1: m.l, x2: W - m.r, y1: Y(tk), y2: Y(tk), stroke: css('--grid'), 'stroke-width': 1}, svg); text(svg, m.l - 8, Y(tk) + 4, cfg.yFmt(tk), {'text-anchor': 'end'}); }
+  el('line', {x1: m.l, x2: W - m.r, y1: H - m.b, y2: H - m.b, stroke: css('--axis'), 'stroke-width': 1}, svg);
+  for (const tk of cfg.xTicks) text(svg, X(tk), H - m.b + 18, cfg.xFmt(tk), {'text-anchor': 'middle'});
+  const ends = [];
+  for (const r of cfg.refs || []) { el('line', {x1: m.l, x2: W - m.r, y1: Y(r.y), y2: Y(r.y), stroke: r.color, 'stroke-width': 1, opacity: 0.9}, svg);
+    ends.push({y: Y(r.y), label: r.label}); }
+  if (cfg.mark !== undefined) el('line', {x1: X(cfg.mark), x2: X(cfg.mark), y1: m.t, y2: H - m.b, stroke: css('--axis'), 'stroke-width': 1}, svg);
+  for (const s of cfg.series) {
+    let dpath = ''; s.values.forEach((v, i) => { if (!Number.isFinite(v)) return; dpath += (dpath ? 'L' : 'M') + X(xs[i]).toFixed(1) + ',' + Y(v).toFixed(1); });
+    el('path', {d: dpath, fill: 'none', stroke: s.color, 'stroke-width': s.bold ? 2.5 : 2, 'stroke-linejoin': 'round', 'stroke-linecap': 'round', opacity: s.dim ? 0.45 : 1}, svg);
+    if (cfg.mark !== undefined) { const i = xs.findIndex(x => Math.abs(x - cfg.mark) < 1e-9); if (i >= 0 && Number.isFinite(s.values[i])) el('circle', {cx: X(xs[i]), cy: Y(s.values[i]), r: 4.5, fill: s.color, stroke: css('--surface'), 'stroke-width': 2}, svg); }
+    if (s.endLabel) ends.push({y: Y(s.values[s.values.length - 1]), label: s.endLabel});
+  }
+  // right-edge labels: series ends and reference lines share one column, pushed apart so none overlap
+  ends.sort((a, b) => a.y - b.y); let lastY = -1e9;
+  for (const e of ends) { e.ly = Math.max(e.y, lastY + 14); lastY = e.ly; }
+  const over = lastY - (H - m.b); if (over > 0) { let next = 1e9; for (let j = ends.length - 1; j >= 0; j--) { ends[j].ly = Math.min(ends[j].ly - over, next - 14); next = ends[j].ly; } }
+  for (const e of ends) { if (Math.abs(e.ly - e.y) > 3) el('line', {x1: W - m.r + 1, x2: W - m.r + 5, y1: e.y, y2: e.ly, stroke: css('--axis'), 'stroke-width': 1}, svg); text(svg, W - m.r + 7, e.ly + 4, e.label, {class: 'lbl'}); }
+  // crosshair + tooltip
+  const tip = document.createElement('div'); tip.className = 'tip'; tip.hidden = true; host.appendChild(tip);
+  const cross = el('line', {y1: m.t, y2: H - m.b, stroke: css('--muted'), 'stroke-width': 1, visibility: 'hidden'}, svg);
+  const hit = el('rect', {x: m.l, y: m.t, width: W - m.l - m.r, height: H - m.t - m.b, fill: 'transparent', tabindex: 0}, svg);
+  const show = (i) => { const xv = xs[i]; cross.setAttribute('x1', X(xv)); cross.setAttribute('x2', X(xv)); cross.setAttribute('visibility', 'visible');
+    tip.textContent = ''; const h = document.createElement('div'); h.className = 'h'; h.textContent = cfg.tipHead(xv); tip.appendChild(h);
+    for (const s of cfg.series) { const r = document.createElement('div'); r.className = 'r'; const nm = document.createElement('span'); nm.className = 'n'; const k = document.createElement('span'); k.className = 'key'; k.style.background = s.color; nm.append(k, document.createTextNode(s.name));
+      const v = document.createElement('span'); v.className = 'v'; v.textContent = Number.isFinite(s.values[i]) ? cfg.yFmt(s.values[i], true) : '—'; r.append(nm, v); tip.appendChild(r); }
+    tip.hidden = false; const bx = host.getBoundingClientRect(); const px = X(xv) / W * bx.width; tip.style.left = Math.min(Math.max(0, px + 12), bx.width - tip.offsetWidth) + 'px'; tip.style.top = '8px'; };
+  const nearest = (clientX) => { const bx = svg.getBoundingClientRect(); const xv = x0 + ((clientX - bx.left) / bx.width * W - m.l) / (W - m.l - m.r) * (x1 - x0); let bi = 0; xs.forEach((x, i) => { if (Math.abs(x - xv) < Math.abs(xs[bi] - xv)) bi = i; }); return bi; };
+  hit.addEventListener('pointermove', (e) => show(nearest(e.clientX)));
+  hit.addEventListener('pointerleave', () => { tip.hidden = true; cross.setAttribute('visibility', 'hidden'); });
+  hit.addEventListener('click', (e) => { if (cfg.onPick) cfg.onPick(xs[nearest(e.clientX)]); });
+  hit.addEventListener('focus', () => { const i = xs.findIndex(x => Math.abs(x - (cfg.mark ?? x0)) < 1e-9); show(i < 0 ? 0 : i); });
+  hit.addEventListener('blur', () => { tip.hidden = true; cross.setAttribute('visibility', 'hidden'); });
+}
+
+function legend(host, items) { host.textContent = ''; for (const it of items) { const s = document.createElement('span'); const k = document.createElement('span'); k.className = 'key'; k.style.background = it.color; s.append(k, document.createTextNode(it.name)); host.appendChild(s); } }
+
+function ruleChart(host, rows) {
+  host.textContent = '';
+  const xs = rows.map(r => r.t), W = 960, rowsDef = [['a', 'Training CAGR ≥ SPY + 2'], ['b', 'Training drawdown ≤ SPY'], ['c1', '2009–2014 drawdown ≤ SPY'], ['c2', '2000–2009 drawdown ≤ SPY'], ['all', 'All four met'], ['pick', 'Eligible (neighbours pass)']];
+  const m = {l: 184, r: 20, t: 10, b: 28}, rh = 24, H = m.t + m.b + rh * rowsDef.length;
+  const svg = el('svg', {viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': 'Whether each total-volatility target meets the rule'}, host);
+  const X = (v) => m.l + (v - xs[0]) / (xs[xs.length - 1] - xs[0]) * (W - m.l - m.r);
+  const ok = rows.map(r => Object.assign(pass(r), {all: allOk(r)}));
+  ok.forEach((o, i) => { o.pick = o.all && i > 1 && i < ok.length - 2 && ok[i - 2].all && ok[i + 2].all; });
+  rowsDef.forEach(([key, name], j) => { const y = m.t + rh * j + rh / 2; text(svg, m.l - 10, y + 4, name, {class: 'lbl', 'text-anchor': 'end'});
+    rows.forEach((r, i) => { const on = ok[i][key]; el('circle', {cx: X(r.t), cy: y, r: 4.5, fill: on ? (key === 'pick' ? css('--accent') : css('--good')) : css('--surface'), stroke: on ? css('--surface') : css('--axis'), 'stroke-width': on ? 2 : 1.2}, svg); }); });
+  for (let i = 0; i < xs.length; i += 4) text(svg, X(xs[i]), H - 8, (xs[i] * 100).toFixed(0) + '%', {'text-anchor': 'middle'});
+  const si = xs.findIndex(x => Math.abs(x - Math.round(state.t * 200) / 200) < 1e-9);
+  if (si >= 0) el('rect', {x: X(xs[si]) - 9, y: m.t, width: 18, height: rh * rowsDef.length, fill: 'none', stroke: css('--accent'), 'stroke-width': 1.5, rx: 6}, svg);
+}
+
+// ---- render -----------------------------------------------------------------------------
+function render() {
+  try { localStorage.setItem('r5viz', JSON.stringify(state)); } catch (e) {}
+  document.getElementById('tval').textContent = (state.t * 100).toFixed(2) + '%';
+  const G = GRID[state.v], rows = G.rows[state.L], vv = VARS[state.v];
+  const i = TG.findIndex(x => Math.abs(x - state.t) < 1e-9), r = rows[i];
+  // tiles
+  const tiles = document.getElementById('tiles'); tiles.textContent = '';
+  PNAME.pre = G.preName;
+  for (const p of ['IS', 'pre', 'S']) { const m = r[p], sp = SP()[p]; const t = document.createElement('div'); t.className = 'tile';
+    const per = document.createElement('div'); per.className = 'per'; const k = document.createElement('span'); k.className = 'key'; k.style.background = css(PCOL[p]); per.append(k, document.createTextNode(PNAME[p]));
+    const big = document.createElement('div'); big.className = 'big num'; big.textContent = pct(m.cagr) + ' / yr';
+    const mk = (a, b, c) => { const d = document.createElement('div'); d.className = 'row'; const s1 = document.createElement('span'); s1.textContent = a; const s2 = document.createElement('span'); const bb = document.createElement('b'); bb.className = 'num'; bb.textContent = b; s2.append(bb, document.createTextNode(c)); d.append(s1, s2); return d; };
+    t.append(per, big, mk('Sharpe', m.sharpe.toFixed(2), ' (SPY ' + sp.sharpe.toFixed(2) + ')'), mk('Max drawdown', pct(m.mdd), ' (SPY ' + pct(sp.mdd) + ')'), mk('SPY CAGR', pct(sp.cagr), ''));
+    tiles.appendChild(t); }
+  // verdict chips
+  const v = document.getElementById('verdict'); v.textContent = ''; const p = pass(r);
+  for (const [ok, name] of [[p.a, 'Training CAGR ≥ SPY + 2'], [p.b, 'Training drawdown ≤ SPY'], [p.c1, G.preName.replace(' to ', '–') + ' drawdown ≤ SPY'], [p.c2, '2000–2009 drawdown ≤ SPY']]) { const c = document.createElement('span'); c.className = 'chip ' + (ok ? 'ok' : 'no'); const ic = document.createElement('span'); ic.className = 'ic'; ic.textContent = ok ? '✓' : '✗'; c.append(ic, document.createTextNode(name)); v.appendChild(c); }
+  // cagr chart
+  const xs = TG, xT = [0.08, 0.10, 0.12, 0.14, 0.16, 0.18, 0.20];
+  const ser = LEVS.map((L, j) => ({name: 'L = ' + L.toFixed(1), color: css(LCOL[j]), values: G.rows[L].map(q => q.IS.cagr), bold: L === state.L, dim: L !== state.L, endLabel: 'L ' + L.toFixed(1)}));
+  legend(document.getElementById('leg-cagr'), ser.map(s => ({name: s.name, color: s.color})));
+  lineChart(document.getElementById('c-cagr'), {x: xs, series: ser, xTicks: xT, xFmt: (x) => (x * 100).toFixed(0) + '%', yFmt: (y, tip) => (y * 100).toFixed(tip ? 1 : 0) + '%', tipHead: (x) => 'σ* = ' + (x * 100).toFixed(2) + '%',
+    refs: [{y: SP().IS.cagr, color: css('--spy'), label: 'SPY ' + pct(SP().IS.cagr)}, {y: SP().IS.cagr + 0.02, color: css('--axis'), label: 'Rule line ' + pct(SP().IS.cagr + 0.02)}], mark: state.t, aria: 'Training-period annualized return against the total-volatility target', onPick: (x) => { state.t = x; tIn.value = String(x * 100); render(); }});
+  // mdd chart
+  const SHORT = {IS: 'Training', pre: '2009–14', S: '2000–09'};
+  const mser = (p) => ({name: PNAME[p], color: css(PCOL[p]), values: rows.map(q => q[p].mdd), endLabel: SHORT[p]});
+  legend(document.getElementById('leg-mdd'), ['IS', 'pre', 'S'].map(p => ({name: PNAME[p], color: css(PCOL[p])})));
+  const xT2 = [0.08, 0.12, 0.16, 0.20];
+  const mddCfg = (ps) => ({x: xs, series: ps.map(mser), xTicks: xT2, xFmt: (x) => (x * 100).toFixed(0) + '%', yFmt: (y, tip) => (y * 100).toFixed(tip ? 1 : 0) + '%', tipHead: (x) => 'σ* = ' + (x * 100).toFixed(2) + '%  L = ' + state.L.toFixed(1),
+    w: 520, mr: 126, h: 300, refs: ps.map(p => ({y: SP()[p].mdd, color: css(PCOL[p]), label: 'SPY ' + SHORT[p] + ' ' + pct(SP()[p].mdd)})), mark: state.t, aria: 'Max drawdown against the total-volatility target', onPick: (x) => { state.t = x; tIn.value = String(x * 100); render(); }});
+  lineChart(document.getElementById('c-mdd1'), mddCfg(['IS', 'pre']));
+  lineChart(document.getElementById('c-mdd2'), mddCfg(['S']));
+  // rule strip on the 0.5% grid
+  ruleChart(document.getElementById('c-rule'), rows.filter(q => Math.abs(Math.round(q.t * 200) - q.t * 200) < 1e-6));
+  // equity curves
+  const eqc = (host, titleEl, Pq, simq, per, name) => { const mm = metrics(Pq.d, simq.nav, Pq.c, ...PER[per]); const a = mm.i0, b = mm.i1; const base = a > 0 ? simq.nav[a - 1] : simq.nav[a], bs = a > 0 ? Pq.spy[a - 1] : Pq.spy[a];
+    const step = Math.max(1, Math.floor((b - a) / 240)); const ix = []; for (let j = a; j <= b; j += step) ix.push(j); if (ix[ix.length - 1] !== b) ix.push(b);
+    const x = ix.map(j => Date.parse(Pq.d[j])); document.getElementById(titleEl).textContent = name;
+    const years = []; for (let y = +Pq.d[a].slice(0, 4) + 1; y <= +Pq.d[b].slice(0, 4); y++) years.push(Date.parse(y + '-01-01'));
+    lineChart(host, {x, series: [{name: 'Portfolio', color: css('--accent'), values: ix.map(j => simq.nav[j] / base), endLabel: 'Portfolio'}, {name: 'SPY', color: css('--spy'), values: ix.map(j => Pq.spy[j] / bs), endLabel: 'SPY'}],
+      xTicks: years.filter((_, k) => years.length < 7 || k % 2 === 0), xFmt: (t) => new Date(t).getUTCFullYear(), yFmt: (y) => y.toFixed(2), tipHead: (t) => new Date(t).toISOString().slice(0, 10), w: 520, mr: 58, h: 300, aria: 'NAV, ' + name}); };
+  eqc(document.getElementById('c-eq1'), 'eq1-t', G.Pm, simulate(G.Pm, state.t, state.L, vv.kind), 'IS', 'Training 2015–2019');
+  eqc(document.getElementById('c-eq2'), 'eq2-t', G.Ps, simulate(G.Ps, state.t, state.L, vv.kindS), 'S', 'Long bear 2000–2009');
+  // table
+  const tb = document.getElementById('tbl'); tb.textContent = ''; const table = document.createElement('table'); const thead = document.createElement('thead'); const hr = document.createElement('tr');
+  for (const h of ['σ*', 'Training CAGR', 'Training Sharpe', 'Training drawdown', '2009–14 CAGR', '2009–14 drawdown', '2000–09 CAGR', '2000–09 drawdown', 'All four']) { const th = document.createElement('th'); th.textContent = h; hr.appendChild(th); }
+  thead.appendChild(hr); table.appendChild(thead); const tbody = document.createElement('tbody');
+  for (const q of rows.filter(q => Math.abs(Math.round(q.t * 200) - q.t * 200) < 1e-6)) { const tr = document.createElement('tr'); if (Math.abs(q.t - Math.round(state.t * 200) / 200) < 1e-9) tr.className = 'sel';
+    for (const c of [(q.t * 100).toFixed(1) + '%', pct(q.IS.cagr), q.IS.sharpe.toFixed(2), pct(q.IS.mdd), pct(q.pre.cagr), pct(q.pre.mdd), pct(q.S.cagr), pct(q.S.mdd), allOk(q) ? '✓' : '']) { const td = document.createElement('td'); td.textContent = c; tr.appendChild(td); }
+    tbody.appendChild(tr); }
+  table.appendChild(tbody); tb.appendChild(table);
+  // notes
+  const nt = document.getElementById('notes'); nt.textContent = '';
+  for (const line of DATA.notes.concat(vv.notes || [])) { const pp = document.createElement('p'); pp.textContent = line; nt.appendChild(pp); }
+}
+render();
+let rz; addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(render, 150); });
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', render);
+new MutationObserver(render).observe(document.documentElement, {attributes: true, attributeFilter: ['data-theme']});
+</script>

@@ -1,0 +1,58 @@
+{
+  "source": "https://github.com/Johnbrick123/sp500-data/releases/download/data",
+  "sha256": {
+    "prices.parquet": "65d2a2df81f23db4ccf40e52023b0fd853f486ff4aa4ef477acd207df0217d26",
+    "membership_intervals.parquet": "1e22ffca5e15d52872912413c55e64ead85bbb835e2148f5bbaaf84f33ea7cd0",
+    "no_trade_days.csv": "e6ce9efaeea91b3e3e8198a6a3b20bf56d217e82fe83c83b133fab27492de2f1",
+    "exit_gaps.csv": "7fd978df63316793d0b9c7497ba13aa48789f71c02b2db919e884fb0f215364a",
+    "recycled_tickers.csv": "58cf35bc54c5c7d93c5ea60039965bc4293cf8fdfb29bedef0b8aac369c16375",
+    "renames.csv": "e571766f6f362e38d61d7c24d16e5d99db3776b7faea1b94d0c7b0e202d327a0",
+    "verification_report.txt": "1e2db68fb9b8cba8a21a32df626bf76e46edbde17d27831557070d5efa87b34d"
+  },
+  "start": "1996-01-02",
+  "end": "2026-10-29",
+  "shape": [
+    7758,
+    1260
+  ],
+  "stocks": 1229,
+  "etfs": [
+    "SPY",
+    "RSP",
+    "QQQ",
+    "IWM",
+    "MDY",
+    "XLB",
+    "XLE",
+    "XLF",
+    "XLI",
+    "XLK",
+    "XLP",
+    "XLU",
+    "XLV",
+    "XLY",
+    "XLRE",
+    "XLC",
+    "EFA",
+    "EEM",
+    "VNQ",
+    "TLT",
+    "IEF",
+    "SHY",
+    "BIL",
+    "LQD",
+    "HYG",
+    "GLD",
+    "DBC",
+    "AGG",
+    "VEA",
+    "VWO",
+    "BND"
+  ],
+  "tradable_member_coverage": {
+    "min": 0.996,
+    "median": 1.0
+  },
+  "price_basis": "open/high/low scaled by adj_close/close; close = adj_close (splits+dividends)",
+  "panel_sha256": "f6eb76aa193599287a762ecc2b820ba6e006105d5134160d9ec606eef1a86a15"
+}
