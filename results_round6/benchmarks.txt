@@ -1,0 +1,8 @@
+# SPY and QQQ buy-and-hold in each window, from the R6_STATS line of the QC backtests (QC adjusted prices, no trading costs).
+# Sharpe is on daily returns in excess of BIL, as for the strategies.
+# window ; source backtest (project 39074713 unless noted) ; spy cagr sharpe max_dd ; qqq cagr sharpe max_dd
+IS 2015-01-01..2019-12-31 ; d58c7652 bf11c240 f05844ef a14c7a1b ; spy 0.1159 0.8274 0.1935 ; qqq 0.1666 0.9403 0.2280
+pre 2009-08-01..2014-12-31 ; 380c58c9 a467b5ac a993cef6 d958d100 ; spy 0.1688 1.0602 0.1867 ; qqq 0.2074 1.1784 0.1606
+S 2000-01-01..2009-12-31 ; e9cfe9f2 885058ce 124a64fb a8852390 ; spy -0.0101 0.0406 0.5517 ; qqq -0.0647 -0.0371 0.8301
+fwd 2020-01-01..2026-10-31 ; project 39344361, any fwd run ; spy 0.1494 0.6607 0.3372 ; qqq 0.1958 0.7350 0.3512
+all 2015-01-01..2026-10-31 ; project 39344361, any all run ; spy 0.1351 0.7036 0.3372 ; qqq 0.1834 0.7921 0.3512

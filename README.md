@@ -2,19 +2,139 @@
 
 Daily-bar backtests. The universe is each day's S&P 500 constituents at that time. Signals use the close of day t and trades fill at the close of day t+1. Parameters are set using only the 2015–2019 training period, and the strategy runs unchanged from 2020 onward.
 
-**The main version is the Round 5 final version:** Version 4.1 plus a total-volatility target, with no leverage.
+**The main version is Round 6 F1: among the 50 most-traded large US companies, pick the 15 that are heavily traded, run a profitable business and have cash behind their profits; weight them by dollar volume and cap the portfolio's volatility.**
 
-How the project got here: the main strategy of Rounds 1–3 was Round 3 Version B; Round 4 switched to choosing parameters by rules written in advance; Version 4.1 removed the per-stock switch and moved all numbers to QuantConnect backtests; Round 5 tried, on top of Version 4.1, new signals and portfolio models for the equity sleeve, futures and options hedges, trend sleeves, and a total-volatility target.
+How the project got here: the main strategy of Rounds 1–3 was Round 3 Version B; Round 4 switched to choosing parameters by rules written in advance; Version 4.1 removed the per-stock switch and moved all numbers to QuantConnect backtests; Round 5 tried, on top of Version 4.1, new signals and portfolio models for the equity sleeve, futures and options hedges, trend sleeves, and a total-volatility target; Round 6 added two quality factors (gross profitability and low accruals) to Version 4.1's stock selection.
 
 ## Working in this repository
 
-`main` holds the Round 5 final version, and the tag `round5-final` marks it. Please leave `main` as it is:
+`main` holds the Round 6 F1 version, the same as the branch `round6.2`. The tag `round5-final` marks the earlier Round 5 version. Please leave `main` as it is:
 
 1. Create your own branch from `main`.
 2. Add your work there. New files are best. If you change an existing file, say why in the commit message.
 3. Open a pull request when you would like it reviewed or merged into `main`.
 
-## Round 5 (main version)
+## Round 6 F1 (main version)
+
+The protocol was written before the round's backtests ([18](docs/18_round6_protocol.md)), and the full report is in [19](docs/19_round6_report_F1.md). All numbers come from QuantConnect backtests on QC data, with $10 million starting capital and 10 bp per side.
+
+### How the stocks are picked each month
+
+1. **Candidates:** the 50 S&P 500 constituents with the highest dollar volume over the past 63 trading days (one share class per company).
+2. **Scores:** within these 50, rank by dollar volume, gross profit / total assets (Novy-Marx 2013) and low accruals (Sloan 1996), each turned into a 0-to-1 score. Financial data is aligned to its filing date.
+3. **Composite** = 0.5 × dollar volume + 0.25 × gross profitability + 0.25 × low accruals. These weights were fixed before any backtest.
+4. **Selection:** buy the top 15 by composite score; a stock already held is sold only after it drops out of the top 30.
+5. **Weights:** by dollar volume, with a 20% cap per stock. The quality factors decide what to buy, not how much.
+6. **Risk control:** when portfolio volatility goes above 15%, scale exposure down proportionally and hold the rest in BIL; no leverage. Rebalance monthly; trades fill at the next day's close.
+
+- **Gross profitability** measures how much gross profit each dollar of assets produces, that is, whether the business itself makes money.
+- **Low accruals** measures how much of the reported profit was actually received in cash: accruals = (net income − operating cash flow) ÷ average total assets, and lower is better.
+
+An example (three made-up companies):
+
+| | Dollar-volume score | Gross-profitability score | Low-accruals score | Composite |
+|---|---:|---:|---:|---:|
+| A: dollar volume rank 3 | 0.96 | 0.80 | 0.60 | 0.83 |
+| B: dollar volume rank 12 | 0.78 | 0.20 | 0.30 | 0.52 |
+| C: dollar volume rank 25 | 0.52 | 0.95 | 0.90 | 0.72 |
+
+Version 4.1 would buy A and B; F1 buys A and C, pushing out B, which trades heavily but has thin margins and little cash behind its profit.
+
+### Results at a glance
+
+Annualized return / Sharpe / max drawdown; every period starts from cash at its first day:
+
+| | 2015–19 training | 2009–14 veto | 2000–09 veto | 2020-01 to 2026-10 |
+|---|---|---|---|---|
+| **F1** | **17.0% / 1.094 / 19.0%** | **12.6% / 0.894 / 16.4%** | **0.0% / 0.049 / 49.8%** | **19.0% / 0.972 / 22.8%** |
+| Version 4.1 | 15.7% / 1.016 / 19.7% | 12.2% / 0.866 / 20.1% | −2.2% / −0.097 / 52.7% | 18.4% / 0.941 / 23.2% |
+| QQQ | 16.7% / 0.940 / 22.8% | 20.7% / 1.178 / 16.1% | −6.5% / −0.037 / 83.0% | 19.6% / 0.735 / 35.1% |
+| SPY | 11.6% / 0.827 / 19.4% | 16.9% / 1.060 / 18.7% | −1.0% / 0.041 / 55.2% | 14.9% / 0.661 / 33.7% |
+
+- F1 beats Version 4.1 in all four periods. Permutation test p = 0.06: when the quality ranks are shuffled at random, only 5.5% of the random versions do as well.
+- In the training period and after 2020, F1's Sharpe is higher than both QQQ's and SPY's, with a smaller drawdown.
+- 2009–14 was a broad rally, and F1 trails SPY and QQQ there. In the 2000–09 bear market, F1's drawdown is 5 points smaller than SPY's and 33 points smaller than QQQ's, but still about 50%.
+- SPY and QQQ are buy-and-hold with no trading costs; every Sharpe uses returns in excess of BIL.
+
+### One continuous backtest, 2015-01 to 2026-10
+
+![2015-01 to 2026-10](figures/fig16_round6_2015_2026.png)
+
+| | Annualized | Sharpe | Max drawdown | $1 grows to |
+|---|---:|---:|---:|---:|
+| **F1** | **18.8%** | **1.053** | **22.6%** | **$7.63** |
+| QQQ | 18.3% | 0.792 | 35.1% | $7.30 |
+| Version 4.1 | 17.7% | 0.992 | 22.4% | $6.86 |
+| SPY | 13.5% | 0.704 | 33.7% | $4.47 |
+
+### Where the "half dollar volume" comes from: a plateau, not a spike
+
+Giving dollar volume half of the composite was fixed before any backtest. After F1 was set, we swept every mix of the three factors to see whether it had landed on a lucky point.
+
+![Weight grid](figures/fig14_round6_weight_grid.png)
+
+Training-period Sharpe (rows: dollar-volume share; columns: how the quality part is split):
+
+| Dollar-volume share | Gross profitability only | Half and half | Low accruals only |
+|---|---:|---:|---:|
+| 0 (no dollar volume) | 0.974 | 1.044 | 1.041 |
+| 1/6 | 0.911 | **1.107** | 1.024 |
+| 1/3 | 1.069 | **1.111** | 1.073 |
+| **1/2** | 1.102 | **1.094 (F1)** | 1.021 |
+| 2/3 | 1.125 | 0.970 | 0.893 |
+| 5/6 | 1.001 | 0.975 | 0.951 |
+| 1 (= Version 4.1) | 1.016 | 1.016 | 1.016 |
+
+- With the two quality factors split evenly, a dollar-volume share of 1/6, 1/3 or 1/2 gives 1.09–1.11, and the differences are smaller than the fill noise (about 0.05). F1 is on this plateau.
+- Each quality factor alone gives a jagged line; the two together are the most stable.
+- In both veto periods, the less dollar volume the better; the quality-only version has a 2009–14 Sharpe of 1.137 and a 2000–09 drawdown of 45.5% (report, section 5).
+
+### From 2020 onward (run once after the freeze)
+
+![2020-01 to 2026-10](figures/fig15_round6_2020_2026.png)
+
+Sharpe for 2020-01 to 2026-10, with the training period for comparison:
+
+| Dollar-volume share | Gross profitability only | Half and half | Low accruals only | Training, half and half |
+|---|---:|---:|---:|---:|
+| 0 (no dollar volume) | 0.832 | 0.871 | 0.902 | 1.044 |
+| 1/6 | 0.900 | 0.896 | 0.812 | 1.107 |
+| 1/3 | 0.947 | 0.943 | 0.917 | 1.111 |
+| **1/2** | 0.953 | **0.972 (F1)** | 0.877 | **1.094** |
+| 2/3 | 0.915 | 0.985 | 0.924 | 0.970 |
+| 5/6 | 0.955 | 0.966 | 0.945 | 0.975 |
+| 1 (Version 4.1) | 0.941 | 0.941 | 0.941 | 1.016 |
+
+- After 2020 the best region moved right, to 1/2–2/3. 1/2 is the only setting in the good region in both periods.
+- This period was known only after the fact; it is reported, and F1's parameters were not changed because of it. Version 4.1's results on this period had already been seen in Round 5, so it is not a clean out-of-sample test of the whole strategy.
+
+Calendar-year returns (2026 through October):
+
+| | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| **F1** | 20.1% | 28.1% | −19.4% | 48.6% | 40.1% | 18.5% | 7.2% |
+| Version 4.1 | 16.4% | 24.7% | −20.3% | 52.4% | 39.9% | 18.3% | 8.1% |
+| QQQ | 48.7% | 27.4% | −32.6% | 54.8% | 25.6% | 20.8% | 12.8% |
+| SPY | 18.3% | 28.7% | −18.2% | 26.2% | 24.9% | 17.7% | 11.7% |
+
+Half-year windows (each a separate backtest starting from cash; period return / max drawdown):
+
+| Window | F1 | Version 4.1 | SPY | QQQ |
+|---|---|---|---|---|
+| 2020-02 to 2020-08 (pandemic) | +11.0% / 7.3% | +8.7% / 7.9% | +2.5% / 33.7% | +21.8% / 28.6% |
+| 2022-04 to 2022-10 | −12.1% / 13.0% | −12.4% / 13.3% | −20.2% / 21.2% | −26.0% / 27.4% |
+| 2024-01 to 2024-07 | +23.8% / 9.3% | +24.1% / 9.1% | +15.5% / 5.4% | +18.0% / 7.1% |
+| 2025-01 to 2025-07 | +3.8% / 13.2% | +0.8% / 11.6% | +6.0% / 18.8% | +7.3% / 22.8% |
+| 2026-05 to 2026-11 | +10.7% / 7.9% | +5.7% / 8.3% | +5.7% / 4.5% | +3.6% / 11.2% |
+
+### Code and data
+
+- **Code:** `qc/round6/main.py`, `qc/round6/factor_lib.py`. F1 in the engine: `F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20@IS` (the part after `@` is the period).
+- **QC projects:** 39074713 (training and veto periods), 39074712 (factor IC), 39076162 (permutation test), 39344361 (2020 onward).
+- **Data:** `results_round6/`, with every backtest's ID and statistics.
+- **Limitations:** the gain is modest (0.08 more training Sharpe, p = 0.06); the 2000–09 drawdown is still about 50%.
+
+## Round 5
 
 Round 5 tried four kinds of improvement on top of Version 4.1, using the course's momentum, portfolio models, futures and options. The rules for each were written before it ran ([16](docs/16_round5_execution_protocol.md)), the full report is in [17](docs/17_round5_report.md), and all numbers come from QuantConnect backtests.
 
@@ -91,6 +211,8 @@ The Sharpe here is net of the T-bill rate.
 
 | File | Content |
 |---|---|
+| [19_round6_report_F1.md](docs/19_round6_report_F1.md) | Round 6 report: F1's theory, monthly process, factor admission, five construction forms, permutation test, weight grid, veto periods, results from 2020 onward |
+| [18_round6_protocol.md](docs/18_round6_protocol.md) | Round 6 protocol, written before the round's backtests |
 | [17_round5_report.md](docs/17_round5_report.md) | Full Round 5 report: equity sleeve, risk tools, shorting tools, trend sleeve, total-volatility target, final version |
 | [16_round5_execution_protocol.md](docs/16_round5_execution_protocol.md) | Round 5 execution protocol, written before the new components ran |
 | [15_round5_risk_research_results.md](docs/15_round5_risk_research_results.md) | Round 5 risk research: stop-loss, take-profit, downside volatility, trend switching, leverage, and the 2000–2009 stress test |
@@ -146,6 +268,8 @@ code/                 Engine and strategies (pure Python: numpy, pandas, duckdb,
   combo_round5.py     Stage 0: monthly mix of the ETF trend sleeve and Version 4.1
   round5_portfolio.py Round 5 portfolio layer: equal risk contribution, total-volatility target, leverage cap, financing cost (from each sleeve's daily QC NAV)
   build_round5_viz.py Builds the interactive chart figures/round5_vol_target.html (template round5_viz_template.html)
+  round6_weight_grid_build.py, round6_weight_grid_plot.py  Round 6 weight grid: summary and chart
+  round6_forward_report.py  Round 6 results from 2020 onward: tables and charts
   vast_*.sh           Scripts for the full cloud runs
 results/              Round 1 results (summary.csv, turnover.csv, tables/)
 results_innovation/   Round 2 buffer experiment results
@@ -162,6 +286,10 @@ qc/round5/            Round 5 QuantConnect code: equity_sleeve.py (equity sleeve
                       trend_sleeve_v2.py, cash_series.py, final.py (final version); main.py and trend_sleeve.py are the risk research and stage 0
 results_round5/       Round 5 results: risk-research grids and pairwise tables, diagnostics/, literature/, QC summaries of each sleeve,
                       daily/ (daily QC NAV of each sleeve), qc_backtests_round5*.json (QC backtest IDs)
+qc/round6/            Round 6 QuantConnect code: main.py (F1 and the other construction forms, parameter run),
+                      factor_lib.py (the 18 factors), factor_ic.py (factor IC), permutation.py (permutation test)
+results_round6/       Round 6 results: factor_admission.md, backtests.txt (all training and veto backtests), perm_F1.json,
+                      weight_grid* (weight grid), forward* (2020 onward), all_monthly.json, benchmarks.txt (SPY, QQQ)
 ```
 
 Trade-by-trade fills (`fills/`), daily return matrices and the Round 4 grid's daily returns (about 100 MB) are not in the repository. The commands below regenerate them.
@@ -205,6 +333,15 @@ Round 5's numbers also come from QC: put each file in `qc/round5/` in a QC proje
 cd code
 python -B round5_portfolio.py ../results_round5 E0cont none r5_eqonly v41S none
 python -B build_round5_viz.py ../results_round5 ../figures/round5_vol_target.html ../results_round5/viz_variants.json
+```
+
+Round 6's numbers also come from QC: put `qc/round6/main.py` and `qc/round6/factor_lib.py` in a QC project and set the parameter `run`, for example `F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20@IS` for F1 or `V41||@IS` for Version 4.1. The periods are `IS`, `pre`, `S`, `fwd` (2020-01 to 2026-10), `all` (2015-01 to 2026-10) and the half-year windows `covid`, `oosB`, `oosA`, `lday`, `oosC`. Each backtest writes its statistics to the log as `R6_STATS`; the IDs are in `results_round6/`. Redraw the round-6 tables and charts with:
+
+```bash
+cd code
+python -B round6_weight_grid_build.py
+python -B round6_weight_grid_plot.py
+python -B round6_forward_report.py
 ```
 
 ## How to read the result files

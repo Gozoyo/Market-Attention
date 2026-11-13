@@ -1,0 +1,4 @@
+{"run": "perm|F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20@IS", "project": 39076162, "backtest": "6cb50dbd3834d0890c2e47a1497a55c0",
+ "sharpe": {"real": 1.1010, "traded_qc": 1.0941, "random_mean": 1.0320, "random_sd": 0.0470, "p05": 0.9473, "p50": 1.0320, "p95": 1.1034, "percentile": 94.47, "p": 0.06},
+ "cagr": {"real": 0.1707, "random_mean": 0.1603, "random_sd": 0.0079, "p95": 0.1721, "percentile": 91.96, "p": 0.085},
+ "max_dd": {"real": 0.1884, "random_mean": 0.1937, "favorable_percentile": 85.93, "p_lower": 0.145}}

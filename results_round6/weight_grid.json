@@ -1,0 +1,593 @@
+[
+ {
+  "run": "F1|dv:1|p50_k15_b30_cap20@IS",
+  "window": "IS",
+  "dv": 1.0,
+  "g": null,
+  "weights": {
+   "dv": 1.0
+  },
+  "cagr": 0.1573,
+  "vol": 0.1472,
+  "sharpe": 1.0158,
+  "mdd": 0.1966,
+  "source": "backtests.txt"
+ },
+ {
+  "run": "F1|dv:5,gpa:1|p50_k15_b30_cap20@IS",
+  "window": "IS",
+  "dv": 0.833333,
+  "g": 1.0,
+  "weights": {
+   "dv": 0.8333,
+   "gpa": 0.1667
+  },
+  "cagr": 0.1569,
+  "vol": 0.1493,
+  "sharpe": 1.0012,
+  "mdd": 0.1995,
+  "source": "39074713 8da69bb7 a55f64f1 0b246e75 e6615bf1"
+ },
+ {
+  "run": "F1|dv:10,gpa:1,accr:1|p50_k15_b30_cap20@IS",
+  "window": "IS",
+  "dv": 0.833333,
+  "g": 0.5,
+  "weights": {
+   "dv": 0.8333,
+   "gpa": 0.0833,
+   "accr": 0.0833
+  },
+  "cagr": 0.1507,
+  "vol": 0.1475,
+  "sharpe": 0.9748,
+  "mdd": 0.1983,
+  "source": "39074713 54bfe932 407a417c 2d589e03 2cc4b4e0"
+ },
+ {
+  "run": "F1|dv:5,accr:1|p50_k15_b30_cap20@IS",
+  "window": "IS",
+  "dv": 0.833333,
+  "g": 0.0,
+  "weights": {
+   "dv": 0.8333,
+   "accr": 0.1667
+  },
+  "cagr": 0.1461,
+  "vol": 0.1468,
+  "sharpe": 0.9513,
+  "mdd": 0.194,
+  "source": "39074713 7a83a537 65df9a6e 496849ff 18b259bf"
+ },
+ {
+  "run": "F1|dv:2,gpa:1|p50_k15_b30_cap20@IS",
+  "window": "IS",
+  "dv": 0.666667,
+  "g": 1.0,
+  "weights": {
+   "dv": 0.6667,
+   "gpa": 0.3333
+  },
+  "cagr": 0.1725,
+  "vol": 0.1441,
+  "sharpe": 1.1249,
+  "mdd": 0.1884,
+  "source": "39074713 826d6655 967dcc66 bc1ea6fd a0f13480"
+ },
+ {
+  "run": "F1|dv:0.6666666666666666,gpa:0.1666666666666667,accr:0.1666666666666667|p50_k15_b30_cap20@IS",
+  "window": "IS",
+  "dv": 0.666667,
+  "g": 0.5,
+  "weights": {
+   "dv": 0.6667,
+   "gpa": 0.1667,
+   "accr": 0.1667
+  },
+  "cagr": 0.1484,
+  "vol": 0.146,
+  "sharpe": 0.9695,
+  "mdd": 0.1889,
+  "source": "backtests.txt"
+ },
+ {
+  "run": "F1|dv:2,accr:1|p50_k15_b30_cap20@IS",
+  "window": "IS",
+  "dv": 0.666667,
+  "g": 0.0,
+  "weights": {
+   "dv": 0.6667,
+   "accr": 0.3333
+  },
+  "cagr": 0.1351,
+  "vol": 0.1454,
+  "sharpe": 0.8926,
+  "mdd": 0.1904,
+  "source": "39074713 7162c179 91d8c4be 075ecd78 08ce3717"
+ },
+ {
+  "run": "F1|dv:1,gpa:1|p50_k15_b30_cap20@IS",
+  "window": "IS",
+  "dv": 0.5,
+  "g": 1.0,
+  "weights": {
+   "dv": 0.5,
+   "gpa": 0.5
+  },
+  "cagr": 0.1696,
+  "vol": 0.1449,
+  "sharpe": 1.1019,
+  "mdd": 0.1831,
+  "source": "39074713 69f9fb5a 880fd436 202f161d 93c07d74"
+ },
+ {
+  "run": "F1|dv:0.5,gpa:0.25,accr:0.25|p50_k15_b30_cap20@IS",
+  "window": "IS",
+  "dv": 0.5,
+  "g": 0.5,
+  "weights": {
+   "dv": 0.5,
+   "gpa": 0.25,
+   "accr": 0.25
+  },
+  "cagr": 0.1697,
+  "vol": 0.1462,
+  "sharpe": 1.0941,
+  "mdd": 0.1902,
+  "source": "backtests.txt"
+ },
+ {
+  "run": "F1|dv:1,accr:1|p50_k15_b30_cap20@IS",
+  "window": "IS",
+  "dv": 0.5,
+  "g": 0.0,
+  "weights": {
+   "dv": 0.5,
+   "accr": 0.5
+  },
+  "cagr": 0.1555,
+  "vol": 0.1445,
+  "sharpe": 1.0213,
+  "mdd": 0.18,
+  "source": "39074713 f3e41662 1f30c709 e721dd06 411724ad"
+ },
+ {
+  "run": "F1|dv:1,gpa:2|p50_k15_b30_cap20@IS",
+  "window": "IS",
+  "dv": 0.333333,
+  "g": 1.0,
+  "weights": {
+   "dv": 0.3333,
+   "gpa": 0.6667
+  },
+  "cagr": 0.1646,
+  "vol": 0.1456,
+  "sharpe": 1.0688,
+  "mdd": 0.183,
+  "source": "39074713 d6fffaa4 dc0dc1f4 5837dbe0 402b566b"
+ },
+ {
+  "run": "F1|dv:0.3333333333333333,gpa:0.3333333333333333,accr:0.3333333333333333|p50_k15_b30_cap20@IS",
+  "window": "IS",
+  "dv": 0.333333,
+  "g": 0.5,
+  "weights": {
+   "dv": 0.3333,
+   "gpa": 0.3333,
+   "accr": 0.3333
+  },
+  "cagr": 0.1709,
+  "vol": 0.1448,
+  "sharpe": 1.1105,
+  "mdd": 0.1931,
+  "source": "backtests.txt"
+ },
+ {
+  "run": "F1|dv:1,accr:2|p50_k15_b30_cap20@IS",
+  "window": "IS",
+  "dv": 0.333333,
+  "g": 0.0,
+  "weights": {
+   "dv": 0.3333,
+   "accr": 0.6667
+  },
+  "cagr": 0.1624,
+  "vol": 0.1428,
+  "sharpe": 1.0731,
+  "mdd": 0.1728,
+  "source": "39074713 9f69720f 9befa41d 4482bf62 08cb2d9c"
+ },
+ {
+  "run": "F1|dv:1,gpa:5|p50_k15_b30_cap20@IS",
+  "window": "IS",
+  "dv": 0.166667,
+  "g": 1.0,
+  "weights": {
+   "dv": 0.1667,
+   "gpa": 0.8333
+  },
+  "cagr": 0.138,
+  "vol": 0.1454,
+  "sharpe": 0.9107,
+  "mdd": 0.1869,
+  "source": "39074713 390dca79 b41b826c ba2b4608 d8fc72b0"
+ },
+ {
+  "run": "F1|dv:2,gpa:5,accr:5|p50_k15_b30_cap20@IS",
+  "window": "IS",
+  "dv": 0.166667,
+  "g": 0.5,
+  "weights": {
+   "dv": 0.1667,
+   "gpa": 0.4167,
+   "accr": 0.4167
+  },
+  "cagr": 0.1694,
+  "vol": 0.144,
+  "sharpe": 1.1071,
+  "mdd": 0.1793,
+  "source": "39074713 4c92e47a 16d6c588 6eb1c206 f17c1c60"
+ },
+ {
+  "run": "F1|dv:1,accr:5|p50_k15_b30_cap20@IS",
+  "window": "IS",
+  "dv": 0.166667,
+  "g": 0.0,
+  "weights": {
+   "dv": 0.1667,
+   "accr": 0.8333
+  },
+  "cagr": 0.1557,
+  "vol": 0.1442,
+  "sharpe": 1.0238,
+  "mdd": 0.1768,
+  "source": "39074713 5b78fecc 8d1f7e5e 5a11bd14 8734ed51"
+ },
+ {
+  "run": "F1|gpa:1|p50_k15_b30_cap20@IS",
+  "window": "IS",
+  "dv": 0.0,
+  "g": 1.0,
+  "weights": {
+   "gpa": 1.0
+  },
+  "cagr": 0.1459,
+  "vol": 0.1427,
+  "sharpe": 0.9736,
+  "mdd": 0.1925,
+  "source": "39074713 4be582b7 4550afdc f58bbb8e 517a5d8b"
+ },
+ {
+  "run": "F1|gpa:3,accr:1|p50_k15_b30_cap20@IS",
+  "window": "IS",
+  "dv": 0.0,
+  "g": 0.75,
+  "weights": {
+   "gpa": 0.75,
+   "accr": 0.25
+  },
+  "cagr": 0.138,
+  "vol": 0.1444,
+  "sharpe": 0.9159,
+  "mdd": 0.1928,
+  "source": "39074713 1edbda5f 1e0f4082 4cb907a9 c93e3b8d"
+ },
+ {
+  "run": "F1|gpa:1,accr:1|p50_k15_b30_cap20@IS",
+  "window": "IS",
+  "dv": 0.0,
+  "g": 0.5,
+  "weights": {
+   "gpa": 0.5,
+   "accr": 0.5
+  },
+  "cagr": 0.1587,
+  "vol": 0.1439,
+  "sharpe": 1.0439,
+  "mdd": 0.1874,
+  "source": "39074713 24359ef2 488b3fb4 b05c11a4 84c706ac"
+ },
+ {
+  "run": "F1|gpa:1,accr:3|p50_k15_b30_cap20@IS",
+  "window": "IS",
+  "dv": 0.0,
+  "g": 0.25,
+  "weights": {
+   "gpa": 0.25,
+   "accr": 0.75
+  },
+  "cagr": 0.1624,
+  "vol": 0.1436,
+  "sharpe": 1.0676,
+  "mdd": 0.1696,
+  "source": "39074713 521adb8b f5294cb4 8bfad8c3 bc394019"
+ },
+ {
+  "run": "F1|accr:1|p50_k15_b30_cap20@IS",
+  "window": "IS",
+  "dv": 0.0,
+  "g": 0.0,
+  "weights": {
+   "accr": 1.0
+  },
+  "cagr": 0.1577,
+  "vol": 0.1434,
+  "sharpe": 1.0412,
+  "mdd": 0.1736,
+  "source": "39074713 626c980b 5691fc2b 60535117 496367e1"
+ },
+ {
+  "run": "F1|dv:1|p50_k15_b30_cap20@pre",
+  "window": "pre",
+  "dv": 1.0,
+  "g": null,
+  "weights": {
+   "dv": 1.0
+  },
+  "cagr": 0.122,
+  "vol": 0.1456,
+  "sharpe": 0.8662,
+  "mdd": 0.2013,
+  "source": "round-6 exploration p50_dv_k15_dv_vc15"
+ },
+ {
+  "run": "F1|dv:10,gpa:1,accr:1|p50_k15_b30_cap20@pre",
+  "window": "pre",
+  "dv": 0.833333,
+  "g": 0.5,
+  "weights": {
+   "dv": 0.8333,
+   "gpa": 0.0833,
+   "accr": 0.0833
+  },
+  "cagr": 0.1239,
+  "vol": 0.1438,
+  "sharpe": 0.8868,
+  "mdd": 0.1942,
+  "source": "39074713 8f21dd99 4afe1bcb f4d63132 09f3c470"
+ },
+ {
+  "run": "F1|dv:4,gpa:1,accr:1|p50_k15_b30_cap20@pre",
+  "window": "pre",
+  "dv": 0.666667,
+  "g": 0.5,
+  "weights": {
+   "dv": 0.6667,
+   "gpa": 0.1667,
+   "accr": 0.1667
+  },
+  "cagr": 0.1229,
+  "vol": 0.146,
+  "sharpe": 0.8699,
+  "mdd": 0.1857,
+  "source": "39074713 ae7bc817 8c37847c 79b5ca3d fe937e86"
+ },
+ {
+  "run": "F1|dv:0.5,gpa:0.25,accr:0.25|p50_k15_b30_cap20@pre",
+  "window": "pre",
+  "dv": 0.5,
+  "g": 0.5,
+  "weights": {
+   "dv": 0.5,
+   "gpa": 0.25,
+   "accr": 0.25
+  },
+  "cagr": 0.1258,
+  "vol": 0.1447,
+  "sharpe": 0.894,
+  "mdd": 0.1638,
+  "source": "backtests.txt"
+ },
+ {
+  "run": "F1|dv:1,gpa:1,accr:1|p50_k15_b30_cap20@pre",
+  "window": "pre",
+  "dv": 0.333333,
+  "g": 0.5,
+  "weights": {
+   "dv": 0.3333,
+   "gpa": 0.3333,
+   "accr": 0.3333
+  },
+  "cagr": 0.1291,
+  "vol": 0.1447,
+  "sharpe": 0.9145,
+  "mdd": 0.1715,
+  "source": "39074713 8ceaea44 0467d8ae c2d2627b ae752bc6"
+ },
+ {
+  "run": "F1|dv:2,gpa:5,accr:5|p50_k15_b30_cap20@pre",
+  "window": "pre",
+  "dv": 0.166667,
+  "g": 0.5,
+  "weights": {
+   "dv": 0.1667,
+   "gpa": 0.4167,
+   "accr": 0.4167
+  },
+  "cagr": 0.1243,
+  "vol": 0.14,
+  "sharpe": 0.9094,
+  "mdd": 0.1415,
+  "source": "39074713 56119ba4 b9d0f972 12569f67 d5b1514c"
+ },
+ {
+  "run": "F1|gpa:1|p50_k15_b30_cap20@pre",
+  "window": "pre",
+  "dv": 0.0,
+  "g": 1.0,
+  "weights": {
+   "gpa": 1.0
+  },
+  "cagr": 0.1355,
+  "vol": 0.1327,
+  "sharpe": 1.0262,
+  "mdd": 0.1495,
+  "source": "39074713 d43b22bb 55d38e8e 6ab02454 6e1724fb"
+ },
+ {
+  "run": "F1|gpa:1,accr:1|p50_k15_b30_cap20@pre",
+  "window": "pre",
+  "dv": 0.0,
+  "g": 0.5,
+  "weights": {
+   "gpa": 0.5,
+   "accr": 0.5
+  },
+  "cagr": 0.157,
+  "vol": 0.1368,
+  "sharpe": 1.1367,
+  "mdd": 0.1248,
+  "source": "39074713 0e5de2d6 1577b293 576b2a17 8114475c"
+ },
+ {
+  "run": "F1|accr:1|p50_k15_b30_cap20@pre",
+  "window": "pre",
+  "dv": 0.0,
+  "g": 0.0,
+  "weights": {
+   "accr": 1.0
+  },
+  "cagr": 0.1501,
+  "vol": 0.1427,
+  "sharpe": 1.0544,
+  "mdd": 0.1325,
+  "source": "39074713 0f31dc86 6917aace 7356b4cb 0c26ccea"
+ },
+ {
+  "run": "F1|dv:1|p50_k15_b30_cap20@S",
+  "window": "S",
+  "dv": 1.0,
+  "g": null,
+  "weights": {
+   "dv": 1.0
+  },
+  "cagr": -0.0218,
+  "vol": 0.1537,
+  "sharpe": -0.0968,
+  "mdd": 0.527,
+  "source": "round-6 exploration p50_dv_k15_dv_vc15"
+ },
+ {
+  "run": "F1|dv:10,gpa:1,accr:1|p50_k15_b30_cap20@S",
+  "window": "S",
+  "dv": 0.833333,
+  "g": 0.5,
+  "weights": {
+   "dv": 0.8333,
+   "gpa": 0.0833,
+   "accr": 0.0833
+  },
+  "cagr": -0.0173,
+  "vol": 0.1533,
+  "sharpe": -0.0672,
+  "mdd": 0.523,
+  "source": "39074713 dcaf6a00 2260b4a6 374f119f de93fc02"
+ },
+ {
+  "run": "F1|dv:4,gpa:1,accr:1|p50_k15_b30_cap20@S",
+  "window": "S",
+  "dv": 0.666667,
+  "g": 0.5,
+  "weights": {
+   "dv": 0.6667,
+   "gpa": 0.1667,
+   "accr": 0.1667
+  },
+  "cagr": -0.0155,
+  "vol": 0.1528,
+  "sharpe": -0.0563,
+  "mdd": 0.5048,
+  "source": "39074713 755f1820 878ab3f2 b4f1879f 8e5f5e79"
+ },
+ {
+  "run": "F1|dv:0.5,gpa:0.25,accr:0.25|p50_k15_b30_cap20@S",
+  "window": "S",
+  "dv": 0.5,
+  "g": 0.5,
+  "weights": {
+   "dv": 0.5,
+   "gpa": 0.25,
+   "accr": 0.25
+  },
+  "cagr": 0.0004,
+  "vol": 0.1542,
+  "sharpe": 0.049,
+  "mdd": 0.4977,
+  "source": "backtests.txt"
+ },
+ {
+  "run": "F1|dv:1,gpa:1,accr:1|p50_k15_b30_cap20@S",
+  "window": "S",
+  "dv": 0.333333,
+  "g": 0.5,
+  "weights": {
+   "dv": 0.3333,
+   "gpa": 0.3333,
+   "accr": 0.3333
+  },
+  "cagr": 0.0062,
+  "vol": 0.1536,
+  "sharpe": 0.0864,
+  "mdd": 0.4705,
+  "source": "39074713 8c48ff05 ee051a6e d5ced8b2 9fab251d"
+ },
+ {
+  "run": "F1|dv:2,gpa:5,accr:5|p50_k15_b30_cap20@S",
+  "window": "S",
+  "dv": 0.166667,
+  "g": 0.5,
+  "weights": {
+   "dv": 0.1667,
+   "gpa": 0.4167,
+   "accr": 0.4167
+  },
+  "cagr": 0.0071,
+  "vol": 0.1513,
+  "sharpe": 0.0913,
+  "mdd": 0.4614,
+  "source": "39074713 5c0a593b e07e16b8 ed4e51bd b25d6969"
+ },
+ {
+  "run": "F1|gpa:1|p50_k15_b30_cap20@S",
+  "window": "S",
+  "dv": 0.0,
+  "g": 1.0,
+  "weights": {
+   "gpa": 1.0
+  },
+  "cagr": 0.0048,
+  "vol": 0.1476,
+  "sharpe": 0.0744,
+  "mdd": 0.4492,
+  "source": "39074713 d7851074 56e67ca0 a91ebc9b 27053c96"
+ },
+ {
+  "run": "F1|gpa:1,accr:1|p50_k15_b30_cap20@S",
+  "window": "S",
+  "dv": 0.0,
+  "g": 0.5,
+  "weights": {
+   "gpa": 0.5,
+   "accr": 0.5
+  },
+  "cagr": 0.0194,
+  "vol": 0.1506,
+  "sharpe": 0.1709,
+  "mdd": 0.4547,
+  "source": "39074713 b89da6a7 02283cfa e6f3ea45 47c41d63"
+ },
+ {
+  "run": "F1|accr:1|p50_k15_b30_cap20@S",
+  "window": "S",
+  "dv": 0.0,
+  "g": 0.0,
+  "weights": {
+   "accr": 1.0
+  },
+  "cagr": 0.0082,
+  "vol": 0.1545,
+  "sharpe": 0.0991,
+  "mdd": 0.4926,
+  "source": "39074713 6f68285b ef3a48a4 4b2346d5 1001787f"
+ }
+]
