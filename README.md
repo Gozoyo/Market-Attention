@@ -4,7 +4,7 @@ Daily-bar backtests. The universe is each day's S&P 500 constituents at that tim
 
 **The main version is Round 6 F1: among the 50 most-traded large US companies, pick the 15 that are heavily traded, run a profitable business and have cash behind their profits; weight them by dollar volume and cap the portfolio's volatility.**
 
-How the project got here: the main strategy of Rounds 1–3 was Round 3 Version B; Round 4 switched to choosing parameters by rules written in advance; Version 4.1 removed the per-stock switch and moved all numbers to QuantConnect backtests; Round 5 tried, on top of Version 4.1, new signals and portfolio models for the equity sleeve, futures and options hedges, trend sleeves, and a total-volatility target; Round 6 added two quality factors (gross profitability and low accruals) to Version 4.1's stock selection. Round 6.2 used the training data to check F1's composite weights and number of holdings.
+How the project got here: the main strategy of Rounds 1–3 was Round 3 Version B; Round 4 switched to choosing parameters by rules written in advance; Version 4.1 removed the per-stock switch and moved all numbers to QuantConnect backtests; Round 5 tried, on top of Version 4.1, new signals and portfolio models for the equity sleeve, futures and options hedges, trend sleeves, and a total-volatility target; Round 6 added two quality factors (gross profitability and low accruals) to Version 4.1's stock selection. Round 6.2 used the training data to check F1's composite weights and number of holdings. Round 6.3 tried to meet every risk guideline in the course instructions, did not succeed, and left the main version unchanged.
 
 ## Working in this repository
 
@@ -165,6 +165,27 @@ Two checks made after the group meeting. They touch only the composite-score wei
 - **QC projects:** 39374479 (monthly panel), 39074713 (training and veto periods), 39344361 (2020 onward).
 - **Data:** `results_round6_2/`; `backtests.json` holds each backtest's parameters, ID and statistics.
 
+## Round 6.3 (an attempt, not adopted): checking against the course guidelines
+
+The main version is still Round 6 F1. This was an attempt to meet every risk guideline in the course's final-project instructions (in each evaluation period: maximum drawdown < 10%, drawdown duration < 4 months, Sharpe ≥ 0.6, daily volatility < 1%). The full record is in [22](docs/22_round63_attempt.md). The instructions say these are not hard limits.
+
+Period return / Sharpe / maximum drawdown / drawdown duration in months; items in **bold** miss the guideline:
+
+| | Training 2015–2019 | A: 2024-01 to 07 | B: 2022-04 to 10 | C: 2026-05 to 11 |
+|---|---|---|---|---|
+| F1 (15% volatility cap) | +118.7% / 1.09 / **19.0%** / **14.0** | +23.8% / 2.37 / 9.3% / 2.6 | −12.1% / **−1.72** / **13.0%** / **5.9** | +10.7% / 1.05 / 7.9% / 2.4 |
+| Volatility cap lowered to 7% | +47.4% / 0.89 / 9.9% / **14.7** | +13.0% / 2.60 / 3.4% / 1.1 | −5.6% / **−1.78** / 5.9% / **5.9** | +5.2% / 0.86 / 3.6% / 2.4 |
+| 8% cap + moving-average filter + short 30% SPY below the average | +24.8% / **0.45** / **16.3%** / **21.2** | not run | +3.6% / 0.83 / 4.7% / 3.2 | not run |
+
+- F1 as it is meets 9 of the 16 items (daily volatility, not shown in the table, is slightly above 1% in A and C).
+- A 7% volatility cap brings the drawdown under 10% in all four periods; the cost is a training-period CAGR of about 8% instead of about 17%.
+- A short-SPY hedge makes the 2022 period pass all four items, but the same rule makes the training period miss on both Sharpe and drawdown.
+- No variant meets all the requirements, so the main version is unchanged.
+
+- **Code:** `qc/round6_3/main.py` (the Round 6 engine plus the options `vc`, `mf200` and `hs`), `qc/round6_3/cash_series.py`.
+- **QC projects:** 39410093 (engine), 38861789 (Round 5 trend sleeve), 39411642 (cash return).
+- **Data:** `results_round6_3/backtests.md`, the parameters and IDs of 117 backtests.
+
 ## Round 5
 
 Round 5 tried four kinds of improvement on top of Version 4.1, using the course's momentum, portfolio models, futures and options. The rules for each were written before it ran ([16](docs/16_round5_execution_protocol.md)), the full report is in [17](docs/17_round5_report.md), and all numbers come from QuantConnect backtests.
@@ -242,6 +263,7 @@ The Sharpe here is net of the T-bill rate.
 
 | File | Content |
 |---|---|
+| [22_round63_attempt.md](docs/22_round63_attempt.md) | Round 6.3 (an attempt, not adopted): checking against the course's final-project guidelines with a lower volatility cap, a moving-average filter with a trend sleeve, and a short-SPY hedge |
 | [21_round62_report.md](docs/21_round62_report.md) | Round 6.2 report: three ways of backing out the composite weights, backtests of the learned weights, the holdings-count experiment, and how the group's risk-management suggestions map to Round 5 |
 | [20_round62_protocol.md](docs/20_round62_protocol.md) | Round 6.2 protocol, written before the training-period monthly data were pulled |
 | [19_round6_report_F1.md](docs/19_round6_report_F1.md) | Round 6 report: F1's theory, monthly process, factor admission, five construction forms, permutation test, weight grid, veto periods, results from 2020 onward |
@@ -327,6 +349,8 @@ results_round6/       Round 6 results: factor_admission.md, backtests.txt (all t
 qc/round6_2/          Round 6.2: factor_ic_panel.py (the factor-IC project plus one log line; exports the training-period monthly panel)
 results_round6_2/     Round 6.2 results: monthly panel, weights.json (weights, bootstrap, cross-validation), backtests.json (parameters,
                       ID and statistics of every backtest), tables_en.md, monthly_pairs_vs_F1.json (month-by-month comparisons)
+qc/round6_3/          Round 6.3 (attempt): main.py (the Round 6 engine plus volatility-cap, moving-average-filter and short-SPY options), cash_series.py
+results_round6_3/     Round 6.3 (attempt): backtests.md (parameters and ID of every backtest)
 ```
 
 Trade-by-trade fills (`fills/`), daily return matrices and the Round 4 grid's daily returns (about 100 MB) are not in the repository. The commands below regenerate them.
