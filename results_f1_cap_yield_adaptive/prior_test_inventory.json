@@ -1,0 +1,971 @@
+{
+  "schema_version": 1,
+  "scope": "Cap-only F1 runs in the Round 6.3 repository ledger and B0/B1/M2 completed-study anchors. This inventory does not claim an exhaustive search of unpublished work.",
+  "repository_head_at_audit": "9a67e1fc1b21fb122e6a621d703915f59f8e45e3",
+  "source_sha256": {
+    "results_round6_3/backtests.md": "5db0a5f498b20154cc9edc5a87df78356eefb9845384f8d5cdecfe0fe7f1b97f",
+    "results_f1_loss_mitigation/ledger.json": "3c173c3f2a0231be573ca0e98e7c732a103307cc309e3d01f9f65f9870fdc942",
+    "docs/22_round63_attempt.md": "140b396f71c9aaee8bced223d1fcf7f827829842bf867f1f0167eb7370559d50"
+  },
+  "summary": {
+    "round63_lower_caps_percent": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "round63_lower_cap_runs": 36,
+    "round63_cap15_windows": [
+      "oos_c"
+    ],
+    "current_study_anchor_runs": 18,
+    "lower_cap_m2_completed_runs_found": 0,
+    "opening_new_candidates": [
+      {
+        "cap_percent": 7,
+        "signal": "M2"
+      },
+      {
+        "cap_percent": 10,
+        "signal": "M2"
+      }
+    ],
+    "opening_new_backtests": 12
+  },
+  "runs": [
+    {
+      "cap_percent": 10,
+      "signal": "none",
+      "period": "is",
+      "projectId": 39410093,
+      "backtestId": "4fe89a79e3a76c51009f84c2c9808620",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20_vc10@IS"
+      },
+      "source_ledger": "results_round6_3/backtests.md",
+      "recorded_status": "completed_in_source_ledger",
+      "reuse_status": "recover_and_reconcile_metrics_before_ranking",
+      "metric_note": "Round 6.3 report Sharpe is excess of BIL; obtain QC Sharpe and consistently scored equity metrics before combining pass counts."
+    },
+    {
+      "cap_percent": 10,
+      "signal": "none",
+      "period": "stress_covid",
+      "projectId": 39410093,
+      "backtestId": "4faf323c0eb62eca5aacae1c56b700a8",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20_vc10@covid"
+      },
+      "source_ledger": "results_round6_3/backtests.md",
+      "recorded_status": "completed_in_source_ledger",
+      "reuse_status": "recover_and_reconcile_metrics_before_ranking",
+      "metric_note": "Round 6.3 report Sharpe is excess of BIL; obtain QC Sharpe and consistently scored equity metrics before combining pass counts."
+    },
+    {
+      "cap_percent": 10,
+      "signal": "none",
+      "period": "stress_liberation",
+      "projectId": 39410093,
+      "backtestId": "4ab24a208aee97996690bedad5f55a3e",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20_vc10@lday"
+      },
+      "source_ledger": "results_round6_3/backtests.md",
+      "recorded_status": "completed_in_source_ledger",
+      "reuse_status": "recover_and_reconcile_metrics_before_ranking",
+      "metric_note": "Round 6.3 report Sharpe is excess of BIL; obtain QC Sharpe and consistently scored equity metrics before combining pass counts."
+    },
+    {
+      "cap_percent": 10,
+      "signal": "none",
+      "period": "oos_a",
+      "projectId": 39410093,
+      "backtestId": "260c81968f951150fa6252a476e6d85e",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20_vc10@oosA"
+      },
+      "source_ledger": "results_round6_3/backtests.md",
+      "recorded_status": "completed_in_source_ledger",
+      "reuse_status": "recover_and_reconcile_metrics_before_ranking",
+      "metric_note": "Round 6.3 report Sharpe is excess of BIL; obtain QC Sharpe and consistently scored equity metrics before combining pass counts."
+    },
+    {
+      "cap_percent": 10,
+      "signal": "none",
+      "period": "oos_b",
+      "projectId": 39410093,
+      "backtestId": "f9a2f7e53fb06724f962516e8d5c5532",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20_vc10@oosB"
+      },
+      "source_ledger": "results_round6_3/backtests.md",
+      "recorded_status": "completed_in_source_ledger",
+      "reuse_status": "recover_and_reconcile_metrics_before_ranking",
+      "metric_note": "Round 6.3 report Sharpe is excess of BIL; obtain QC Sharpe and consistently scored equity metrics before combining pass counts."
+    },
+    {
+      "cap_percent": 10,
+      "signal": "none",
+      "period": "oos_c",
+      "projectId": 39410093,
+      "backtestId": "4baa6b72418b3821df5510d503e88422",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20_vc10@oosC"
+      },
+      "source_ledger": "results_round6_3/backtests.md",
+      "recorded_status": "completed_in_source_ledger",
+      "reuse_status": "recover_and_reconcile_metrics_before_ranking",
+      "metric_note": "Round 6.3 report Sharpe is excess of BIL; obtain QC Sharpe and consistently scored equity metrics before combining pass counts."
+    },
+    {
+      "cap_percent": 12,
+      "signal": "none",
+      "period": "is",
+      "projectId": 39410093,
+      "backtestId": "ce38d1609da16820e16ea76644e77ad6",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20_vc12@IS"
+      },
+      "source_ledger": "results_round6_3/backtests.md",
+      "recorded_status": "completed_in_source_ledger",
+      "reuse_status": "recover_and_reconcile_metrics_before_ranking",
+      "metric_note": "Round 6.3 report Sharpe is excess of BIL; obtain QC Sharpe and consistently scored equity metrics before combining pass counts."
+    },
+    {
+      "cap_percent": 12,
+      "signal": "none",
+      "period": "stress_covid",
+      "projectId": 39410093,
+      "backtestId": "1bb0bdd50dfa63938ce68d055d4cdaaf",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20_vc12@covid"
+      },
+      "source_ledger": "results_round6_3/backtests.md",
+      "recorded_status": "completed_in_source_ledger",
+      "reuse_status": "recover_and_reconcile_metrics_before_ranking",
+      "metric_note": "Round 6.3 report Sharpe is excess of BIL; obtain QC Sharpe and consistently scored equity metrics before combining pass counts."
+    },
+    {
+      "cap_percent": 12,
+      "signal": "none",
+      "period": "stress_liberation",
+      "projectId": 39410093,
+      "backtestId": "768ef1fcf8674cff00e18b6f7ceaf55b",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20_vc12@lday"
+      },
+      "source_ledger": "results_round6_3/backtests.md",
+      "recorded_status": "completed_in_source_ledger",
+      "reuse_status": "recover_and_reconcile_metrics_before_ranking",
+      "metric_note": "Round 6.3 report Sharpe is excess of BIL; obtain QC Sharpe and consistently scored equity metrics before combining pass counts."
+    },
+    {
+      "cap_percent": 12,
+      "signal": "none",
+      "period": "oos_a",
+      "projectId": 39410093,
+      "backtestId": "65d0b24307b6873cb2ec47f74bf6885b",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20_vc12@oosA"
+      },
+      "source_ledger": "results_round6_3/backtests.md",
+      "recorded_status": "completed_in_source_ledger",
+      "reuse_status": "recover_and_reconcile_metrics_before_ranking",
+      "metric_note": "Round 6.3 report Sharpe is excess of BIL; obtain QC Sharpe and consistently scored equity metrics before combining pass counts."
+    },
+    {
+      "cap_percent": 12,
+      "signal": "none",
+      "period": "oos_b",
+      "projectId": 39410093,
+      "backtestId": "64cca5f5576285bfde9783af52ccefdd",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20_vc12@oosB"
+      },
+      "source_ledger": "results_round6_3/backtests.md",
+      "recorded_status": "completed_in_source_ledger",
+      "reuse_status": "recover_and_reconcile_metrics_before_ranking",
+      "metric_note": "Round 6.3 report Sharpe is excess of BIL; obtain QC Sharpe and consistently scored equity metrics before combining pass counts."
+    },
+    {
+      "cap_percent": 12,
+      "signal": "none",
+      "period": "oos_c",
+      "projectId": 39410093,
+      "backtestId": "7ce2591cedbe1a450641c62f36471add",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20_vc12@oosC"
+      },
+      "source_ledger": "results_round6_3/backtests.md",
+      "recorded_status": "completed_in_source_ledger",
+      "reuse_status": "recover_and_reconcile_metrics_before_ranking",
+      "metric_note": "Round 6.3 report Sharpe is excess of BIL; obtain QC Sharpe and consistently scored equity metrics before combining pass counts."
+    },
+    {
+      "cap_percent": 15,
+      "signal": "none",
+      "period": "oos_c",
+      "projectId": 39410093,
+      "backtestId": "b61f005d40b68f8cd2d38362ebb2fc61",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20_vc15@oosC"
+      },
+      "source_ledger": "results_round6_3/backtests.md",
+      "recorded_status": "completed_in_source_ledger",
+      "reuse_status": "recover_and_reconcile_metrics_before_ranking",
+      "metric_note": "Round 6.3 report Sharpe is excess of BIL; obtain QC Sharpe and consistently scored equity metrics before combining pass counts."
+    },
+    {
+      "cap_percent": 6,
+      "signal": "none",
+      "period": "is",
+      "projectId": 39410093,
+      "backtestId": "38039207a2330145dd848c576587243d",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20_vc6@IS"
+      },
+      "source_ledger": "results_round6_3/backtests.md",
+      "recorded_status": "completed_in_source_ledger",
+      "reuse_status": "recover_and_reconcile_metrics_before_ranking",
+      "metric_note": "Round 6.3 report Sharpe is excess of BIL; obtain QC Sharpe and consistently scored equity metrics before combining pass counts."
+    },
+    {
+      "cap_percent": 6,
+      "signal": "none",
+      "period": "stress_covid",
+      "projectId": 39410093,
+      "backtestId": "5e359d852bb184d361c69cbf6c8a189f",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20_vc6@covid"
+      },
+      "source_ledger": "results_round6_3/backtests.md",
+      "recorded_status": "completed_in_source_ledger",
+      "reuse_status": "recover_and_reconcile_metrics_before_ranking",
+      "metric_note": "Round 6.3 report Sharpe is excess of BIL; obtain QC Sharpe and consistently scored equity metrics before combining pass counts."
+    },
+    {
+      "cap_percent": 6,
+      "signal": "none",
+      "period": "stress_liberation",
+      "projectId": 39410093,
+      "backtestId": "c356c872c3e33c8a51cc4496073a5ca7",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20_vc6@lday"
+      },
+      "source_ledger": "results_round6_3/backtests.md",
+      "recorded_status": "completed_in_source_ledger",
+      "reuse_status": "recover_and_reconcile_metrics_before_ranking",
+      "metric_note": "Round 6.3 report Sharpe is excess of BIL; obtain QC Sharpe and consistently scored equity metrics before combining pass counts."
+    },
+    {
+      "cap_percent": 6,
+      "signal": "none",
+      "period": "oos_a",
+      "projectId": 39410093,
+      "backtestId": "434258ee7a5d2e7bda8c1a8775885266",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20_vc6@oosA"
+      },
+      "source_ledger": "results_round6_3/backtests.md",
+      "recorded_status": "completed_in_source_ledger",
+      "reuse_status": "recover_and_reconcile_metrics_before_ranking",
+      "metric_note": "Round 6.3 report Sharpe is excess of BIL; obtain QC Sharpe and consistently scored equity metrics before combining pass counts."
+    },
+    {
+      "cap_percent": 6,
+      "signal": "none",
+      "period": "oos_b",
+      "projectId": 39410093,
+      "backtestId": "b421de3f6a8abd991e27057ab56b3d50",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20_vc6@oosB"
+      },
+      "source_ledger": "results_round6_3/backtests.md",
+      "recorded_status": "completed_in_source_ledger",
+      "reuse_status": "recover_and_reconcile_metrics_before_ranking",
+      "metric_note": "Round 6.3 report Sharpe is excess of BIL; obtain QC Sharpe and consistently scored equity metrics before combining pass counts."
+    },
+    {
+      "cap_percent": 6,
+      "signal": "none",
+      "period": "oos_c",
+      "projectId": 39410093,
+      "backtestId": "442caa1830cb26219d1e317afbd2392b",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20_vc6@oosC"
+      },
+      "source_ledger": "results_round6_3/backtests.md",
+      "recorded_status": "completed_in_source_ledger",
+      "reuse_status": "recover_and_reconcile_metrics_before_ranking",
+      "metric_note": "Round 6.3 report Sharpe is excess of BIL; obtain QC Sharpe and consistently scored equity metrics before combining pass counts."
+    },
+    {
+      "cap_percent": 7,
+      "signal": "none",
+      "period": "is",
+      "projectId": 39410093,
+      "backtestId": "61513907d207dfc21a690a3505952213",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20_vc7@IS"
+      },
+      "source_ledger": "results_round6_3/backtests.md",
+      "recorded_status": "completed_in_source_ledger",
+      "reuse_status": "recover_and_reconcile_metrics_before_ranking",
+      "metric_note": "Round 6.3 report Sharpe is excess of BIL; obtain QC Sharpe and consistently scored equity metrics before combining pass counts."
+    },
+    {
+      "cap_percent": 7,
+      "signal": "none",
+      "period": "stress_covid",
+      "projectId": 39410093,
+      "backtestId": "5576027b399bd84cb89b734a6ce387b1",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20_vc7@covid"
+      },
+      "source_ledger": "results_round6_3/backtests.md",
+      "recorded_status": "completed_in_source_ledger",
+      "reuse_status": "recover_and_reconcile_metrics_before_ranking",
+      "metric_note": "Round 6.3 report Sharpe is excess of BIL; obtain QC Sharpe and consistently scored equity metrics before combining pass counts."
+    },
+    {
+      "cap_percent": 7,
+      "signal": "none",
+      "period": "stress_liberation",
+      "projectId": 39410093,
+      "backtestId": "f70576362c97accf3484d39aeb3a51ff",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20_vc7@lday"
+      },
+      "source_ledger": "results_round6_3/backtests.md",
+      "recorded_status": "completed_in_source_ledger",
+      "reuse_status": "recover_and_reconcile_metrics_before_ranking",
+      "metric_note": "Round 6.3 report Sharpe is excess of BIL; obtain QC Sharpe and consistently scored equity metrics before combining pass counts."
+    },
+    {
+      "cap_percent": 7,
+      "signal": "none",
+      "period": "oos_a",
+      "projectId": 39410093,
+      "backtestId": "053aa814236734b7bfb3ef8378aa6db4",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20_vc7@oosA"
+      },
+      "source_ledger": "results_round6_3/backtests.md",
+      "recorded_status": "completed_in_source_ledger",
+      "reuse_status": "recover_and_reconcile_metrics_before_ranking",
+      "metric_note": "Round 6.3 report Sharpe is excess of BIL; obtain QC Sharpe and consistently scored equity metrics before combining pass counts."
+    },
+    {
+      "cap_percent": 7,
+      "signal": "none",
+      "period": "oos_b",
+      "projectId": 39410093,
+      "backtestId": "cf6460a4245351bcd6ebd03ccb8c6d9e",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20_vc7@oosB"
+      },
+      "source_ledger": "results_round6_3/backtests.md",
+      "recorded_status": "completed_in_source_ledger",
+      "reuse_status": "recover_and_reconcile_metrics_before_ranking",
+      "metric_note": "Round 6.3 report Sharpe is excess of BIL; obtain QC Sharpe and consistently scored equity metrics before combining pass counts."
+    },
+    {
+      "cap_percent": 7,
+      "signal": "none",
+      "period": "oos_c",
+      "projectId": 39410093,
+      "backtestId": "f768b8e43e02a8ca7be3c52f34737c52",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20_vc7@oosC"
+      },
+      "source_ledger": "results_round6_3/backtests.md",
+      "recorded_status": "completed_in_source_ledger",
+      "reuse_status": "recover_and_reconcile_metrics_before_ranking",
+      "metric_note": "Round 6.3 report Sharpe is excess of BIL; obtain QC Sharpe and consistently scored equity metrics before combining pass counts."
+    },
+    {
+      "cap_percent": 8,
+      "signal": "none",
+      "period": "is",
+      "projectId": 39410093,
+      "backtestId": "5fc44a0d05c9d8de1fd6494ac7b405c5",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20_vc8@IS"
+      },
+      "source_ledger": "results_round6_3/backtests.md",
+      "recorded_status": "completed_in_source_ledger",
+      "reuse_status": "recover_and_reconcile_metrics_before_ranking",
+      "metric_note": "Round 6.3 report Sharpe is excess of BIL; obtain QC Sharpe and consistently scored equity metrics before combining pass counts."
+    },
+    {
+      "cap_percent": 8,
+      "signal": "none",
+      "period": "stress_covid",
+      "projectId": 39410093,
+      "backtestId": "50d6bf2d64ca88ae1f7a4617fd507b84",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20_vc8@covid"
+      },
+      "source_ledger": "results_round6_3/backtests.md",
+      "recorded_status": "completed_in_source_ledger",
+      "reuse_status": "recover_and_reconcile_metrics_before_ranking",
+      "metric_note": "Round 6.3 report Sharpe is excess of BIL; obtain QC Sharpe and consistently scored equity metrics before combining pass counts."
+    },
+    {
+      "cap_percent": 8,
+      "signal": "none",
+      "period": "stress_liberation",
+      "projectId": 39410093,
+      "backtestId": "34b6fd72f1eeec43d49b913ff63b20ce",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20_vc8@lday"
+      },
+      "source_ledger": "results_round6_3/backtests.md",
+      "recorded_status": "completed_in_source_ledger",
+      "reuse_status": "recover_and_reconcile_metrics_before_ranking",
+      "metric_note": "Round 6.3 report Sharpe is excess of BIL; obtain QC Sharpe and consistently scored equity metrics before combining pass counts."
+    },
+    {
+      "cap_percent": 8,
+      "signal": "none",
+      "period": "oos_a",
+      "projectId": 39410093,
+      "backtestId": "960d6dbd2cab624cc5a63bc499a73582",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20_vc8@oosA"
+      },
+      "source_ledger": "results_round6_3/backtests.md",
+      "recorded_status": "completed_in_source_ledger",
+      "reuse_status": "recover_and_reconcile_metrics_before_ranking",
+      "metric_note": "Round 6.3 report Sharpe is excess of BIL; obtain QC Sharpe and consistently scored equity metrics before combining pass counts."
+    },
+    {
+      "cap_percent": 8,
+      "signal": "none",
+      "period": "oos_b",
+      "projectId": 39410093,
+      "backtestId": "bfaf9f87560097725089b9a3ec05c365",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20_vc8@oosB"
+      },
+      "source_ledger": "results_round6_3/backtests.md",
+      "recorded_status": "completed_in_source_ledger",
+      "reuse_status": "recover_and_reconcile_metrics_before_ranking",
+      "metric_note": "Round 6.3 report Sharpe is excess of BIL; obtain QC Sharpe and consistently scored equity metrics before combining pass counts."
+    },
+    {
+      "cap_percent": 8,
+      "signal": "none",
+      "period": "oos_c",
+      "projectId": 39410093,
+      "backtestId": "1045330d7bfa1cd06d856e6b94c41f46",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20_vc8@oosC"
+      },
+      "source_ledger": "results_round6_3/backtests.md",
+      "recorded_status": "completed_in_source_ledger",
+      "reuse_status": "recover_and_reconcile_metrics_before_ranking",
+      "metric_note": "Round 6.3 report Sharpe is excess of BIL; obtain QC Sharpe and consistently scored equity metrics before combining pass counts."
+    },
+    {
+      "cap_percent": 9,
+      "signal": "none",
+      "period": "is",
+      "projectId": 39410093,
+      "backtestId": "788ed0e5e9757eac5e45b9ba21b232fe",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20_vc9@IS"
+      },
+      "source_ledger": "results_round6_3/backtests.md",
+      "recorded_status": "completed_in_source_ledger",
+      "reuse_status": "recover_and_reconcile_metrics_before_ranking",
+      "metric_note": "Round 6.3 report Sharpe is excess of BIL; obtain QC Sharpe and consistently scored equity metrics before combining pass counts."
+    },
+    {
+      "cap_percent": 9,
+      "signal": "none",
+      "period": "stress_covid",
+      "projectId": 39410093,
+      "backtestId": "d835c7d582d2ade32bd730491a6a37de",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20_vc9@covid"
+      },
+      "source_ledger": "results_round6_3/backtests.md",
+      "recorded_status": "completed_in_source_ledger",
+      "reuse_status": "recover_and_reconcile_metrics_before_ranking",
+      "metric_note": "Round 6.3 report Sharpe is excess of BIL; obtain QC Sharpe and consistently scored equity metrics before combining pass counts."
+    },
+    {
+      "cap_percent": 9,
+      "signal": "none",
+      "period": "stress_liberation",
+      "projectId": 39410093,
+      "backtestId": "98f9b2147ed620ff9d39974f942e91ea",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20_vc9@lday"
+      },
+      "source_ledger": "results_round6_3/backtests.md",
+      "recorded_status": "completed_in_source_ledger",
+      "reuse_status": "recover_and_reconcile_metrics_before_ranking",
+      "metric_note": "Round 6.3 report Sharpe is excess of BIL; obtain QC Sharpe and consistently scored equity metrics before combining pass counts."
+    },
+    {
+      "cap_percent": 9,
+      "signal": "none",
+      "period": "oos_a",
+      "projectId": 39410093,
+      "backtestId": "6cfb451ebdc610a58def4d4b20c1c094",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20_vc9@oosA"
+      },
+      "source_ledger": "results_round6_3/backtests.md",
+      "recorded_status": "completed_in_source_ledger",
+      "reuse_status": "recover_and_reconcile_metrics_before_ranking",
+      "metric_note": "Round 6.3 report Sharpe is excess of BIL; obtain QC Sharpe and consistently scored equity metrics before combining pass counts."
+    },
+    {
+      "cap_percent": 9,
+      "signal": "none",
+      "period": "oos_b",
+      "projectId": 39410093,
+      "backtestId": "fc44d34453ca5402c762fd2e980a98c8",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20_vc9@oosB"
+      },
+      "source_ledger": "results_round6_3/backtests.md",
+      "recorded_status": "completed_in_source_ledger",
+      "reuse_status": "recover_and_reconcile_metrics_before_ranking",
+      "metric_note": "Round 6.3 report Sharpe is excess of BIL; obtain QC Sharpe and consistently scored equity metrics before combining pass counts."
+    },
+    {
+      "cap_percent": 9,
+      "signal": "none",
+      "period": "oos_c",
+      "projectId": 39410093,
+      "backtestId": "b92a5d999577aecae4cf23e2f219c7f1",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20_vc9@oosC"
+      },
+      "source_ledger": "results_round6_3/backtests.md",
+      "recorded_status": "completed_in_source_ledger",
+      "reuse_status": "recover_and_reconcile_metrics_before_ranking",
+      "metric_note": "Round 6.3 report Sharpe is excess of BIL; obtain QC Sharpe and consistently scored equity metrics before combining pass counts."
+    },
+    {
+      "projectId": 39419064,
+      "backtestId": "b276d96d93ba5be176790464dbc13ba0",
+      "backtestName": "F1 mitigation B0 IS",
+      "compileId": "49469d1b784fee16051ecb7ce1ee0a45-0b5a687a7685b1e71cba7dfe7ae4dd88",
+      "candidate": "B0",
+      "period": "is",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20@IS"
+      },
+      "sourceSha256": "a125dd7066c582a0bb5546265e04ce8cecb4fb4993c2442eb0285f7cbe12af17",
+      "fileSha256": {
+        "main.py": "a125dd7066c582a0bb5546265e04ce8cecb4fb4993c2442eb0285f7cbe12af17",
+        "factor_lib.py": "6c3bef05f8d17c06ebd43f450d3a786260f1e131b5cfe31782be0e3498d2b501"
+      },
+      "cap_percent": 15,
+      "signal": "none",
+      "source_ledger": "results_f1_loss_mitigation/ledger.json",
+      "recorded_status": "complete",
+      "reuse_status": "saved_current_validator_report_available_verify_implementation_compatibility"
+    },
+    {
+      "projectId": 39419064,
+      "backtestId": "47c0b5fba85bd7946e31b62b22c66596",
+      "backtestName": "F1 mitigation B0 oosA",
+      "compileId": "2b508d421003573120cef22cf8d0c572-0b5a687a7685b1e71cba7dfe7ae4dd88",
+      "candidate": "B0",
+      "period": "oos_a",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20@oosA"
+      },
+      "sourceSha256": "a125dd7066c582a0bb5546265e04ce8cecb4fb4993c2442eb0285f7cbe12af17",
+      "fileSha256": {
+        "main.py": "a125dd7066c582a0bb5546265e04ce8cecb4fb4993c2442eb0285f7cbe12af17",
+        "factor_lib.py": "6c3bef05f8d17c06ebd43f450d3a786260f1e131b5cfe31782be0e3498d2b501"
+      },
+      "cap_percent": 15,
+      "signal": "none",
+      "source_ledger": "results_f1_loss_mitigation/ledger.json",
+      "recorded_status": "complete",
+      "reuse_status": "saved_current_validator_report_available_verify_implementation_compatibility"
+    },
+    {
+      "projectId": 39419064,
+      "backtestId": "6e1a7097e8513906c344bf65a3019d62",
+      "backtestName": "F1 mitigation B0 oosB",
+      "compileId": "89a68b153b9d5a98478f57fd0e930bcc-0b5a687a7685b1e71cba7dfe7ae4dd88",
+      "candidate": "B0",
+      "period": "oos_b",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20@oosB"
+      },
+      "sourceSha256": "a125dd7066c582a0bb5546265e04ce8cecb4fb4993c2442eb0285f7cbe12af17",
+      "fileSha256": {
+        "main.py": "a125dd7066c582a0bb5546265e04ce8cecb4fb4993c2442eb0285f7cbe12af17",
+        "factor_lib.py": "6c3bef05f8d17c06ebd43f450d3a786260f1e131b5cfe31782be0e3498d2b501"
+      },
+      "cap_percent": 15,
+      "signal": "none",
+      "source_ledger": "results_f1_loss_mitigation/ledger.json",
+      "recorded_status": "complete",
+      "reuse_status": "saved_current_validator_report_available_verify_implementation_compatibility"
+    },
+    {
+      "projectId": 39419064,
+      "backtestId": "3d55cc6d2ab5dd8812157b881027613a",
+      "backtestName": "F1 mitigation B0 oosC",
+      "compileId": "830309233e4eac13e80418018c8ea561-0b5a687a7685b1e71cba7dfe7ae4dd88",
+      "candidate": "B0",
+      "period": "oos_c",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20@oosC"
+      },
+      "sourceSha256": "a125dd7066c582a0bb5546265e04ce8cecb4fb4993c2442eb0285f7cbe12af17",
+      "fileSha256": {
+        "main.py": "a125dd7066c582a0bb5546265e04ce8cecb4fb4993c2442eb0285f7cbe12af17",
+        "factor_lib.py": "6c3bef05f8d17c06ebd43f450d3a786260f1e131b5cfe31782be0e3498d2b501"
+      },
+      "cap_percent": 15,
+      "signal": "none",
+      "source_ledger": "results_f1_loss_mitigation/ledger.json",
+      "recorded_status": "complete",
+      "reuse_status": "saved_current_validator_report_available_verify_implementation_compatibility"
+    },
+    {
+      "projectId": 39419064,
+      "backtestId": "5027e63d883a9bd05697c27c161bc3b9",
+      "backtestName": "F1 mitigation B0 covid",
+      "compileId": "b124197fba1b5a3e91b2387ce1a3fe35-0b5a687a7685b1e71cba7dfe7ae4dd88",
+      "candidate": "B0",
+      "period": "stress_covid",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20@covid"
+      },
+      "sourceSha256": "a125dd7066c582a0bb5546265e04ce8cecb4fb4993c2442eb0285f7cbe12af17",
+      "fileSha256": {
+        "main.py": "a125dd7066c582a0bb5546265e04ce8cecb4fb4993c2442eb0285f7cbe12af17",
+        "factor_lib.py": "6c3bef05f8d17c06ebd43f450d3a786260f1e131b5cfe31782be0e3498d2b501"
+      },
+      "cap_percent": 15,
+      "signal": "none",
+      "source_ledger": "results_f1_loss_mitigation/ledger.json",
+      "recorded_status": "complete",
+      "reuse_status": "saved_current_validator_report_available_verify_implementation_compatibility"
+    },
+    {
+      "projectId": 39419064,
+      "backtestId": "e045b8536bf0183ddfad2ad8369021df",
+      "backtestName": "F1 mitigation B0 lday",
+      "compileId": "7d5c1b144d82ed3d9364bcede3f02a7a-0b5a687a7685b1e71cba7dfe7ae4dd88",
+      "candidate": "B0",
+      "period": "stress_liberation",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20@lday"
+      },
+      "sourceSha256": "a125dd7066c582a0bb5546265e04ce8cecb4fb4993c2442eb0285f7cbe12af17",
+      "fileSha256": {
+        "main.py": "a125dd7066c582a0bb5546265e04ce8cecb4fb4993c2442eb0285f7cbe12af17",
+        "factor_lib.py": "6c3bef05f8d17c06ebd43f450d3a786260f1e131b5cfe31782be0e3498d2b501"
+      },
+      "cap_percent": 15,
+      "signal": "none",
+      "source_ledger": "results_f1_loss_mitigation/ledger.json",
+      "recorded_status": "complete",
+      "reuse_status": "saved_current_validator_report_available_verify_implementation_compatibility"
+    },
+    {
+      "projectId": 39419064,
+      "backtestId": "2ec6f53a1ae1b30f5111d92072a1c114",
+      "backtestName": "F1 mitigation B1 IS",
+      "compileId": "b80311f9324602e75b8b87bbc8cad047-0b5a687a7685b1e71cba7dfe7ae4dd88",
+      "candidate": "B1",
+      "period": "is",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20_vc7@IS"
+      },
+      "sourceSha256": "a125dd7066c582a0bb5546265e04ce8cecb4fb4993c2442eb0285f7cbe12af17",
+      "fileSha256": {
+        "main.py": "a125dd7066c582a0bb5546265e04ce8cecb4fb4993c2442eb0285f7cbe12af17",
+        "factor_lib.py": "6c3bef05f8d17c06ebd43f450d3a786260f1e131b5cfe31782be0e3498d2b501"
+      },
+      "cap_percent": 7,
+      "signal": "none",
+      "source_ledger": "results_f1_loss_mitigation/ledger.json",
+      "recorded_status": "complete",
+      "reuse_status": "saved_current_validator_report_available_verify_implementation_compatibility"
+    },
+    {
+      "projectId": 39419064,
+      "backtestId": "1b6b30beadc30d5e6e9491ece3ce2563",
+      "backtestName": "F1 mitigation B1 oosA",
+      "compileId": "b874f9978b7fa15c6a91c4bbb32629e6-0b5a687a7685b1e71cba7dfe7ae4dd88",
+      "candidate": "B1",
+      "period": "oos_a",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20_vc7@oosA"
+      },
+      "sourceSha256": "a125dd7066c582a0bb5546265e04ce8cecb4fb4993c2442eb0285f7cbe12af17",
+      "fileSha256": {
+        "main.py": "a125dd7066c582a0bb5546265e04ce8cecb4fb4993c2442eb0285f7cbe12af17",
+        "factor_lib.py": "6c3bef05f8d17c06ebd43f450d3a786260f1e131b5cfe31782be0e3498d2b501"
+      },
+      "cap_percent": 7,
+      "signal": "none",
+      "source_ledger": "results_f1_loss_mitigation/ledger.json",
+      "recorded_status": "complete",
+      "reuse_status": "saved_current_validator_report_available_verify_implementation_compatibility"
+    },
+    {
+      "projectId": 39419064,
+      "backtestId": "2bb37853fb986a944a72aa76244f11fc",
+      "backtestName": "F1 mitigation B1 oosB",
+      "compileId": "260a41b9913617ec751f4b825544561e-0b5a687a7685b1e71cba7dfe7ae4dd88",
+      "candidate": "B1",
+      "period": "oos_b",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20_vc7@oosB"
+      },
+      "sourceSha256": "a125dd7066c582a0bb5546265e04ce8cecb4fb4993c2442eb0285f7cbe12af17",
+      "fileSha256": {
+        "main.py": "a125dd7066c582a0bb5546265e04ce8cecb4fb4993c2442eb0285f7cbe12af17",
+        "factor_lib.py": "6c3bef05f8d17c06ebd43f450d3a786260f1e131b5cfe31782be0e3498d2b501"
+      },
+      "cap_percent": 7,
+      "signal": "none",
+      "source_ledger": "results_f1_loss_mitigation/ledger.json",
+      "recorded_status": "complete",
+      "reuse_status": "saved_current_validator_report_available_verify_implementation_compatibility"
+    },
+    {
+      "projectId": 39419064,
+      "backtestId": "ec0fee3abd2a1ff62169800c36dbf7a0",
+      "backtestName": "F1 mitigation B1 oosC",
+      "compileId": "f63f1b6c341b1b48c8c51801de2df4a2-0b5a687a7685b1e71cba7dfe7ae4dd88",
+      "candidate": "B1",
+      "period": "oos_c",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20_vc7@oosC"
+      },
+      "sourceSha256": "a125dd7066c582a0bb5546265e04ce8cecb4fb4993c2442eb0285f7cbe12af17",
+      "fileSha256": {
+        "main.py": "a125dd7066c582a0bb5546265e04ce8cecb4fb4993c2442eb0285f7cbe12af17",
+        "factor_lib.py": "6c3bef05f8d17c06ebd43f450d3a786260f1e131b5cfe31782be0e3498d2b501"
+      },
+      "cap_percent": 7,
+      "signal": "none",
+      "source_ledger": "results_f1_loss_mitigation/ledger.json",
+      "recorded_status": "complete",
+      "reuse_status": "saved_current_validator_report_available_verify_implementation_compatibility"
+    },
+    {
+      "projectId": 39419064,
+      "backtestId": "f77a1ab5ff0dd6d14abfa6328473dee7",
+      "backtestName": "F1 mitigation B1 covid",
+      "compileId": "6d4a901a6f164d84c059849b4479b1c1-0b5a687a7685b1e71cba7dfe7ae4dd88",
+      "candidate": "B1",
+      "period": "stress_covid",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20_vc7@covid"
+      },
+      "sourceSha256": "a125dd7066c582a0bb5546265e04ce8cecb4fb4993c2442eb0285f7cbe12af17",
+      "fileSha256": {
+        "main.py": "a125dd7066c582a0bb5546265e04ce8cecb4fb4993c2442eb0285f7cbe12af17",
+        "factor_lib.py": "6c3bef05f8d17c06ebd43f450d3a786260f1e131b5cfe31782be0e3498d2b501"
+      },
+      "cap_percent": 7,
+      "signal": "none",
+      "source_ledger": "results_f1_loss_mitigation/ledger.json",
+      "recorded_status": "complete",
+      "reuse_status": "saved_current_validator_report_available_verify_implementation_compatibility"
+    },
+    {
+      "projectId": 39419064,
+      "backtestId": "f17af43efd010412e0d13a00030b2cf6",
+      "backtestName": "F1 mitigation B1 lday",
+      "compileId": "2f898c13e7536078b31ee82a70559fe3-0b5a687a7685b1e71cba7dfe7ae4dd88",
+      "candidate": "B1",
+      "period": "stress_liberation",
+      "parameters": {
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20_vc7@lday"
+      },
+      "sourceSha256": "a125dd7066c582a0bb5546265e04ce8cecb4fb4993c2442eb0285f7cbe12af17",
+      "fileSha256": {
+        "main.py": "a125dd7066c582a0bb5546265e04ce8cecb4fb4993c2442eb0285f7cbe12af17",
+        "factor_lib.py": "6c3bef05f8d17c06ebd43f450d3a786260f1e131b5cfe31782be0e3498d2b501"
+      },
+      "cap_percent": 7,
+      "signal": "none",
+      "source_ledger": "results_f1_loss_mitigation/ledger.json",
+      "recorded_status": "complete",
+      "reuse_status": "saved_current_validator_report_available_verify_implementation_compatibility"
+    },
+    {
+      "projectId": 39419064,
+      "backtestId": "95add9c7e2ec76cab405a4278b5522b4",
+      "backtestName": "F1 mitigation M2 IS",
+      "compileId": "cf6d630fdb2935714efbd083152b347f-557f8e38d64a92557be79d5159986650",
+      "candidate": "M2",
+      "period": "is",
+      "parameters": {
+        "candidate": "M2",
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20@IS"
+      },
+      "sourceSha256": "a7c004f57f899fba99fdf2f6b18400301bcebe2c964a1d8252b1255b9d16a6d7",
+      "fileSha256": {
+        "main.py": "a7c004f57f899fba99fdf2f6b18400301bcebe2c964a1d8252b1255b9d16a6d7",
+        "factor_lib.py": "6c3bef05f8d17c06ebd43f450d3a786260f1e131b5cfe31782be0e3498d2b501",
+        "signals.py": "7da898db11f62e861ba89d320153d4e02222162d576037302b720f66698feb7c",
+        "hedge_rules.py": "49dc45f63a8d1b12873391738c77c7d904cf4f4abae7e99d4a24d003400523ad",
+        "hedge_book.py": "48bd094c2d4dbb4bf5266d70a00a66fcf9ba0acdc362a9fcca4cde4b56ae8628",
+        "option_surface.py": "7da3f84ad00acf64110d2cb99b2bb13939b7c24c8b4edeaf09c81637e73cd0d1",
+        "feature_payload.py": "77f3ba83ab29a97b6456aa8050f4a59015a4c726c151f59d80bdb0404fd1ee49"
+      },
+      "cap_percent": 15,
+      "signal": "M2",
+      "source_ledger": "results_f1_loss_mitigation/ledger.json",
+      "recorded_status": "complete",
+      "reuse_status": "saved_current_validator_report_available_verify_implementation_compatibility"
+    },
+    {
+      "projectId": 39419064,
+      "backtestId": "fdc0a7489e9f2f2738c28e8faeaab5e3",
+      "backtestName": "F1 mitigation M2 oosA",
+      "compileId": "2fba0b2b8321aeaabc2a9980e1c5849f-557f8e38d64a92557be79d5159986650",
+      "candidate": "M2",
+      "period": "oos_a",
+      "parameters": {
+        "candidate": "M2",
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20@oosA"
+      },
+      "sourceSha256": "a7c004f57f899fba99fdf2f6b18400301bcebe2c964a1d8252b1255b9d16a6d7",
+      "fileSha256": {
+        "main.py": "a7c004f57f899fba99fdf2f6b18400301bcebe2c964a1d8252b1255b9d16a6d7",
+        "factor_lib.py": "6c3bef05f8d17c06ebd43f450d3a786260f1e131b5cfe31782be0e3498d2b501",
+        "signals.py": "7da898db11f62e861ba89d320153d4e02222162d576037302b720f66698feb7c",
+        "hedge_rules.py": "49dc45f63a8d1b12873391738c77c7d904cf4f4abae7e99d4a24d003400523ad",
+        "hedge_book.py": "48bd094c2d4dbb4bf5266d70a00a66fcf9ba0acdc362a9fcca4cde4b56ae8628",
+        "option_surface.py": "7da3f84ad00acf64110d2cb99b2bb13939b7c24c8b4edeaf09c81637e73cd0d1",
+        "feature_payload.py": "77f3ba83ab29a97b6456aa8050f4a59015a4c726c151f59d80bdb0404fd1ee49"
+      },
+      "cap_percent": 15,
+      "signal": "M2",
+      "source_ledger": "results_f1_loss_mitigation/ledger.json",
+      "recorded_status": "complete",
+      "reuse_status": "saved_current_validator_report_available_verify_implementation_compatibility"
+    },
+    {
+      "projectId": 39419064,
+      "backtestId": "6a70e37e137bd677ada0fb4b0c4cbfdb",
+      "backtestName": "F1 mitigation M2 oosB",
+      "compileId": "2031561649ecc970666eba2713b3ae7a-557f8e38d64a92557be79d5159986650",
+      "candidate": "M2",
+      "period": "oos_b",
+      "parameters": {
+        "candidate": "M2",
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20@oosB"
+      },
+      "sourceSha256": "a7c004f57f899fba99fdf2f6b18400301bcebe2c964a1d8252b1255b9d16a6d7",
+      "fileSha256": {
+        "main.py": "a7c004f57f899fba99fdf2f6b18400301bcebe2c964a1d8252b1255b9d16a6d7",
+        "factor_lib.py": "6c3bef05f8d17c06ebd43f450d3a786260f1e131b5cfe31782be0e3498d2b501",
+        "signals.py": "7da898db11f62e861ba89d320153d4e02222162d576037302b720f66698feb7c",
+        "hedge_rules.py": "49dc45f63a8d1b12873391738c77c7d904cf4f4abae7e99d4a24d003400523ad",
+        "hedge_book.py": "48bd094c2d4dbb4bf5266d70a00a66fcf9ba0acdc362a9fcca4cde4b56ae8628",
+        "option_surface.py": "7da3f84ad00acf64110d2cb99b2bb13939b7c24c8b4edeaf09c81637e73cd0d1",
+        "feature_payload.py": "77f3ba83ab29a97b6456aa8050f4a59015a4c726c151f59d80bdb0404fd1ee49"
+      },
+      "cap_percent": 15,
+      "signal": "M2",
+      "source_ledger": "results_f1_loss_mitigation/ledger.json",
+      "recorded_status": "complete",
+      "reuse_status": "saved_current_validator_report_available_verify_implementation_compatibility"
+    },
+    {
+      "projectId": 39419064,
+      "backtestId": "41c7f39c940822f35c40e8fcc510ebf0",
+      "backtestName": "F1 mitigation M2 oosC",
+      "compileId": "47622145a26891a9978b5b22c0995f7c-557f8e38d64a92557be79d5159986650",
+      "candidate": "M2",
+      "period": "oos_c",
+      "parameters": {
+        "candidate": "M2",
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20@oosC"
+      },
+      "sourceSha256": "a7c004f57f899fba99fdf2f6b18400301bcebe2c964a1d8252b1255b9d16a6d7",
+      "fileSha256": {
+        "main.py": "a7c004f57f899fba99fdf2f6b18400301bcebe2c964a1d8252b1255b9d16a6d7",
+        "factor_lib.py": "6c3bef05f8d17c06ebd43f450d3a786260f1e131b5cfe31782be0e3498d2b501",
+        "signals.py": "7da898db11f62e861ba89d320153d4e02222162d576037302b720f66698feb7c",
+        "hedge_rules.py": "49dc45f63a8d1b12873391738c77c7d904cf4f4abae7e99d4a24d003400523ad",
+        "hedge_book.py": "48bd094c2d4dbb4bf5266d70a00a66fcf9ba0acdc362a9fcca4cde4b56ae8628",
+        "option_surface.py": "7da3f84ad00acf64110d2cb99b2bb13939b7c24c8b4edeaf09c81637e73cd0d1",
+        "feature_payload.py": "77f3ba83ab29a97b6456aa8050f4a59015a4c726c151f59d80bdb0404fd1ee49"
+      },
+      "cap_percent": 15,
+      "signal": "M2",
+      "source_ledger": "results_f1_loss_mitigation/ledger.json",
+      "recorded_status": "complete",
+      "reuse_status": "saved_current_validator_report_available_verify_implementation_compatibility"
+    },
+    {
+      "projectId": 39419064,
+      "backtestId": "7681124346c5346adc1bd8d38690110a",
+      "backtestName": "F1 mitigation M2 covid",
+      "compileId": "ab1dd91ed47a756756e30479f8ce5399-557f8e38d64a92557be79d5159986650",
+      "candidate": "M2",
+      "period": "stress_covid",
+      "parameters": {
+        "candidate": "M2",
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20@covid"
+      },
+      "sourceSha256": "a7c004f57f899fba99fdf2f6b18400301bcebe2c964a1d8252b1255b9d16a6d7",
+      "fileSha256": {
+        "main.py": "a7c004f57f899fba99fdf2f6b18400301bcebe2c964a1d8252b1255b9d16a6d7",
+        "factor_lib.py": "6c3bef05f8d17c06ebd43f450d3a786260f1e131b5cfe31782be0e3498d2b501",
+        "signals.py": "7da898db11f62e861ba89d320153d4e02222162d576037302b720f66698feb7c",
+        "hedge_rules.py": "49dc45f63a8d1b12873391738c77c7d904cf4f4abae7e99d4a24d003400523ad",
+        "hedge_book.py": "48bd094c2d4dbb4bf5266d70a00a66fcf9ba0acdc362a9fcca4cde4b56ae8628",
+        "option_surface.py": "7da3f84ad00acf64110d2cb99b2bb13939b7c24c8b4edeaf09c81637e73cd0d1",
+        "feature_payload.py": "77f3ba83ab29a97b6456aa8050f4a59015a4c726c151f59d80bdb0404fd1ee49"
+      },
+      "cap_percent": 15,
+      "signal": "M2",
+      "source_ledger": "results_f1_loss_mitigation/ledger.json",
+      "recorded_status": "complete",
+      "reuse_status": "saved_current_validator_report_available_verify_implementation_compatibility"
+    },
+    {
+      "projectId": 39419064,
+      "backtestId": "85c888df7ccef06e9bb0c7a62de8c075",
+      "backtestName": "F1 mitigation M2 lday",
+      "compileId": "9b60c9885da71407d92289c7bfc029c3-557f8e38d64a92557be79d5159986650",
+      "candidate": "M2",
+      "period": "stress_liberation",
+      "parameters": {
+        "candidate": "M2",
+        "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20@lday"
+      },
+      "sourceSha256": "a7c004f57f899fba99fdf2f6b18400301bcebe2c964a1d8252b1255b9d16a6d7",
+      "fileSha256": {
+        "main.py": "a7c004f57f899fba99fdf2f6b18400301bcebe2c964a1d8252b1255b9d16a6d7",
+        "factor_lib.py": "6c3bef05f8d17c06ebd43f450d3a786260f1e131b5cfe31782be0e3498d2b501",
+        "signals.py": "7da898db11f62e861ba89d320153d4e02222162d576037302b720f66698feb7c",
+        "hedge_rules.py": "49dc45f63a8d1b12873391738c77c7d904cf4f4abae7e99d4a24d003400523ad",
+        "hedge_book.py": "48bd094c2d4dbb4bf5266d70a00a66fcf9ba0acdc362a9fcca4cde4b56ae8628",
+        "option_surface.py": "7da3f84ad00acf64110d2cb99b2bb13939b7c24c8b4edeaf09c81637e73cd0d1",
+        "feature_payload.py": "77f3ba83ab29a97b6456aa8050f4a59015a4c726c151f59d80bdb0404fd1ee49"
+      },
+      "cap_percent": 15,
+      "signal": "M2",
+      "source_ledger": "results_f1_loss_mitigation/ledger.json",
+      "recorded_status": "complete",
+      "reuse_status": "saved_current_validator_report_available_verify_implementation_compatibility"
+    }
+  ]
+}
