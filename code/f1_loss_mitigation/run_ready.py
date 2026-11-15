@@ -36,6 +36,7 @@ def main():
     pending.add(SCOUT)
     pending.update(("SURFACE", f"{s}_{e}_v2") for s,e in PROBES)
     done, failed, skipped = set(), set(), set()
+    retries = {}
     expanded_surface = None
     surface_payload = correlation_payload = None
     scored = False
@@ -172,9 +173,21 @@ def main():
                 try:
                     future.result()
                 except (SystemExit, CalledProcessError) as exc:
-                    failed.add(key)
-                    entry(key, "inspect run ledger", error=str(exc))
-                    print(f"{'/'.join(key)} failed: {exc}", flush=True)
+                    if (folder(key) / "capacity_wait.json").exists():
+                        pending.add(key)
+                        entry(key, "waiting for node")
+                    elif ((folder(key) / "run.json").exists()
+                          and read(folder(key) / "run.json").get("backtestId")
+                          and not (folder(key) / "result.json").exists()
+                          and retries.get(key, 0) < 3):
+                        # A cloud ID already exists. Resume the read-only wait.
+                        retries[key] = retries.get(key, 0) + 1
+                        pending.add(key)
+                        entry(key, "waiting for cloud result")
+                    else:
+                        failed.add(key)
+                        entry(key, "inspect run ledger", error=str(exc))
+                        print(f"{'/'.join(key)} failed: {exc}", flush=True)
                 else:
                     done.add(key)
                     entry(key, "completed; score separately")

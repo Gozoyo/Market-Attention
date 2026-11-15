@@ -111,7 +111,9 @@ Conditional hedges wait for their triggering signal's window result, and
 exposure-matched tests wait for the training result that sets their multiplier.
 The workspace helper serializes uploads, compilation, and submission to the shared
 project and then lets the submitted backtests execute concurrently. Existing run IDs
-are resumed without submitting them again.
+are resumed without submitting them again. An explicit capacity refusal leaves
+the original run record in a waiting state and is safe to retry. A submission with
+an unclear outcome still needs to be reconciled with QuantConnect first.
 Availability, source hashes and submitted IDs do not establish performance.
 FX, macro, realized-correlation, option-price, combined, and option P&L comparisons
 without completed results are unverified. Paper trading was outside the research scope.

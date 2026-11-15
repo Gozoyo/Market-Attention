@@ -58,7 +58,7 @@ def execute(args, candidate, period, multiplier=None):
     params["run"] = f"F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20{option}@{run_period}"
     if args.collect_only and not (state.exists() and result.exists()):
         return
-    if not state.exists():
+    if not state.exists() or (folder / "capacity_wait.json").exists():
         cmd = ["run", args.project, STRATEGY / stem,
                "--extra-source", REPO / "qc/round6/factor_lib.py",
                "--name", f"F1 mitigation {candidate} {run_period}",
@@ -73,7 +73,8 @@ def execute(args, candidate, period, multiplier=None):
         if not backtest_id:
             raise SystemExit(f"Reconcile cloud state before retrying: {state}")
         call(args.workspace, "scripts/qc_backtest.py", "wait", args.project,
-             backtest_id, "--output", result)
+             backtest_id, "--output", result, "--backtest-timeout",
+             7200 if candidate == "C1_HISTORY" else 1800)
     meta, observed = read(state), read(result)["backtest"]
     expected = {"main.py": hashlib.sha256((STRATEGY / stem).read_text().encode()).hexdigest()}
     for name in [REPO / "qc/round6/factor_lib.py", *(STRATEGY / s for s in extra)]:

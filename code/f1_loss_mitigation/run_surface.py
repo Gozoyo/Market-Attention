@@ -20,7 +20,7 @@ def main():
     folder = workspace / "research/f1-loss-mitigation/runs/SURFACE" / label
     state = folder / "run.json"
     result = folder / "result.json"
-    if not state.exists():
+    if not state.exists() or (folder / "capacity_wait.json").exists():
         call(workspace, "scripts/qc_backtest.py", "run", args.project, STRATEGY / "surface_scout.py",
              "--extra-source", STRATEGY / "option_surface.py", "--name",
              f"F1 mitigation SPXW coverage {label}", "--run-dir", folder,
