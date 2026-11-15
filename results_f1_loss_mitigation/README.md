@@ -104,8 +104,11 @@ starting a duplicate; inspect the recorded cloud ID first.
 
 ## Interpretation
 
-Reconcile the rerun of B0–B3 before interpreting any overlay. The matrix driver does not
-submit the next job until the previous one has a completed result and statistics.
+Reconcile the rerun of B0–B3 before interpreting any overlay. The plan can run independent jobs on multiple nodes with `run_plan.py WORKSPACE
+PROJECT --jobs 6`. Each stage waits for the results and data needed by the next one.
+The workspace helper serializes uploads, compilation, and submission to the shared
+project and then lets the submitted backtests execute concurrently. Existing run IDs
+are resumed without submitting them again.
 Availability, source hashes and submitted IDs do not establish performance.
 FX, macro, realized-correlation, option-price, combined, and option P&L comparisons
 without completed results are unverified. Paper trading was outside the research scope.

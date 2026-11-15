@@ -27,7 +27,7 @@ def main():
     if not btid:
         raise SystemExit(f"Reconcile cloud state before retrying: {state}")
     if not result.exists():
-        call(workspace, "scripts/qc_backtest.py", "status", args.project, btid, "--output", result)
+        call(workspace, "scripts/qc_backtest.py", "wait", args.project, btid, "--output", result, "--backtest-timeout", 3600)
     b = read(result)["backtest"]
     if b.get("error") or not b.get("completed"):
         raise SystemExit(f"Surface probe not complete; inspect {result}")

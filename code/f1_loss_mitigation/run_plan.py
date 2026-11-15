@@ -1,5 +1,6 @@
 """Run the staged plan after any existing benchmark driver has finished."""
 import argparse
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import sys
 from time import monotonic, sleep
@@ -12,9 +13,12 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("workspace", type=Path)
     p.add_argument("project", type=int)
+    p.add_argument("--jobs", type=int, default=1)
     p.add_argument("--wait-existing-bench", action="store_true",
                    help="Wait for a separately started B0–B3 driver; do not submit duplicate jobs")
     args = p.parse_args()
+    if args.jobs < 1:
+        p.error("--jobs must be positive")
     ws = args.workspace.resolve()
     root = ws / "research/f1-loss-mitigation"
     script_dir = Path(__file__).resolve().parent
@@ -30,7 +34,16 @@ def main():
         call(ws, str(script_dir / script), *params)
 
     def stage(name, payload=features):
-        cli("launch_stage.py", ws, args.project, name, "--features", payload)
+        cli("launch_stage.py", ws, args.project, name, "--features", payload, "--jobs", args.jobs)
+
+    def surface(window):
+        start, end = window
+        cli("run_surface.py", ws, args.project, start, end)
+        return start, root / f"runs/SURFACE/{start}_{end}/f1_options_full.json"
+
+    def surface_batch(windows):
+        with ThreadPoolExecutor(max_workers=args.jobs) as workers:
+            return list(workers.map(surface, windows))
 
     if args.wait_existing_bench:
         started = monotonic()
@@ -49,19 +62,17 @@ def main():
 
     # First confirm that the account can see real, synchronized SPXW minutes.
     actual_charts = []
-    for start, end in (("2012-01-03","2012-01-13"), ("2024-01-02","2024-01-12")):
-        cli("run_surface.py", ws, args.project, start, end)
-        response = root / f"runs/SURFACE/{start}_{end}/f1_options_full.json"
+    probes = (("2012-01-03","2012-01-13"), ("2024-01-02","2024-01-12"))
+    for start, response in surface_batch(probes):
         chart = read(response).get("chart")
         if chart and any(s.get("values") for k,s in chart.get("series", {}).items() if k in ("O2","O3")):
             actual_charts.append(start)
     if actual_charts:
         # Export the full calendar in nonoverlapping yearly jobs, separate from the probes.
         all_paths = []
-        for year in range(int(min(actual_charts)[:4]), 2027):
-            start, end = f"{year}-01-01", f"{year}-12-31" if year < 2026 else "2026-11-01"
-            cli("run_surface.py", ws, args.project, start, end)
-            response = root / f"runs/SURFACE/{start}_{end}/f1_options_full.json"
+        windows = [(f"{year}-01-01", f"{year}-12-31" if year < 2026 else "2026-11-01")
+                   for year in range(int(min(actual_charts)[:4]), 2027)]
+        for _, response in surface_batch(windows):
             if response.exists() and read(response).get("chart"):
                 all_paths.append(response)
         if all_paths:

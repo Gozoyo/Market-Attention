@@ -1,5 +1,7 @@
-"""Run a named coverage-checked stage, one QuantConnect backtest at a time."""
+"""Run a named coverage-checked stage, with a bounded number of simultaneous QuantConnect backtests."""
 import argparse
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from subprocess import CalledProcessError
 from pathlib import Path
 import sys
 
@@ -20,8 +22,11 @@ def main():
     parser.add_argument("project", type=int)
     parser.add_argument("stage", choices=[*STAGES, "prehistory", "b4"])
     parser.add_argument("--features", type=Path, help="Frozen feature_payload.py for this stage")
+    parser.add_argument("--jobs", type=int, default=1)
     parser.add_argument("--period", nargs="+", choices=PERIODS, default=list(PERIODS))
     args = parser.parse_args()
+    if args.jobs < 1:
+        parser.error("--jobs must be positive")
     args.workspace = args.workspace.resolve()
     args.record = args.workspace / "research/f1-loss-mitigation"
     args.features = (args.features or args.record / "data/feature_payload.py").resolve()
@@ -37,6 +42,7 @@ def main():
         coverage = read(args.features.with_suffix(".json"))
     matches = read(args.record / "b4_training_matches.json") if args.stage == "b4" else {}
     candidates = [f"B4_{key}" for key in matches] if args.stage == "b4" else STAGES[args.stage]
+    tasks = []
     for name in candidates:
         for period in args.period:
             if args.stage not in ("bench","b4"):
@@ -62,10 +68,24 @@ def main():
                         plan[f"{name}/{period}"] = dict(status="cash trigger was unverified or rare")
                         save(plan_path, plan)
                         continue
-            execute(args, name, period, matches.get(name.removeprefix("B4_")))
-            plan[f"{name}/{period}"] = dict(status="completed; score separately")
+            tasks.append((name, period, matches.get(name.removeprefix("B4_"))))
+    failures = []
+    with ThreadPoolExecutor(max_workers=args.jobs) as workers:
+        futures = {workers.submit(execute, args, *task): task[:2] for task in tasks}
+        for future in as_completed(futures):
+            name, period = futures[future]
+            try:
+                future.result()
+            except (SystemExit, CalledProcessError) as exc:
+                failures.append(f"{name}/{period}")
+                plan[f"{name}/{period}"] = dict(status="inspect run ledger", error=str(exc))
+                print(f"{name}/{period}: {exc}", file=sys.stderr, flush=True)
+            else:
+                plan[f"{name}/{period}"] = dict(status="completed; score separately")
             save(plan_path, plan)
-            call(args.workspace, str(Path(__file__).with_name("score_matrix.py")), args.record)
+    call(args.workspace, str(Path(__file__).with_name("score_matrix.py")), args.record)
+    if failures:
+        raise SystemExit(f"Inspect {plan_path}: {', '.join(failures)}")
 
 
 if __name__ == "__main__":

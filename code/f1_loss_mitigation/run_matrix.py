@@ -72,7 +72,7 @@ def execute(args, candidate, period, multiplier=None):
         backtest_id = meta.get("backtestId")
         if not backtest_id:
             raise SystemExit(f"Reconcile cloud state before retrying: {state}")
-        call(args.workspace, "scripts/qc_backtest.py", "status", args.project,
+        call(args.workspace, "scripts/qc_backtest.py", "wait", args.project,
              backtest_id, "--output", result)
     meta, observed = read(state), read(result)["backtest"]
     expected = {"main.py": hashlib.sha256((STRATEGY / stem).read_text().encode()).hexdigest()}
