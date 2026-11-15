@@ -1,0 +1,696 @@
+{
+  "M4/is": {
+    "status": "unavailable",
+    "sessions": 1258,
+    "upper_bound": 0
+  },
+  "M4/stress_covid": {
+    "status": "unavailable",
+    "sessions": 126,
+    "upper_bound": 99
+  },
+  "M5/is": {
+    "status": "unavailable",
+    "sessions": 1258,
+    "upper_bound": 218
+  },
+  "M5/oos_b": {
+    "status": "unavailable",
+    "sessions": 126,
+    "upper_bound": 16
+  },
+  "M5/oos_c": {
+    "status": "unavailable",
+    "sessions": 127,
+    "upper_bound": 87
+  },
+  "C2/is": {
+    "status": "unavailable",
+    "sessions": 1258,
+    "upper_bound": 0
+  },
+  "C2/oos_b": {
+    "status": "unavailable",
+    "sessions": 126,
+    "upper_bound": 63
+  },
+  "C2/stress_covid": {
+    "status": "unavailable",
+    "sessions": 126,
+    "upper_bound": 0
+  },
+  "X2_DOLLAR/is": {
+    "status": "unavailable",
+    "sessions": 1258,
+    "upper_bound": 0
+  },
+  "X2_DOLLAR/stress_covid": {
+    "status": "unavailable",
+    "sessions": 126,
+    "upper_bound": 99
+  },
+  "X2_GAS/is": {
+    "status": "unavailable",
+    "sessions": 1258,
+    "upper_bound": 182
+  },
+  "X2_GAS/oos_b": {
+    "status": "unavailable",
+    "sessions": 126,
+    "upper_bound": 16
+  },
+  "X2_GAS/oos_c": {
+    "status": "unavailable",
+    "sessions": 127,
+    "upper_bound": 87
+  },
+  "X2_ALL/is": {
+    "status": "unavailable",
+    "sessions": 1258,
+    "upper_bound": 0
+  },
+  "X2_ALL/oos_b": {
+    "status": "unavailable",
+    "sessions": 126,
+    "upper_bound": 16
+  },
+  "X2_ALL/oos_c": {
+    "status": "unavailable",
+    "sessions": 127,
+    "upper_bound": 87
+  },
+  "X2_ALL/stress_covid": {
+    "status": "unavailable",
+    "sessions": 126,
+    "upper_bound": 99
+  },
+  "C1_HISTORY/c1_scout": {
+    "status": "completed; score separately"
+  },
+  "X4/is": {
+    "status": "unavailable",
+    "sessions": 1258,
+    "upper_bound": 0
+  },
+  "X4/oos_b": {
+    "status": "unavailable",
+    "sessions": 126,
+    "upper_bound": 63
+  },
+  "X4/stress_covid": {
+    "status": "unavailable",
+    "sessions": 126,
+    "upper_bound": 0
+  },
+  "SURFACE/2019-01-02_2019-01-14_v3": {
+    "status": "completed; score separately"
+  },
+  "SURFACE/2016-01-04_2016-01-14_v3": {
+    "status": "completed; score separately"
+  },
+  "M1/is": {
+    "status": "completed; score separately"
+  },
+  "SURFACE/2022-01-03_2022-01-13_v3": {
+    "status": "completed; score separately"
+  },
+  "SURFACE/2012-01-03_2012-01-13_v3": {
+    "status": "completed; score separately"
+  },
+  "SURFACE/2024-01-02_2024-01-12_v3": {
+    "status": "completed; score separately"
+  },
+  "SURFACE/2014-01-02_2014-01-14_v3": {
+    "status": "completed; score separately"
+  },
+  "M1/oos_b": {
+    "status": "completed; score separately"
+  },
+  "SURFACE/2015-01-01_2015-12-31_v3": {
+    "status": "completed; score separately"
+  },
+  "SURFACE/2014-01-01_2014-12-31_v3": {
+    "status": "completed; score separately"
+  },
+  "SURFACE/2018-01-01_2018-12-31_v3": {
+    "status": "completed; score separately"
+  },
+  "SURFACE/2020-01-01_2020-12-31_v3": {
+    "status": "completed; score separately"
+  },
+  "SURFACE/2017-01-01_2017-12-31_v3": {
+    "status": "completed; score separately"
+  },
+  "SURFACE/2016-01-01_2016-12-31_v3": {
+    "status": "completed; score separately"
+  },
+  "SURFACE/2019-01-01_2019-12-31_v3": {
+    "status": "completed; score separately"
+  },
+  "SURFACE/2021-01-01_2021-12-31_v3": {
+    "status": "completed; score separately"
+  },
+  "SURFACE/2022-01-01_2022-12-31_v3": {
+    "status": "completed; score separately"
+  },
+  "M1/oos_c": {
+    "status": "completed; score separately"
+  },
+  "SURFACE/2024-01-01_2024-12-31_v3": {
+    "status": "completed; score separately"
+  },
+  "SURFACE/2025-01-01_2025-12-31_v3": {
+    "status": "completed; score separately"
+  },
+  "SURFACE/2026-01-01_2026-11-01_v3": {
+    "status": "completed; score separately"
+  },
+  "M1/oos_a": {
+    "status": "completed; score separately"
+  },
+  "SURFACE/2023-01-01_2023-12-31_v3": {
+    "status": "completed; score separately"
+  },
+  "M1/stress_covid": {
+    "status": "completed; score separately"
+  },
+  "M2/oos_c": {
+    "status": "completed; score separately"
+  },
+  "M2/oos_b": {
+    "status": "completed; score separately"
+  },
+  "M1/stress_liberation": {
+    "status": "completed; score separately"
+  },
+  "M2/is": {
+    "status": "completed; score separately"
+  },
+  "M2/oos_a": {
+    "status": "completed; score separately"
+  },
+  "M2/stress_liberation": {
+    "status": "completed; score separately"
+  },
+  "M2/stress_covid": {
+    "status": "completed; score separately"
+  },
+  "M3/is": {
+    "status": "completed; score separately"
+  },
+  "M4/oos_b": {
+    "status": "completed; score separately"
+  },
+  "M3/oos_c": {
+    "status": "completed; score separately"
+  },
+  "M3/oos_b": {
+    "status": "completed; score separately"
+  },
+  "M3/stress_covid": {
+    "status": "completed; score separately"
+  },
+  "M3/oos_a": {
+    "status": "completed; score separately"
+  },
+  "M3/stress_liberation": {
+    "status": "completed; score separately"
+  },
+  "M4/oos_a": {
+    "status": "completed; score separately"
+  },
+  "M4/oos_c": {
+    "status": "completed; score separately"
+  },
+  "M5/stress_liberation": {
+    "status": "completed; score separately"
+  },
+  "O1/oos_a": {
+    "status": "completed; score separately"
+  },
+  "M5/stress_covid": {
+    "status": "completed; score separately"
+  },
+  "M4/stress_liberation": {
+    "status": "completed; score separately"
+  },
+  "M5/oos_a": {
+    "status": "completed; score separately"
+  },
+  "O1/is": {
+    "status": "completed; score separately"
+  },
+  "O1/oos_b": {
+    "status": "completed; score separately"
+  },
+  "O1/oos_c": {
+    "status": "completed; score separately"
+  },
+  "O1/stress_liberation": {
+    "status": "completed; score separately"
+  },
+  "O1/stress_covid": {
+    "status": "completed; score separately"
+  },
+  "C2/oos_a": {
+    "status": "completed; score separately"
+  },
+  "C2/stress_liberation": {
+    "status": "completed; score separately"
+  },
+  "C1/is": {
+    "status": "completed; score separately"
+  },
+  "C1/oos_b": {
+    "status": "completed; score separately"
+  },
+  "C2/oos_c": {
+    "status": "completed; score separately"
+  },
+  "C1/oos_a": {
+    "status": "completed; score separately"
+  },
+  "O2/oos_c": {
+    "status": "completed; score separately"
+  },
+  "O2/is": {
+    "status": "completed; score separately"
+  },
+  "C1/oos_c": {
+    "status": "completed; score separately"
+  },
+  "C1/stress_covid": {
+    "status": "completed; score separately"
+  },
+  "C1/stress_liberation": {
+    "status": "completed; score separately"
+  },
+  "O2/oos_b": {
+    "status": "completed; score separately"
+  },
+  "O2/oos_a": {
+    "status": "completed; score separately"
+  },
+  "O2/stress_covid": {
+    "status": "completed; score separately"
+  },
+  "O3/oos_b": {
+    "status": "completed; score separately"
+  },
+  "O3/stress_liberation": {
+    "status": "completed; score separately"
+  },
+  "O2/stress_liberation": {
+    "status": "completed; score separately"
+  },
+  "O3/oos_a": {
+    "status": "completed; score separately"
+  },
+  "O3/is": {
+    "status": "completed; score separately"
+  },
+  "O3/stress_covid": {
+    "status": "completed; score separately"
+  },
+  "O3/oos_c": {
+    "status": "completed; score separately"
+  },
+  "X1/is": {
+    "status": "completed; score separately"
+  },
+  "X1/stress_liberation": {
+    "status": "completed; score separately"
+  },
+  "X2_DOLLAR/oos_a": {
+    "status": "completed; score separately"
+  },
+  "X1/oos_c": {
+    "status": "completed; score separately"
+  },
+  "X1/stress_covid": {
+    "status": "completed; score separately"
+  },
+  "X1/oos_b": {
+    "status": "completed; score separately"
+  },
+  "X1/oos_a": {
+    "status": "completed; score separately"
+  },
+  "X2_DOLLAR/oos_b": {
+    "status": "completed; score separately"
+  },
+  "H95_X1/oos_a": {
+    "status": "cash trigger was unverified or rare"
+  },
+  "H95_X1/oos_c": {
+    "status": "cash trigger was unverified or rare"
+  },
+  "H95_X1/stress_liberation": {
+    "status": "cash trigger was unverified or rare"
+  },
+  "X2_DOLLAR/oos_c": {
+    "status": "completed; score separately"
+  },
+  "X3/is": {
+    "status": "completed; score separately"
+  },
+  "X2_GAS/stress_covid": {
+    "status": "completed; score separately"
+  },
+  "X2_ALL/oos_a": {
+    "status": "completed; score separately"
+  },
+  "X2_GAS/oos_a": {
+    "status": "completed; score separately"
+  },
+  "X2_ALL/stress_liberation": {
+    "status": "completed; score separately"
+  },
+  "X2_DOLLAR/stress_liberation": {
+    "status": "completed; score separately"
+  },
+  "X2_GAS/stress_liberation": {
+    "status": "completed; score separately"
+  },
+  "X3/oos_b": {
+    "status": "completed; score separately"
+  },
+  "X3/oos_c": {
+    "status": "completed; score separately"
+  },
+  "X4/oos_a": {
+    "status": "completed; score separately"
+  },
+  "X3/oos_a": {
+    "status": "completed; score separately"
+  },
+  "X3/stress_liberation": {
+    "status": "completed; score separately"
+  },
+  "X4/oos_c": {
+    "status": "completed; score separately"
+  },
+  "X4/stress_liberation": {
+    "status": "completed; score separately"
+  },
+  "X3/stress_covid": {
+    "status": "completed; score separately"
+  },
+  "H95_X3/oos_a": {
+    "status": "cash trigger was unverified or rare"
+  },
+  "H95_X3/oos_c": {
+    "status": "cash trigger was unverified or rare"
+  },
+  "H95_X3/stress_liberation": {
+    "status": "cash trigger was unverified or rare"
+  },
+  "X5/oos_a": {
+    "status": "completed; score separately"
+  },
+  "X5/oos_b": {
+    "status": "completed; score separately"
+  },
+  "X5/stress_liberation": {
+    "status": "completed; score separately"
+  },
+  "X5/stress_covid": {
+    "status": "completed; score separately"
+  },
+  "X5/oos_c": {
+    "status": "completed; score separately"
+  },
+  "X6_SKEW/oos_b": {
+    "status": "completed; score separately"
+  },
+  "X5/is": {
+    "status": "completed; score separately"
+  },
+  "X6_SKEW/oos_a": {
+    "status": "completed; score separately"
+  },
+  "X6_SKEW/stress_liberation": {
+    "status": "completed; score separately"
+  },
+  "X6_SKEW/oos_c": {
+    "status": "completed; score separately"
+  },
+  "X6_SKEW/stress_covid": {
+    "status": "completed; score separately"
+  },
+  "X6_PROB/stress_liberation": {
+    "status": "completed; score separately"
+  },
+  "X6_PROB/oos_c": {
+    "status": "completed; score separately"
+  },
+  "X6_PROB/oos_a": {
+    "status": "completed; score separately"
+  },
+  "X6_PROB/stress_covid": {
+    "status": "completed; score separately"
+  },
+  "X6_PROB/oos_b": {
+    "status": "completed; score separately"
+  },
+  "X6_SKEW/is": {
+    "status": "completed; score separately"
+  },
+  "TREND50/oos_b": {
+    "status": "completed; score separately"
+  },
+  "TREND50/stress_liberation": {
+    "status": "completed; score separately"
+  },
+  "TREND50/oos_a": {
+    "status": "completed; score separately"
+  },
+  "TREND50/stress_covid": {
+    "status": "completed; score separately"
+  },
+  "TREND50/oos_c": {
+    "status": "completed; score separately"
+  },
+  "X6_PROB/is": {
+    "status": "completed; score separately"
+  },
+  "X7/oos_b": {
+    "status": "completed; score separately"
+  },
+  "X7/stress_liberation": {
+    "status": "completed; score separately"
+  },
+  "X7/oos_a": {
+    "status": "completed; score separately"
+  },
+  "TREND50/is": {
+    "status": "completed; score separately"
+  },
+  "X7/oos_c": {
+    "status": "completed; score separately"
+  },
+  "X7/stress_covid": {
+    "status": "completed; score separately"
+  },
+  "X7/is": {
+    "status": "completed; score separately"
+  },
+  "B5_VOL/stress_liberation": {
+    "status": "completed; score separately"
+  },
+  "B5_VOL/oos_a": {
+    "status": "completed; score separately"
+  },
+  "B5_VOL/oos_b": {
+    "status": "completed; score separately"
+  },
+  "B5_VOL/oos_c": {
+    "status": "completed; score separately"
+  },
+  "B5_VOL/stress_covid": {
+    "status": "completed; score separately"
+  },
+  "B5/stress_liberation": {
+    "status": "completed; score separately"
+  },
+  "B5/oos_b": {
+    "status": "completed; score separately"
+  },
+  "B5/stress_covid": {
+    "status": "completed; score separately"
+  },
+  "B5/oos_a": {
+    "status": "completed; score separately"
+  },
+  "B5/oos_c": {
+    "status": "completed; score separately"
+  },
+  "H95/oos_a": {
+    "status": "completed; score separately"
+  },
+  "H95/stress_liberation": {
+    "status": "completed; score separately"
+  },
+  "H95/oos_c": {
+    "status": "completed; score separately"
+  },
+  "H95/stress_covid": {
+    "status": "completed; score separately"
+  },
+  "H95/oos_b": {
+    "status": "completed; score separately"
+  },
+  "HD95/oos_b": {
+    "status": "completed; score separately"
+  },
+  "HD95/oos_a": {
+    "status": "completed; score separately"
+  },
+  "HD95/oos_c": {
+    "status": "completed; score separately"
+  },
+  "HD95/stress_covid": {
+    "status": "completed; score separately"
+  },
+  "B5_VOL/is": {
+    "status": "completed; score separately"
+  },
+  "HD95/stress_liberation": {
+    "status": "completed; score separately"
+  },
+  "B5/is": {
+    "status": "completed; score separately"
+  },
+  "H95_X1/oos_b": {
+    "status": "completed; score separately"
+  },
+  "H95_X1/stress_covid": {
+    "status": "completed; score separately"
+  },
+  "H95_O1/oos_b": {
+    "status": "completed; score separately"
+  },
+  "H95/is": {
+    "status": "completed; score separately"
+  },
+  "H95_O1/oos_a": {
+    "status": "completed; score separately"
+  },
+  "H95_O1/stress_liberation": {
+    "status": "completed; score separately"
+  },
+  "H95_O1/oos_c": {
+    "status": "completed; score separately"
+  },
+  "H95_O1/stress_covid": {
+    "status": "completed; score separately"
+  },
+  "H95_X3/stress_covid": {
+    "status": "completed; score separately"
+  },
+  "H95_X3/oos_b": {
+    "status": "completed; score separately"
+  },
+  "HD95/is": {
+    "status": "completed; score separately"
+  },
+  "B4_M1/is": {
+    "status": "completed; score separately"
+  },
+  "B4_C1/is": {
+    "status": "completed; score separately"
+  },
+  "H95_X3/is": {
+    "status": "completed; score separately"
+  },
+  "H95_O1/is": {
+    "status": "completed; score separately"
+  },
+  "H95_X1/is": {
+    "status": "completed; score separately"
+  },
+  "B4_M1/oos_b": {
+    "status": "completed; score separately"
+  },
+  "B4_TREND50/oos_b": {
+    "status": "completed; score separately"
+  },
+  "B4_M2/is": {
+    "status": "completed; score separately"
+  },
+  "B4_O1/is": {
+    "status": "completed; score separately"
+  },
+  "B4_C1/oos_b": {
+    "status": "completed; score separately"
+  },
+  "B4_O1/oos_b": {
+    "status": "completed; score separately"
+  },
+  "B4_M2/oos_b": {
+    "status": "completed; score separately"
+  },
+  "B4_TREND50/is": {
+    "status": "completed; score separately"
+  },
+  "B4_C1/oos_c": {
+    "status": "completed; score separately"
+  },
+  "B4_C1/oos_a": {
+    "status": "completed; score separately"
+  },
+  "B4_M1/oos_a": {
+    "status": "completed; score separately"
+  },
+  "B4_M2/oos_a": {
+    "status": "completed; score separately"
+  },
+  "B4_O1/oos_a": {
+    "status": "completed; score separately"
+  },
+  "B4_TREND50/oos_a": {
+    "status": "completed; score separately"
+  },
+  "B4_M1/oos_c": {
+    "status": "completed; score separately"
+  },
+  "B4_TREND50/oos_c": {
+    "status": "completed; score separately"
+  },
+  "B4_M2/oos_c": {
+    "status": "completed; score separately"
+  },
+  "B4_O1/oos_c": {
+    "status": "completed; score separately"
+  },
+  "B4_C1/stress_liberation": {
+    "status": "completed; score separately"
+  },
+  "B4_C1/stress_covid": {
+    "status": "completed; score separately"
+  },
+  "B4_M1/stress_covid": {
+    "status": "completed; score separately"
+  },
+  "B4_M2/stress_covid": {
+    "status": "completed; score separately"
+  },
+  "B4_O1/stress_covid": {
+    "status": "completed; score separately"
+  },
+  "B4_M1/stress_liberation": {
+    "status": "completed; score separately"
+  },
+  "B4_TREND50/stress_covid": {
+    "status": "completed; score separately"
+  },
+  "B4_O1/stress_liberation": {
+    "status": "completed; score separately"
+  },
+  "B4_M2/stress_liberation": {
+    "status": "completed; score separately"
+  },
+  "B4_TREND50/stress_liberation": {
+    "status": "completed; score separately"
+  }
+}

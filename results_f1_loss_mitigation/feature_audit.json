@@ -8,9 +8,10 @@
     "alfred/M2.csv": "3e31b7760c29b00e24212e1e08d4cc5384e8329e086a76b1f4a21a4e4643a9dc",
     "alfred/M3.csv": "d1531666be21aa7f7ade473623f407a5ea4eb28c3ff51dd9da1f1a188dff17cf",
     "alfred/M4.csv": "2f5d229726bb97fac3ce7ba05c68e139b2a20517931e0a978d7550f98621f7c3",
-    "alfred/M5.csv": "4a38c272efed920df593c341dcddcbf4c70e31d13f679b27beeff48db2a109c1"
+    "alfred/M5.csv": "4a38c272efed920df593c341dcddcbf4c70e31d13f679b27beeff48db2a109c1",
+    "/Users/Ethan/Documents/ChatGPT/Algorithmic Trading/research/f1-loss-mitigation/data/with_surface/observations.json": "1d98e9534b2a4fd9b5451704681e3d77fa7aec4cee6faac7b31bdcf991a9ba36"
   },
-  "payload_sha256": "9e76cc15661efffba82be6b348479359dc37880106eec9ca8c1fef9886406916",
+  "payload_sha256": "91b51fa7adeb680e5bf23ee53c8c609f0d4352a2e33d31700a67a29dfcd4e61c",
   "coverage": {
     "M1": {
       "is": {
@@ -277,6 +278,82 @@
         "first": "2024-12-31",
         "triggered": 4
       }
+    },
+    "O2": {
+      "is": {
+        "sessions": 1258,
+        "available": 1229,
+        "first": "2015-01-30",
+        "triggered": 269
+      },
+      "oos_a": {
+        "sessions": 125,
+        "available": 125,
+        "first": "2023-12-29",
+        "triggered": 0
+      },
+      "oos_b": {
+        "sessions": 126,
+        "available": 123,
+        "first": "2022-03-31",
+        "triggered": 0
+      },
+      "oos_c": {
+        "sessions": 127,
+        "available": 127,
+        "first": "2026-04-30",
+        "triggered": 11
+      },
+      "stress_covid": {
+        "sessions": 126,
+        "available": 126,
+        "first": "2020-01-31",
+        "triggered": 118
+      },
+      "stress_liberation": {
+        "sessions": 123,
+        "available": 117,
+        "first": "2024-12-31",
+        "triggered": 48
+      }
+    },
+    "O3": {
+      "is": {
+        "sessions": 1258,
+        "available": 1213,
+        "first": "2015-02-17",
+        "triggered": 272
+      },
+      "oos_a": {
+        "sessions": 125,
+        "available": 125,
+        "first": "2023-12-29",
+        "triggered": 0
+      },
+      "oos_b": {
+        "sessions": 126,
+        "available": 123,
+        "first": "2022-03-31",
+        "triggered": 42
+      },
+      "oos_c": {
+        "sessions": 127,
+        "available": 127,
+        "first": "2026-04-30",
+        "triggered": 5
+      },
+      "stress_covid": {
+        "sessions": 126,
+        "available": 126,
+        "first": "2020-01-31",
+        "triggered": 113
+      },
+      "stress_liberation": {
+        "sessions": 123,
+        "available": 116,
+        "first": "2024-12-31",
+        "triggered": 23
+      }
     }
   },
   "availability_by_variant": {
@@ -439,53 +516,53 @@
     "O2": {
       "is": {
         "sessions": 1258,
-        "upper_bound": 0
+        "upper_bound": 1229
       },
       "oos_a": {
         "sessions": 125,
-        "upper_bound": 0
+        "upper_bound": 125
       },
       "oos_b": {
         "sessions": 126,
-        "upper_bound": 0
+        "upper_bound": 123
       },
       "oos_c": {
         "sessions": 127,
-        "upper_bound": 0
+        "upper_bound": 127
       },
       "stress_covid": {
         "sessions": 126,
-        "upper_bound": 0
+        "upper_bound": 126
       },
       "stress_liberation": {
         "sessions": 123,
-        "upper_bound": 0
+        "upper_bound": 117
       }
     },
     "O3": {
       "is": {
         "sessions": 1258,
-        "upper_bound": 0
+        "upper_bound": 1213
       },
       "oos_a": {
         "sessions": 125,
-        "upper_bound": 0
+        "upper_bound": 125
       },
       "oos_b": {
         "sessions": 126,
-        "upper_bound": 0
+        "upper_bound": 123
       },
       "oos_c": {
         "sessions": 127,
-        "upper_bound": 0
+        "upper_bound": 127
       },
       "stress_covid": {
         "sessions": 126,
-        "upper_bound": 0
+        "upper_bound": 126
       },
       "stress_liberation": {
         "sessions": 123,
-        "upper_bound": 0
+        "upper_bound": 116
       }
     },
     "C1": {
@@ -751,53 +828,53 @@
     "X6_SKEW": {
       "is": {
         "sessions": 1258,
-        "upper_bound": 0
+        "upper_bound": 1086
       },
       "oos_a": {
         "sessions": 125,
-        "upper_bound": 0
+        "upper_bound": 125
       },
       "oos_b": {
         "sessions": 126,
-        "upper_bound": 0
+        "upper_bound": 123
       },
       "oos_c": {
         "sessions": 127,
-        "upper_bound": 0
+        "upper_bound": 127
       },
       "stress_covid": {
         "sessions": 126,
-        "upper_bound": 0
+        "upper_bound": 126
       },
       "stress_liberation": {
         "sessions": 123,
-        "upper_bound": 0
+        "upper_bound": 117
       }
     },
     "X6_PROB": {
       "is": {
         "sessions": 1258,
-        "upper_bound": 0
+        "upper_bound": 1083
       },
       "oos_a": {
         "sessions": 125,
-        "upper_bound": 0
+        "upper_bound": 125
       },
       "oos_b": {
         "sessions": 126,
-        "upper_bound": 0
+        "upper_bound": 123
       },
       "oos_c": {
         "sessions": 127,
-        "upper_bound": 0
+        "upper_bound": 127
       },
       "stress_covid": {
         "sessions": 126,
-        "upper_bound": 0
+        "upper_bound": 126
       },
       "stress_liberation": {
         "sessions": 123,
-        "upper_bound": 0
+        "upper_bound": 116
       }
     },
     "X7": {
@@ -1022,9 +1099,9 @@
     },
     "O2": {
       "is": {
-        "triggered": 0,
-        "first_trim": null,
-        "first_restore": null
+        "triggered": 269,
+        "first_trim": "2015-02-02",
+        "first_restore": "2015-02-13"
       },
       "oos_a": {
         "triggered": 0,
@@ -1037,26 +1114,26 @@
         "first_restore": null
       },
       "oos_c": {
-        "triggered": 0,
-        "first_trim": null,
-        "first_restore": null
+        "triggered": 11,
+        "first_trim": "2026-06-08",
+        "first_restore": "2026-06-09"
       },
       "stress_covid": {
-        "triggered": 0,
-        "first_trim": null,
-        "first_restore": null
+        "triggered": 118,
+        "first_trim": "2020-02-03",
+        "first_restore": "2020-02-05"
       },
       "stress_liberation": {
-        "triggered": 0,
-        "first_trim": null,
-        "first_restore": null
+        "triggered": 48,
+        "first_trim": "2025-02-24",
+        "first_restore": "2025-02-27"
       }
     },
     "O3": {
       "is": {
-        "triggered": 0,
-        "first_trim": null,
-        "first_restore": null
+        "triggered": 272,
+        "first_trim": "2015-03-12",
+        "first_restore": "2015-03-13"
       },
       "oos_a": {
         "triggered": 0,
@@ -1064,24 +1141,24 @@
         "first_restore": null
       },
       "oos_b": {
-        "triggered": 0,
-        "first_trim": null,
-        "first_restore": null
+        "triggered": 42,
+        "first_trim": "2022-04-25",
+        "first_restore": "2022-05-05"
       },
       "oos_c": {
-        "triggered": 0,
-        "first_trim": null,
-        "first_restore": null
+        "triggered": 5,
+        "first_trim": "2026-06-10",
+        "first_restore": "2026-06-12"
       },
       "stress_covid": {
-        "triggered": 0,
-        "first_trim": null,
-        "first_restore": null
+        "triggered": 113,
+        "first_trim": "2020-02-03",
+        "first_restore": "2020-02-05"
       },
       "stress_liberation": {
-        "triggered": 0,
-        "first_trim": null,
-        "first_restore": null
+        "triggered": 23,
+        "first_trim": "2025-03-05",
+        "first_restore": "2025-03-06"
       }
     },
     "C1": {},
@@ -1282,9 +1359,9 @@
     "X5": {},
     "X6_SKEW": {
       "is": {
-        "triggered": 0,
-        "first_trim": null,
-        "first_restore": null
+        "triggered": 10,
+        "first_trim": "2018-02-28",
+        "first_restore": "2018-03-02"
       },
       "oos_a": {
         "triggered": 0,
@@ -1297,14 +1374,14 @@
         "first_restore": null
       },
       "oos_c": {
-        "triggered": 0,
-        "first_trim": null,
-        "first_restore": null
+        "triggered": 1,
+        "first_trim": "2026-07-30",
+        "first_restore": "2026-07-31"
       },
       "stress_covid": {
-        "triggered": 0,
-        "first_trim": null,
-        "first_restore": null
+        "triggered": 9,
+        "first_trim": "2020-03-17",
+        "first_restore": "2020-03-18"
       },
       "stress_liberation": {
         "triggered": 0,
@@ -1314,9 +1391,9 @@
     },
     "X6_PROB": {
       "is": {
-        "triggered": 0,
-        "first_trim": null,
-        "first_restore": null
+        "triggered": 10,
+        "first_trim": "2018-02-28",
+        "first_restore": "2018-03-02"
       },
       "oos_a": {
         "triggered": 0,
@@ -1324,19 +1401,19 @@
         "first_restore": null
       },
       "oos_b": {
-        "triggered": 0,
-        "first_trim": null,
-        "first_restore": null
+        "triggered": 22,
+        "first_trim": "2022-04-28",
+        "first_restore": "2022-05-05"
       },
       "oos_c": {
-        "triggered": 0,
-        "first_trim": null,
-        "first_restore": null
+        "triggered": 1,
+        "first_trim": "2026-07-30",
+        "first_restore": "2026-07-31"
       },
       "stress_covid": {
-        "triggered": 0,
-        "first_trim": null,
-        "first_restore": null
+        "triggered": 9,
+        "first_trim": "2020-03-17",
+        "first_restore": "2020-03-18"
       },
       "stress_liberation": {
         "triggered": 0,

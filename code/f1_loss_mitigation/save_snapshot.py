@@ -14,7 +14,12 @@ def main():
     target = REPO / "results_f1_loss_mitigation"
     for path in ("ledger.json","validator_reports.json","validator_default_chart_reports.json","b4_training_matches.json"):
         shutil.copyfile(args.record / path, target / path)
-    shutil.copyfile(args.audit or args.record / "data/feature_payload.json", target / "feature_audit.json")
+    surface_audit = args.record / "data/with_surface/feature_payload.json"
+    audit = args.audit or (surface_audit if surface_audit.exists() else args.record / "data/feature_payload.json")
+    shutil.copyfile(audit, target / "feature_audit.json")
+    outcomes = args.record / "stage_ready.json"
+    if outcomes.exists():
+        shutil.copyfile(outcomes, target / "test_outcomes.json")
     reports = read(target / "validator_reports.json")
     ledger = read(target / "ledger.json")
     data = read(target / "feature_audit.json")
@@ -39,9 +44,9 @@ def main():
                          f"{m['longest_drawdown_months']:.2f} | {m['sharpe_ratio']:.3f} | "
                          f"{m['daily_volatility']:.2%} | {ext} | `{p['backtest_id']}` |")
     lines += ["", "Per-rule scores, other trading diagnostics and any warnings: [validator report](validator_reports.json).",
-              "Pending names and IDs: [run ledger](ledger.json).", "",
+              "Names and IDs: [run ledger](ledger.json). Skips and execution status: [test outcomes](test_outcomes.json).", "",
               "## Point-in-time data", "",
-              "Days with a valid threshold / equity sessions. O2/O3 and C1 require separate cloud history probes.", "",
+              "Days with a valid threshold / equity sessions. For C1, see the realized coverage in the validator report.", "",
               "| Signal | IS | A | B | C | COVID | Liberation Day |",
               "|---|---:|---:|---:|---:|---:|---:|"]
     for name, windows in data["coverage"].items():
@@ -50,7 +55,9 @@ def main():
               "they do not establish position changes or trading performance.", "",
               "| Rule | Trigger sessions | First eligible trim | First confirmed clear afterward |",
               "|---|---:|---|---|"]
-    for name in ("M1","M2","M3","M4","M5","O1","C2","X1","X3"):
+    for name in ("M1","M2","M3","M4","M5","O1","O2","O3","C2","X1","X3"):
+        if name not in data["offline_timing"]:
+            continue
         t = data["offline_timing"][name]["oos_b"]
         lines.append(f"| {name} | {t['triggered']} | {t['first_trim'] or '—'} | {t['first_restore'] or '—'} |")
     (target / "snapshot.md").write_text("\n".join(lines)+"\n")

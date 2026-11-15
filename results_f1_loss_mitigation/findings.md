@@ -1,0 +1,29 @@
+# F1 loss mitigation findings
+
+The study finished 196 course backtests and 24 data checks in project 39419064. The result ledger records all 220 backtest IDs.
+
+The tested signals and protective puts did not produce a clear replacement for the original 15-stock F1. The two-year Treasury yield signal produced the smallest 2022 loss among the individual warning signals. It gave up much of the original strategy’s gains in the training and 2026 windows. The 2022 window motivated the study, so that result is diagnostic. Every complete variant missed at least one validator requirement.
+
+| Rule | Training return | 2022 return | 2022 worst drop | 2026 return |
+|---|---:|---:|---:|---:|
+| Original F1 (B0) | +118.65% | −12.05% | 12.97% | +10.76% |
+| Lower risk cap (B1) | +47.38% | −5.46% | 5.92% | +5.33% |
+| Step aside below the SPY trend line (B2) | +73.61% | −2.59% | 4.19% | +10.76% |
+| Lower cap with a conditional SPY short (B3) | +25.81% | +3.18% | 4.05% | +5.33% |
+| Two-year yield signal (M2) | +73.93% | −3.69% | 6.42% | +5.77% |
+| Fixed cut matched to M2’s training exposure (B4_M2) | +100.19% | −10.48% | 11.30% | +9.72% |
+| Correlation across F1 stocks (C1) | +86.38% | −8.59% | 9.55% | +10.76% |
+| Scheduled put spread (B5) | +109.42% | −11.67% | 12.50% | +10.42% |
+| Staggered protective puts (H95) | +108.43% | −11.67% | 12.51% | +10.18% |
+
+Returns use the validator’s first and last daily equity marks. QuantConnect also reports profit from initial cash in the [complete results](snapshot.md). All runs used the established F1 stock selection and starting cash. The hedge benchmarks used their specified exposures and premiums.
+
+M2’s training stock exposure averaged 74.5%, close to its matching benchmark. M2 earned 26.3 percentage points less in that window. In 2022, M2 held 23.7% in stocks on average and its benchmark held 30.9%. M2’s better 2022 result combines a lower realized stock exposure and changes in when it held those stocks. The training match alone cannot separate those effects.
+
+Combining signals did little for 2022. The joint real-yield and credit signal lost 11.33%. Requiring an elevated VIX ratio as well increased the loss to 12.92%. The individual stock-correlation signal lowered the 2022 worst drop by 3.42 percentage points. It showed little improvement versus its matched benchmark beyond that window. The individual VIX-ratio signal reduced the training worst drop to 12.94%, versus 17.47% for its training-exposure-matched benchmark, at a cost of 10.5 percentage points of training return.
+
+The scheduled spread and staggered puts each improved the 2022 return by about 0.4 percentage points versus original F1 at almost the same average stock exposure. The staggered puts reduced the training worst drop to 17.91%, versus 18.82% for the spread, and gave up about one additional point of training return. Actual fills, premiums and costs are recorded in the validator report. The separate reproduction of the volatility-triggered put spread used much higher stock exposure, and in some windows available cash prevented planned top-ups. Its returns describe that implementation as a whole.
+
+Twenty tests were skipped for inadequate coverage and six conditional put tests were skipped because the signals fired fewer than five times or were unverified. Most of the coverage gaps involved European gas, the dollar signal’s early history, and implied market correlation. Six course windows had enough observed SPXW quote data to run each option-price signal, with missing sessions noted in the audit. Five signals had sufficient training coverage to build fixed-exposure matches. Other comparisons at matched exposure remain unverified. The study has no untouched validation window.
+
+[Course metrics and fill diagnostics](validator_reports.json) · [Run names and QuantConnect IDs](ledger.json) · [Skipped tests](test_outcomes.json) · [QuantConnect project](https://www.quantconnect.com/project/39419064)
