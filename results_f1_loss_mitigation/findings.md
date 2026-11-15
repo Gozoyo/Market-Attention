@@ -6,6 +6,13 @@ By the number of windows that passed every applicable validator check, the best 
 
 B3 came closest to passing 2022. Its only miss there was a Sharpe ratio of 0.531 against the required 0.600. It passed three of the six windows overall. M2 also passed three. It had the smallest 2022 loss among the individual warning signals, but its Sharpe fell short in both 2022 and 2026. The 2022 window motivated the study, so those comparisons are diagnostic.
 
+## Progress toward the failed thresholds
+
+M2 moved all five checks that F1 failed closer to their thresholds. It improved the training drawdown from 19.02% to 16.50% and the training drawdown duration from 14.03 to 8.39 months. In 2022, it brought drawdown from 12.97% to 6.42% and duration from 5.90 to 3.81 months, which both passed. Its 2022 Sharpe improved from −1.382 to −0.756 against a threshold of 0.600. The trade-off was a new failure in 2026, where Sharpe fell from 0.884 to 0.416.
+
+Among the variants that kept every check F1 already passed, the VIX ratio (O1) made the largest reduction in training drawdown, from 19.02% to 12.94%. It shortened the training drawdown to 8.90 months. Both training measures still missed their thresholds, and the 2022 Sharpe worsened to −1.519. The downside-skew strategy (O2) also shortened training drawdown to 8.90 months and reduced the depth to 14.96%. Its 2022 results were unchanged. The option signals contain some missing sessions, which used baseline exposure as specified.
+
+
 | Rule | Training return | 2022 return | 2022 worst drop | 2026 return |
 |---|---:|---:|---:|---:|
 | Original F1 (B0) | +118.65% | −12.05% | 12.97% | +10.76% |
