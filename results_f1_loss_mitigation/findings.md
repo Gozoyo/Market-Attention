@@ -2,7 +2,9 @@
 
 The study finished 196 course backtests and 24 data checks in project 39419064. The result ledger records all 220 backtest IDs.
 
-The tested signals and protective puts did not produce a clear replacement for the original 15-stock F1. The two-year Treasury yield signal produced the smallest 2022 loss among the individual warning signals. It gave up much of the original strategy’s gains in the training and 2026 windows. The 2022 window motivated the study, so that result is diagnostic. Every complete variant missed at least one validator requirement.
+By the number of windows that passed every applicable validator check, the best result was four of six. Original F1 already passed four. B2, C1, and TREND50 tied it on the number of passing windows and each passed 12 of the 16 individual risk checks, versus 11 for F1. All four passed A, C, and both stress tests. All four failed the training and 2022 windows. Every complete variant missed at least one validator requirement.
+
+B3 came closest to passing 2022. Its only miss there was a Sharpe ratio of 0.531 against the required 0.600. It passed three of the six windows overall. M2 also passed three. It had the smallest 2022 loss among the individual warning signals, but its Sharpe fell short in both 2022 and 2026. The 2022 window motivated the study, so those comparisons are diagnostic.
 
 | Rule | Training return | 2022 return | 2022 worst drop | 2026 return |
 |---|---:|---:|---:|---:|
