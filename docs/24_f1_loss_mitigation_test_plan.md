@@ -6,6 +6,12 @@ Can cross-market signals, option prices, or a better-sized hedge reduce the dept
 
 Keep the existing 15-stock F1 selection, weights, rebalance rules, and execution conventions fixed. Start each course run with $10 million and use the same equity costs as the saved runs (10 bp per side). For exposure tests, keep the original 15% volatility cap, multiply its equity target by the overlay's exposure multiplier, and park the balance in BIL. For hedge tests, account for every leg, including financing, borrow, commissions, bid–ask costs, and option settlements as applicable.
 
+## Why test these three ideas?
+
+1. **Volatility term structure (O1, X3).** Option prices show how much near-term risk investors are pricing relative to the next three months. Rising real yields and widening credit spreads may help distinguish sustained tightening, as in Window B, from a shorter scare. Test both signals independently and together to see whether either improves when F1 cuts and restores exposure.
+2. **Co-movement within F1 (C1, X4, X5).** When F1's stocks start moving together, its 15 positions provide less diversification even if individual stock volatility stays steady. Test whether that change adds an earlier warning than the existing portfolio volatility cap. Compare the holdings-based signal with market-wide implied correlation and with the macro rule.
+3. **Closer-to-the-money, staggered puts (Section 4).** At expiry, the original 90%/80% spread adds protection only across the slice of the index decline between 10% and 20%. Puts struck around 95% can start paying at expiry after a smaller decline. Staggering expiries spreads the risk of relying on one roll date. The extra premium and the mismatch between F1's stocks and the hedge index can reduce the benefit. Compare after costs with the original spread and with a direct equity cut.
+
 ## 1. Reproduce the benchmarks
 
 | ID | Benchmark | What it controls for |
