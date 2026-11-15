@@ -1,0 +1,681 @@
+{
+  "B0": {
+    "generated_at": "2026-11-15T01:11:34+00:00",
+    "overall": "FAIL",
+    "starting_cash": 10000000,
+    "periods": [
+      {
+        "id": "is",
+        "label": "In-sample",
+        "kind": "in_sample",
+        "start": "2015-01-01",
+        "end": "2020-01-01",
+        "backtest_id": "b276d96d93ba5be176790464dbc13ba0",
+        "error": null,
+        "warnings": [],
+        "metrics": {
+          "first_date": "2015-01-01",
+          "last_date": "2020-01-01",
+          "trading_days": 1827,
+          "start_equity": 10000000.0,
+          "end_equity": 21864980.6231,
+          "total_return": 1.18649806231,
+          "annualized_return": 0.16938931821771552,
+          "max_drawdown": 0.1901955792576294,
+          "max_drawdown_peak": "2018-09-04",
+          "max_drawdown_trough": "2018-12-25",
+          "longest_drawdown_months": 14.033333333333333,
+          "longest_drawdown_days": 427,
+          "longest_drawdown_start": "2018-09-04",
+          "longest_drawdown_end": "2019-11-05",
+          "longest_drawdown_recovered": true,
+          "sharpe_ratio": 0.866,
+          "daily_volatility": 0.007650074198613492,
+          "daily_mean_return": 0.0004578499829044615,
+          "computed_sharpe_ratio": 0.9500748576477289,
+          "sharpe_source": "QuantConnect"
+        },
+        "qc_statistics": {
+          "Sharpe Ratio": "0.866",
+          "Drawdown": "19.000%",
+          "Net Profit": "118.650%",
+          "Compounding Annual Return": "16.926%",
+          "Total Orders": "1936",
+          "Total Fees": "$388833.40"
+        },
+        "checks": [
+          {
+            "rule": "starting_cash",
+            "label": "Starting cash $10,000,000",
+            "metric": "start_equity",
+            "op": "~=",
+            "threshold": 10000000,
+            "value": 10000000.0,
+            "result": "PASS"
+          },
+          {
+            "rule": "max_drawdown",
+            "label": "Max drawdown < 10%",
+            "metric": "max_drawdown",
+            "op": "<",
+            "threshold": 0.1,
+            "value": 0.1901955792576294,
+            "result": "FAIL"
+          },
+          {
+            "rule": "drawdown_duration",
+            "label": "Drawdown duration < 4 months",
+            "metric": "longest_drawdown_months",
+            "op": "<",
+            "threshold": 4,
+            "value": 14.033333333333333,
+            "result": "FAIL"
+          },
+          {
+            "rule": "sharpe_ratio",
+            "label": "Sharpe ratio >= 0.6",
+            "metric": "sharpe_ratio",
+            "op": ">=",
+            "threshold": 0.6,
+            "value": 0.866,
+            "result": "PASS"
+          },
+          {
+            "rule": "daily_volatility",
+            "label": "Daily PnL volatility < 1% of equity",
+            "metric": "daily_volatility",
+            "op": "<",
+            "threshold": 0.01,
+            "value": 0.007650074198613492,
+            "result": "PASS"
+          }
+        ],
+        "research": {
+          "actual_stock_exposure": 0.85249,
+          "actual_net_exposure": 0.85249,
+          "actual_gross_exposure": 0.85249,
+          "annual_one_way_stock_turnover": 1.492727,
+          "reported_fees": 388833.395481,
+          "order_failures": 0,
+          "borrow_cost": null,
+          "financing_cost": null,
+          "option_diagnostics": null,
+          "option_end_mark": null,
+          "coverage_counts": {},
+          "no_equity_decisions": null
+        }
+      },
+      {
+        "id": "oos_a",
+        "label": "Out-of-sample A",
+        "kind": "out_of_sample",
+        "start": "2024-01-01",
+        "end": "2024-07-01",
+        "backtest_id": "47c0b5fba85bd7946e31b62b22c66596",
+        "error": null,
+        "warnings": [],
+        "metrics": {
+          "first_date": "2024-01-01",
+          "last_date": "2024-07-02",
+          "trading_days": 184,
+          "start_equity": 10000000.0,
+          "end_equity": 12380486.1652,
+          "total_return": 0.23804861651999998,
+          "annualized_return": 0.5314235658950182,
+          "max_drawdown": 0.09294890272743557,
+          "max_drawdown_peak": "2024-03-07",
+          "max_drawdown_trough": "2024-04-19",
+          "longest_drawdown_months": 2.5483870967741935,
+          "longest_drawdown_days": 78,
+          "longest_drawdown_start": "2024-03-07",
+          "longest_drawdown_end": "2024-05-24",
+          "longest_drawdown_recovered": true,
+          "sharpe_ratio": 2.193,
+          "daily_volatility": 0.008640763547431355,
+          "daily_mean_return": 0.0012045623809921319,
+          "computed_sharpe_ratio": 2.2129797774987683,
+          "sharpe_source": "QuantConnect"
+        },
+        "qc_statistics": {
+          "Sharpe Ratio": "2.193",
+          "Drawdown": "9.300%",
+          "Net Profit": "23.805%",
+          "Compounding Annual Return": "53.113%",
+          "Total Orders": "267",
+          "Total Fees": "$47880.90"
+        },
+        "checks": [
+          {
+            "rule": "starting_cash",
+            "label": "Starting cash $10,000,000",
+            "metric": "start_equity",
+            "op": "~=",
+            "threshold": 10000000,
+            "value": 10000000.0,
+            "result": "PASS"
+          },
+          {
+            "rule": "max_drawdown",
+            "label": "Max drawdown < 10%",
+            "metric": "max_drawdown",
+            "op": "<",
+            "threshold": 0.1,
+            "value": 0.09294890272743557,
+            "result": "PASS"
+          },
+          {
+            "rule": "drawdown_duration",
+            "label": "Drawdown duration < 4 months",
+            "metric": "longest_drawdown_months",
+            "op": "<",
+            "threshold": 4,
+            "value": 2.5483870967741935,
+            "result": "PASS"
+          },
+          {
+            "rule": "sharpe_ratio",
+            "label": "Sharpe ratio >= 0.6",
+            "metric": "sharpe_ratio",
+            "op": ">=",
+            "threshold": 0.6,
+            "value": 2.193,
+            "result": "PASS"
+          },
+          {
+            "rule": "daily_volatility",
+            "label": "Daily PnL volatility < 1% of equity",
+            "metric": "daily_volatility",
+            "op": "<",
+            "threshold": 0.01,
+            "value": 0.008640763547431355,
+            "result": "PASS"
+          }
+        ],
+        "research": {
+          "actual_stock_exposure": 0.678233,
+          "actual_net_exposure": 0.678233,
+          "actual_gross_exposure": 0.678233,
+          "annual_one_way_stock_turnover": 2.589699,
+          "reported_fees": 47880.902331,
+          "order_failures": 0,
+          "borrow_cost": null,
+          "financing_cost": null,
+          "option_diagnostics": null,
+          "option_end_mark": null,
+          "coverage_counts": {},
+          "no_equity_decisions": null
+        }
+      },
+      {
+        "id": "oos_b",
+        "label": "Out-of-sample B",
+        "kind": "out_of_sample",
+        "start": "2022-04-01",
+        "end": "2022-10-01",
+        "backtest_id": "6e1a7097e8513906c344bf65a3019d62",
+        "error": null,
+        "warnings": [
+          "The observed 2022 selloff motivated these rules; diagnostic only."
+        ],
+        "metrics": {
+          "first_date": "2022-04-01",
+          "last_date": "2022-10-01",
+          "trading_days": 184,
+          "start_equity": 9990106.2527,
+          "end_equity": 8786069.7928,
+          "total_return": -0.12052288829006075,
+          "annualized_return": -0.22611278688970582,
+          "max_drawdown": 0.12974627469576672,
+          "max_drawdown_peak": "2022-04-04",
+          "max_drawdown_trough": "2022-09-30",
+          "longest_drawdown_months": 5.9,
+          "longest_drawdown_days": 180,
+          "longest_drawdown_start": "2022-04-04",
+          "longest_drawdown_end": "2022-10-01",
+          "longest_drawdown_recovered": false,
+          "sharpe_ratio": -1.382,
+          "daily_volatility": 0.007861369883168164,
+          "daily_mean_return": -0.0006707237320167887,
+          "computed_sharpe_ratio": -1.35439615719778,
+          "sharpe_source": "QuantConnect"
+        },
+        "qc_statistics": {
+          "Sharpe Ratio": "-1.382",
+          "Drawdown": "13.000%",
+          "Net Profit": "-12.139%",
+          "Compounding Annual Return": "-22.750%",
+          "Total Orders": "126",
+          "Total Fees": "$17860.10"
+        },
+        "checks": [
+          {
+            "rule": "starting_cash",
+            "label": "Starting cash $10,000,000",
+            "metric": "start_equity",
+            "op": "~=",
+            "threshold": 10000000,
+            "value": 9990106.2527,
+            "result": "PASS"
+          },
+          {
+            "rule": "max_drawdown",
+            "label": "Max drawdown < 10%",
+            "metric": "max_drawdown",
+            "op": "<",
+            "threshold": 0.1,
+            "value": 0.12974627469576672,
+            "result": "FAIL"
+          },
+          {
+            "rule": "drawdown_duration",
+            "label": "Drawdown duration < 4 months",
+            "metric": "longest_drawdown_months",
+            "op": "<",
+            "threshold": 4,
+            "value": 5.9,
+            "result": "FAIL"
+          },
+          {
+            "rule": "sharpe_ratio",
+            "label": "Sharpe ratio >= 0.6",
+            "metric": "sharpe_ratio",
+            "op": ">=",
+            "threshold": 0.6,
+            "value": -1.382,
+            "result": "FAIL"
+          },
+          {
+            "rule": "daily_volatility",
+            "label": "Daily PnL volatility < 1% of equity",
+            "metric": "daily_volatility",
+            "op": "<",
+            "threshold": 0.01,
+            "value": 0.007861369883168164,
+            "result": "PASS"
+          }
+        ],
+        "research": {
+          "actual_stock_exposure": 0.35436,
+          "actual_net_exposure": 0.35436,
+          "actual_gross_exposure": 0.35436,
+          "annual_one_way_stock_turnover": 0.82703,
+          "reported_fees": 17860.09915,
+          "order_failures": 0,
+          "borrow_cost": null,
+          "financing_cost": null,
+          "option_diagnostics": null,
+          "option_end_mark": null,
+          "coverage_counts": {},
+          "no_equity_decisions": null
+        }
+      },
+      {
+        "id": "oos_c",
+        "label": "Out-of-sample C",
+        "kind": "out_of_sample",
+        "start": "2026-05-01",
+        "end": "2026-11-01",
+        "backtest_id": "3d55cc6d2ab5dd8812157b881027613a",
+        "error": null,
+        "warnings": [],
+        "metrics": {
+          "first_date": "2026-05-01",
+          "last_date": "2026-10-31",
+          "trading_days": 184,
+          "start_equity": 9989974.4628,
+          "end_equity": 11064448.354,
+          "total_return": 0.10755521900491893,
+          "annualized_return": 0.22616509913079264,
+          "max_drawdown": 0.07890500285706277,
+          "max_drawdown_peak": "2026-09-22",
+          "max_drawdown_trough": "2026-10-30",
+          "longest_drawdown_months": 2.4193548387096775,
+          "longest_drawdown_days": 74,
+          "longest_drawdown_start": "2026-06-01",
+          "longest_drawdown_end": "2026-08-14",
+          "longest_drawdown_recovered": true,
+          "sharpe_ratio": 0.884,
+          "daily_volatility": 0.008908180284211961,
+          "daily_mean_return": 0.0005978618185975536,
+          "computed_sharpe_ratio": 1.0653985257977077,
+          "sharpe_source": "QuantConnect"
+        },
+        "qc_statistics": {
+          "Sharpe Ratio": "0.884",
+          "Drawdown": "7.900%",
+          "Net Profit": "10.644%",
+          "Compounding Annual Return": "22.354%",
+          "Total Orders": "175",
+          "Total Fees": "$33579.50"
+        },
+        "checks": [
+          {
+            "rule": "starting_cash",
+            "label": "Starting cash $10,000,000",
+            "metric": "start_equity",
+            "op": "~=",
+            "threshold": 10000000,
+            "value": 9989974.4628,
+            "result": "PASS"
+          },
+          {
+            "rule": "max_drawdown",
+            "label": "Max drawdown < 10%",
+            "metric": "max_drawdown",
+            "op": "<",
+            "threshold": 0.1,
+            "value": 0.07890500285706277,
+            "result": "PASS"
+          },
+          {
+            "rule": "drawdown_duration",
+            "label": "Drawdown duration < 4 months",
+            "metric": "longest_drawdown_months",
+            "op": "<",
+            "threshold": 4,
+            "value": 2.4193548387096775,
+            "result": "PASS"
+          },
+          {
+            "rule": "sharpe_ratio",
+            "label": "Sharpe ratio >= 0.6",
+            "metric": "sharpe_ratio",
+            "op": ">=",
+            "threshold": 0.6,
+            "value": 0.884,
+            "result": "PASS"
+          },
+          {
+            "rule": "daily_volatility",
+            "label": "Daily PnL volatility < 1% of equity",
+            "metric": "daily_volatility",
+            "op": "<",
+            "threshold": 0.01,
+            "value": 0.008908180284211961,
+            "result": "PASS"
+          }
+        ],
+        "research": {
+          "actual_stock_exposure": 0.482978,
+          "actual_net_exposure": 0.482978,
+          "actual_gross_exposure": 0.482978,
+          "annual_one_way_stock_turnover": 1.614954,
+          "reported_fees": 33579.504312,
+          "order_failures": 0,
+          "borrow_cost": null,
+          "financing_cost": null,
+          "option_diagnostics": null,
+          "option_end_mark": null,
+          "coverage_counts": {},
+          "no_equity_decisions": null
+        }
+      },
+      {
+        "id": "stress_covid",
+        "label": "Stress: Covid",
+        "kind": "stress",
+        "start": "2020-02-01",
+        "end": "2020-08-01",
+        "backtest_id": "5027e63d883a9bd05697c27c161bc3b9",
+        "error": null,
+        "warnings": [],
+        "metrics": {
+          "first_date": "2020-02-01",
+          "last_date": "2020-08-01",
+          "trading_days": 183,
+          "start_equity": 10000000.0,
+          "end_equity": 11097267.0032,
+          "total_return": 0.10972670031999998,
+          "annualized_return": 0.23237426469462563,
+          "max_drawdown": 0.07256207149874806,
+          "max_drawdown_peak": "2020-03-04",
+          "max_drawdown_trough": "2020-03-12",
+          "longest_drawdown_months": 2.5161290322580645,
+          "longest_drawdown_days": 77,
+          "longest_drawdown_start": "2020-03-04",
+          "longest_drawdown_end": "2020-05-20",
+          "longest_drawdown_recovered": true,
+          "sharpe_ratio": 1.153,
+          "daily_volatility": 0.008735220817622751,
+          "daily_mean_return": 0.0006103534716937317,
+          "computed_sharpe_ratio": 1.1091947404617442,
+          "sharpe_source": "QuantConnect"
+        },
+        "qc_statistics": {
+          "Sharpe Ratio": "1.153",
+          "Drawdown": "7.300%",
+          "Net Profit": "10.973%",
+          "Compounding Annual Return": "23.226%",
+          "Total Orders": "224",
+          "Total Fees": "$39488.68"
+        },
+        "checks": [
+          {
+            "rule": "starting_cash",
+            "label": "Starting cash $10,000,000",
+            "metric": "start_equity",
+            "op": "~=",
+            "threshold": 10000000,
+            "value": 10000000.0,
+            "result": "PASS"
+          },
+          {
+            "rule": "stress_return",
+            "label": "Stress period return > -15%",
+            "metric": "total_return",
+            "op": ">",
+            "threshold": -0.15,
+            "value": 0.10972670031999998,
+            "result": "PASS"
+          }
+        ],
+        "research": {
+          "actual_stock_exposure": 0.366608,
+          "actual_net_exposure": 0.366608,
+          "actual_gross_exposure": 0.366608,
+          "annual_one_way_stock_turnover": 1.953007,
+          "reported_fees": 39488.682936,
+          "order_failures": 0,
+          "borrow_cost": null,
+          "financing_cost": null,
+          "option_diagnostics": null,
+          "option_end_mark": null,
+          "coverage_counts": {},
+          "no_equity_decisions": null
+        }
+      },
+      {
+        "id": "stress_liberation",
+        "label": "Stress: Liberation Day",
+        "kind": "stress",
+        "start": "2025-01-01",
+        "end": "2025-07-01",
+        "backtest_id": "e045b8536bf0183ddfad2ad8369021df",
+        "error": null,
+        "warnings": [],
+        "metrics": {
+          "first_date": "2025-01-01",
+          "last_date": "2025-07-02",
+          "trading_days": 183,
+          "start_equity": 10000000.0,
+          "end_equity": 10379820.0945,
+          "total_return": 0.037982009450000076,
+          "annualized_return": 0.07768253926997648,
+          "max_drawdown": 0.1315550019129551,
+          "max_drawdown_peak": "2025-02-18",
+          "max_drawdown_trough": "2025-04-04",
+          "longest_drawdown_months": 4.266666666666667,
+          "longest_drawdown_days": 128,
+          "longest_drawdown_start": "2025-02-18",
+          "longest_drawdown_end": "2025-06-26",
+          "longest_drawdown_recovered": true,
+          "sharpe_ratio": 0.133,
+          "daily_volatility": 0.009003564981227419,
+          "daily_mean_return": 0.0002450787395969855,
+          "computed_sharpe_ratio": 0.43210710287852167,
+          "sharpe_source": "QuantConnect"
+        },
+        "qc_statistics": {
+          "Sharpe Ratio": "0.133",
+          "Drawdown": "13.200%",
+          "Net Profit": "3.798%",
+          "Compounding Annual Return": "7.765%",
+          "Total Orders": "239",
+          "Total Fees": "$37926.78"
+        },
+        "checks": [
+          {
+            "rule": "starting_cash",
+            "label": "Starting cash $10,000,000",
+            "metric": "start_equity",
+            "op": "~=",
+            "threshold": 10000000,
+            "value": 10000000.0,
+            "result": "PASS"
+          },
+          {
+            "rule": "stress_return",
+            "label": "Stress period return > -15%",
+            "metric": "total_return",
+            "op": ">",
+            "threshold": -0.15,
+            "value": 0.037982009450000076,
+            "result": "PASS"
+          }
+        ],
+        "research": {
+          "actual_stock_exposure": 0.520864,
+          "actual_net_exposure": 0.520864,
+          "actual_gross_exposure": 0.520864,
+          "annual_one_way_stock_turnover": 2.189411,
+          "reported_fees": 37926.784654,
+          "order_failures": 0,
+          "borrow_cost": null,
+          "financing_cost": null,
+          "option_diagnostics": null,
+          "option_end_mark": null,
+          "coverage_counts": {},
+          "no_equity_decisions": null
+        }
+      }
+    ],
+    "summary": [
+      {
+        "requirement": "starting_cash",
+        "label": "Starting cash $10,000,000",
+        "result": "PASS",
+        "failing_periods": [],
+        "error_periods": [],
+        "values": {
+          "is": 10000000.0,
+          "oos_a": 10000000.0,
+          "oos_b": 9990106.2527,
+          "oos_c": 9989974.4628,
+          "stress_covid": 10000000.0,
+          "stress_liberation": 10000000.0
+        },
+        "threshold": 10000000,
+        "op": "~=",
+        "format": "money"
+      },
+      {
+        "requirement": "max_drawdown",
+        "label": "Max drawdown < 10%",
+        "result": "FAIL",
+        "failing_periods": [
+          "is",
+          "oos_b"
+        ],
+        "error_periods": [],
+        "values": {
+          "is": 0.1901955792576294,
+          "oos_a": 0.09294890272743557,
+          "oos_b": 0.12974627469576672,
+          "oos_c": 0.07890500285706277
+        },
+        "threshold": 0.1,
+        "op": "<",
+        "format": "pct"
+      },
+      {
+        "requirement": "drawdown_duration",
+        "label": "Drawdown duration < 4 months",
+        "result": "FAIL",
+        "failing_periods": [
+          "is",
+          "oos_b"
+        ],
+        "error_periods": [],
+        "values": {
+          "is": 14.033333333333333,
+          "oos_a": 2.5483870967741935,
+          "oos_b": 5.9,
+          "oos_c": 2.4193548387096775
+        },
+        "threshold": 4,
+        "op": "<",
+        "format": "months"
+      },
+      {
+        "requirement": "sharpe_ratio",
+        "label": "Sharpe ratio >= 0.6",
+        "result": "FAIL",
+        "failing_periods": [
+          "oos_b"
+        ],
+        "error_periods": [],
+        "values": {
+          "is": 0.866,
+          "oos_a": 2.193,
+          "oos_b": -1.382,
+          "oos_c": 0.884
+        },
+        "threshold": 0.6,
+        "op": ">=",
+        "format": "num"
+      },
+      {
+        "requirement": "daily_volatility",
+        "label": "Daily PnL volatility < 1% of equity",
+        "result": "PASS",
+        "failing_periods": [],
+        "error_periods": [],
+        "values": {
+          "is": 0.007650074198613492,
+          "oos_a": 0.008640763547431355,
+          "oos_b": 0.007861369883168164,
+          "oos_c": 0.008908180284211961
+        },
+        "threshold": 0.01,
+        "op": "<",
+        "format": "pct"
+      },
+      {
+        "requirement": "stress_return",
+        "label": "Stress period return > -15%",
+        "result": "PASS",
+        "failing_periods": [],
+        "error_periods": [],
+        "values": {
+          "stress_covid": 0.10972670031999998,
+          "stress_liberation": 0.037982009450000076
+        },
+        "threshold": -0.15,
+        "op": ">",
+        "format": "pct"
+      },
+      {
+        "requirement": "same_code",
+        "label": "Same code and model parameters for every period",
+        "result": "PASS",
+        "detail": "All 6 backtests ran identical code (hash 3926297a21bc)."
+      },
+      {
+        "requirement": "live_paper_trading",
+        "label": "Live paper trading for at least one week before submission",
+        "result": "NOT CHECKED",
+        "detail": "Not checked. Run with --check-live to inspect the live deployment."
+      }
+    ]
+  }
+}

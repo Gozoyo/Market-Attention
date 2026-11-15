@@ -1,0 +1,1349 @@
+{
+  "input_sha256": {
+    "cboe/VIX.csv": "d4e2b1199951501b7757814b6e1c2356394922a7ea8ef16d85c3a4596e6e2c2d",
+    "cboe/VIX3M.csv": "6fa2ba5f8b85bf62a98ba14acf5e03c712298dffe534d3c73998e21db1248a4b",
+    "cboe/COR3M.csv": "061b44bb4c3e5d5ec97acc5507d699e0c50d049b04ebc4f81eb9f921115fcdd9",
+    "lean_market_hours.json": "f44effe21e7937a76a426bdb6a0de427b6440160b811b33bb6ed28c0f04ea1f0",
+    "alfred/M1.csv": "3fbd15751383efa9465ca81190f8ceb702362fbfc26e49151a2f6caa2b7e892a",
+    "alfred/M2.csv": "3e31b7760c29b00e24212e1e08d4cc5384e8329e086a76b1f4a21a4e4643a9dc",
+    "alfred/M3.csv": "d1531666be21aa7f7ade473623f407a5ea4eb28c3ff51dd9da1f1a188dff17cf",
+    "alfred/M4.csv": "2f5d229726bb97fac3ce7ba05c68e139b2a20517931e0a978d7550f98621f7c3",
+    "alfred/M5.csv": "4a38c272efed920df593c341dcddcbf4c70e31d13f679b27beeff48db2a109c1"
+  },
+  "payload_sha256": "9e76cc15661efffba82be6b348479359dc37880106eec9ca8c1fef9886406916",
+  "coverage": {
+    "M1": {
+      "is": {
+        "sessions": 1258,
+        "available": 1258,
+        "first": "2014-12-31",
+        "triggered": 194
+      },
+      "oos_a": {
+        "sessions": 125,
+        "available": 125,
+        "first": "2023-12-29",
+        "triggered": 4
+      },
+      "oos_b": {
+        "sessions": 126,
+        "available": 126,
+        "first": "2022-03-31",
+        "triggered": 88
+      },
+      "oos_c": {
+        "sessions": 127,
+        "available": 127,
+        "first": "2026-04-30",
+        "triggered": 45
+      },
+      "stress_covid": {
+        "sessions": 126,
+        "available": 126,
+        "first": "2020-01-31",
+        "triggered": 12
+      },
+      "stress_liberation": {
+        "sessions": 123,
+        "available": 123,
+        "first": "2024-12-31",
+        "triggered": 8
+      }
+    },
+    "M2": {
+      "is": {
+        "sessions": 1258,
+        "available": 1258,
+        "first": "2014-12-31",
+        "triggered": 301
+      },
+      "oos_a": {
+        "sessions": 125,
+        "available": 125,
+        "first": "2023-12-29",
+        "triggered": 6
+      },
+      "oos_b": {
+        "sessions": 126,
+        "available": 126,
+        "first": "2022-03-31",
+        "triggered": 84
+      },
+      "oos_c": {
+        "sessions": 127,
+        "available": 127,
+        "first": "2026-04-30",
+        "triggered": 41
+      },
+      "stress_covid": {
+        "sessions": 126,
+        "available": 126,
+        "first": "2020-01-31",
+        "triggered": 0
+      },
+      "stress_liberation": {
+        "sessions": 123,
+        "available": 123,
+        "first": "2024-12-31",
+        "triggered": 1
+      }
+    },
+    "M3": {
+      "is": {
+        "sessions": 1258,
+        "available": 1095,
+        "first": "2015-02-26",
+        "triggered": 238
+      },
+      "oos_a": {
+        "sessions": 125,
+        "available": 125,
+        "first": "2023-12-29",
+        "triggered": 3
+      },
+      "oos_b": {
+        "sessions": 126,
+        "available": 126,
+        "first": "2022-03-31",
+        "triggered": 40
+      },
+      "oos_c": {
+        "sessions": 127,
+        "available": 127,
+        "first": "2026-04-30",
+        "triggered": 17
+      },
+      "stress_covid": {
+        "sessions": 126,
+        "available": 126,
+        "first": "2020-01-31",
+        "triggered": 41
+      },
+      "stress_liberation": {
+        "sessions": 123,
+        "available": 123,
+        "first": "2024-12-31",
+        "triggered": 46
+      }
+    },
+    "M4": {
+      "is": {
+        "sessions": 1258,
+        "available": 0,
+        "first": null,
+        "triggered": 0
+      },
+      "oos_a": {
+        "sessions": 125,
+        "available": 125,
+        "first": "2023-12-29",
+        "triggered": 24
+      },
+      "oos_b": {
+        "sessions": 126,
+        "available": 126,
+        "first": "2022-03-31",
+        "triggered": 57
+      },
+      "oos_c": {
+        "sessions": 127,
+        "available": 127,
+        "first": "2026-04-30",
+        "triggered": 35
+      },
+      "stress_covid": {
+        "sessions": 126,
+        "available": 99,
+        "first": "2020-03-11",
+        "triggered": 29
+      },
+      "stress_liberation": {
+        "sessions": 123,
+        "available": 123,
+        "first": "2024-12-31",
+        "triggered": 10
+      }
+    },
+    "M5": {
+      "is": {
+        "sessions": 1258,
+        "available": 218,
+        "first": "2017-02-28",
+        "triggered": 35
+      },
+      "oos_a": {
+        "sessions": 125,
+        "available": 119,
+        "first": "2023-12-29",
+        "triggered": 0
+      },
+      "oos_b": {
+        "sessions": 126,
+        "available": 16,
+        "first": "2022-08-24",
+        "triggered": 16
+      },
+      "oos_c": {
+        "sessions": 127,
+        "available": 87,
+        "first": "2026-04-30",
+        "triggered": 38
+      },
+      "stress_covid": {
+        "sessions": 126,
+        "available": 126,
+        "first": "2020-01-31",
+        "triggered": 13
+      },
+      "stress_liberation": {
+        "sessions": 123,
+        "available": 104,
+        "first": "2024-12-31",
+        "triggered": 0
+      }
+    },
+    "O1": {
+      "is": {
+        "sessions": 1258,
+        "available": 1258,
+        "first": "2014-12-31",
+        "triggered": 282
+      },
+      "oos_a": {
+        "sessions": 125,
+        "available": 125,
+        "first": "2023-12-29",
+        "triggered": 11
+      },
+      "oos_b": {
+        "sessions": 126,
+        "available": 126,
+        "first": "2022-03-31",
+        "triggered": 45
+      },
+      "oos_c": {
+        "sessions": 127,
+        "available": 127,
+        "first": "2026-04-30",
+        "triggered": 6
+      },
+      "stress_covid": {
+        "sessions": 126,
+        "available": 126,
+        "first": "2020-01-31",
+        "triggered": 49
+      },
+      "stress_liberation": {
+        "sessions": 123,
+        "available": 123,
+        "first": "2024-12-31",
+        "triggered": 44
+      }
+    },
+    "C2": {
+      "is": {
+        "sessions": 1258,
+        "available": 0,
+        "first": null,
+        "triggered": 0
+      },
+      "oos_a": {
+        "sessions": 125,
+        "available": 125,
+        "first": "2023-12-29",
+        "triggered": 0
+      },
+      "oos_b": {
+        "sessions": 126,
+        "available": 63,
+        "first": "2022-07-01",
+        "triggered": 16
+      },
+      "oos_c": {
+        "sessions": 127,
+        "available": 127,
+        "first": "2026-04-30",
+        "triggered": 0
+      },
+      "stress_covid": {
+        "sessions": 126,
+        "available": 0,
+        "first": null,
+        "triggered": 0
+      },
+      "stress_liberation": {
+        "sessions": 123,
+        "available": 123,
+        "first": "2024-12-31",
+        "triggered": 4
+      }
+    }
+  },
+  "availability_by_variant": {
+    "M1": {
+      "is": {
+        "sessions": 1258,
+        "upper_bound": 1258
+      },
+      "oos_a": {
+        "sessions": 125,
+        "upper_bound": 125
+      },
+      "oos_b": {
+        "sessions": 126,
+        "upper_bound": 126
+      },
+      "oos_c": {
+        "sessions": 127,
+        "upper_bound": 127
+      },
+      "stress_covid": {
+        "sessions": 126,
+        "upper_bound": 126
+      },
+      "stress_liberation": {
+        "sessions": 123,
+        "upper_bound": 123
+      }
+    },
+    "M2": {
+      "is": {
+        "sessions": 1258,
+        "upper_bound": 1258
+      },
+      "oos_a": {
+        "sessions": 125,
+        "upper_bound": 125
+      },
+      "oos_b": {
+        "sessions": 126,
+        "upper_bound": 126
+      },
+      "oos_c": {
+        "sessions": 127,
+        "upper_bound": 127
+      },
+      "stress_covid": {
+        "sessions": 126,
+        "upper_bound": 126
+      },
+      "stress_liberation": {
+        "sessions": 123,
+        "upper_bound": 123
+      }
+    },
+    "M3": {
+      "is": {
+        "sessions": 1258,
+        "upper_bound": 1095
+      },
+      "oos_a": {
+        "sessions": 125,
+        "upper_bound": 125
+      },
+      "oos_b": {
+        "sessions": 126,
+        "upper_bound": 126
+      },
+      "oos_c": {
+        "sessions": 127,
+        "upper_bound": 127
+      },
+      "stress_covid": {
+        "sessions": 126,
+        "upper_bound": 126
+      },
+      "stress_liberation": {
+        "sessions": 123,
+        "upper_bound": 123
+      }
+    },
+    "M4": {
+      "is": {
+        "sessions": 1258,
+        "upper_bound": 0
+      },
+      "oos_a": {
+        "sessions": 125,
+        "upper_bound": 125
+      },
+      "oos_b": {
+        "sessions": 126,
+        "upper_bound": 126
+      },
+      "oos_c": {
+        "sessions": 127,
+        "upper_bound": 127
+      },
+      "stress_covid": {
+        "sessions": 126,
+        "upper_bound": 99
+      },
+      "stress_liberation": {
+        "sessions": 123,
+        "upper_bound": 123
+      }
+    },
+    "M5": {
+      "is": {
+        "sessions": 1258,
+        "upper_bound": 218
+      },
+      "oos_a": {
+        "sessions": 125,
+        "upper_bound": 119
+      },
+      "oos_b": {
+        "sessions": 126,
+        "upper_bound": 16
+      },
+      "oos_c": {
+        "sessions": 127,
+        "upper_bound": 87
+      },
+      "stress_covid": {
+        "sessions": 126,
+        "upper_bound": 126
+      },
+      "stress_liberation": {
+        "sessions": 123,
+        "upper_bound": 104
+      }
+    },
+    "O1": {
+      "is": {
+        "sessions": 1258,
+        "upper_bound": 1258
+      },
+      "oos_a": {
+        "sessions": 125,
+        "upper_bound": 125
+      },
+      "oos_b": {
+        "sessions": 126,
+        "upper_bound": 126
+      },
+      "oos_c": {
+        "sessions": 127,
+        "upper_bound": 127
+      },
+      "stress_covid": {
+        "sessions": 126,
+        "upper_bound": 126
+      },
+      "stress_liberation": {
+        "sessions": 123,
+        "upper_bound": 123
+      }
+    },
+    "O2": {
+      "is": {
+        "sessions": 1258,
+        "upper_bound": 0
+      },
+      "oos_a": {
+        "sessions": 125,
+        "upper_bound": 0
+      },
+      "oos_b": {
+        "sessions": 126,
+        "upper_bound": 0
+      },
+      "oos_c": {
+        "sessions": 127,
+        "upper_bound": 0
+      },
+      "stress_covid": {
+        "sessions": 126,
+        "upper_bound": 0
+      },
+      "stress_liberation": {
+        "sessions": 123,
+        "upper_bound": 0
+      }
+    },
+    "O3": {
+      "is": {
+        "sessions": 1258,
+        "upper_bound": 0
+      },
+      "oos_a": {
+        "sessions": 125,
+        "upper_bound": 0
+      },
+      "oos_b": {
+        "sessions": 126,
+        "upper_bound": 0
+      },
+      "oos_c": {
+        "sessions": 127,
+        "upper_bound": 0
+      },
+      "stress_covid": {
+        "sessions": 126,
+        "upper_bound": 0
+      },
+      "stress_liberation": {
+        "sessions": 123,
+        "upper_bound": 0
+      }
+    },
+    "C1": {
+      "is": {
+        "sessions": 1258,
+        "upper_bound": 1258
+      },
+      "oos_a": {
+        "sessions": 125,
+        "upper_bound": 125
+      },
+      "oos_b": {
+        "sessions": 126,
+        "upper_bound": 126
+      },
+      "oos_c": {
+        "sessions": 127,
+        "upper_bound": 127
+      },
+      "stress_covid": {
+        "sessions": 126,
+        "upper_bound": 126
+      },
+      "stress_liberation": {
+        "sessions": 123,
+        "upper_bound": 123
+      }
+    },
+    "C2": {
+      "is": {
+        "sessions": 1258,
+        "upper_bound": 0
+      },
+      "oos_a": {
+        "sessions": 125,
+        "upper_bound": 125
+      },
+      "oos_b": {
+        "sessions": 126,
+        "upper_bound": 63
+      },
+      "oos_c": {
+        "sessions": 127,
+        "upper_bound": 127
+      },
+      "stress_covid": {
+        "sessions": 126,
+        "upper_bound": 0
+      },
+      "stress_liberation": {
+        "sessions": 123,
+        "upper_bound": 123
+      }
+    },
+    "TREND50": {
+      "is": {
+        "sessions": 1258,
+        "upper_bound": 1258
+      },
+      "oos_a": {
+        "sessions": 125,
+        "upper_bound": 125
+      },
+      "oos_b": {
+        "sessions": 126,
+        "upper_bound": 126
+      },
+      "oos_c": {
+        "sessions": 127,
+        "upper_bound": 127
+      },
+      "stress_covid": {
+        "sessions": 126,
+        "upper_bound": 126
+      },
+      "stress_liberation": {
+        "sessions": 123,
+        "upper_bound": 123
+      }
+    },
+    "X1": {
+      "is": {
+        "sessions": 1258,
+        "upper_bound": 1095
+      },
+      "oos_a": {
+        "sessions": 125,
+        "upper_bound": 125
+      },
+      "oos_b": {
+        "sessions": 126,
+        "upper_bound": 126
+      },
+      "oos_c": {
+        "sessions": 127,
+        "upper_bound": 127
+      },
+      "stress_covid": {
+        "sessions": 126,
+        "upper_bound": 126
+      },
+      "stress_liberation": {
+        "sessions": 123,
+        "upper_bound": 123
+      }
+    },
+    "X2_DOLLAR": {
+      "is": {
+        "sessions": 1258,
+        "upper_bound": 0
+      },
+      "oos_a": {
+        "sessions": 125,
+        "upper_bound": 125
+      },
+      "oos_b": {
+        "sessions": 126,
+        "upper_bound": 126
+      },
+      "oos_c": {
+        "sessions": 127,
+        "upper_bound": 127
+      },
+      "stress_covid": {
+        "sessions": 126,
+        "upper_bound": 99
+      },
+      "stress_liberation": {
+        "sessions": 123,
+        "upper_bound": 123
+      }
+    },
+    "X2_GAS": {
+      "is": {
+        "sessions": 1258,
+        "upper_bound": 182
+      },
+      "oos_a": {
+        "sessions": 125,
+        "upper_bound": 119
+      },
+      "oos_b": {
+        "sessions": 126,
+        "upper_bound": 16
+      },
+      "oos_c": {
+        "sessions": 127,
+        "upper_bound": 87
+      },
+      "stress_covid": {
+        "sessions": 126,
+        "upper_bound": 126
+      },
+      "stress_liberation": {
+        "sessions": 123,
+        "upper_bound": 104
+      }
+    },
+    "X2_ALL": {
+      "is": {
+        "sessions": 1258,
+        "upper_bound": 0
+      },
+      "oos_a": {
+        "sessions": 125,
+        "upper_bound": 119
+      },
+      "oos_b": {
+        "sessions": 126,
+        "upper_bound": 16
+      },
+      "oos_c": {
+        "sessions": 127,
+        "upper_bound": 87
+      },
+      "stress_covid": {
+        "sessions": 126,
+        "upper_bound": 99
+      },
+      "stress_liberation": {
+        "sessions": 123,
+        "upper_bound": 104
+      }
+    },
+    "X3": {
+      "is": {
+        "sessions": 1258,
+        "upper_bound": 1095
+      },
+      "oos_a": {
+        "sessions": 125,
+        "upper_bound": 125
+      },
+      "oos_b": {
+        "sessions": 126,
+        "upper_bound": 126
+      },
+      "oos_c": {
+        "sessions": 127,
+        "upper_bound": 127
+      },
+      "stress_covid": {
+        "sessions": 126,
+        "upper_bound": 126
+      },
+      "stress_liberation": {
+        "sessions": 123,
+        "upper_bound": 123
+      }
+    },
+    "X4": {
+      "is": {
+        "sessions": 1258,
+        "upper_bound": 0
+      },
+      "oos_a": {
+        "sessions": 125,
+        "upper_bound": 125
+      },
+      "oos_b": {
+        "sessions": 126,
+        "upper_bound": 63
+      },
+      "oos_c": {
+        "sessions": 127,
+        "upper_bound": 127
+      },
+      "stress_covid": {
+        "sessions": 126,
+        "upper_bound": 0
+      },
+      "stress_liberation": {
+        "sessions": 123,
+        "upper_bound": 123
+      }
+    },
+    "X5": {
+      "is": {
+        "sessions": 1258,
+        "upper_bound": 1095
+      },
+      "oos_a": {
+        "sessions": 125,
+        "upper_bound": 125
+      },
+      "oos_b": {
+        "sessions": 126,
+        "upper_bound": 126
+      },
+      "oos_c": {
+        "sessions": 127,
+        "upper_bound": 127
+      },
+      "stress_covid": {
+        "sessions": 126,
+        "upper_bound": 126
+      },
+      "stress_liberation": {
+        "sessions": 123,
+        "upper_bound": 123
+      }
+    },
+    "X6_SKEW": {
+      "is": {
+        "sessions": 1258,
+        "upper_bound": 0
+      },
+      "oos_a": {
+        "sessions": 125,
+        "upper_bound": 0
+      },
+      "oos_b": {
+        "sessions": 126,
+        "upper_bound": 0
+      },
+      "oos_c": {
+        "sessions": 127,
+        "upper_bound": 0
+      },
+      "stress_covid": {
+        "sessions": 126,
+        "upper_bound": 0
+      },
+      "stress_liberation": {
+        "sessions": 123,
+        "upper_bound": 0
+      }
+    },
+    "X6_PROB": {
+      "is": {
+        "sessions": 1258,
+        "upper_bound": 0
+      },
+      "oos_a": {
+        "sessions": 125,
+        "upper_bound": 0
+      },
+      "oos_b": {
+        "sessions": 126,
+        "upper_bound": 0
+      },
+      "oos_c": {
+        "sessions": 127,
+        "upper_bound": 0
+      },
+      "stress_covid": {
+        "sessions": 126,
+        "upper_bound": 0
+      },
+      "stress_liberation": {
+        "sessions": 123,
+        "upper_bound": 0
+      }
+    },
+    "X7": {
+      "is": {
+        "sessions": 1258,
+        "upper_bound": 1095
+      },
+      "oos_a": {
+        "sessions": 125,
+        "upper_bound": 125
+      },
+      "oos_b": {
+        "sessions": 126,
+        "upper_bound": 126
+      },
+      "oos_c": {
+        "sessions": 127,
+        "upper_bound": 127
+      },
+      "stress_covid": {
+        "sessions": 126,
+        "upper_bound": 126
+      },
+      "stress_liberation": {
+        "sessions": 123,
+        "upper_bound": 123
+      }
+    }
+  },
+  "offline_timing": {
+    "M1": {
+      "is": {
+        "triggered": 194,
+        "first_trim": "2015-02-19",
+        "first_restore": "2015-02-20"
+      },
+      "oos_a": {
+        "triggered": 4,
+        "first_trim": "2024-04-24",
+        "first_restore": "2024-04-25"
+      },
+      "oos_b": {
+        "triggered": 88,
+        "first_trim": "2022-04-01",
+        "first_restore": "2022-06-01"
+      },
+      "oos_c": {
+        "triggered": 45,
+        "first_trim": "2026-05-19",
+        "first_restore": "2026-05-29"
+      },
+      "stress_covid": {
+        "triggered": 12,
+        "first_trim": "2020-03-17",
+        "first_restore": "2020-03-18"
+      },
+      "stress_liberation": {
+        "triggered": 8,
+        "first_trim": "2025-01-02",
+        "first_restore": "2025-01-03"
+      }
+    },
+    "M2": {
+      "is": {
+        "triggered": 301,
+        "first_trim": "2015-01-02",
+        "first_restore": "2015-01-08"
+      },
+      "oos_a": {
+        "triggered": 6,
+        "first_trim": "2024-02-15",
+        "first_restore": "2024-02-16"
+      },
+      "oos_b": {
+        "triggered": 84,
+        "first_trim": "2022-04-01",
+        "first_restore": "2022-05-11"
+      },
+      "oos_c": {
+        "triggered": 41,
+        "first_trim": "2026-05-14",
+        "first_restore": "2026-05-29"
+      },
+      "stress_covid": {
+        "triggered": 0,
+        "first_trim": null,
+        "first_restore": null
+      },
+      "stress_liberation": {
+        "triggered": 1,
+        "first_trim": "2025-06-02",
+        "first_restore": "2025-06-03"
+      }
+    },
+    "M3": {
+      "is": {
+        "triggered": 238,
+        "first_trim": "2015-03-30",
+        "first_restore": "2015-03-31"
+      },
+      "oos_a": {
+        "triggered": 3,
+        "first_trim": "2024-06-25",
+        "first_restore": "2024-06-26"
+      },
+      "oos_b": {
+        "triggered": 40,
+        "first_trim": "2022-04-28",
+        "first_restore": "2022-06-03"
+      },
+      "oos_c": {
+        "triggered": 17,
+        "first_trim": "2026-07-16",
+        "first_restore": "2026-07-20"
+      },
+      "stress_covid": {
+        "triggered": 41,
+        "first_trim": "2020-02-03",
+        "first_restore": "2020-02-06"
+      },
+      "stress_liberation": {
+        "triggered": 46,
+        "first_trim": "2025-01-17",
+        "first_restore": "2025-01-22"
+      }
+    },
+    "M4": {
+      "is": {
+        "triggered": 0,
+        "first_trim": null,
+        "first_restore": null
+      },
+      "oos_a": {
+        "triggered": 24,
+        "first_trim": "2024-02-01",
+        "first_restore": "2024-02-07"
+      },
+      "oos_b": {
+        "triggered": 57,
+        "first_trim": "2022-04-26",
+        "first_restore": "2022-05-24"
+      },
+      "oos_c": {
+        "triggered": 35,
+        "first_trim": "2026-06-09",
+        "first_restore": "2026-06-16"
+      },
+      "stress_covid": {
+        "triggered": 29,
+        "first_trim": "2020-03-17",
+        "first_restore": "2020-04-22"
+      },
+      "stress_liberation": {
+        "triggered": 10,
+        "first_trim": "2025-01-07",
+        "first_restore": "2025-01-23"
+      }
+    },
+    "M5": {
+      "is": {
+        "triggered": 35,
+        "first_trim": "2017-03-09",
+        "first_restore": "2017-04-06"
+      },
+      "oos_a": {
+        "triggered": 0,
+        "first_trim": null,
+        "first_restore": null
+      },
+      "oos_b": {
+        "triggered": 16,
+        "first_trim": "2022-08-25",
+        "first_restore": null
+      },
+      "oos_c": {
+        "triggered": 38,
+        "first_trim": "2026-05-01",
+        "first_restore": "2026-06-08"
+      },
+      "stress_covid": {
+        "triggered": 13,
+        "first_trim": "2020-07-15",
+        "first_restore": null
+      },
+      "stress_liberation": {
+        "triggered": 0,
+        "first_trim": null,
+        "first_restore": null
+      }
+    },
+    "O1": {
+      "is": {
+        "triggered": 282,
+        "first_trim": "2015-01-02",
+        "first_restore": "2015-01-05"
+      },
+      "oos_a": {
+        "triggered": 11,
+        "first_trim": "2024-02-14",
+        "first_restore": "2024-02-15"
+      },
+      "oos_b": {
+        "triggered": 45,
+        "first_trim": "2022-04-27",
+        "first_restore": "2022-05-04"
+      },
+      "oos_c": {
+        "triggered": 6,
+        "first_trim": "2026-06-08",
+        "first_restore": "2026-06-09"
+      },
+      "stress_covid": {
+        "triggered": 49,
+        "first_trim": "2020-02-03",
+        "first_restore": "2020-02-06"
+      },
+      "stress_liberation": {
+        "triggered": 44,
+        "first_trim": "2025-02-25",
+        "first_restore": "2025-03-24"
+      }
+    },
+    "O2": {
+      "is": {
+        "triggered": 0,
+        "first_trim": null,
+        "first_restore": null
+      },
+      "oos_a": {
+        "triggered": 0,
+        "first_trim": null,
+        "first_restore": null
+      },
+      "oos_b": {
+        "triggered": 0,
+        "first_trim": null,
+        "first_restore": null
+      },
+      "oos_c": {
+        "triggered": 0,
+        "first_trim": null,
+        "first_restore": null
+      },
+      "stress_covid": {
+        "triggered": 0,
+        "first_trim": null,
+        "first_restore": null
+      },
+      "stress_liberation": {
+        "triggered": 0,
+        "first_trim": null,
+        "first_restore": null
+      }
+    },
+    "O3": {
+      "is": {
+        "triggered": 0,
+        "first_trim": null,
+        "first_restore": null
+      },
+      "oos_a": {
+        "triggered": 0,
+        "first_trim": null,
+        "first_restore": null
+      },
+      "oos_b": {
+        "triggered": 0,
+        "first_trim": null,
+        "first_restore": null
+      },
+      "oos_c": {
+        "triggered": 0,
+        "first_trim": null,
+        "first_restore": null
+      },
+      "stress_covid": {
+        "triggered": 0,
+        "first_trim": null,
+        "first_restore": null
+      },
+      "stress_liberation": {
+        "triggered": 0,
+        "first_trim": null,
+        "first_restore": null
+      }
+    },
+    "C1": {},
+    "C2": {
+      "is": {
+        "triggered": 0,
+        "first_trim": null,
+        "first_restore": null
+      },
+      "oos_a": {
+        "triggered": 0,
+        "first_trim": null,
+        "first_restore": null
+      },
+      "oos_b": {
+        "triggered": 16,
+        "first_trim": "2022-07-05",
+        "first_restore": "2022-07-06"
+      },
+      "oos_c": {
+        "triggered": 0,
+        "first_trim": null,
+        "first_restore": null
+      },
+      "stress_covid": {
+        "triggered": 0,
+        "first_trim": null,
+        "first_restore": null
+      },
+      "stress_liberation": {
+        "triggered": 4,
+        "first_trim": "2025-04-07",
+        "first_restore": "2025-04-10"
+      }
+    },
+    "TREND50": {},
+    "X1": {
+      "is": {
+        "triggered": 31,
+        "first_trim": "2015-05-08",
+        "first_restore": "2015-05-12"
+      },
+      "oos_a": {
+        "triggered": 0,
+        "first_trim": null,
+        "first_restore": null
+      },
+      "oos_b": {
+        "triggered": 31,
+        "first_trim": "2022-04-28",
+        "first_restore": "2022-06-01"
+      },
+      "oos_c": {
+        "triggered": 4,
+        "first_trim": "2026-07-30",
+        "first_restore": "2026-08-03"
+      },
+      "stress_covid": {
+        "triggered": 9,
+        "first_trim": "2020-03-17",
+        "first_restore": "2020-03-18"
+      },
+      "stress_liberation": {
+        "triggered": 0,
+        "first_trim": null,
+        "first_restore": null
+      }
+    },
+    "X2_DOLLAR": {
+      "is": {
+        "triggered": 0,
+        "first_trim": null,
+        "first_restore": null
+      },
+      "oos_a": {
+        "triggered": 4,
+        "first_trim": "2024-04-30",
+        "first_restore": "2024-05-01"
+      },
+      "oos_b": {
+        "triggered": 58,
+        "first_trim": "2022-04-26",
+        "first_restore": "2022-06-01"
+      },
+      "oos_c": {
+        "triggered": 28,
+        "first_trim": "2026-06-09",
+        "first_restore": "2026-06-15"
+      },
+      "stress_covid": {
+        "triggered": 21,
+        "first_trim": "2020-03-17",
+        "first_restore": "2020-04-16"
+      },
+      "stress_liberation": {
+        "triggered": 9,
+        "first_trim": "2025-01-07",
+        "first_restore": "2025-01-22"
+      }
+    },
+    "X2_GAS": {
+      "is": {
+        "triggered": 0,
+        "first_trim": null,
+        "first_restore": null
+      },
+      "oos_a": {
+        "triggered": 0,
+        "first_trim": null,
+        "first_restore": null
+      },
+      "oos_b": {
+        "triggered": 14,
+        "first_trim": "2022-08-29",
+        "first_restore": null
+      },
+      "oos_c": {
+        "triggered": 9,
+        "first_trim": "2026-07-30",
+        "first_restore": "2026-08-03"
+      },
+      "stress_covid": {
+        "triggered": 9,
+        "first_trim": "2020-03-17",
+        "first_restore": "2020-03-18"
+      },
+      "stress_liberation": {
+        "triggered": 0,
+        "first_trim": null,
+        "first_restore": null
+      }
+    },
+    "X2_ALL": {
+      "is": {
+        "triggered": 0,
+        "first_trim": null,
+        "first_restore": null
+      },
+      "oos_a": {
+        "triggered": 0,
+        "first_trim": null,
+        "first_restore": null
+      },
+      "oos_b": {
+        "triggered": 3,
+        "first_trim": "2022-09-14",
+        "first_restore": null
+      },
+      "oos_c": {
+        "triggered": 1,
+        "first_trim": "2026-10-26",
+        "first_restore": "2026-10-27"
+      },
+      "stress_covid": {
+        "triggered": 9,
+        "first_trim": "2020-03-17",
+        "first_restore": "2020-03-18"
+      },
+      "stress_liberation": {
+        "triggered": 0,
+        "first_trim": null,
+        "first_restore": null
+      }
+    },
+    "X3": {
+      "is": {
+        "triggered": 12,
+        "first_trim": "2018-02-28",
+        "first_restore": "2018-03-02"
+      },
+      "oos_a": {
+        "triggered": 0,
+        "first_trim": null,
+        "first_restore": null
+      },
+      "oos_b": {
+        "triggered": 12,
+        "first_trim": "2022-04-28",
+        "first_restore": "2022-05-04"
+      },
+      "oos_c": {
+        "triggered": 1,
+        "first_trim": "2026-07-30",
+        "first_restore": "2026-07-31"
+      },
+      "stress_covid": {
+        "triggered": 9,
+        "first_trim": "2020-03-17",
+        "first_restore": "2020-03-18"
+      },
+      "stress_liberation": {
+        "triggered": 0,
+        "first_trim": null,
+        "first_restore": null
+      }
+    },
+    "X4": {},
+    "X5": {},
+    "X6_SKEW": {
+      "is": {
+        "triggered": 0,
+        "first_trim": null,
+        "first_restore": null
+      },
+      "oos_a": {
+        "triggered": 0,
+        "first_trim": null,
+        "first_restore": null
+      },
+      "oos_b": {
+        "triggered": 0,
+        "first_trim": null,
+        "first_restore": null
+      },
+      "oos_c": {
+        "triggered": 0,
+        "first_trim": null,
+        "first_restore": null
+      },
+      "stress_covid": {
+        "triggered": 0,
+        "first_trim": null,
+        "first_restore": null
+      },
+      "stress_liberation": {
+        "triggered": 0,
+        "first_trim": null,
+        "first_restore": null
+      }
+    },
+    "X6_PROB": {
+      "is": {
+        "triggered": 0,
+        "first_trim": null,
+        "first_restore": null
+      },
+      "oos_a": {
+        "triggered": 0,
+        "first_trim": null,
+        "first_restore": null
+      },
+      "oos_b": {
+        "triggered": 0,
+        "first_trim": null,
+        "first_restore": null
+      },
+      "oos_c": {
+        "triggered": 0,
+        "first_trim": null,
+        "first_restore": null
+      },
+      "stress_covid": {
+        "triggered": 0,
+        "first_trim": null,
+        "first_restore": null
+      },
+      "stress_liberation": {
+        "triggered": 0,
+        "first_trim": null,
+        "first_restore": null
+      }
+    },
+    "X7": {}
+  }
+}

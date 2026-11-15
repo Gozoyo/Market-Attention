@@ -1,0 +1,120 @@
+[
+  {
+    "projectId": 39419064,
+    "sourceSha256": "a125dd7066c582a0bb5546265e04ce8cecb4fb4993c2442eb0285f7cbe12af17",
+    "fileSha256": {
+      "main.py": "a125dd7066c582a0bb5546265e04ce8cecb4fb4993c2442eb0285f7cbe12af17",
+      "factor_lib.py": "6c3bef05f8d17c06ebd43f450d3a786260f1e131b5cfe31782be0e3498d2b501"
+    },
+    "parameters": {
+      "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20@IS"
+    },
+    "backtestName": "F1 mitigation B0 IS",
+    "compileId": "49469d1b784fee16051ecb7ce1ee0a45-0b5a687a7685b1e71cba7dfe7ae4dd88",
+    "backtestId": "b276d96d93ba5be176790464dbc13ba0",
+    "candidate": "B0",
+    "period": "is",
+    "status": "complete"
+  },
+  {
+    "projectId": 39419064,
+    "sourceSha256": "a125dd7066c582a0bb5546265e04ce8cecb4fb4993c2442eb0285f7cbe12af17",
+    "fileSha256": {
+      "main.py": "a125dd7066c582a0bb5546265e04ce8cecb4fb4993c2442eb0285f7cbe12af17",
+      "factor_lib.py": "6c3bef05f8d17c06ebd43f450d3a786260f1e131b5cfe31782be0e3498d2b501"
+    },
+    "parameters": {
+      "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20@oosA"
+    },
+    "backtestName": "F1 mitigation B0 oosA",
+    "compileId": "2b508d421003573120cef22cf8d0c572-0b5a687a7685b1e71cba7dfe7ae4dd88",
+    "backtestId": "47c0b5fba85bd7946e31b62b22c66596",
+    "candidate": "B0",
+    "period": "oos_a",
+    "status": "complete"
+  },
+  {
+    "projectId": 39419064,
+    "sourceSha256": "a125dd7066c582a0bb5546265e04ce8cecb4fb4993c2442eb0285f7cbe12af17",
+    "fileSha256": {
+      "main.py": "a125dd7066c582a0bb5546265e04ce8cecb4fb4993c2442eb0285f7cbe12af17",
+      "factor_lib.py": "6c3bef05f8d17c06ebd43f450d3a786260f1e131b5cfe31782be0e3498d2b501"
+    },
+    "parameters": {
+      "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20@oosB"
+    },
+    "backtestName": "F1 mitigation B0 oosB",
+    "compileId": "89a68b153b9d5a98478f57fd0e930bcc-0b5a687a7685b1e71cba7dfe7ae4dd88",
+    "backtestId": "6e1a7097e8513906c344bf65a3019d62",
+    "candidate": "B0",
+    "period": "oos_b",
+    "status": "complete"
+  },
+  {
+    "projectId": 39419064,
+    "sourceSha256": "a125dd7066c582a0bb5546265e04ce8cecb4fb4993c2442eb0285f7cbe12af17",
+    "fileSha256": {
+      "main.py": "a125dd7066c582a0bb5546265e04ce8cecb4fb4993c2442eb0285f7cbe12af17",
+      "factor_lib.py": "6c3bef05f8d17c06ebd43f450d3a786260f1e131b5cfe31782be0e3498d2b501"
+    },
+    "parameters": {
+      "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20@oosC"
+    },
+    "backtestName": "F1 mitigation B0 oosC",
+    "compileId": "830309233e4eac13e80418018c8ea561-0b5a687a7685b1e71cba7dfe7ae4dd88",
+    "backtestId": "3d55cc6d2ab5dd8812157b881027613a",
+    "candidate": "B0",
+    "period": "oos_c",
+    "status": "complete"
+  },
+  {
+    "projectId": 39419064,
+    "sourceSha256": "a125dd7066c582a0bb5546265e04ce8cecb4fb4993c2442eb0285f7cbe12af17",
+    "fileSha256": {
+      "main.py": "a125dd7066c582a0bb5546265e04ce8cecb4fb4993c2442eb0285f7cbe12af17",
+      "factor_lib.py": "6c3bef05f8d17c06ebd43f450d3a786260f1e131b5cfe31782be0e3498d2b501"
+    },
+    "parameters": {
+      "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20@covid"
+    },
+    "backtestName": "F1 mitigation B0 covid",
+    "compileId": "b124197fba1b5a3e91b2387ce1a3fe35-0b5a687a7685b1e71cba7dfe7ae4dd88",
+    "backtestId": "5027e63d883a9bd05697c27c161bc3b9",
+    "candidate": "B0",
+    "period": "stress_covid",
+    "status": "complete"
+  },
+  {
+    "projectId": 39419064,
+    "sourceSha256": "a125dd7066c582a0bb5546265e04ce8cecb4fb4993c2442eb0285f7cbe12af17",
+    "fileSha256": {
+      "main.py": "a125dd7066c582a0bb5546265e04ce8cecb4fb4993c2442eb0285f7cbe12af17",
+      "factor_lib.py": "6c3bef05f8d17c06ebd43f450d3a786260f1e131b5cfe31782be0e3498d2b501"
+    },
+    "parameters": {
+      "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20@lday"
+    },
+    "backtestName": "F1 mitigation B0 lday",
+    "compileId": "7d5c1b144d82ed3d9364bcede3f02a7a-0b5a687a7685b1e71cba7dfe7ae4dd88",
+    "backtestId": "e045b8536bf0183ddfad2ad8369021df",
+    "candidate": "B0",
+    "period": "stress_liberation",
+    "status": "complete"
+  },
+  {
+    "projectId": 39419064,
+    "sourceSha256": "a125dd7066c582a0bb5546265e04ce8cecb4fb4993c2442eb0285f7cbe12af17",
+    "fileSha256": {
+      "main.py": "a125dd7066c582a0bb5546265e04ce8cecb4fb4993c2442eb0285f7cbe12af17",
+      "factor_lib.py": "6c3bef05f8d17c06ebd43f450d3a786260f1e131b5cfe31782be0e3498d2b501"
+    },
+    "parameters": {
+      "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20_vc7@IS"
+    },
+    "backtestName": "F1 mitigation B1 IS",
+    "compileId": "b80311f9324602e75b8b87bbc8cad047-0b5a687a7685b1e71cba7dfe7ae4dd88",
+    "candidate": "B1",
+    "period": "is",
+    "status": "pre-submission"
+  }
+]
