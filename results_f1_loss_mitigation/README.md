@@ -105,7 +105,9 @@ starting a duplicate; inspect the recorded cloud ID first.
 ## Interpretation
 
 Reconcile the rerun of B0–B3 before interpreting any overlay. The plan can run independent jobs on multiple nodes with `run_plan.py WORKSPACE
-PROJECT --jobs 6`. Each stage waits for the results and data needed by the next one.
+PROJECT --jobs 6`. Macro and published-index signals can run while correlation
+and option quote histories are checked. The later stages wait for the results and
+data that their tests require.
 The workspace helper serializes uploads, compilation, and submission to the shared
 project and then lets the submitted backtests execute concurrently. Existing run IDs
 are resumed without submitting them again.

@@ -9,8 +9,9 @@ from run_matrix import PERIODS, call, execute, read, save
 
 STAGES = {
     "bench": ["B0","B1","B2","B3"],
-    "macro": ["M1","M2","M3","M4","M5","C1"],
-    "option": ["O1","O2","O3","C2"],
+    "early": ["M1","M2","M3","M4","M5","O1","C2"],
+    "correlation": ["C1"],
+    "option": ["O2","O3"],
     "combo": ["X1","X2_DOLLAR","X2_GAS","X2_ALL","X3","X4","X5","X6_SKEW","X6_PROB","TREND50","X7"],
     "hedge": ["B5_VOL","B5","H95","HD95","H95_X1","H95_O1","H95_X3"],
 }

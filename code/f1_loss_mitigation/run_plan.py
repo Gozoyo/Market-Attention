@@ -33,16 +33,16 @@ def main():
     def cli(script, *params):
         call(ws, str(script_dir / script), *params)
 
-    def stage(name, payload=features):
-        cli("launch_stage.py", ws, args.project, name, "--features", payload, "--jobs", args.jobs)
+    def stage(name, payload=features, jobs=args.jobs):
+        cli("launch_stage.py", ws, args.project, name, "--features", payload, "--jobs", jobs)
 
     def surface(window):
         start, end = window
         cli("run_surface.py", ws, args.project, start, end)
         return start, root / f"runs/SURFACE/{start}_{end}/f1_options_full.json"
 
-    def surface_batch(windows):
-        with ThreadPoolExecutor(max_workers=args.jobs) as workers:
+    def surface_batch(windows, jobs=args.jobs):
+        with ThreadPoolExecutor(max_workers=jobs) as workers:
             return list(workers.map(surface, windows))
 
     if args.wait_existing_bench:
@@ -51,19 +51,31 @@ def main():
             if monotonic() - started >= 4*3600:
                 raise SystemExit("Benchmark driver did not finish in four hours; inspect its ledger/log.")
             sleep(15)
-    stage("bench")  # also collects charts for completed runs
-    stage("prehistory")
+    stage("bench")
+    probes = (("2012-01-03","2012-01-13"), ("2024-01-02","2024-01-12"))
+    if args.jobs >= 4:
+        # The already verified macro/VIX inputs are independent of both
+        # data checks. Keep the combined workload within the shared limit.
+        with ThreadPoolExecutor(max_workers=3) as workers:
+            history = workers.submit(stage, "prehistory")
+            snapshots = workers.submit(surface_batch, probes, 2)
+            early = workers.submit(stage, "early", features, args.jobs - 3)
+            early.result()
+            history.result()
+            probe_results = snapshots.result()
+    else:
+        stage("early")
+        stage("prehistory")
+        probe_results = surface_batch(probes)
     c1_chart = root / "runs/C1_HISTORY/c1_scout/f1_correlation_full.json"
     cli("chart_to_features.py", c1_chart, c1, "--type", "c1")
     if not prepared.exists():
         prepared.parent.mkdir(parents=True, exist_ok=True)
         cli("prepare_features.py", data, prepared, "--c1", c1)
-    stage("macro", prepared)
+    stage("correlation", prepared)
 
-    # First confirm that the account can see real, synchronized SPXW minutes.
     actual_charts = []
-    probes = (("2012-01-03","2012-01-13"), ("2024-01-02","2024-01-12"))
-    for start, response in surface_batch(probes):
+    for start, response in probe_results:
         chart = read(response).get("chart")
         if chart and any(s.get("values") for k,s in chart.get("series", {}).items() if k in ("O2","O3")):
             actual_charts.append(start)
