@@ -105,7 +105,7 @@ starting a duplicate; inspect the recorded cloud ID first.
 ## Interpretation
 
 Reconcile the rerun of B0–B3 before interpreting any overlay. The ready queue runs independent jobs on multiple nodes with `run_ready.py
-WORKSPACE PROJECT --jobs 6`. A free slot takes the next test with usable inputs.
+WORKSPACE PROJECT --jobs 8`. A free slot takes the next test with usable inputs.
 Correlation and option-price tests wait for their respective histories.
 Conditional hedges wait for their triggering signal's window result, and
 exposure-matched tests wait for the training result that sets their multiplier.

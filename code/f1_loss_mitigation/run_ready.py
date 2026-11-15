@@ -27,8 +27,8 @@ def main():
     parser.add_argument("project", type=int)
     parser.add_argument("--jobs", type=int, default=6)
     args = parser.parse_args()
-    if not 1 <= args.jobs <= 6:
-        parser.error("Choose between one and six simultaneous jobs")
+    if not 1 <= args.jobs <= 8:
+        parser.error("Choose between one and eight simultaneous jobs")
     args.workspace = args.workspace.resolve()
     args.record = args.workspace / "research/f1-loss-mitigation"
     args.collect_only = args.selection_replay = False
