@@ -13,15 +13,17 @@ def main():
     parser.add_argument("project", type=int)
     parser.add_argument("start")
     parser.add_argument("end")
+    parser.add_argument("--attempt", choices=["v2"])
     args = parser.parse_args()
     workspace = args.workspace.resolve()
-    folder = workspace / "research/f1-loss-mitigation/runs/SURFACE" / f"{args.start}_{args.end}"
+    label = f"{args.start}_{args.end}" + (f"_{args.attempt}" if args.attempt else "")
+    folder = workspace / "research/f1-loss-mitigation/runs/SURFACE" / label
     state = folder / "run.json"
     result = folder / "result.json"
     if not state.exists():
         call(workspace, "scripts/qc_backtest.py", "run", args.project, STRATEGY / "surface_scout.py",
              "--extra-source", STRATEGY / "option_surface.py", "--name",
-             f"F1 mitigation SPXW coverage {args.start} {args.end}", "--run-dir", folder,
+             f"F1 mitigation SPXW coverage {label}", "--run-dir", folder,
              "--parameters", json.dumps(dict(start=args.start,end=args.end)), "--backtest-timeout", 3600)
     btid = read(state).get("backtestId")
     if not btid:

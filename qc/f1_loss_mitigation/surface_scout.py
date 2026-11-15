@@ -20,19 +20,23 @@ class F1SurfaceScout(QCAlgorithm):
         for name in ("O2", "O3", "Contracts", "Quotes"):
             chart.add_series(Series(name, SeriesType.LINE, 0))
         self.add_chart(chart)
-        self.count = {"Sessions": 0, "O2": 0, "O3": 0}
+        self.count = {"Sessions": 0, "IndexBars": 0, "Expiries": 0, "O2": 0, "O3": 0}
         self.schedule.on(self.date_rules.every_day(self.spx),
                          self.time_rules.before_market_close(self.spx, 5), self.snapshot)
 
     def snapshot(self):
         d = self.time.date()
         self.count["Sessions"] += 1
-        history = self.history[TradeBar](self.spx, self.time - timedelta(minutes=1),
-                                         self.time, Resolution.MINUTE, fill_forward=False)
-        spot = next((float(bar.close) for bar in history
-                     if bar.end_time == self.time), None)
-        if spot is None or spot <= 0:
+        history = self.history[TradeBar](self.spx, 5, Resolution.MINUTE, fill_forward=False)
+        observed = [bar for bar in history if
+                    self.time - timedelta(minutes=2) <= bar.end_time <= self.time]
+        if not observed:
             return
+        bar = max(observed, key=lambda row: row.end_time)
+        spot, quote_time = float(bar.close), bar.end_time
+        if spot <= 0:
+            return
+        self.count["IndexBars"] += 1
         # Request expiring series and their strikes as published on this date.
         contracts = [c.symbol for c in self.option_chain(self.canonical)]
         periods = sorted({(s.id.date.date()-d).days for s in contracts
@@ -40,6 +44,7 @@ class F1SurfaceScout(QCAlgorithm):
         lo, hi = [v for v in periods if v <= 30], [v for v in periods if v >= 30]
         if not lo or not hi:
             return
+        self.count["Expiries"] += 1
         selected = []
         for n in sorted({lo[-1], hi[0]}):
             groups = {}
@@ -69,12 +74,12 @@ class F1SurfaceScout(QCAlgorithm):
         by_days, quotes = {}, 0
         for symbol in selected:
             self.add_index_option_contract(symbol, Resolution.MINUTE, fill_forward=False)
-        slices = self.history[QuoteBar](selected, self.time - timedelta(minutes=1),
-                                        self.time, Resolution.MINUTE, fill_forward=False)
+        slices = self.history[QuoteBar](selected, quote_time - timedelta(minutes=2),
+                                        quote_time, Resolution.MINUTE, fill_forward=False)
         for bars in slices:
             for item in bars:
                 symbol, bar = item.key, item.value
-                if bar.end_time != self.time or bar.bid is None or bar.ask is None or bar.is_fill_forward:
+                if bar.end_time != quote_time or bar.bid is None or bar.ask is None or bar.is_fill_forward:
                     continue
                 tenor = (symbol.id.date.date()-d).days
                 strike = float(symbol.id.strike_price)
