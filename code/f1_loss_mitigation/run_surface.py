@@ -13,7 +13,7 @@ def main():
     parser.add_argument("project", type=int)
     parser.add_argument("start")
     parser.add_argument("end")
-    parser.add_argument("--attempt", choices=["v2"])
+    parser.add_argument("--attempt", choices=["v2", "v3"])
     args = parser.parse_args()
     workspace = args.workspace.resolve()
     label = f"{args.start}_{args.end}" + (f"_{args.attempt}" if args.attempt else "")

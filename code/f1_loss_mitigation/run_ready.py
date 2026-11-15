@@ -34,7 +34,7 @@ def main():
     ordinary = forecasts + STAGES["hedge"]
     pending = {(n,p) for n in ordinary for p in PERIODS}
     pending.add(SCOUT)
-    pending.update(("SURFACE", f"{s}_{e}_v2") for s,e in PROBES)
+    pending.update(("SURFACE", f"{s}_{e}_v3") for s,e in PROBES)
     done, failed, skipped = set(), set(), set()
     retries = {}
     expanded_surface = None
@@ -91,13 +91,13 @@ def main():
                     data / "with_c1" / "feature_payload.py", "c1",
                     [folder(SCOUT) / "f1_correlation_full.json"],
                 )
-            probe_keys = {("SURFACE", f"{s}_{e}_v2") for s,e in PROBES}
+            probe_keys = {("SURFACE", f"{s}_{e}_v3") for s,e in PROBES}
             if expanded_surface is None and probe_keys <= terminal:
                 starts = [int(k[1][:4]) for k in probe_keys & done if
                           any(exported(k).get(s, {}).get("values") for s in ("O2","O3"))]
                 expanded_surface = {
-                    ("SURFACE", f"{y}-01-01_{y}-12-31_v2" if y != 2026
-                     else "2026-01-01_2026-11-01_v2")
+                    ("SURFACE", f"{y}-01-01_{y}-12-31_v3" if y != 2026
+                     else "2026-01-01_2026-11-01_v3")
                     for y in range(min(starts), 2027)
                 } if starts else set()
                 pending.update(expanded_surface)

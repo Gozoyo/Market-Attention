@@ -11,7 +11,7 @@ class F1SurfaceScout(QCAlgorithm):
         self.set_start_date(*map(int, start.split("-")))
         self.set_end_date(*map(int, end.split("-")))
         self.set_cash(10_000_000)
-        self.set_time_zone(TimeZones.NEW_YORK)
+        self.set_time_zone("America/Chicago")
         self.spx = self.add_index("SPX", Resolution.MINUTE, fill_forward=False).symbol
         option = self.add_index_option(self.spx, "SPXW", Resolution.MINUTE, fill_forward=False)
         option.set_filter(lambda u: u.expiration(0, 0).strikes(0, 0))
@@ -21,19 +21,24 @@ class F1SurfaceScout(QCAlgorithm):
             chart.add_series(Series(name, SeriesType.LINE, 0))
         self.add_chart(chart)
         self.count = {"Sessions": 0, "IndexBars": 0, "Expiries": 0, "O2": 0, "O3": 0}
+        self.last_spot = None
         self.schedule.on(self.date_rules.every_day(self.spx),
-                         self.time_rules.before_market_close(self.spx, 5), self.snapshot)
+                         self.time_rules.before_market_close(self.spx, 20), self.snapshot)
+
+    def on_data(self, data):
+        if data.bars.contains_key(self.spx):
+            bar = data.bars[self.spx]
+            if not bar.is_fill_forward:
+                self.last_spot = (bar.end_time, float(bar.close))
 
     def snapshot(self):
         d = self.time.date()
         self.count["Sessions"] += 1
-        history = self.history[TradeBar](self.spx, 5, Resolution.MINUTE, fill_forward=False)
-        observed = [bar for bar in history if
-                    self.time - timedelta(minutes=2) <= bar.end_time <= self.time]
-        if not observed:
+        if self.last_spot is None:
             return
-        bar = max(observed, key=lambda row: row.end_time)
-        spot, quote_time = float(bar.close), bar.end_time
+        quote_time, spot = self.last_spot
+        if not self.time - timedelta(minutes=2) <= quote_time <= self.time:
+            return
         if spot <= 0:
             return
         self.count["IndexBars"] += 1
