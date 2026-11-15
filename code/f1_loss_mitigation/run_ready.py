@@ -10,7 +10,14 @@ from run_matrix import PERIODS, call, execute, read, save
 
 CORRELATION = {"C1", "X4", "X5"}
 OPTION_SIGNALS = {"O2", "O3", "X6_SKEW", "X6_PROB"}
-PROBES = [("2012-01-03", "2012-01-13"), ("2024-01-02", "2024-01-12")]
+PROBES = [
+    ("2012-01-03", "2012-01-13"),
+    ("2014-01-02", "2014-01-14"),
+    ("2016-01-04", "2016-01-14"),
+    ("2019-01-02", "2019-01-14"),
+    ("2022-01-03", "2022-01-13"),
+    ("2024-01-02", "2024-01-12"),
+]
 SCOUT = ("C1_HISTORY", "c1_scout")
 
 
@@ -35,6 +42,11 @@ def main():
     pending = {(n,p) for n in ordinary for p in PERIODS}
     pending.add(SCOUT)
     pending.update(("SURFACE", f"{s}_{e}_v3") for s,e in PROBES)
+    # A prior queue may have started an export before more coverage probes were
+    # added. Count that known ID now so it still occupies one local slot.
+    pending.update(("SURFACE", path.parent.name) for path in
+                   (args.record / "runs/SURFACE").glob("*_v3/run.json")
+                   if not path.with_name("result.json").exists())
     done, failed, skipped = set(), set(), set()
     retries = {}
     expanded_surface = None
