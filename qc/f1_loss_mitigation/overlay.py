@@ -425,6 +425,9 @@ class Round6MultiFactor(QCAlgorithm):
         self.multiplier = float(self.get_parameter("multiplier", "1.0"))
         if not 0 <= self.multiplier <= 1:
             raise ValueError("B4 multiplier must be between zero and one")
+        self.m2_cut = float(self.get_parameter("m2_cut", "0.5"))
+        if not 0 <= self.m2_cut <= 1:
+            raise ValueError("M2 cut must be between zero and one")
         if self.cfg["form"] != "F1" or self.cfg["K"] != 15:
             raise ValueError("The overlay requires the fixed 15-stock F1")
         self.raw_scale, self.deployed_multiplier = 1.0, 1.0
@@ -563,9 +566,10 @@ class Round6MultiFactor(QCAlgorithm):
         if scale is None:
             return
         hedge, trend = 0.0, None
-        if self.cfg["mf"] or self.cfg["hs"] or self.candidate == "X7" or self.candidate == "TREND50":
+        if (self.cfg["mf"] or self.cfg["hs"] or self.candidate == "X7"
+                or self.candidate == "TREND50" or self.candidate == "M2_TREND"):
             # Market state: SPY's last close against its own moving average (200 days unless mf sets it).
-            window = self.cfg["mf"] or 200
+            window = self.cfg["mf"] or (50 if self.candidate == "M2_TREND" else 200)
             spy_hist = self.past_history([self.spy], window)
             if not spy_hist.empty:
                 closes = spy_hist["close"]
@@ -602,7 +606,7 @@ class Round6MultiFactor(QCAlgorithm):
                 if "C1" in RULES[self.candidate][1]:
                     flags["C1"] = self.corr_state.observe(today, self.correl)
                 trigger = evaluate(self.candidate, flags)
-                multiplier = .5 if trigger else 1.
+                multiplier = (1. - self.m2_cut) if trigger else 1.
         self.decision_counts[2 if trigger is None else int(trigger)] += 1
         if self.decision != trigger:
             self.transition_rows.append((today.isoformat(), trigger))
