@@ -1,0 +1,138 @@
+{
+  "project_id": 39419064,
+  "project_name": "F1 Loss Mitigation",
+  "source_revision": "bd13fbbfd325c09dd61bcf62fa90e502b80ed844",
+  "baseline": "Original F1 / B0",
+  "frozen_variants": {
+    "DD3": {
+      "method": "portfolio drawdown trigger",
+      "threshold": 0.03,
+      "stock_cut": 0.5,
+      "restore": "5 consecutive reference closes below half-entry drawdown"
+    },
+    "DD5": {
+      "method": "portfolio drawdown trigger",
+      "threshold": 0.05,
+      "stock_cut": 0.5,
+      "restore": "5 consecutive reference closes below half-entry drawdown"
+    },
+    "EW94": {
+      "method": "basket-return EWMA",
+      "lambda": 0.94,
+      "annual_target": 0.15
+    },
+    "EW85": {
+      "method": "basket-return EWMA",
+      "lambda": 0.85,
+      "annual_target": 0.15
+    },
+    "PUT12": {
+      "method": "monthly 90-day SPY 95%-strike puts",
+      "annual_gross_premium_budget": 0.012
+    },
+    "PUT24": {
+      "method": "monthly 90-day SPY 95%-strike puts",
+      "annual_gross_premium_budget": 0.024
+    },
+    "DD5_REC75_3": {
+      "method": "drawdown trigger with adaptive recovery",
+      "threshold": 0.05,
+      "stock_cut": 0.5,
+      "restore": "reference drawdown below 75% of entry threshold for 3 consecutive sessions"
+    },
+    "DD5_REC90_2": {
+      "method": "drawdown trigger with adaptive recovery",
+      "threshold": 0.05,
+      "stock_cut": 0.5,
+      "restore": "reference drawdown below 90% of entry threshold for 2 consecutive sessions"
+    }
+  },
+  "periods": {
+    "is": [
+      "2015-01-01",
+      "2020-01-01"
+    ],
+    "oos_b": [
+      "2022-04-01",
+      "2022-10-01"
+    ],
+    "oos_a": [
+      "2024-01-01",
+      "2024-07-01"
+    ],
+    "oos_c": [
+      "2026-05-01",
+      "2026-11-01"
+    ],
+    "stress_covid": [
+      "2020-02-01",
+      "2020-08-01"
+    ],
+    "stress_liberation": [
+      "2025-01-01",
+      "2025-07-01"
+    ]
+  },
+  "common": {
+    "starting_cash": 10000000,
+    "fees_per_side": 0.001,
+    "allocation_rebalance_band": 0.1,
+    "trade_timing": "prior-close signal, next-session close",
+    "max_parallel_runs": 8
+  },
+  "scoring": {
+    "primary_sharpe": "daily return less matched BIL total return; annualized with sqrt(252), sample standard deviation",
+    "also_report": "QuantConnect Sharpe",
+    "max_drawdown": "own portfolio peak",
+    "drawdown_duration": "calendar days / 30.4375, flag unrecovered drawdowns at window end",
+    "decision_rule": "Apply the plan's provisional candidate advancement criteria; these are research thresholds, not user-approved investment constraints."
+  },
+  "status": "Complete: all 36 short-window main comparisons, both adaptive recovery follow-ups, all 12 constant-exposure controls, and six continuous runs completed and collected. Final summaries and the 2022 option-delta timeline are in results/first-stage and results/continuous.",
+  "parallel_execution": {
+    "user_requested_max_concurrency": 8,
+    "submitted_worker_threads_at_latest_launch": 6,
+    "node_capacity": "organization-wide shared pool; queued when no node is free",
+    "purchase_nodes": false
+  },
+  "continuous_candidates": {
+    "plan_selected_from_training": "DD5_REC90_2, EW85, PUT12",
+    "additional_diagnostics_already_launched": "EW94, PUT24",
+    "baseline": "B0_METRIC"
+  },
+  "continuous_runs": {
+    "B0_METRIC": {
+      "status": "complete",
+      "backtest_id": "5084343d8bbc399705509497b56a07d9"
+    },
+    "DD5_REC90_2": {
+      "status": "complete",
+      "backtest_id": "cca66d1a3a369282db335509daa07906"
+    },
+    "EW94": {
+      "status": "complete",
+      "backtest_id": "2e92121c8d1a6dd4f1471f61ed0d2f30"
+    },
+    "PUT24": {
+      "status": "complete",
+      "backtest_id": "04e2181986df2d55b77a9b0f1489ca64",
+      "progress_percent": 75.2
+    },
+    "EW85": {
+      "status": "complete",
+      "backtest_id": "51b9f6380a6a2c6462464b840a46da16"
+    },
+    "PUT12": {
+      "status": "complete",
+      "backtest_id": "97194ff169ca20675c504e9211cb9c87",
+      "progress_percent": 35.1
+    }
+  },
+  "last_node_snapshot": {
+    "checked_at_utc": "2026-11-15 18:40:42",
+    "total": 10,
+    "busy": 6,
+    "free": 4,
+    "busy_on_f1_project": 3,
+    "user_concurrency_cap": 8
+  }
+}

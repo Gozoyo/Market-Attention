@@ -1,0 +1,82 @@
+[
+  {
+    "candidate": "B0",
+    "passed": 13,
+    "checks": 18,
+    "gains_on_baseline_failures": 0,
+    "baseline_fail_distance_closed": 0.0,
+    "new_failures_vs_baseline": 0
+  },
+  {
+    "candidate": "DD3",
+    "passed": 14,
+    "checks": 18,
+    "gains_on_baseline_failures": 1,
+    "baseline_fail_distance_closed": 0.633,
+    "new_failures_vs_baseline": 0
+  },
+  {
+    "candidate": "DD5",
+    "passed": 14,
+    "checks": 18,
+    "gains_on_baseline_failures": 1,
+    "baseline_fail_distance_closed": 0.999,
+    "new_failures_vs_baseline": 0
+  },
+  {
+    "candidate": "DD5_REC90_2",
+    "passed": 14,
+    "checks": 18,
+    "gains_on_baseline_failures": 1,
+    "baseline_fail_distance_closed": 1.611,
+    "new_failures_vs_baseline": 0
+  },
+  {
+    "candidate": "EW94",
+    "passed": 13,
+    "checks": 18,
+    "gains_on_baseline_failures": 0,
+    "baseline_fail_distance_closed": 0.0,
+    "new_failures_vs_baseline": 0
+  },
+  {
+    "candidate": "EW85",
+    "passed": 11,
+    "checks": 18,
+    "gains_on_baseline_failures": 0,
+    "baseline_fail_distance_closed": 0.179,
+    "new_failures_vs_baseline": 2
+  },
+  {
+    "candidate": "PUT12",
+    "passed": 11,
+    "checks": 18,
+    "gains_on_baseline_failures": 0,
+    "baseline_fail_distance_closed": 0.133,
+    "new_failures_vs_baseline": 2
+  },
+  {
+    "candidate": "PUT24",
+    "passed": 11,
+    "checks": 18,
+    "gains_on_baseline_failures": 0,
+    "baseline_fail_distance_closed": 0.263,
+    "new_failures_vs_baseline": 2
+  },
+  {
+    "candidate": "B4_DD3",
+    "passed": 14,
+    "checks": 18,
+    "gains_on_baseline_failures": 1,
+    "baseline_fail_distance_closed": 1.687,
+    "new_failures_vs_baseline": 0
+  },
+  {
+    "candidate": "B4_DD5_REC90_2",
+    "passed": 13,
+    "checks": 18,
+    "gains_on_baseline_failures": 0,
+    "baseline_fail_distance_closed": 0.627,
+    "new_failures_vs_baseline": 0
+  }
+]

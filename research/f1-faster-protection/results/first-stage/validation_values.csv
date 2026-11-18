@@ -1,0 +1,181 @@
+candidate,window,metric,requirement,value,pass,backtest_id
+B0,is,max_dd,max drawdown <10%,0.19019557925762942,False,b276d96d93ba5be176790464dbc13ba0
+B0,is,longest_underwater_months,drawdown duration <4 months,13.995893223819301,False,b276d96d93ba5be176790464dbc13ba0
+B0,is,sharpe,Sharpe >=0.60,1.094084,True,b276d96d93ba5be176790464dbc13ba0
+B0,is,daily_vol,daily volatility <1%,0.007647986650017813,True,b276d96d93ba5be176790464dbc13ba0
+DD3,is,max_dd,max drawdown <10%,0.15175779060009376,False,1a26f98a9794dab57295fb74920b92fb
+DD3,is,longest_underwater_months,drawdown duration <4 months,22.86652977412731,False,1a26f98a9794dab57295fb74920b92fb
+DD3,is,sharpe,Sharpe >=0.60,0.8104262193894467,True,1a26f98a9794dab57295fb74920b92fb
+DD3,is,daily_vol,daily volatility <1%,0.006330178568137479,True,1a26f98a9794dab57295fb74920b92fb
+DD5,is,max_dd,max drawdown <10%,0.13956074160819332,False,2ceaa353f1fbd58283adc5b00237d650
+DD5,is,longest_underwater_months,drawdown duration <4 months,23.030800821355236,False,2ceaa353f1fbd58283adc5b00237d650
+DD5,is,sharpe,Sharpe >=0.60,0.9135348899510773,True,2ceaa353f1fbd58283adc5b00237d650
+DD5,is,daily_vol,daily volatility <1%,0.007435010603472982,True,2ceaa353f1fbd58283adc5b00237d650
+DD5_REC90_2,is,max_dd,max drawdown <10%,0.12801893487624305,False,732196da9891e7d80bd933b44649c8df
+DD5_REC90_2,is,longest_underwater_months,drawdown duration <4 months,17.018480492813143,False,732196da9891e7d80bd933b44649c8df
+DD5_REC90_2,is,sharpe,Sharpe >=0.60,0.9891649871391662,True,732196da9891e7d80bd933b44649c8df
+DD5_REC90_2,is,daily_vol,daily volatility <1%,0.007657580107898688,True,732196da9891e7d80bd933b44649c8df
+EW94,is,max_dd,max drawdown <10%,0.19182229872581924,False,d07ed29250ea4f27a91640505cf94d08
+EW94,is,longest_underwater_months,drawdown duration <4 months,14.685831622176591,False,d07ed29250ea4f27a91640505cf94d08
+EW94,is,sharpe,Sharpe >=0.60,1.0798397256822378,True,d07ed29250ea4f27a91640505cf94d08
+EW94,is,daily_vol,daily volatility <1%,0.009017429328994742,True,d07ed29250ea4f27a91640505cf94d08
+EW85,is,max_dd,max drawdown <10%,0.18930637600131683,False,3d5dd432621b21cb21c11ecc87c0ddb3
+EW85,is,longest_underwater_months,drawdown duration <4 months,12.517453798767967,False,3d5dd432621b21cb21c11ecc87c0ddb3
+EW85,is,sharpe,Sharpe >=0.60,1.101382027955628,True,3d5dd432621b21cb21c11ecc87c0ddb3
+EW85,is,daily_vol,daily volatility <1%,0.008920225477185535,True,3d5dd432621b21cb21c11ecc87c0ddb3
+PUT12,is,max_dd,max drawdown <10%,0.17956156006231838,False,9275ee554ab402f6372c99e37e6f0e90
+PUT12,is,longest_underwater_months,drawdown duration <4 months,14.127310061601642,False,9275ee554ab402f6372c99e37e6f0e90
+PUT12,is,sharpe,Sharpe >=0.60,1.0572891498025923,True,9275ee554ab402f6372c99e37e6f0e90
+PUT12,is,daily_vol,daily volatility <1%,0.008919057204532397,True,9275ee554ab402f6372c99e37e6f0e90
+PUT24,is,max_dd,max drawdown <10%,0.17084468549846243,False,209f8aec0af90589da45038b785aa418
+PUT24,is,longest_underwater_months,drawdown duration <4 months,14.455852156057494,False,209f8aec0af90589da45038b785aa418
+PUT24,is,sharpe,Sharpe >=0.60,1.0147773739160253,True,209f8aec0af90589da45038b785aa418
+PUT24,is,daily_vol,daily volatility <1%,0.00874751032378275,True,209f8aec0af90589da45038b785aa418
+B4_DD3,is,max_dd,max drawdown <10%,0.1373664815518577,False,8398f63b28909cd39b9e89e04925b20b
+B4_DD3,is,longest_underwater_months,drawdown duration <4 months,8.870636550308008,False,8398f63b28909cd39b9e89e04925b20b
+B4_DD3,is,sharpe,Sharpe >=0.60,1.0965161856037928,True,8398f63b28909cd39b9e89e04925b20b
+B4_DD3,is,daily_vol,daily volatility <1%,0.006552730843229158,True,8398f63b28909cd39b9e89e04925b20b
+B4_DD5_REC90_2,is,max_dd,max drawdown <10%,0.1669776557225815,False,91968c8a710ad9fee06b9222aba656f1
+B4_DD5_REC90_2,is,longest_underwater_months,drawdown duration <4 months,13.995893223819301,False,91968c8a710ad9fee06b9222aba656f1
+B4_DD5_REC90_2,is,sharpe,Sharpe >=0.60,1.0949473534856082,True,91968c8a710ad9fee06b9222aba656f1
+B4_DD5_REC90_2,is,daily_vol,daily volatility <1%,0.008026921898978726,True,91968c8a710ad9fee06b9222aba656f1
+B0,oos_a,max_dd,max drawdown <10%,0.09294890272743561,True,47c0b5fba85bd7946e31b62b22c66596
+B0,oos_a,longest_underwater_months,drawdown duration <4 months,2.529774127310062,True,47c0b5fba85bd7946e31b62b22c66596
+B0,oos_a,sharpe,Sharpe >=0.60,2.370084,True,47c0b5fba85bd7946e31b62b22c66596
+B0,oos_a,daily_vol,daily volatility <1%,0.00861758011151929,True,47c0b5fba85bd7946e31b62b22c66596
+DD3,oos_a,max_dd,max drawdown <10%,0.06696065018784403,True,9c956e8cd2690f0dba4c29413e261da7
+DD3,oos_a,longest_underwater_months,drawdown duration <4 months,2.6611909650924024,True,9c956e8cd2690f0dba4c29413e261da7
+DD3,oos_a,sharpe,Sharpe >=0.60,2.0342230849563183,True,9c956e8cd2690f0dba4c29413e261da7
+DD3,oos_a,daily_vol,daily volatility <1%,0.009104311360254714,True,9c956e8cd2690f0dba4c29413e261da7
+DD5,oos_a,max_dd,max drawdown <10%,0.07821850330626523,True,1915a6ca16f861ca6fc5a8a179ad7967
+DD5,oos_a,longest_underwater_months,drawdown duration <4 months,2.924024640657084,True,1915a6ca16f861ca6fc5a8a179ad7967
+DD5,oos_a,sharpe,Sharpe >=0.60,2.1890451901644985,True,1915a6ca16f861ca6fc5a8a179ad7967
+DD5,oos_a,daily_vol,daily volatility <1%,0.009559993189298205,True,1915a6ca16f861ca6fc5a8a179ad7967
+DD5_REC90_2,oos_a,max_dd,max drawdown <10%,0.07821850330626523,True,165cb96f435e9db46da813bada999a4c
+DD5_REC90_2,oos_a,longest_underwater_months,drawdown duration <4 months,2.6611909650924024,True,165cb96f435e9db46da813bada999a4c
+DD5_REC90_2,oos_a,sharpe,Sharpe >=0.60,2.362751377011193,True,165cb96f435e9db46da813bada999a4c
+DD5_REC90_2,oos_a,daily_vol,daily volatility <1%,0.009740340093407915,True,165cb96f435e9db46da813bada999a4c
+EW94,oos_a,max_dd,max drawdown <10%,0.07989673915720141,True,ec8658c569a7379a051d6b0a107605ea
+EW94,oos_a,longest_underwater_months,drawdown duration <4 months,2.529774127310062,True,ec8658c569a7379a051d6b0a107605ea
+EW94,oos_a,sharpe,Sharpe >=0.60,2.389964276021797,True,ec8658c569a7379a051d6b0a107605ea
+EW94,oos_a,daily_vol,daily volatility <1%,0.009705911609848574,True,ec8658c569a7379a051d6b0a107605ea
+EW85,oos_a,max_dd,max drawdown <10%,0.08286395890791665,True,16178aab9c15a938ace74cbe2d6ed17d
+EW85,oos_a,longest_underwater_months,drawdown duration <4 months,2.529774127310062,True,16178aab9c15a938ace74cbe2d6ed17d
+EW85,oos_a,sharpe,Sharpe >=0.60,2.1833575408895514,True,16178aab9c15a938ace74cbe2d6ed17d
+EW85,oos_a,daily_vol,daily volatility <1%,0.00995768427773874,True,16178aab9c15a938ace74cbe2d6ed17d
+PUT12,oos_a,max_dd,max drawdown <10%,0.09139351929319095,True,c68ff05eaafe56ccbbc5622d2c2d6423
+PUT12,oos_a,longest_underwater_months,drawdown duration <4 months,2.529774127310062,True,c68ff05eaafe56ccbbc5622d2c2d6423
+PUT12,oos_a,sharpe,Sharpe >=0.60,2.330395769409589,True,c68ff05eaafe56ccbbc5622d2c2d6423
+PUT12,oos_a,daily_vol,daily volatility <1%,0.010307901237040739,False,c68ff05eaafe56ccbbc5622d2c2d6423
+PUT24,oos_a,max_dd,max drawdown <10%,0.08980088848310519,True,0c8ad27f848cd8a3271ca62ddbcf3f7f
+PUT24,oos_a,longest_underwater_months,drawdown duration <4 months,2.529774127310062,True,0c8ad27f848cd8a3271ca62ddbcf3f7f
+PUT24,oos_a,sharpe,Sharpe >=0.60,2.281467176672955,True,0c8ad27f848cd8a3271ca62ddbcf3f7f
+PUT24,oos_a,daily_vol,daily volatility <1%,0.010227746360881555,False,0c8ad27f848cd8a3271ca62ddbcf3f7f
+B4_DD3,oos_a,max_dd,max drawdown <10%,0.0649179957764533,True,168dc80515cf6c133638cf6d64255562
+B4_DD3,oos_a,longest_underwater_months,drawdown duration <4 months,1.2813141683778233,True,168dc80515cf6c133638cf6d64255562
+B4_DD3,oos_a,sharpe,Sharpe >=0.60,2.3683011434232832,True,168dc80515cf6c133638cf6d64255562
+B4_DD3,oos_a,daily_vol,daily volatility <1%,0.007449404990800688,True,168dc80515cf6c133638cf6d64255562
+B4_DD5_REC90_2,oos_a,max_dd,max drawdown <10%,0.08046657722073358,True,06ec0d2309c8987c6dfc737357d03d8a
+B4_DD5_REC90_2,oos_a,longest_underwater_months,drawdown duration <4 months,2.529774127310062,True,06ec0d2309c8987c6dfc737357d03d8a
+B4_DD5_REC90_2,oos_a,sharpe,Sharpe >=0.60,2.3700321724171043,True,06ec0d2309c8987c6dfc737357d03d8a
+B4_DD5_REC90_2,oos_a,daily_vol,daily volatility <1%,0.009101299560979607,True,06ec0d2309c8987c6dfc737357d03d8a
+B0,oos_b,max_dd,max drawdown <10%,0.1203743075185908,False,6e1a7097e8513906c344bf65a3019d62
+B0,oos_b,longest_underwater_months,drawdown duration <4 months,5.848049281314168,False,6e1a7097e8513906c344bf65a3019d62
+B0,oos_b,sharpe,Sharpe >=0.60,-1.718994,False,6e1a7097e8513906c344bf65a3019d62
+B0,oos_b,daily_vol,daily volatility <1%,0.006575174524524597,True,6e1a7097e8513906c344bf65a3019d62
+DD3,oos_b,max_dd,max drawdown <10%,0.08384193741561496,True,7b1f0414d71ace4ef508e171b510910e
+DD3,oos_b,longest_underwater_months,drawdown duration <4 months,5.848049281314168,False,7b1f0414d71ace4ef508e171b510910e
+DD3,oos_b,sharpe,Sharpe >=0.60,-2.020863340105212,False,7b1f0414d71ace4ef508e171b510910e
+DD3,oos_b,daily_vol,daily volatility <1%,0.0051036124314432114,True,7b1f0414d71ace4ef508e171b510910e
+DD5,oos_b,max_dd,max drawdown <10%,0.08854112649806356,True,4af76d6e6b2f9351055853e826dc8702
+DD5,oos_b,longest_underwater_months,drawdown duration <4 months,5.848049281314168,False,4af76d6e6b2f9351055853e826dc8702
+DD5,oos_b,sharpe,Sharpe >=0.60,-2.0455250542314225,False,4af76d6e6b2f9351055853e826dc8702
+DD5,oos_b,daily_vol,daily volatility <1%,0.005349001962190266,True,4af76d6e6b2f9351055853e826dc8702
+DD5_REC90_2,oos_b,max_dd,max drawdown <10%,0.09840017627595865,True,a0e196940802603a3500a7f636a27ce3
+DD5_REC90_2,oos_b,longest_underwater_months,drawdown duration <4 months,5.848049281314168,False,a0e196940802603a3500a7f636a27ce3
+DD5_REC90_2,oos_b,sharpe,Sharpe >=0.60,-2.1885817436399044,False,a0e196940802603a3500a7f636a27ce3
+DD5_REC90_2,oos_b,daily_vol,daily volatility <1%,0.005615816870913765,True,a0e196940802603a3500a7f636a27ce3
+EW94,oos_b,max_dd,max drawdown <10%,0.13599809648321048,False,23a5b2c8566a8b62fe6b895b07bbdb57
+EW94,oos_b,longest_underwater_months,drawdown duration <4 months,5.848049281314168,False,23a5b2c8566a8b62fe6b895b07bbdb57
+EW94,oos_b,sharpe,Sharpe >=0.60,-1.889717608719053,False,23a5b2c8566a8b62fe6b895b07bbdb57
+EW94,oos_b,daily_vol,daily volatility <1%,0.009091471508223382,True,23a5b2c8566a8b62fe6b895b07bbdb57
+EW85,oos_b,max_dd,max drawdown <10%,0.13110706713160836,False,82916245cc7a2295e7957daa4b122d89
+EW85,oos_b,longest_underwater_months,drawdown duration <4 months,5.848049281314168,False,82916245cc7a2295e7957daa4b122d89
+EW85,oos_b,sharpe,Sharpe >=0.60,-1.6690316877749176,False,82916245cc7a2295e7957daa4b122d89
+EW85,oos_b,daily_vol,daily volatility <1%,0.00971285472877976,True,82916245cc7a2295e7957daa4b122d89
+PUT12,oos_b,max_dd,max drawdown <10%,0.1249530812274231,False,90286a3a2a23281927f2b78923f5b7be
+PUT12,oos_b,longest_underwater_months,drawdown duration <4 months,5.848049281314168,False,90286a3a2a23281927f2b78923f5b7be
+PUT12,oos_b,sharpe,Sharpe >=0.60,-1.6832683318726231,False,90286a3a2a23281927f2b78923f5b7be
+PUT12,oos_b,daily_vol,daily volatility <1%,0.009289677454394381,True,90286a3a2a23281927f2b78923f5b7be
+PUT24,oos_b,max_dd,max drawdown <10%,0.12006064831118035,False,a70fb388e4c57bce3bd9a7015172840f
+PUT24,oos_b,longest_underwater_months,drawdown duration <4 months,5.848049281314168,False,a70fb388e4c57bce3bd9a7015172840f
+PUT24,oos_b,sharpe,Sharpe >=0.60,-1.6413557352501915,False,a70fb388e4c57bce3bd9a7015172840f
+PUT24,oos_b,daily_vol,daily volatility <1%,0.009128580415548933,True,a70fb388e4c57bce3bd9a7015172840f
+B4_DD3,oos_b,max_dd,max drawdown <10%,0.09160971365699189,True,8936b12bfacd3bcd476019a53af5a633
+B4_DD3,oos_b,longest_underwater_months,drawdown duration <4 months,5.848049281314168,False,8936b12bfacd3bcd476019a53af5a633
+B4_DD3,oos_b,sharpe,Sharpe >=0.60,-1.7247246956823172,False,8936b12bfacd3bcd476019a53af5a633
+B4_DD3,oos_b,daily_vol,daily volatility <1%,0.006734390213671668,True,8936b12bfacd3bcd476019a53af5a633
+B4_DD5_REC90_2,oos_b,max_dd,max drawdown <10%,0.11284915306639465,False,cfa91339c4146971fbcc5310142f3238
+B4_DD5_REC90_2,oos_b,longest_underwater_months,drawdown duration <4 months,5.848049281314168,False,cfa91339c4146971fbcc5310142f3238
+B4_DD5_REC90_2,oos_b,sharpe,Sharpe >=0.60,-1.7210401150791732,False,cfa91339c4146971fbcc5310142f3238
+B4_DD5_REC90_2,oos_b,daily_vol,daily volatility <1%,0.008250756977270185,True,cfa91339c4146971fbcc5310142f3238
+B0,oos_c,max_dd,max drawdown <10%,0.06572687225830687,True,3d55cc6d2ab5dd8812157b881027613a
+B0,oos_c,longest_underwater_months,drawdown duration <4 months,2.431211498973306,True,3d55cc6d2ab5dd8812157b881027613a
+B0,oos_c,sharpe,Sharpe >=0.60,1.051159,True,3d55cc6d2ab5dd8812157b881027613a
+B0,oos_c,daily_vol,daily volatility <1%,0.007326142265409231,True,3d55cc6d2ab5dd8812157b881027613a
+DD3,oos_c,max_dd,max drawdown <10%,0.05992753625566205,True,f0268d1b1f70c0ef62133975f398e9f9
+DD3,oos_c,longest_underwater_months,drawdown duration <4 months,3.0882956878850103,True,f0268d1b1f70c0ef62133975f398e9f9
+DD3,oos_c,sharpe,Sharpe >=0.60,1.4442637403138725,True,f0268d1b1f70c0ef62133975f398e9f9
+DD3,oos_c,daily_vol,daily volatility <1%,0.008436907505889182,True,f0268d1b1f70c0ef62133975f398e9f9
+DD5,oos_c,max_dd,max drawdown <10%,0.06487019527347526,True,35142b74b45a1d8e1727844495c88db5
+DD5,oos_c,longest_underwater_months,drawdown duration <4 months,3.5482546201232035,True,35142b74b45a1d8e1727844495c88db5
+DD5,oos_c,sharpe,Sharpe >=0.60,1.044129929398879,True,35142b74b45a1d8e1727844495c88db5
+DD5,oos_c,daily_vol,daily volatility <1%,0.009829864646884661,True,35142b74b45a1d8e1727844495c88db5
+DD5_REC90_2,oos_c,max_dd,max drawdown <10%,0.06487019527347526,True,8d5f36d60431b46ccf3e8e01796d468a
+DD5_REC90_2,oos_c,longest_underwater_months,drawdown duration <4 months,3.252566735112936,True,8d5f36d60431b46ccf3e8e01796d468a
+DD5_REC90_2,oos_c,sharpe,Sharpe >=0.60,1.0912070129154787,True,8d5f36d60431b46ccf3e8e01796d468a
+DD5_REC90_2,oos_c,daily_vol,daily volatility <1%,0.00990430023112574,True,8d5f36d60431b46ccf3e8e01796d468a
+EW94,oos_c,max_dd,max drawdown <10%,0.07046317373985622,True,c880f964719aacb5cdf5d6f4a2b32627
+EW94,oos_c,longest_underwater_months,drawdown duration <4 months,3.0882956878850103,True,c880f964719aacb5cdf5d6f4a2b32627
+EW94,oos_c,sharpe,Sharpe >=0.60,0.7931022460005863,True,c880f964719aacb5cdf5d6f4a2b32627
+EW94,oos_c,daily_vol,daily volatility <1%,0.009222821495519062,True,c880f964719aacb5cdf5d6f4a2b32627
+EW85,oos_c,max_dd,max drawdown <10%,0.0853850746381738,True,454e58348a8b8554484c1fda8ba93dfc
+EW85,oos_c,longest_underwater_months,drawdown duration <4 months,3.5482546201232035,True,454e58348a8b8554484c1fda8ba93dfc
+EW85,oos_c,sharpe,Sharpe >=0.60,0.5093440313326654,False,454e58348a8b8554484c1fda8ba93dfc
+EW85,oos_c,daily_vol,daily volatility <1%,0.010051770537039931,False,454e58348a8b8554484c1fda8ba93dfc
+PUT12,oos_c,max_dd,max drawdown <10%,0.0791039278953688,True,83f8f3424ff155bb3a8d6de3358f96ce
+PUT12,oos_c,longest_underwater_months,drawdown duration <4 months,2.4969199178644765,True,83f8f3424ff155bb3a8d6de3358f96ce
+PUT12,oos_c,sharpe,Sharpe >=0.60,1.0071118484606576,True,83f8f3424ff155bb3a8d6de3358f96ce
+PUT12,oos_c,daily_vol,daily volatility <1%,0.010632672874470742,False,83f8f3424ff155bb3a8d6de3358f96ce
+PUT24,oos_c,max_dd,max drawdown <10%,0.0792995186308485,True,7933ecd6decf453fc57d83612809aa13
+PUT24,oos_c,longest_underwater_months,drawdown duration <4 months,2.4969199178644765,True,7933ecd6decf453fc57d83612809aa13
+PUT24,oos_c,sharpe,Sharpe >=0.60,0.9615879306841952,True,7933ecd6decf453fc57d83612809aa13
+PUT24,oos_c,daily_vol,daily volatility <1%,0.010571284376747878,False,7933ecd6decf453fc57d83612809aa13
+B4_DD3,oos_c,max_dd,max drawdown <10%,0.05549133885792834,True,f56797b9fe3b8bc53711b537ca2ce7a6
+B4_DD3,oos_c,longest_underwater_months,drawdown duration <4 months,2.3983572895277208,True,f56797b9fe3b8bc53711b537ca2ce7a6
+B4_DD3,oos_c,sharpe,Sharpe >=0.60,1.0564073734348098,True,f56797b9fe3b8bc53711b537ca2ce7a6
+B4_DD3,oos_c,daily_vol,daily volatility <1%,0.007637941718507487,True,f56797b9fe3b8bc53711b537ca2ce7a6
+B4_DD5_REC90_2,oos_c,max_dd,max drawdown <10%,0.06854557886857249,True,0fc1cc572069a29b619382a53b025cae
+B4_DD5_REC90_2,oos_c,longest_underwater_months,drawdown duration <4 months,2.3983572895277208,True,0fc1cc572069a29b619382a53b025cae
+B4_DD5_REC90_2,oos_c,sharpe,Sharpe >=0.60,1.0538455735206975,True,0fc1cc572069a29b619382a53b025cae
+B4_DD5_REC90_2,oos_c,daily_vol,daily volatility <1%,0.00933768327821766,True,0fc1cc572069a29b619382a53b025cae
+B0,stress_covid,stress_return,net return >= -15%,0.10973000000000001,True,5027e63d883a9bd05697c27c161bc3b9
+DD3,stress_covid,stress_return,net return >= -15%,0.06154,True,004e1a13596c5892e2a65a194a4943de
+DD5,stress_covid,stress_return,net return >= -15%,0.08947,True,32583237e7bb241305d4f93cebde9b48
+DD5_REC90_2,stress_covid,stress_return,net return >= -15%,0.10998,True,d295bfec2376b2b9bf142297f2a40f60
+EW94,stress_covid,stress_return,net return >= -15%,0.07943,True,c1bf4487aac7d654e9e5afa5b50db748
+EW85,stress_covid,stress_return,net return >= -15%,0.12729,True,cb88ad3c59146dd223ddf8757b16c186
+PUT12,stress_covid,stress_return,net return >= -15%,0.10521000000000001,True,04c9f4eed2bbc7edca4f371dffdd64ed
+PUT24,stress_covid,stress_return,net return >= -15%,0.10047,True,19b354ead63463acb28c556276573185
+B4_DD3,stress_covid,stress_return,net return >= -15%,0.07769999999999999,True,e52080c0be1a1203903fe54a4b94568e
+B4_DD5_REC90_2,stress_covid,stress_return,net return >= -15%,0.09542,True,5fa3024ea1623fb5d9044fe9a1ba564a
+B0,stress_liberation,stress_return,net return >= -15%,0.03798,True,e045b8536bf0183ddfad2ad8369021df
+DD3,stress_liberation,stress_return,net return >= -15%,0.02896,True,f369ab0ef64570d4853e7fd9b07c04b7
+DD5,stress_liberation,stress_return,net return >= -15%,0.01586,True,887433753b60e010c89263fa8d32ece2
+DD5_REC90_2,stress_liberation,stress_return,net return >= -15%,0.04063,True,f9d9d3b81a7ff9e57370d9eb8b93c8bc
+EW94,stress_liberation,stress_return,net return >= -15%,0.01325,True,014cd10762d0ef9919392a5080a90bd1
+EW85,stress_liberation,stress_return,net return >= -15%,0.02809,True,ea4eaa532929fcf763044e865c1027ed
+PUT12,stress_liberation,stress_return,net return >= -15%,0.03581,True,2f5765c9bb5aa1dea10271b22320f3d1
+PUT24,stress_liberation,stress_return,net return >= -15%,0.03243,True,f42ed298cbd22b35f20bce5d0e33ca78
+B4_DD3,stress_liberation,stress_return,net return >= -15%,0.033010000000000005,True,d75469ff3600073ddda0b7f8d063f328
+B4_DD5_REC90_2,stress_liberation,stress_return,net return >= -15%,0.0358,True,93bf97a6cfaa3951a6784c2f4e69a1a2

@@ -11,7 +11,22 @@ from signals import RULES, evaluate, weighted_correlation, training_seed
 from feature_payload import DATA
 from hedge_rules import FEE, HEDGES
 from hedge_book import HedgeBook
+from protection_rules import drawdown_state, ewma_annual_volatility
 from factor_lib import FACTORS, compute_factors, rank_scores, fundamental_snapshot
+try:
+    from protection_reference import REFERENCE_EQUITY, REFERENCE_PROVENANCE
+except ImportError:
+    REFERENCE_EQUITY = {}
+    REFERENCE_PROVENANCE = {}
+
+
+PROTECTION_CANDIDATES = {
+    "DD3": (0.03, 0.50, 5),
+    "DD5": (0.05, 0.50, 5),
+    # Feedback variants respond to the long underwater periods seen in DD3/DD5.
+    "DD5_REC75_3": (0.05, 0.75, 3),
+    "DD5_REC90_2": (0.05, 0.90, 2),
+}
 
 
 
@@ -413,7 +428,7 @@ class Round6MultiFactor(QCAlgorithm):
         self.scale, self.band, self.vol_target = 1.0, 0.10, self.cfg["vc"]
         self.hedge = 0.0
         self.candidate = self.get_parameter("candidate", "")
-        if self.candidate not in (*RULES, *HEDGES, "B4", "C1_HISTORY"):
+        if self.candidate not in (*RULES, *HEDGES, "B4", "C1_HISTORY", *PROTECTION_CANDIDATES, "EW94", "EW85"):
             raise ValueError("Choose a registered F1 overlay")
         replay = self.get_parameter("selection_replay", "false") == "true"
         self.replay_book = None
@@ -440,9 +455,24 @@ class Round6MultiFactor(QCAlgorithm):
         self.option_book = None
         self.finance_cost = 0.
         if self.candidate in HEDGES:
-            self.option_book = HedgeBook(self, HEDGES[self.candidate])
+            budget = 0.024 if self.candidate == "PUT24" else 0.012
+            self.option_book = HedgeBook(self, HEDGES[self.candidate], budget)
+        protection_spec = PROTECTION_CANDIDATES.get(self.candidate)
+        self.protection_threshold = protection_spec[0] if protection_spec else None
+        self.protection_recovery_fraction = protection_spec[1] if protection_spec else 0.5
+        self.protection_recovery_sessions = protection_spec[2] if protection_spec else 5
+        self.reference_high = float(START_CASH)
+        self.reference_defensive = False
+        self.reference_recovery_count = 0
+        self.reference_drawdown = 0.0
+        self.reference_nav = float(START_CASH)
+        self.reference_rows = []
+        self.protection_trigger_date = None
+        self.protection_restore_date = None
+        if self.candidate in PROTECTION_CANDIDATES and not REFERENCE_EQUITY:
+            raise ValueError("Drawdown protection requires an independent cached F1 reference path")
         exposure = Chart("F1 Exposure")
-        for name in ("Long", "Net", "Target", "State"):
+        for name in ("Long", "Net", "Target", "State", "Option Delta"):
             exposure.add_series(Series(name, SeriesType.LINE, 0))
         self.add_chart(exposure)
         if self.candidate == "C1_HISTORY":
@@ -450,6 +480,7 @@ class Round6MultiFactor(QCAlgorithm):
             chart.add_series(Series("C1", SeriesType.LINE, 0))
             self.add_chart(chart)
         self.last_trade_day = None
+        self.hedge_rows = []
         self.pending_rebalance = False
         self.rec, self.selection_records = {}, []
         self.trade_days, self.all_trade_days = set(), set()
@@ -562,7 +593,10 @@ class Round6MultiFactor(QCAlgorithm):
                 self.rebalance()
                 self.pending_rebalance = False
             return
-        scale = self.risk_scale() if self.cfg["risk"] == "vc15" else 1.0
+        if self.candidate in ("EW94", "EW85"):
+            scale = self.ewma_risk_scale(0.94 if self.candidate == "EW94" else 0.85)
+        else:
+            scale = self.risk_scale() if self.cfg["risk"] == "vc15" else 1.0
         if scale is None:
             return
         hedge, trend = 0.0, None
@@ -586,6 +620,11 @@ class Round6MultiFactor(QCAlgorithm):
             return
         if self.candidate == "B4":
             trigger, multiplier = False, self.multiplier
+        elif self.candidate in PROTECTION_CANDIDATES:
+            trigger = self.update_reference_state()
+            multiplier = 0.5 if trigger else 1.0
+        elif self.candidate in ("EW94", "EW85"):
+            trigger, multiplier = False, 1.0
         else:
             history = self.past_history([self.spy], 1)
             decision_session = history.index.get_level_values(-1)[-1].date() if not history.empty else None
@@ -819,6 +858,16 @@ class Round6MultiFactor(QCAlgorithm):
                     f5_fallback_share=avg([float(r["fallback"]) for r in rows]) if self.cfg["form"] == "F5" else 0.0,
                     fundamental_missing=self.fundamental_missing,
                     fundamental_queries=self.fundamental_queries,
+                    protection_threshold=self.protection_threshold,
+                    protection_first_trigger=self.protection_trigger_date,
+                    protection_first_restore=self.protection_restore_date,
+                    protection_reference_gaps=getattr(self, "reference_data_gaps", 0),
+                    protection_recovery_fraction=self.protection_recovery_fraction if self.candidate in PROTECTION_CANDIDATES else None,
+                    protection_recovery_sessions=self.protection_recovery_sessions if self.candidate in PROTECTION_CANDIDATES else None,
+                    protection_reference_provenance=REFERENCE_PROVENANCE if self.candidate in PROTECTION_CANDIDATES else None,
+                    protection_reference_days=len(REFERENCE_EQUITY) if self.candidate in PROTECTION_CANDIDATES else None,
+                    ewma_annual_vol=getattr(self, "ewma_annual_vol", None),
+                    annual_option_budget=(self.option_book.annual_budget if self.option_book else None),
                     diagnostics_convention="monthly unscaled target books; factor ranks in top max(50,p); TE annual LW252 vs raw DV30")
 
 
@@ -834,6 +883,56 @@ class Round6MultiFactor(QCAlgorithm):
         mkt = returns[:,-1]
         var = mkt.var(ddof=1)
         return float(np.cov(returns[:,:-1] @ list(self.base.values()), mkt)[0,1]/var) if var else None
+
+
+    def ewma_risk_scale(self, decay):
+        """Prior-close, current-basket EWMA volatility estimate, reinitialized on its rolling window."""
+        hist = self.past_history(list(self.base), 253, DataNormalizationMode.ADJUSTED)
+        if hist.empty:
+            self.risk_data_gaps += 1
+            return None
+        names = list(self.base)
+        px = hist["close"].unstack(0).sort_index().reindex(columns=names).to_numpy(float)
+        if px.shape != (253, len(names)) or not np.isfinite(px).all() or (px <= 0).any():
+            self.risk_data_gaps += 1
+            return None
+        weights = np.asarray([self.base[s] for s in names], dtype=float)
+        self.ewma_annual_vol = ewma_annual_volatility(px, weights, decay)
+        if self.ewma_annual_vol is None:
+            self.risk_data_gaps += 1
+            return None
+        return 1.0 if self.ewma_annual_vol <= 0 else min(1.0, self.vol_target / self.ewma_annual_vol)
+
+
+    def update_reference_state(self):
+        """Use the independent F1 reference value at the latest completed session only."""
+        hist = self.past_history([self.spy], 1)
+        if hist.empty:
+            self.reference_data_gaps = getattr(self, "reference_data_gaps", 0) + 1
+            return self.reference_defensive
+        signal_date = hist.index.get_level_values(-1)[-1].date().isoformat()
+        reference = REFERENCE_EQUITY.get(signal_date)
+        if reference is None or not np.isfinite(float(reference)) or float(reference) <= 0:
+            self.reference_data_gaps = getattr(self, "reference_data_gaps", 0) + 1
+            return self.reference_defensive
+        self.reference_nav = float(reference)
+        self.reference_high = max(self.reference_high, self.reference_nav)
+        self.reference_drawdown = 1.0 - self.reference_nav / self.reference_high
+        threshold = self.protection_threshold
+        self.reference_defensive, self.reference_recovery_count, entered, restored = drawdown_state(
+            self.reference_defensive, self.reference_recovery_count,
+            self.reference_drawdown, threshold, self.protection_recovery_fraction,
+            self.protection_recovery_sessions)
+        if entered:
+            self.protection_trigger_date = self.time.date().isoformat()
+        if restored:
+            self.protection_restore_date = self.time.date().isoformat()
+        self.reference_rows.append(dict(date=self.time.date().isoformat(), reference_date=signal_date,
+                                        nav=self.reference_nav, high=self.reference_high,
+                                        drawdown=self.reference_drawdown,
+                                        defensive=self.reference_defensive,
+                                        recovery_count=self.reference_recovery_count))
+        return self.reference_defensive
 
 
     def risk_scale(self):
@@ -946,6 +1045,16 @@ class Round6MultiFactor(QCAlgorithm):
                                  mcap_rank_coverage=len(cap_ranks) / len(names) if names else None)
         self.rec[session]["name_count"] = len(names)
         self.rec[session]["long"] = long / nav if nav > 0 else 0.
+        if self.option_book is not None:
+            option_delta = self.option_book.daily_delta_dollars()
+            option_delta_nav = option_delta / nav if option_delta is not None and nav > 0 else None
+            if option_delta_nav is not None:
+                self.plot("F1 Exposure", "Option Delta", option_delta_nav)
+            self.hedge_rows.append(dict(market_date=self.time.date().isoformat(),
+                                        portfolio_session=session.isoformat(), nav=nav,
+                                        stock_long_weight=self.rec[session]["long"],
+                                        option_delta_dollars=option_delta,
+                                        option_delta_nav=option_delta_nav))
         if self.candidate != "C1_HISTORY":
             # Recorded at the next morning after fills settle; the chart timestamps
             # use that observation time. Log transitions by actual execution date.
@@ -958,7 +1067,10 @@ class Round6MultiFactor(QCAlgorithm):
                     and session not in self.logged_action_days):
                 self.log("F1_ACTION " + json.dumps(rounded(dict(
                     date=session.isoformat(), trigger=self.decision, actual_long=row["long"],
-                    actual_net=row["net"], long_target=self.scale)), allow_nan=False))
+                    actual_net=row["net"], long_target=self.scale,
+                    reference_drawdown=self.reference_drawdown if self.candidate in PROTECTION_CANDIDATES else None,
+                    reference_nav=self.reference_nav if self.candidate in PROTECTION_CANDIDATES else None,
+                    defensive=self.reference_defensive if self.candidate in PROTECTION_CANDIDATES else None)), allow_nan=False))
                 self.logged_action_days.add(session)
         self.log_monthly_holdings(session)
 
@@ -1014,6 +1126,12 @@ class Round6MultiFactor(QCAlgorithm):
         r = nav[1:] / nav[:-1] - 1.0
         bench = self.benchmark_returns(dates)
         rf = bench[self.bil]
+        daily_rows = [[d.isoformat(), float(n), float(ret), float(bil)]
+                      for d, n, ret, bil in zip(dates, nav[1:], r, rf)]
+        for offset in range(0, len(daily_rows), 50):
+            self.log("R6_DAILY " + json.dumps(daily_rows[offset:offset + 50], separators=(",", ":"), allow_nan=False))
+        for offset in range(0, len(self.hedge_rows), 50):
+            self.log("R6_HEDGE " + json.dumps(self.hedge_rows[offset:offset + 50], separators=(",", ":"), allow_nan=False))
         years = len(r) / 252
         average_nav = float(nav.mean())
         def diagnostic_mean(key):

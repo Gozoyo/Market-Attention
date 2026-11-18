@@ -8,9 +8,12 @@ from option_surface import implied_vol
 
 
 class HedgeBook:
-    def __init__(self, algo, spec):
+    def __init__(self, algo, spec, annual_budget=None):
         self.a = algo
         self.kind, self.schedule, self.delta_only = spec
+        self.annual_budget = ANNUAL_GROSS_BUDGET if annual_budget is None else float(annual_budget)
+        if not 0 < self.annual_budget <= 0.10:
+            raise ValueError("Annual option budget must be between zero and ten percent")
         option = algo.add_option("SPY", Resolution.MINUTE, fill_forward=False)
         # Catalog-only selection. Subscribe to the chosen legs on a roll day.
         option.set_filter(lambda u: u.expiration(0, 0).strikes(0, 0).puts_only())
@@ -136,10 +139,10 @@ class HedgeBook:
             return
         outstanding = (sum(x[1] for x in self.virtual) if self.delta_only else
                        sum(max(0, algo.portfolio[syms[0]].quantity) for _,syms in self.active))
-        remaining = ANNUAL_GROSS_BUDGET * nav - self.premium_by_year[today.year]
+        remaining = self.annual_budget * nav - self.premium_by_year[today.year]
         equity = 1. if self.schedule == "volatility" else algo.raw_scale
         size = target_count(self.kind, self.schedule, nav, spot, long_ask, self.beta,
-                            equity, outstanding, remaining, self.stress)
+                            equity, outstanding, remaining, self.stress, self.annual_budget)
         if size <= 0:
             return
         strike = float(legs[0].id.strike_price)
@@ -191,6 +194,42 @@ class HedgeBook:
                                      size, tag="F1 option entry")
         if not self.delta_only:
             self.active[(expiry,tuple(legs))] = True
+
+    def daily_delta_dollars(self):
+        """Mark active option delta against SPY using the latest available mid."""
+        algo = self.a
+        spot = float(algo.securities[algo.spy].price)
+        today = algo.time.date()
+        if spot <= 0:
+            return None
+        total = 0.0
+        expected = observed = 0
+        for expiry, symbols in self.active:
+            tau = (expiry-today).days / 365.0
+            if tau <= 0:
+                continue
+            for symbol in symbols:
+                quantity = float(algo.portfolio[symbol].quantity)
+                if not quantity:
+                    continue
+                expected += 1
+                security = algo.securities[symbol]
+                bid, ask = float(security.bid_price), float(security.ask_price)
+                mid = (bid+ask)/2 if 0 < bid <= ask else float(security.price)
+                if mid <= 0:
+                    continue
+                strike = float(symbol.id.strike_price)
+                diagnostic = implied_vol(mid, spot, strike, 1.0, tau)
+                if diagnostic is None:
+                    continue
+                abs_delta = diagnostic[1]
+                signed_delta = -abs_delta if symbol.id.option_right == OptionRight.PUT else abs_delta
+                total += quantity * CONTRACT_SIZE * spot * signed_delta
+                observed += 1
+        if observed < expected:
+            self.stats["daily_delta_mark_gaps"] += expected-observed
+            return None
+        return total
 
     def on_fill(self, event, order):
         qty = float(event.fill_quantity)

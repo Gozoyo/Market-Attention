@@ -1,5 +1,6 @@
 """Orchestrate the workspace's stable QuantConnect CLI sequentially."""
 import argparse
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
 import hashlib
 import json
@@ -12,9 +13,9 @@ REPO = Path(__file__).resolve().parents[2]
 STRATEGY = REPO / "qc/f1_loss_mitigation"
 PERIODS = {
     "is": "IS", "oos_b": "oosB", "oos_a": "oosA", "oos_c": "oosC",
-    "stress_covid": "covid", "stress_liberation": "lday",
+    "stress_covid": "covid", "stress_liberation": "lday", "all": "all",
 }
-BENCH = {"B0": "", "B1": "_vc7", "B2": "_mf200", "B3": "_vc7_hs50"}
+BENCH = {"B0": "", "B0_METRIC": "", "B1": "_vc7", "B2": "_mf200", "B3": "_vc7_hs50"}
 ADAPTIVE = {
     "M2_VC7": ("M2", "_vc7"),
     "M2_VC10": ("M2", "_vc10"),
@@ -33,7 +34,8 @@ ADAPTIVE = {
 }
 OVERLAYS = (
     "M1 M2 M3 M4 M5 C1 O1 O2 O3 C2 X1 X2_DOLLAR X2_GAS X2_ALL X3 "
-    "X4 X5 X6_SKEW X6_PROB TREND50 X7 B5_VOL B5 H95 HD95 H95_X1 H95_O1 H95_X3"
+    "X4 X5 X6_SKEW X6_PROB TREND50 X7 B5_VOL B5 H95 HD95 H95_X1 H95_O1 H95_X3 "
+    "DD3 DD5 DD5_REC75_3 DD5_REC90_2 EW94 EW85 PUT12 PUT24"
 ).split()
 
 
@@ -54,13 +56,13 @@ def execute(args, candidate, period, multiplier=None):
     folder = args.record / "runs" / candidate / period
     folder.mkdir(parents=True, exist_ok=True)
     state, result = folder / "run.json", folder / "result.json"
-    stem, option, extra = "overlay.py", "", ["signals.py", "hedge_rules.py", "hedge_book.py", "option_surface.py", args.features]
+    stem, option, extra = "overlay.py", "", ["signals.py", "hedge_rules.py", "hedge_book.py", "option_surface.py", "protection_rules.py", args.features]
     params = {}
     source_candidate = candidate
     if candidate in ADAPTIVE:
         adaptive = ADAPTIVE[candidate]
         source_candidate, option = adaptive[:2]
-        stem, extra = "overlay.py", ["signals.py", "hedge_rules.py", "hedge_book.py", "option_surface.py", args.features]
+        stem, extra = "overlay.py", ["signals.py", "hedge_rules.py", "hedge_book.py", "option_surface.py", "protection_rules.py", args.features]
         if len(adaptive) > 2:
             params["m2_cut"] = str(adaptive[2])
     if candidate in BENCH:
@@ -71,9 +73,12 @@ def execute(args, candidate, period, multiplier=None):
         params["candidate"] = "B4" if multiplier is not None else source_candidate
         if multiplier is not None:
             params["multiplier"] = f"{multiplier:.8f}"
+    if candidate.startswith("DD"):
+        extra.append("protection_reference.py")
     run_period = {"c1_scout": "c1Scout"}.get(period, PERIODS.get(period))
     if not run_period:
         raise ValueError(period)
+    backtest_timeout = args.backtest_timeout or (7200 if period == "all" or candidate == "C1_HISTORY" else 1800)
     if args.selection_replay:
         if candidate in BENCH or candidate == "C1_HISTORY":
             raise SystemExit("Use the original monthly universe for primary benchmarks and correlation prehistory")
@@ -86,7 +91,7 @@ def execute(args, candidate, period, multiplier=None):
                "--extra-source", REPO / "qc/round6/factor_lib.py",
                "--name", f"F1 mitigation {candidate} {run_period}",
                "--run-dir", folder, "--parameters", json.dumps(params),
-               "--poll-interval", 8, "--backtest-timeout", 1800]
+               "--poll-interval", 8, "--backtest-timeout", backtest_timeout]
         for source in extra:
             cmd += ["--extra-source", STRATEGY / source]
         call(args.workspace, "scripts/qc_backtest.py", *cmd)
@@ -96,8 +101,7 @@ def execute(args, candidate, period, multiplier=None):
         if not backtest_id:
             raise SystemExit(f"Reconcile cloud state before retrying: {state}")
         call(args.workspace, "scripts/qc_backtest.py", "wait", args.project,
-             backtest_id, "--output", result, "--backtest-timeout",
-             7200 if candidate == "C1_HISTORY" else 1800)
+             backtest_id, "--output", result, "--backtest-timeout", backtest_timeout)
     meta, observed = read(state), read(result)["backtest"]
     expected = {"main.py": hashlib.sha256((STRATEGY / stem).read_text().encode()).hexdigest()}
     for name in [REPO / "qc/round6/factor_lib.py", *(STRATEGY / s for s in extra)]:
@@ -138,6 +142,12 @@ def execute(args, candidate, period, multiplier=None):
     if candidate not in (*BENCH, "C1_HISTORY") and not (folder / "actions_log.json").exists():
         call(args.workspace, "scripts/qc_backtest.py", "logs", args.project,
              meta["backtestId"], "--query", "F1_ACTION", "--output", folder / "actions_log.json")
+    if not (folder / "daily_metrics_log.json").exists():
+        call(args.workspace, "scripts/qc_backtest.py", "logs", args.project,
+             meta["backtestId"], "--query", "R6_DAILY", "--output", folder / "daily_metrics_log.json")
+    if candidate in ("PUT12", "PUT24") and not (folder / "hedge_delta_log.json").exists():
+        call(args.workspace, "scripts/qc_backtest.py", "logs", args.project,
+             meta["backtestId"], "--query", "R6_HEDGE", "--output", folder / "hedge_delta_log.json")
 
 
 def main():
@@ -147,20 +157,36 @@ def main():
     parser.add_argument("--record", type=Path)
     parser.add_argument("--candidate", nargs="+", required=True)
     parser.add_argument("--period", nargs="+", choices=[*PERIODS, "c1_scout"], default=list(PERIODS))
+    parser.add_argument("--jobs", type=int, default=1, help="Concurrent run waits/submissions (1-8); uploads are serialized by qc_backtest.py")
+    parser.add_argument("--backtest-timeout", type=int, help="Override the wait timeout in seconds; continuous runs default to 7200")
     parser.add_argument("--features", type=Path, default=STRATEGY / "feature_payload.py")
     parser.add_argument("--selection-replay", action="store_true", help="Only after replay parity is verified")
     parser.add_argument("--collect-only", action="store_true", help="Fetch result charts for completed runs only")
     parser.add_argument("--matches", type=Path, help="Candidate-to-B4 multiplier JSON")
     args = parser.parse_args()
+    if not 1 <= args.jobs <= 8:
+        raise SystemExit("--jobs must be between 1 and 8")
     args.workspace = args.workspace.resolve()
     args.record = (args.record or args.workspace / "research/f1-loss-mitigation").resolve()
     matches = read(args.matches) if args.matches else {}
+    tasks = []
     for candidate in args.candidate:
         multiplier = 1.0 if candidate == "B4_PARITY" else (matches.get(candidate.removeprefix("B4_")) if candidate.startswith("B4_") else None)
         if multiplier is None and candidate not in [*BENCH, *OVERLAYS, *ADAPTIVE, "C1_HISTORY"]:
             raise SystemExit(f"Unknown candidate or missing match: {candidate}")
         for period in args.period:
+            tasks.append((candidate, period, multiplier))
+    if args.jobs == 1:
+        for candidate, period, multiplier in tasks:
             execute(args, candidate, period, multiplier)
+    else:
+        with ThreadPoolExecutor(max_workers=args.jobs) as pool:
+            futures = {pool.submit(execute, args, candidate, period, multiplier): (candidate, period)
+                       for candidate, period, multiplier in tasks}
+            for future in as_completed(futures):
+                candidate, period = futures[future]
+                future.result()
+                print(f"Completed collection: {candidate}/{period}", flush=True)
 
 
 if __name__ == "__main__":

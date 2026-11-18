@@ -840,6 +840,10 @@ class Round6MultiFactor(QCAlgorithm):
         r = nav[1:] / nav[:-1] - 1.0
         bench = self.benchmark_returns(dates)
         rf = bench[self.bil]
+        daily_rows = [[d.isoformat(), float(n), float(ret), float(bil)]
+                      for d, n, ret, bil in zip(dates, nav[1:], r, rf)]
+        for offset in range(0, len(daily_rows), 50):
+            self.log("R6_DAILY " + json.dumps(daily_rows[offset:offset + 50], separators=(",", ":"), allow_nan=False))
         years = len(r) / 252
         average_nav = float(nav.mean())
         def diagnostic_mean(key):
