@@ -1,0 +1,119 @@
+parameter,base_value,neighbour_value,label,compared_with,period,annualised_return,sharpe,max_drawdown,annualised_return_minus_base,sharpe_minus_base,sharpe_minus_base_ci_low,sharpe_minus_base_ci_high,max_drawdown_minus_base,interval_excludes_zero
+reference,,,F1,,2000-01 to 2009-12,0.002738,0.0641,0.513307,,,,,,
+reference,,,F1,,2009-08 to 2014-12,0.125759,0.8939,0.163776,,,,,,
+reference,,,F1,,2015-01 to 2019-12,0.168995,1.0936,0.190212,,,,,,
+reference,,,F1,,2020-01 to 2026-10,0.190435,0.9718,0.228413,,,,,,
+reference,,,F1,,2000–2014 (linked),0.036188,0.291,0.513307,,,,,,
+reference,,,F1,,2015–2026 (linked),0.181321,1.0178,0.228413,,,,,,
+reference,,,F1,,Full period 2000–2026 (linked),0.097835,0.6182,0.513307,,,,,,
+Stock pool: the N stocks with the highest average dollar volume are the candidates,50,40,NP40,F1,2000-01 to 2009-12,-0.005653,0.0083,0.503394,-0.008391,-0.0558,-0.1758,0.0567,-0.009913,False
+Stock pool: the N stocks with the highest average dollar volume are the candidates,50,40,NP40,F1,2009-08 to 2014-12,0.126889,0.8998,0.178283,0.00113,0.006,-0.0595,0.0761,0.014507,False
+Stock pool: the N stocks with the highest average dollar volume are the candidates,50,40,NP40,F1,2015-01 to 2019-12,0.160692,1.0622,0.188747,-0.008303,-0.0314,-0.1377,0.0721,-0.001465,False
+Stock pool: the N stocks with the highest average dollar volume are the candidates,50,40,NP40,F1,2020-01 to 2026-10,0.185771,0.949,0.242739,-0.004664,-0.0227,-0.0999,0.0551,0.014326,False
+Stock pool: the N stocks with the highest average dollar volume are the candidates,50,40,NP40,F1,2000–2014 (linked),0.033088,0.2719,0.503394,-0.0031,-0.0191,-0.0988,0.0625,-0.009913,False
+Stock pool: the N stocks with the highest average dollar volume are the candidates,50,40,NP40,F1,2015–2026 (linked),0.175101,0.9906,0.242739,-0.006221,-0.0272,-0.0876,0.0343,0.014326,False
+Stock pool: the N stocks with the highest average dollar volume are the candidates,50,40,NP40,F1,Full period 2000–2026 (linked),0.093449,0.5953,0.503394,-0.004386,-0.0229,-0.075,0.0296,-0.009913,False
+Stock pool: the N stocks with the highest average dollar volume are the candidates,50,75,NP75,F1,2000-01 to 2009-12,0.000811,0.0513,0.477099,-0.001927,-0.0128,-0.1045,0.0756,-0.036208,False
+Stock pool: the N stocks with the highest average dollar volume are the candidates,50,75,NP75,F1,2009-08 to 2014-12,0.134051,0.95,0.169509,0.008291,0.0561,-0.0595,0.1799,0.005733,False
+Stock pool: the N stocks with the highest average dollar volume are the candidates,50,75,NP75,F1,2015-01 to 2019-12,0.153888,1.0232,0.192974,-0.015106,-0.0704,-0.1901,0.046,0.002762,False
+Stock pool: the N stocks with the highest average dollar volume are the candidates,50,75,NP75,F1,2020-01 to 2026-10,0.179798,0.9269,0.233069,-0.010637,-0.0449,-0.2424,0.1427,0.004656,False
+Stock pool: the N stocks with the highest average dollar volume are the candidates,50,75,NP75,F1,2000–2014 (linked),0.04123,0.3236,0.477099,0.005042,0.0327,-0.0378,0.1019,-0.036208,False
+Stock pool: the N stocks with the highest average dollar volume are the candidates,50,75,NP75,F1,2015–2026 (linked),0.168772,0.9625,0.233069,-0.01255,-0.0553,-0.1834,0.0649,0.004656,False
+Stock pool: the N stocks with the highest average dollar volume are the candidates,50,75,NP75,F1,Full period 2000–2026 (linked),0.095647,0.6095,0.477099,-0.002188,-0.0088,-0.0779,0.0618,-0.036208,False
+Sell buffer: a holding is kept while its composite score ranks in the top N,30,20,NB20,F1,2000-01 to 2009-12,-0.022319,-0.0999,0.506104,-0.025057,-0.164,-0.2848,-0.0493,-0.007203,True
+Sell buffer: a holding is kept while its composite score ranks in the top N,30,20,NB20,F1,2009-08 to 2014-12,0.128315,0.9053,0.166871,0.002555,0.0114,-0.0784,0.1101,0.003096,False
+Sell buffer: a holding is kept while its composite score ranks in the top N,30,20,NB20,F1,2015-01 to 2019-12,0.16561,1.0741,0.195134,-0.003384,-0.0195,-0.1166,0.0836,0.004922,False
+Sell buffer: a holding is kept while its composite score ranks in the top N,30,20,NB20,F1,2020-01 to 2026-10,0.173756,0.8952,0.24111,-0.016679,-0.0765,-0.2748,0.1144,0.012697,False
+Sell buffer: a holding is kept while its composite score ranks in the top N,30,20,NB20,F1,2000–2014 (linked),0.024844,0.218,0.506104,-0.011344,-0.073,-0.1503,0.0006,-0.007203,False
+Sell buffer: a holding is kept while its composite score ranks in the top N,30,20,NB20,F1,2015–2026 (linked),0.170305,0.9645,0.24111,-0.011017,-0.0533,-0.1804,0.0654,0.012697,False
+Sell buffer: a holding is kept while its composite score ranks in the top N,30,20,NB20,F1,Full period 2000–2026 (linked),0.086601,0.5524,0.506104,-0.011234,-0.0659,-0.1381,0.0036,-0.007203,False
+Sell buffer: a holding is kept while its composite score ranks in the top N,30,45,NB45,F1,2000-01 to 2009-12,-0.011157,-0.031,0.501232,-0.013895,-0.0951,-0.2597,0.0656,-0.012075,False
+Sell buffer: a holding is kept while its composite score ranks in the top N,30,45,NB45,F1,2009-08 to 2014-12,0.129881,0.9243,0.170208,0.004121,0.0305,-0.0857,0.1468,0.006433,False
+Sell buffer: a holding is kept while its composite score ranks in the top N,30,45,NB45,F1,2015-01 to 2019-12,0.170438,1.1148,0.188663,0.001443,0.0212,-0.0539,0.0979,-0.001549,False
+Sell buffer: a holding is kept while its composite score ranks in the top N,30,45,NB45,F1,2020-01 to 2026-10,0.19659,1.0061,0.227995,0.006155,0.0343,-0.0731,0.1463,-0.000418,False
+Sell buffer: a holding is kept while its composite score ranks in the top N,30,45,NB45,F1,2000–2014 (linked),0.026584,0.2308,0.501232,-0.009604,-0.0601,-0.1825,0.051,-0.012075,False
+Sell buffer: a holding is kept while its composite score ranks in the top N,30,45,NB45,F1,2015–2026 (linked),0.185461,1.0464,0.227995,0.004139,0.0286,-0.0464,0.1016,-0.000418,False
+Sell buffer: a holding is kept while its composite score ranks in the top N,30,45,NB45,F1,Full period 2000–2026 (linked),0.09382,0.6003,0.501232,-0.004015,-0.0179,-0.0904,0.0518,-0.012075,False
+"Dollar-volume lookback, trading days",63,42,ND42,F1,2000-01 to 2009-12,-0.002451,0.03,0.498308,-0.005189,-0.034,-0.1376,0.0599,-0.014999,False
+"Dollar-volume lookback, trading days",63,42,ND42,F1,2009-08 to 2014-12,0.129026,0.9164,0.168887,0.003267,0.0225,-0.02,0.0708,0.005111,False
+"Dollar-volume lookback, trading days",63,42,ND42,F1,2015-01 to 2019-12,0.169457,1.1048,0.195087,0.000463,0.0111,-0.0967,0.127,0.004875,False
+"Dollar-volume lookback, trading days",63,42,ND42,F1,2020-01 to 2026-10,0.18288,0.9366,0.236704,-0.007555,-0.0351,-0.1335,0.0528,0.008291,False
+"Dollar-volume lookback, trading days",63,42,ND42,F1,2000–2014 (linked),0.034953,0.2835,0.498308,-0.001235,-0.0075,-0.0769,0.0596,-0.014999,False
+"Dollar-volume lookback, trading days",63,42,ND42,F1,2015–2026 (linked),0.177186,1.0005,0.236704,-0.004136,-0.0173,-0.0912,0.0515,0.008291,False
+"Dollar-volume lookback, trading days",63,42,ND42,F1,Full period 2000–2026 (linked),0.095408,0.6058,0.498308,-0.002427,-0.0124,-0.0632,0.0358,-0.014999,False
+"Dollar-volume lookback, trading days",63,126,ND126,F1,2000-01 to 2009-12,0.007842,0.0967,0.49968,0.005104,0.0326,-0.0374,0.1034,-0.013627,False
+"Dollar-volume lookback, trading days",63,126,ND126,F1,2009-08 to 2014-12,0.12313,0.8725,0.188305,-0.002629,-0.0214,-0.0947,0.0521,0.02453,False
+"Dollar-volume lookback, trading days",63,126,ND126,F1,2015-01 to 2019-12,0.152595,1.0078,0.185724,-0.016399,-0.0858,-0.2254,0.0431,-0.004488,False
+"Dollar-volume lookback, trading days",63,126,ND126,F1,2020-01 to 2026-10,0.190061,0.9692,0.227573,-0.000374,-0.0026,-0.0804,0.0695,-0.00084,False
+"Dollar-volume lookback, trading days",63,126,ND126,F1,2000–2014 (linked),0.039449,0.3118,0.49968,0.003261,0.0208,-0.0327,0.0755,-0.013627,False
+"Dollar-volume lookback, trading days",63,126,ND126,F1,2015–2026 (linked),0.174072,0.982,0.227573,-0.007249,-0.0357,-0.1059,0.032,-0.00084,False
+"Dollar-volume lookback, trading days",63,126,ND126,F1,Full period 2000–2026 (linked),0.096785,0.613,0.49968,-0.00105,-0.0053,-0.0492,0.0389,-0.013627,False
+Name cap: maximum weight of one stock,20%,15%,CP15,F1@10bp,2015-01 to 2019-12,0.169608,1.1005,0.184995,0.000692,0.0074,-0.0412,0.0553,-0.005149,False
+Name cap: maximum weight of one stock,20%,15%,CP15,F1@10bp,2020-01 to 2026-10,0.199448,1.0212,0.219636,0.009144,0.05,-0.0201,0.1197,-0.008726,False
+Name cap: maximum weight of one stock,20%,15%,CP15,F1@10bp,2015–2026 (linked),0.186738,1.0505,0.219636,0.005526,0.0333,-0.0146,0.0814,-0.008726,False
+Name cap: maximum weight of one stock,20%,10%,CP10,F1@10bp,2015-01 to 2019-12,0.161786,1.0603,0.184329,-0.007129,-0.0328,-0.1509,0.0813,-0.005815,False
+Name cap: maximum weight of one stock,20%,10%,CP10,F1@10bp,2020-01 to 2026-10,0.19839,1.0155,0.229162,0.008086,0.0443,-0.0989,0.1882,0.000799,False
+Name cap: maximum weight of one stock,20%,10%,CP10,F1@10bp,2015–2026 (linked),0.182773,1.031,0.229162,0.001561,0.0138,-0.0835,0.1142,0.000799,False
+Volatility cap: target for the annualised volatility of the basket,15%,12.5%,VT125,F1,2000-01 to 2009-12,0.00629,0.078,0.435735,0.003552,0.0139,-0.0347,0.0623,-0.077572,False
+Volatility cap: target for the annualised volatility of the basket,15%,12.5%,VT125,F1,2009-08 to 2014-12,0.112348,0.8967,0.137218,-0.013412,0.0028,-0.0814,0.0777,-0.026558,False
+Volatility cap: target for the annualised volatility of the basket,15%,12.5%,VT125,F1,2015-01 to 2019-12,0.144229,1.027,0.167593,-0.024766,-0.0666,-0.1712,0.0355,-0.022619,False
+Volatility cap: target for the annualised volatility of the basket,15%,12.5%,VT125,F1,2020-01 to 2026-10,0.170605,1.0062,0.193887,-0.01983,0.0345,-0.0169,0.0905,-0.034526,False
+Volatility cap: target for the annualised volatility of the basket,15%,12.5%,VT125,F1,2000–2014 (linked),0.035761,0.31,0.435735,-0.000427,0.0191,-0.0218,0.0599,-0.077572,False
+Volatility cap: target for the annualised volatility of the basket,15%,12.5%,VT125,F1,2015–2026 (linked),0.159378,1.0147,0.193887,-0.021943,-0.0031,-0.0613,0.0517,-0.034526,False
+Volatility cap: target for the annualised volatility of the basket,15%,12.5%,VT125,F1,Full period 2000–2026 (linked),0.088547,0.6264,0.435735,-0.009288,0.0082,-0.0265,0.0433,-0.077572,False
+Volatility cap: target for the annualised volatility of the basket,15%,20%,VT20,F1,2000-01 to 2009-12,-0.007518,0.0294,0.610087,-0.010256,-0.0346,-0.1126,0.0411,0.09678,False
+Volatility cap: target for the annualised volatility of the basket,15%,20%,VT20,F1,2009-08 to 2014-12,0.144623,0.9032,0.188505,0.018863,0.0093,-0.0883,0.109,0.024729,False
+Volatility cap: target for the annualised volatility of the basket,15%,20%,VT20,F1,2015-01 to 2019-12,0.198888,1.1452,0.219137,0.029894,0.0516,-0.0522,0.151,0.028925,False
+Volatility cap: target for the annualised volatility of the basket,15%,20%,VT20,F1,2020-01 to 2026-10,0.231684,0.9659,0.295574,0.041249,-0.0059,-0.0723,0.0596,0.06716,False
+Volatility cap: target for the annualised volatility of the basket,15%,20%,VT20,F1,2000–2014 (linked),0.034653,0.2617,0.610087,-0.001535,-0.0293,-0.0921,0.034,0.09678,False
+Volatility cap: target for the annualised volatility of the basket,15%,20%,VT20,F1,2015–2026 (linked),0.217708,1.0236,0.295574,0.036387,0.0058,-0.0638,0.0766,0.06716,False
+Volatility cap: target for the annualised volatility of the basket,15%,20%,VT20,F1,Full period 2000–2026 (linked),0.111695,0.6073,0.610087,0.01386,-0.0109,-0.0581,0.036,0.09678,False
+Mid-month threshold: change in the exposure coefficient that triggers a trade between monthly rebalances,0.10,0.05,BD05,F1,2000-01 to 2009-12,0.007552,0.0945,0.481562,0.004814,0.0304,-0.0142,0.0809,-0.031745,False
+Mid-month threshold: change in the exposure coefficient that triggers a trade between monthly rebalances,0.10,0.05,BD05,F1,2009-08 to 2014-12,0.122158,0.8735,0.172847,-0.003602,-0.0204,-0.0554,0.0126,0.009071,False
+Mid-month threshold: change in the exposure coefficient that triggers a trade between monthly rebalances,0.10,0.05,BD05,F1,2015-01 to 2019-12,0.168677,1.0976,0.184519,-0.000317,0.004,-0.0487,0.0525,-0.005693,False
+Mid-month threshold: change in the exposure coefficient that triggers a trade between monthly rebalances,0.10,0.05,BD05,F1,2020-01 to 2026-10,0.191267,0.9853,0.233753,0.000831,0.0135,-0.0346,0.0596,0.00534,False
+Mid-month threshold: change in the exposure coefficient that triggers a trade between monthly rebalances,0.10,0.05,BD05,F1,2000–2014 (linked),0.038839,0.3091,0.481562,0.002651,0.0181,-0.0152,0.0555,-0.031745,False
+Mid-month threshold: change in the exposure coefficient that triggers a trade between monthly rebalances,0.10,0.05,BD05,F1,2015–2026 (linked),0.181662,1.0278,0.233753,0.000341,0.0101,-0.0257,0.0442,0.00534,False
+Mid-month threshold: change in the exposure coefficient that triggers a trade between monthly rebalances,0.10,0.05,BD05,F1,Full period 2000–2026 (linked),0.099545,0.6325,0.481562,0.001709,0.0142,-0.0096,0.0395,-0.031745,False
+Mid-month threshold: change in the exposure coefficient that triggers a trade between monthly rebalances,0.10,0.20,BD20,F1,2000-01 to 2009-12,0.00093,0.053,0.478118,-0.001808,-0.011,-0.0797,0.0617,-0.035189,False
+Mid-month threshold: change in the exposure coefficient that triggers a trade between monthly rebalances,0.10,0.20,BD20,F1,2009-08 to 2014-12,0.128851,0.9035,0.16831,0.003092,0.0096,-0.0517,0.0737,0.004535,False
+Mid-month threshold: change in the exposure coefficient that triggers a trade between monthly rebalances,0.10,0.20,BD20,F1,2015-01 to 2019-12,0.167389,1.0732,0.190121,-0.001606,-0.0204,-0.0673,0.0273,-9.1e-05,False
+Mid-month threshold: change in the exposure coefficient that triggers a trade between monthly rebalances,0.10,0.20,BD20,F1,2020-01 to 2026-10,0.202565,1.0244,0.208702,0.01213,0.0526,-0.0452,0.1566,-0.019711,False
+Mid-month threshold: change in the exposure coefficient that triggers a trade between monthly rebalances,0.10,0.20,BD20,F1,2000–2014 (linked),0.036218,0.2898,0.478118,3e-05,-0.0012,-0.0539,0.0535,-0.035189,False
+Mid-month threshold: change in the exposure coefficient that triggers a trade between monthly rebalances,0.10,0.20,BD20,F1,2015–2026 (linked),0.187563,1.0418,0.208702,0.006242,0.024,-0.0392,0.0895,-0.019711,False
+Mid-month threshold: change in the exposure coefficient that triggers a trade between monthly rebalances,0.10,0.20,BD20,F1,Full period 2000–2026 (linked),0.100407,0.6287,0.478118,0.002571,0.0104,-0.0304,0.0544,-0.035189,False
+reference,,,F2,,2000-01 to 2009-12,0.01999,0.1855,0.369427,,,,,,
+reference,,,F2,,2009-08 to 2014-12,0.087178,0.7228,0.15079,,,,,,
+reference,,,F2,,2015-01 to 2019-12,0.153902,1.2259,0.141406,,,,,,
+reference,,,F2,,2020-01 to 2026-10,0.157614,0.9215,0.188465,,,,,,
+reference,,,F2,,2000–2014 (linked),0.034908,0.3179,0.369427,,,,,,
+reference,,,F2,,2015–2026 (linked),0.156043,1.0327,0.188465,,,,,,
+reference,,,F2,,Full period 2000–2026 (linked),0.086665,0.644,0.369427,,,,,,
+Share of the F1 exposure kept while the switch is on,50%,75%,K75,F2,2000-01 to 2009-12,0.011724,0.1188,0.445003,-0.008266,-0.0667,-0.1781,0.0412,0.075575,False
+Share of the F1 exposure kept while the switch is on,50%,75%,K75,F2,2009-08 to 2014-12,0.106545,0.821,0.151751,0.019368,0.0982,-0.0235,0.2165,0.000962,False
+Share of the F1 exposure kept while the switch is on,50%,75%,K75,F2,2015-01 to 2019-12,0.161829,1.1675,0.165924,0.007927,-0.0584,-0.2441,0.1035,0.024517,False
+Share of the F1 exposure kept while the switch is on,50%,75%,K75,F2,2020-01 to 2026-10,0.174342,0.9592,0.208337,0.016728,0.0377,-0.0682,0.1406,0.019872,False
+Share of the F1 exposure kept while the switch is on,50%,75%,K75,F2,2000–2014 (linked),0.0359,0.3068,0.445003,0.000992,-0.0111,-0.0988,0.0762,0.075575,False
+Share of the F1 exposure kept while the switch is on,50%,75%,K75,F2,2015–2026 (linked),0.169035,1.0367,0.208337,0.012991,0.004,-0.0851,0.0922,0.019872,False
+Share of the F1 exposure kept while the switch is on,50%,75%,K75,F2,Full period 2000–2026 (linked),0.092617,0.6376,0.445003,0.005952,-0.0064,-0.0697,0.058,0.075575,False
+Share of the F1 exposure kept while the switch is on,50%,25%,K25,F2,2000-01 to 2009-12,0.027551,0.2592,0.286677,0.007561,0.0737,-0.0612,0.218,-0.08275,False
+Share of the F1 exposure kept while the switch is on,50%,25%,K25,F2,2009-08 to 2014-12,0.067806,0.5991,0.190384,-0.019371,-0.1237,-0.2631,0.0076,0.039594,False
+Share of the F1 exposure kept while the switch is on,50%,25%,K25,F2,2015-01 to 2019-12,0.145307,1.2446,0.121259,-0.008595,0.0187,-0.1727,0.2348,-0.020147,False
+Share of the F1 exposure kept while the switch is on,50%,25%,K25,F2,2020-01 to 2026-10,0.14053,0.8514,0.168944,-0.017084,-0.07,-0.1898,0.0463,-0.019521,False
+Share of the F1 exposure kept while the switch is on,50%,25%,K25,F2,2000–2014 (linked),0.033278,0.3189,0.286677,-0.00163,0.001,-0.1025,0.1093,-0.08275,False
+Share of the F1 exposure kept while the switch is on,50%,25%,K25,F2,2015–2026 (linked),0.142548,0.9931,0.168944,-0.013495,-0.0396,-0.1418,0.0613,-0.019521,False
+Share of the F1 exposure kept while the switch is on,50%,25%,K25,F2,Full period 2000–2026 (linked),0.080101,0.6282,0.286677,-0.006563,-0.0158,-0.0916,0.0576,-0.08275,False
+Averaging window of the credit spread,12 months,6 months,CR6,F2,2000-01 to 2009-12,0.006106,0.0716,0.392174,-0.013884,-0.1139,-0.2458,0.0042,0.022747,False
+Averaging window of the credit spread,12 months,6 months,CR6,F2,2009-08 to 2014-12,0.097255,0.827,0.1212,0.010077,0.1042,-0.1184,0.349,-0.02959,False
+Averaging window of the credit spread,12 months,6 months,CR6,F2,2015-01 to 2019-12,0.121003,0.9645,0.175244,-0.032899,-0.2614,-0.5175,-0.0602,0.033838,True
+Averaging window of the credit spread,12 months,6 months,CR6,F2,2020-01 to 2026-10,0.172523,1.0117,0.153467,0.014909,0.0902,-0.098,0.2765,-0.034997,False
+Averaging window of the credit spread,12 months,6 months,CR6,F2,2000–2014 (linked),0.028923,0.2729,0.392174,-0.005985,-0.0449,-0.1603,0.0693,0.022747,False
+Averaging window of the credit spread,12 months,6 months,CR6,F2,2015–2026 (linked),0.150455,0.9903,0.175244,-0.005588,-0.0423,-0.1922,0.1039,-0.01322,False
+Averaging window of the credit spread,12 months,6 months,CR6,F2,Full period 2000–2026 (linked),0.080835,0.6042,0.392174,-0.00583,-0.0399,-0.1317,0.0541,0.022747,False
+Averaging window of the credit spread,12 months,24 months,CR24,F2,2000-01 to 2009-12,0.030355,0.274,0.317146,0.010366,0.0884,-0.0579,0.2396,-0.052282,False
+Averaging window of the credit spread,12 months,24 months,CR24,F2,2009-08 to 2014-12,0.105544,0.8277,0.147865,0.018367,0.1049,-0.0642,0.2813,-0.002924,False
+Averaging window of the credit spread,12 months,24 months,CR24,F2,2015-01 to 2019-12,0.128398,1.0628,0.150308,-0.025504,-0.1631,-0.4253,0.067,0.008902,False
+Averaging window of the credit spread,12 months,24 months,CR24,F2,2020-01 to 2026-10,0.152366,0.9049,0.174654,-0.005248,-0.0165,-0.217,0.1891,-0.013811,False
+Averaging window of the credit spread,12 months,24 months,CR24,F2,2000–2014 (linked),0.048547,0.4258,0.317146,0.013639,0.1079,-0.0028,0.2243,-0.052282,False
+Averaging window of the credit spread,12 months,24 months,CR24,F2,2015–2026 (linked),0.14217,0.9601,0.174654,-0.013873,-0.0725,-0.2245,0.0774,-0.013811,False
+Averaging window of the credit spread,12 months,24 months,CR24,F2,Full period 2000–2026 (linked),0.088838,0.6668,0.317146,0.002173,0.0228,-0.0675,0.1139,-0.052282,False
