@@ -27,6 +27,7 @@ Round 8 is the version we hand in: the strategy **F2**, the final research repor
 |---|---|
 | Final research report | [final_report/paper.pdf](final_report/paper.pdf), `final_report/paper.docx`, `final_report/paper.md` |
 | Tables and figures of the report | `final_report/tables/` (T1–T16, with CSVs and source lines), `final_report/figures/` (F1–F8) |
+| Final presentation | `final_presentation/` |
 | Delivered code (QuantConnect project `R8 F2 Final`, id 40169823) | `round8/code/main.py`, notes in `round8/code/README.md` |
 | Round 8 notes: results, how to reproduce, what changed since Round 7 | `round8/README.md` |
 
