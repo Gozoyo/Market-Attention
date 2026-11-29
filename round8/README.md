@@ -13,6 +13,7 @@ Set on 29 November 2026. Round 8 is the version we hand in: the strategy **F2**,
 |---|---|
 | `final_report/paper.pdf`, `paper.docx`, `paper.md` | The final research report |
 | `final_report/tables/`, `final_report/figures/` | Tables of the report (T1–T16, with CSVs and source lines) and figures (F1–F8) |
+| `final_presentation/Math585_Final_Presentation.pptx` | The final presentation file (23 slides) |
 | `round8/code/main.py` | The delivered code, identical to the QuantConnect project `R8 F2 Final` (id 40169823); notes in `round8/code/README.md` |
 
 The day-by-day research log of Rounds 7 and 8 (protocols, every attempt including the ones that failed, the research ledger, the independent overfitting audit, the acceptance record of this round) is written in Chinese and kept in the Chinese repository. Sections 7 to 9 of the report summarise it in English.
