@@ -18,6 +18,22 @@ The three combined leaders use no stop-loss. F1.5 earned **9.51% annualized** wi
 
 The [course-window comparison](results_short_overlay/guidelines.md) applies the required dates to these three overlays and lists the archived standalone F1 results. All three overlays met both stress-return thresholds. They missed the Sharpe and recovery-duration thresholds in the 2022 window.
 
+### Category leaders by testing window
+
+Each cell shows **period return / Sharpe above BIL / maximum drawdown**. The overlay tests use the same rules as the full-period comparison.
+
+| Testing window | F1.5, best combined Sharpe | Dynamic 15% / 7%, highest combined return | Fixed 7% / 7%, smallest drawdown | F1 15%, highest standalone return | F1 7%, highest standalone Sharpe |
+|---|---:|---:|---:|---:|---:|
+| Training, 2015–2019 | — | — | — | +118.7% / 1.09 / 19.00% | +47.4% / 0.89 / 9.90% |
+| Partial training, 2018–2019 | +15.12% / 0.90 / 4.67% | +12.27% / 0.43 / 12.31% | +6.99% / 0.39 / 3.25% | +25.68% / 0.70 / 19.02% † | +12.81% / 0.57 / 9.91% † |
+| A, Jan–Jul 2024 | +11.31% / 2.02 / 3.82% | +17.71% / 2.32 / 6.36% | +6.87% / 1.79 / 0.92% | +23.8% / 2.37 / 9.30% | +13.0% / 2.60 / 3.40% |
+| B, Apr–Oct 2022 | −4.51% / −2.13 / 4.57% | −5.42% / −1.47 / 7.17% | −0.83% / −0.66 / 1.66% | −12.1% / −1.72 / 13.00% | −5.6% / −1.78 / 5.90% |
+| C, May–Nov 2026 | +4.02% / 0.58 / 4.60% | +7.72% / 0.96 / 5.50% | +2.69% / 0.41 / 1.40% | +10.7% / 1.05 / 7.90% | +5.2% / 0.86 / 3.60% |
+| COVID stress, Feb–Aug 2020 | +9.04% / 2.08 / 3.72% | +3.32% / 0.53 / 10.04% | +1.84% / 0.70 / 2.23% | +10.98% / 1.30 / 7.26% | +4.13% / 0.82 / 8.45% † |
+| Liberation Day stress, Jan–Jul 2025 | +1.51% / −0.13 / 4.57% | −0.95% / −0.43 / 8.50% | −0.35% / −0.90 / 1.75% | +3.79% / 0.28 / 13.16% | +0.99% / −0.24 / 5.59% † |
+
+Historical short-availability data begins in 2018, so the overlays have a separate partial-training row. The standalone F1 columns use archived window backtests except where marked †. Those cells use the continuous equity curves for [15% F1](research/ethan2/combined_book/runs/sleeve_marks.csv) and [7% F1](research/ethan2/combined_book/runs/round63_vc7/sleeve_marks.csv).
+
 ## Project background
 
 Daily-bar backtests. The universe is each day's S&P 500 constituents at that time. Signals use the close of day t and trades fill at the close of day t+1. Parameters are set using only the 2015–2019 training period, and the strategy runs unchanged from 2020 onward.
