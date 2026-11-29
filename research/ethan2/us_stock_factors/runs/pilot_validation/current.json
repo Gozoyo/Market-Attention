@@ -1,0 +1,104 @@
+{
+  "backtest": {
+    "note": "",
+    "name": "US stock factors 2015 pilot validation",
+    "organizationId": "e3a15592dbe2edf951f72e5646f79de2",
+    "projectId": 39649459,
+    "completed": false,
+    "optimizationId": null,
+    "backtestId": "92eba9cc870290936e8762cdb42b2b41",
+    "tradeableDates": 573,
+    "researchGuide": {
+      "minutes": 4,
+      "backtestCount": 6,
+      "parameters": 55
+    },
+    "backtestStart": "2013-11-01 00:00:00",
+    "backtestEnd": "2016-02-11 23:59:59",
+    "created": "2026-11-27 04:54:53",
+    "snapshotId": 40066794,
+    "status": "In Progress...",
+    "error": null,
+    "stacktrace": null,
+    "progress": 0.953,
+    "hasInitializeError": false,
+    "charts": {
+      "Strategy Equity": {
+        "name": "Strategy Equity"
+      },
+      "Benchmark": {
+        "name": "Benchmark"
+      },
+      "Portfolio Margin": {
+        "name": "Portfolio Margin"
+      },
+      "Assets Sales Volume": {
+        "name": "Assets Sales Volume"
+      },
+      "Drawdown": {
+        "name": "Drawdown"
+      },
+      "Portfolio Turnover": {
+        "name": "Portfolio Turnover"
+      },
+      "Exposure": {
+        "name": "Exposure"
+      },
+      "Capacity": {
+        "name": "Capacity"
+      }
+    },
+    "parameterSet": [],
+    "rollingWindow": null,
+    "runtimeStatistics": {
+      "Equity": "$100,000.00",
+      "Fees": "-$0.00",
+      "Holdings": "$0.00",
+      "Net Profit": "$0.00",
+      "Probabilistic Sharpe Ratio": "0%",
+      "Return": "0.00 %",
+      "Unrealized": "$0.00",
+      "Volume": "$0.00"
+    },
+    "statistics": {},
+    "totalPerformance": null,
+    "nodeName": "B2-8 node 6854bb35",
+    "outOfSampleMaxEndDate": null,
+    "outOfSampleDays": null,
+    "analysis": [
+      {
+        "name": "AlgorithmSpeedAnalysis / HistoryRequestLoad",
+        "issue": "Most of the data being processed comes from history requests.",
+        "sample": "100% of the data points processed recently were served by history requests.",
+        "solutions": [
+          "Avoid issuing history requests on every data update; maintain the data incrementally with rolling windows or consolidators instead.",
+          "Warm up indicators with the automatic indicator warm-up or the algorithm warm-up period instead of history requests.",
+          "Reduce the period or resolution of the history requests."
+        ]
+      },
+      {
+        "name": "AlgorithmSpeedAnalysis / SlowExecution",
+        "issue": "The algorithm is running below 40k data points per second.",
+        "sample": "Processing 8.0k data points per second recently (8.0k average); 88% complete after 2m, about 21s remaining at the recent pace.",
+        "solutions": [
+          "Review the algorithm code for inefficiencies.",
+          "To see where the execution time is spent, set the `performance_sample_period` setting, like `self.settings.performance_sample_period = timedelta(days=1)`, and rerun to get a \"Performance\" time-breakdown chart.",
+          "If there is a universe, reduce its size.",
+          "Reduce the data resolution.",
+          "If the algorithm is training a model, reduce the amount of training data or reduce the number of epochs in the training process.",
+          "If the projected runtime is not acceptable, stop the backtest, apply the changes above, and run it again."
+        ]
+      }
+    ],
+    "serverStatistics": {
+      "CPU Usage": "139.4%",
+      "Used RAM (MB)": "3442",
+      "Total RAM (MB)": "8192",
+      "Hostname": "BACKTESTING-com-92eba9cc870290936e8762cdb42b2b41",
+      "LEAN Version": "v2.5.0.0.18288",
+      "Up Time": "0d 00:02:37"
+    }
+  },
+  "success": true,
+  "projectUrl": "https://www.quantconnect.com/project/39649459"
+}

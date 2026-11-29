@@ -1,0 +1,54 @@
+{
+  "backtest": {
+    "note": null,
+    "name": "Short book | 7 percent cap | 3x volatility stop | 2018-2026",
+    "organizationId": "e3a15592dbe2edf951f72e5646f79de2",
+    "projectId": 39649459,
+    "completed": false,
+    "optimizationId": null,
+    "backtestId": "85e8220740e58fab2a31bf76a37a5c1f",
+    "tradeableDates": 0,
+    "researchGuide": {
+      "minutes": 33,
+      "backtestCount": 51,
+      "parameters": 237
+    },
+    "backtestStart": "2026-11-29 15:22:11",
+    "backtestEnd": "2026-11-29 15:22:11",
+    "created": "2026-11-29 15:22:11",
+    "snapshotId": 40187257,
+    "status": "In Queue...",
+    "error": null,
+    "stacktrace": null,
+    "progress": 0,
+    "hasInitializeError": false,
+    "charts": {
+      "Strategy Equity": {
+        "name": "Strategy Equity"
+      },
+      "Benchmark": {
+        "name": "Benchmark"
+      },
+      "Portfolio Margin": {
+        "name": "Portfolio Margin"
+      },
+      "Assets Sales Volume": {
+        "name": "Assets Sales Volume"
+      }
+    },
+    "parameterSet": {
+      "stops": "wide",
+      "vol_target": "0.07"
+    },
+    "rollingWindow": null,
+    "runtimeStatistics": {},
+    "statistics": {},
+    "totalPerformance": null,
+    "nodeName": "B2-8 node 3f11328e",
+    "outOfSampleMaxEndDate": null,
+    "outOfSampleDays": null,
+    "analysis": null
+  },
+  "debugging": false,
+  "success": true
+}

@@ -1,0 +1,16 @@
+{
+  "projectId": 39649459,
+  "projectName": "ethan2",
+  "source": "/Users/Ethan/Desktop/Algorithmic Trading/math-585-final-en/research/ethan2/combined_book/round63.py",
+  "sourceSha256": "c66bbe2195afb50ffce54c6d126457227d018f4e3f3782decabcf9e026262663",
+  "fileSha256": {
+    "main.py": "c66bbe2195afb50ffce54c6d126457227d018f4e3f3782decabcf9e026262663",
+    "factor_lib.py": "6c3bef05f8d17c06ebd43f450d3a786260f1e131b5cfe31782be0e3498d2b501"
+  },
+  "parameters": {
+    "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20_vc7@all"
+  },
+  "backtestName": "Round 6.3 F1 | published 7 percent volatility cap | full",
+  "compileId": "19b7f3325dcadf9b4a2169e035ad495e-3d5a02271ade042f0b0244842d473ee2",
+  "backtestId": "11e74c6062c96f3ed41a9cb0de108470"
+}

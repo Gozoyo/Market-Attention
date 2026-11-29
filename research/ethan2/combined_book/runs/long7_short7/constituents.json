@@ -1,0 +1,28 @@
+{
+  "f1": {
+    "project_id": 39649459,
+    "backtest_id": "11e74c6062c96f3ed41a9cb0de108470",
+    "name": "Round 6.3 F1 | published 7 percent volatility cap | full",
+    "parameters": {
+      "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20_vc7@all"
+    }
+  },
+  "short": {
+    "project_id": 39649459,
+    "backtest_id": "a5554eb22b44cd1850b5347744e34120",
+    "name": "Short book | 7 percent cap | no stop | 2018-2026",
+    "parameters": {
+      "stops": "control",
+      "vol_target": "0.07"
+    }
+  },
+  "short_stop": {
+    "project_id": 39649459,
+    "backtest_id": "85e8220740e58fab2a31bf76a37a5c1f",
+    "name": "Short book | 7 percent cap | 3x volatility stop | 2018-2026",
+    "parameters": {
+      "stops": "wide",
+      "vol_target": "0.07"
+    }
+  }
+}

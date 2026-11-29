@@ -1,0 +1,10 @@
+{
+  "logs": [
+    "2026-11-25 16:00:00 STUDY_ARTIFACT 39649459/us_stock_factors/f0a00c9090867adbe5ba81960e127501/per_stock.csv.gz",
+    "2026-11-25 16:00:00 STUDY_ARTIFACT 39649459/us_stock_factors/f0a00c9090867adbe5ba81960e127501/coverage.csv.gz",
+    "2026-11-25 16:00:00 STUDY_ARTIFACT 39649459/us_stock_factors/f0a00c9090867adbe5ba81960e127501/downside.csv.gz",
+    "2026-11-25 16:00:00 STUDY_ARTIFACT 39649459/us_stock_factors/f0a00c9090867adbe5ba81960e127501/audit.json.gz"
+  ],
+  "length": 4,
+  "success": true
+}

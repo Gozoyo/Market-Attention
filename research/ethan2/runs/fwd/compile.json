@@ -1,0 +1,18 @@
+{
+  "compileId": "788d88a008394769b81dabf0c371b8db-ad969b0469878e6b2edc016610a4e46b",
+  "state": "BuildSuccess",
+  "logs": [
+    "Warning factor_lib.py Line: 1 Column: 1 - Add 'from AlgorithmImports import *' at the top of the file. Without it, QuantConnect names such as QCAlgorithm and Resolution are undefined when the algorithm loads.",
+    "Warning factor_lib.py Line: 93 Column: 63 - Use of getattr is discouraged as it prevents the syntax checker from alerting to type errors. Use typed objects when possible.",
+    "Warning factor_lib.py Line: 91 Column: 1 - Use of try/catch is discouraged as it can hide errors leading to unpredictable behavior in your strategy.",
+    "Warning main.py Line: 100 Column: 71 - Argument \"key\" to \"sorted\" has incompatible type overloaded function; expected \"Callable[[Any], SupportsDunderLT[Any] | SupportsDunderGT[Any]]\"; maybe \"selected = sorted([s for s in securities if s.atr.is_ready], key=lambda security: security.atr)[-10:]\"?",
+    "Warning main.py Line: 102 Column: 36 - Argument \"key\" to \"sorted\" has incompatible type overloaded function; expected \"Callable[[Any], SupportsDunderLT[Any] | SupportsDunderGT[Any]]\"; maybe \"return [s for s, _ in sorted(dollar_volume.items(), key=lambda kv: kv[1])[-10:]]\"?",
+    "Warning main.py Line: 241 Column: 72 - Argument \"key\" to \"sorted\" has incompatible type overloaded function; expected \"Callable[[Any], SupportsDunderLT[Any] | SupportsDunderGT[Any]]\"; maybe \"selected = sorted([s for s in securities if s.atr.is_ready], key=lambda security: security.atr)[-10:]\"?",
+    "Warning main.py Line: 243 Column: 36 - Argument \"key\" to \"sorted\" has incompatible type overloaded function; expected \"Callable[[Any], SupportsDunderLT[Any] | SupportsDunderGT[Any]]\"; maybe \"return [s for s, _ in sorted(dollar_volume.items(), key=lambda kv: kv[1])[-10:]]\"?",
+    "Warning main.py Line: 316 Column: 9 - No overload variant of \"update\" of \"MutableMapping\" matches argument types \"bool\", \"str\"; maybe \"self._roc.update(data.end_time, block_time)\"?",
+    "Warning main.py Line: 791 Column: 5 - Signature of \"record\" incompatible with supertype \"QuantConnect.Algorithm.QCAlgorithm\"",
+    "Warning main.py Line: 289 Column: 1 - Use of try/catch is discouraged as it can hide errors leading to unpredictable behavior in your strategy.",
+    "Build Request Successful for Project ID: 39649459, with CompileID: 788d88a008394769b81dabf0c371b8db-ad969b0469878e6b2edc016610a4e46b, Lean Version: 2.5.0.0.18271"
+  ],
+  "success": true
+}

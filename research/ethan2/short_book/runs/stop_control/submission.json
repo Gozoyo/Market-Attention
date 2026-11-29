@@ -1,0 +1,53 @@
+{
+  "backtest": {
+    "note": null,
+    "name": "Short book stops | 2018-2026 | minute no-stop control",
+    "organizationId": "e3a15592dbe2edf951f72e5646f79de2",
+    "projectId": 39649459,
+    "completed": false,
+    "optimizationId": null,
+    "backtestId": "408abe9654b8b7f9b7e72157c11a966a",
+    "tradeableDates": 0,
+    "researchGuide": {
+      "minutes": 21,
+      "backtestCount": 27,
+      "parameters": 211
+    },
+    "backtestStart": "2026-11-29 04:05:52",
+    "backtestEnd": "2026-11-29 04:05:52",
+    "created": "2026-11-29 04:05:52",
+    "snapshotId": 40165688,
+    "status": "In Queue...",
+    "error": null,
+    "stacktrace": null,
+    "progress": 0,
+    "hasInitializeError": false,
+    "charts": {
+      "Strategy Equity": {
+        "name": "Strategy Equity"
+      },
+      "Benchmark": {
+        "name": "Benchmark"
+      },
+      "Portfolio Margin": {
+        "name": "Portfolio Margin"
+      },
+      "Assets Sales Volume": {
+        "name": "Assets Sales Volume"
+      }
+    },
+    "parameterSet": {
+      "stops": "control"
+    },
+    "rollingWindow": null,
+    "runtimeStatistics": {},
+    "statistics": {},
+    "totalPerformance": null,
+    "nodeName": "B2-8 node 3f11328e",
+    "outOfSampleMaxEndDate": null,
+    "outOfSampleDays": null,
+    "analysis": null
+  },
+  "debugging": false,
+  "success": true
+}

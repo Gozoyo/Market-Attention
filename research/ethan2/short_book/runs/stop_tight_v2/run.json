@@ -1,0 +1,16 @@
+{
+  "projectId": 39649459,
+  "projectName": "ethan2",
+  "source": "/Users/Ethan/Desktop/Algorithmic Trading/math-585-final-en/research/ethan2/short_book/main.py",
+  "sourceSha256": "a251c3e2823fab32f484816cf3f7b69c56bb23e2658da8995eacb3a86916a7c8",
+  "fileSha256": {
+    "main.py": "a251c3e2823fab32f484816cf3f7b69c56bb23e2658da8995eacb3a86916a7c8",
+    "factor_lib.py": "6c3bef05f8d17c06ebd43f450d3a786260f1e131b5cfe31782be0e3498d2b501"
+  },
+  "parameters": {
+    "stops": "tight"
+  },
+  "backtestName": "Short book stops | 2018-2026 | 1 percent v2",
+  "compileId": "4744ca4ae765180c8979b91e6eef75c9-b93b9ccfc5d710c22eb5ab903d8a77b7",
+  "backtestId": "a01dbc8c1f807ea7a7e227f0fa24a35d"
+}

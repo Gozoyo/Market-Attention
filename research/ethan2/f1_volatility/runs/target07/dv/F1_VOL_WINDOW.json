@@ -1,0 +1,10 @@
+{
+  "logs": [
+    "2026-10-31 00:00:00 F1_VOL_WINDOW {\"cagr\":0.081705,\"vol\":0.082164,\"sharpe\":0.905856,\"max_dd\":0.099065,\"longest_underwater_months\":14.714286,\"daily_vol\":0.005176,\"var95_daily\":0.007927,\"worst_day\":-0.02637,\"window\":\"2015\\u20132019\",\"days\":1258,\"avg_gross\":0.480071,\"total_return\":0.480043}",
+    "2026-10-31 00:00:00 F1_VOL_WINDOW {\"cagr\":0.116038,\"vol\":0.078291,\"sharpe\":1.092895,\"max_dd\":0.092626,\"longest_underwater_months\":15.952381,\"daily_vol\":0.004932,\"var95_daily\":0.007807,\"worst_day\":-0.021771,\"window\":\"2020\\u20132026\",\"days\":1717,\"avg_gross\":0.272883,\"total_return\":1.112813}",
+    "2026-10-31 00:00:00 F1_VOL_WINDOW {\"cagr\":-0.584218,\"vol\":0.175731,\"sharpe\":-5.057446,\"max_dd\":0.084474,\"longest_underwater_months\":1.095238,\"daily_vol\":0.01107,\"var95_daily\":0.019197,\"worst_day\":-0.020256,\"window\":\"COVID selloff\",\"days\":23,\"avg_gross\":0.219585,\"total_return\":-0.076974}",
+    "2026-10-31 00:00:00 F1_VOL_WINDOW {\"cagr\":-0.078271,\"vol\":0.06952,\"sharpe\":-1.338287,\"max_dd\":0.092626,\"longest_underwater_months\":11.904762,\"daily_vol\":0.004379,\"var95_daily\":0.006961,\"worst_day\":-0.013911,\"window\":\"2022\",\"days\":251,\"avg_gross\":0.164045,\"total_return\":-0.077973}"
+  ],
+  "length": 4,
+  "success": true
+}

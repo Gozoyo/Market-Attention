@@ -1,0 +1,53 @@
+{
+  "backtest": {
+    "note": null,
+    "name": "Profitability plus four moving-average lookbacks 2015 pilot",
+    "organizationId": "e3a15592dbe2edf951f72e5646f79de2",
+    "projectId": 39649459,
+    "completed": false,
+    "optimizationId": null,
+    "backtestId": "39af342d718fb5e98766a5bc8dc83747",
+    "tradeableDates": 0,
+    "researchGuide": {
+      "minutes": 14,
+      "backtestCount": 15,
+      "parameters": 93
+    },
+    "backtestStart": "2026-11-29 02:39:53",
+    "backtestEnd": "2026-11-29 02:39:53",
+    "created": "2026-11-29 02:39:53",
+    "snapshotId": 40163016,
+    "status": "In Queue...",
+    "error": null,
+    "stacktrace": null,
+    "progress": 0,
+    "hasInitializeError": false,
+    "charts": {
+      "Strategy Equity": {
+        "name": "Strategy Equity"
+      },
+      "Benchmark": {
+        "name": "Benchmark"
+      },
+      "Portfolio Margin": {
+        "name": "Portfolio Margin"
+      },
+      "Assets Sales Volume": {
+        "name": "Assets Sales Volume"
+      }
+    },
+    "parameterSet": {
+      "factor_library": "profit_sma"
+    },
+    "rollingWindow": null,
+    "runtimeStatistics": {},
+    "statistics": {},
+    "totalPerformance": null,
+    "nodeName": "B2-8 node 5ab34d21",
+    "outOfSampleMaxEndDate": null,
+    "outOfSampleDays": null,
+    "analysis": null
+  },
+  "debugging": false,
+  "success": true
+}

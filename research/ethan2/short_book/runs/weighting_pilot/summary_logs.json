@@ -1,0 +1,18 @@
+{
+  "logs": [
+    "2020-01-02 10:00:00 SHORT_SELECT {\"signal\":\"2019-12-31\",\"universe\":8182,\"ranked\":1588,\"gate\":106,\"chosen\":30,\"target_gross\":0.6000000000000002,\"max_target\":0.02,\"effective_names\":30.000000000000036}",
+    "2020-02-03 10:00:00 SHORT_SELECT {\"signal\":\"2020-01-31\",\"universe\":8173,\"ranked\":1579,\"gate\":106,\"chosen\":30,\"target_gross\":0.6000000000000002,\"max_target\":0.02,\"effective_names\":30.000000000000036}",
+    "2020-03-02 10:00:00 SHORT_SELECT {\"signal\":\"2020-02-28\",\"universe\":8235,\"ranked\":1666,\"gate\":111,\"chosen\":30,\"target_gross\":0.6000000000000002,\"max_target\":0.02,\"effective_names\":30.000000000000036}",
+    "2020-04-01 10:00:00 SHORT_SELECT {\"signal\":\"2020-03-31\",\"universe\":8201,\"ranked\":1545,\"gate\":103,\"chosen\":30,\"target_gross\":0.6000000000000002,\"max_target\":0.02,\"effective_names\":30.000000000000036}",
+    "2020-05-01 10:00:00 SHORT_SELECT {\"signal\":\"2020-04-30\",\"universe\":8148,\"ranked\":1564,\"gate\":105,\"chosen\":30,\"target_gross\":0.6000000000000002,\"max_target\":0.02,\"effective_names\":30.000000000000036}",
+    "2020-06-01 10:00:00 SHORT_SELECT {\"signal\":\"2020-05-29\",\"universe\":8194,\"ranked\":1612,\"gate\":108,\"chosen\":30,\"target_gross\":0.6000000000000002,\"max_target\":0.02,\"effective_names\":30.000000000000036}",
+    "2020-06-30 16:00:00 SHORT_AUDIT {\"incomplete_fundamentals\":1996,\"selection_months\":6,\"slots_at_selection\":180,\"fill_events\":485,\"short_fills\":207,\"cover_fills\":278,\"rejected_locates\":2}",
+    "2020-06-30 16:00:00 SHORT_WINDOW {\"window\":\"full\",\"first\":\"2019-12-31\",\"last\":\"2020-06-30\",\"return\":0.18414762176269006,\"spy\":-0.03207033091613132,\"bil\":0.004076189158773724,\"drawdown\":-0.16885782577042874,\"ann_vol\":0.21174195273188054,\"mean_gross\":0.2935420567622351,\"max_gross\":0.6295405956076272,\"mean_names\":29.761904761904763,\"max_name\":0.028097888748210117}",
+    "2020-06-30 16:00:00 SHORT_WINDOW {\"window\":\"2018-2019\",\"first\":\"2019-12-31\",\"last\":\"2019-12-31\",\"return\":0.0,\"spy\":0.0,\"bil\":0.0,\"drawdown\":0.0,\"ann_vol\":0,\"mean_gross\":0.0,\"max_gross\":0.0,\"mean_names\":0.0,\"max_name\":0.0}",
+    "2020-06-30 16:00:00 SHORT_WINDOW {\"window\":\"2020-onward\",\"first\":\"2020-01-02\",\"last\":\"2020-06-30\",\"return\":0.18414762176269006,\"spy\":-0.03207033091613132,\"bil\":0.004076189158773724,\"drawdown\":-0.16885782577042874,\"ann_vol\":0.21174195273188054,\"mean_gross\":0.29589039321633304,\"max_gross\":0.6295405956076272,\"mean_names\":30.0,\"max_name\":0.028097888748210117}",
+    "2020-06-30 16:00:00 SHORT_WINDOW {\"window\":\"2020-crash\",\"first\":\"2020-02-20\",\"last\":\"2020-03-23\",\"return\":0.270784351136272,\"spy\":-0.33717387824546596,\"bil\":0.002595721213125568,\"drawdown\":-0.01583201751368457,\"ann_vol\":0.3226873009816847,\"mean_gross\":0.2739202336042778,\"max_gross\":0.558823844555394,\"mean_names\":30.0,\"max_name\":0.021682895875020855}",
+    "2020-06-30 16:00:00 SHORT_WINDOW {\"window\":\"2020-rebound\",\"first\":\"2020-03-24\",\"last\":\"2020-06-30\",\"return\":-0.09075767758460096,\"spy\":0.3891778454854946,\"bil\":-0.0004736977881247828,\"drawdown\":-0.1618466190982064,\"ann_vol\":0.17106455148613908,\"mean_gross\":0.17339054877464893,\"max_gross\":0.33262691026064334,\"mean_names\":30.0,\"max_name\":0.019769628787034456}"
+  ],
+  "length": 12,
+  "success": true
+}

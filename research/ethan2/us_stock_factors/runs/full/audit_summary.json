@@ -1,0 +1,45 @@
+{
+  "counts": {
+    "eligible": 506385,
+    "universe_rows": 1248905,
+    "unclassified": 580846,
+    "non_us": 111756,
+    "other_exchange": 32687,
+    "excluded_exchange_OTCM": 32687,
+    "non_common": 17231,
+    "complete": 500338,
+    "dollar_volume": 480620,
+    "profitability": 387948,
+    "low_accruals": 468081,
+    "terminal_unknown": 2373,
+    "missing_endpoint": 3674
+  },
+  "sizes": {
+    "large": {
+      "complete": 164413,
+      "missing_endpoint": 706,
+      "terminal_unknown": 518
+    },
+    "small": {
+      "complete": 163185,
+      "missing_endpoint": 1566,
+      "terminal_unknown": 886
+    },
+    "mid": {
+      "complete": 163664,
+      "terminal_unknown": 940,
+      "missing_endpoint": 1042
+    },
+    "unknown": {
+      "complete": 9076,
+      "missing_endpoint": 360,
+      "terminal_unknown": 29
+    }
+  },
+  "first": "2015-01-30",
+  "last": "2026-10-30",
+  "eligible_min": 3327,
+  "eligible_max": 4106,
+  "up": 95,
+  "down": 46
+}

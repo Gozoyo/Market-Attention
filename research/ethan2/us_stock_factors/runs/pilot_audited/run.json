@@ -1,0 +1,15 @@
+{
+  "projectId": 39649459,
+  "projectName": "ethan2",
+  "source": "/Users/Ethan/Desktop/Algorithmic Trading/math-585-final-en/research/ethan2/us_stock_factors/qc_run.py",
+  "sourceSha256": "529d89ac9d6640e8fd51920b85ed10a5d21d6345356fd6f0b95d6b9533ff277a",
+  "fileSha256": {
+    "main.py": "529d89ac9d6640e8fd51920b85ed10a5d21d6345356fd6f0b95d6b9533ff277a",
+    "qc_extract.py": "d851bd64daf2064feed42f2398b07dc659df221f4db11c55c2639a8de7345125",
+    "analyze.py": "a45c68e84fe992549d085e9abb8efd992b9cc28545b5250281ba7b30c17acb81"
+  },
+  "parameters": {},
+  "backtestName": "US stock factors 2015 coverage and delisting audit",
+  "compileId": "d423891143551d98b747f608b1db55cb-f6a5629a727ddd00b7987bac630db5c9",
+  "backtestId": "dc7ae07a37de9add6f19b5dc69d2d650"
+}

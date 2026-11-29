@@ -1,0 +1,21 @@
+{
+  "projectId": 39649459,
+  "projectName": "ethan2",
+  "source": "/Users/Ethan/Desktop/Algorithmic Trading/math-585-final-en/research/ethan2/us_stock_factors/qc_run.py",
+  "sourceSha256": "147a9901d29da07b190781feeeba4149d1a3fbaec8f36e4950802dd39f8d91ac",
+  "fileSha256": {
+    "main.py": "147a9901d29da07b190781feeeba4149d1a3fbaec8f36e4950802dd39f8d91ac",
+    "qc_extract.py": "5292c8fc306c3da70b795488c0a5f0197e820d4425f86a06c66acb8f18aa0216",
+    "round6_study.py": "20fe63a5c38be7f6fd71243c709977416c1404044f5fed4ac06ca224d8a98131",
+    "analyze.py": "cf4f85fbd0ebd34c729bc3a316c457e1abce49e4944ff5645ef1262b9deaac31",
+    "combinations.py": "17904e3e1a551462c7429a20c66c318ac58dc06e2e024f33fcc653352842eca3"
+  },
+  "parameters": {
+    "factor_library": "profit_sma",
+    "first": "2015-01",
+    "last": "2026-09"
+  },
+  "backtestName": "Profitability plus four moving-average lookbacks 2015\u20132026",
+  "compileId": "a8401e6aab6a9dad66e74bc689d57a76-3f674c01bfb831256c5c9dca98aa114f",
+  "backtestId": "22205d2654d6aa1970c213eb20e4511c"
+}

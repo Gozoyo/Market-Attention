@@ -1,0 +1,54 @@
+{
+  "backtest": {
+    "note": null,
+    "name": "Short factor book | technical pilot",
+    "organizationId": "e3a15592dbe2edf951f72e5646f79de2",
+    "projectId": 39649459,
+    "completed": false,
+    "optimizationId": null,
+    "backtestId": "f9f8b1f47ebaef069bd385038cadf9eb",
+    "tradeableDates": 0,
+    "researchGuide": {
+      "minutes": 16,
+      "backtestCount": 18,
+      "parameters": 208
+    },
+    "backtestStart": "2026-11-29 03:15:33",
+    "backtestEnd": "2026-11-29 03:15:33",
+    "created": "2026-11-29 03:15:33",
+    "snapshotId": 40164171,
+    "status": "In Queue...",
+    "error": null,
+    "stacktrace": null,
+    "progress": 0,
+    "hasInitializeError": false,
+    "charts": {
+      "Strategy Equity": {
+        "name": "Strategy Equity"
+      },
+      "Benchmark": {
+        "name": "Benchmark"
+      },
+      "Portfolio Margin": {
+        "name": "Portfolio Margin"
+      },
+      "Assets Sales Volume": {
+        "name": "Assets Sales Volume"
+      }
+    },
+    "parameterSet": {
+      "start": "2022-01-03",
+      "end": "2022-04-29"
+    },
+    "rollingWindow": null,
+    "runtimeStatistics": {},
+    "statistics": {},
+    "totalPerformance": null,
+    "nodeName": "B2-8 node 2ee9346b",
+    "outOfSampleMaxEndDate": null,
+    "outOfSampleDays": null,
+    "analysis": null
+  },
+  "debugging": false,
+  "success": true
+}

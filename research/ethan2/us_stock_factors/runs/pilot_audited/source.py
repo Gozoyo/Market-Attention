@@ -1,0 +1,106 @@
+"""Run the monthly stock-level data study on a LEAN cloud node."""
+
+import csv
+import gzip
+import json
+from collections import Counter, defaultdict
+from datetime import timedelta
+from pathlib import Path
+from tempfile import TemporaryDirectory
+
+import pandas as pd
+from AlgorithmImports import DataNormalizationMode, Market, QCAlgorithm, Resolution, SecurityType, Symbol
+from analyze import main as analyze_panel, ranks
+from qc_extract import history, measure_month, midnight, snapshot
+
+
+class USStockFactorStudy(QCAlgorithm):
+    def initialize(self):
+        self.first = pd.Period(self.get_parameter("first") or "2015-01", "M")
+        self.last = pd.Period(self.get_parameter("last") or "2015-12", "M")
+        if self.last < self.first:
+            raise ValueError("Last signal month must follow the first signal month")
+        start = (self.first - 14).start_time.to_pydatetime()
+        stop = (self.last + 2).start_time.to_pydatetime() + timedelta(days=10)
+        self.set_start_date(start.year, start.month, start.day)
+        self.set_end_date(stop.year, stop.month, stop.day)
+        self.settings.daily_precise_end_time = True
+        security = self.add_equity("VTI", Resolution.DAILY)
+        self.market = security.symbol
+        self.exchange_hours = security.exchange.hours
+        self.fiscal_history = defaultdict(dict)
+        self.chunks = []
+        self.schedule.on(
+            self.date_rules.month_start(self.market),
+            self.time_rules.after_market_open(self.market, 60),
+            self.collect_month,
+        )
+
+    def collect_month(self):
+        month = pd.Period(self.time, "M") - 2
+        start = (month - 4).start_time.date()
+        bench = history(qb=self, symbols=[self.market], start=start, end=self.time.date(),
+                        mode=DataNormalizationMode.ADJUSTED)[self.market]["close"].sort_index()
+        market_days = [
+            stamp.date()
+            for stamp in pd.date_range(start, self.time.date() - timedelta(days=1))
+            if self.exchange_hours.is_date_open(midnight(stamp.date()))
+        ]
+        if list(bench.index) != market_days:
+            raise ValueError(f"Incomplete VTI session history for {month}")
+        signal = max(day for day in market_days if pd.Period(day, "M") == month)
+        audit = Counter()
+        sample = {} if str(month) in {"2015-05", "2015-06", "2015-07"} else None
+        stocks = snapshot(self, signal, self.fiscal_history, audit, sample)
+        if month < self.first:
+            return
+        end = max(day for day in market_days if pd.Period(day, "M") == month + 1)
+        panel = measure_month(self, month, signal, end, bench, stocks, audit)
+        self.chunks.append(panel)
+        self.log("STUDY_COVERAGE " + json.dumps(dict(
+            month=str(month), signal_date=str(signal), outcome_end=str(end),
+            market_return=float(panel.iloc[0]["market_return"]), eligible=len(stocks), **audit)))
+        rows = panel.to_dict("records")
+        cap_ranks = ranks({i: row["market_cap"] for i, row in enumerate(rows) if row["market_cap"] > 0})
+        by_size = defaultdict(Counter)
+        for i, row in enumerate(rows):
+            size = ("small", "mid", "large")[int(3 * cap_ranks[i])] if i in cap_ranks else "unknown"
+            by_size[size][row["return_status"]] += 1
+        self.log("STUDY_RETURNS " + json.dumps(dict(month=str(month), sizes=by_size)))
+        if sample is not None:
+            for symbol, row in stocks.items():
+                if symbol.value in {"LO", "NFLX"}:
+                    sample.setdefault(symbol.value, {})["return_status"] = row["return_status"]
+            if str(month) == "2015-06":
+                netflix = Symbol.create("NFLX", SecurityType.EQUITY, Market.USA)
+                split_day = midnight(signal).replace(month=7, day=15).date()
+                start, end = split_day - timedelta(days=1), split_day + timedelta(days=1)
+                for mode, key in ((DataNormalizationMode.RAW, "raw_ratio"),
+                                  (DataNormalizationMode.ADJUSTED, "adjusted_ratio")):
+                    close = history(self, [netflix], start, end, mode)[netflix]["close"]
+                    sample.setdefault("NFLX", {})[key] = float(close.at[split_day] / close.at[start])
+            self.log("STUDY_CHECK " + json.dumps(dict(month=str(month), checks=sample)))
+
+    def on_end_of_algorithm(self):
+        observed = [chunk.iloc[0]["month"] for chunk in self.chunks]
+        expected = list(map(str, pd.period_range(self.first, self.last, freq="M")))
+        if observed != expected:
+            raise ValueError(f"Missing signal months. Expected {expected}, observed {observed}")
+        with TemporaryDirectory() as directory:
+            folder = Path(directory)
+            panel = folder / "panel.csv"
+            pd.concat(self.chunks, ignore_index=True).to_csv(panel, index=False)
+            analyze_panel(panel, folder)
+            for name in ("correlations", "downside"):
+                with (folder / f"{name}.csv").open(newline="") as source:
+                    for row in csv.DictReader(source):
+                        if row.get("size", "all") == "all":
+                            self.log(f"STUDY_{name.upper()} " + json.dumps(row, separators=(",", ":")))
+            self.log(f"STUDY_COMPLETE months={len(observed)}")
+            for name in ("per_stock", "coverage", "downside"):
+                key = f"{self.project_id}/us_stock_factors/{self.algorithm_id}/{name}.csv.gz"
+                try:
+                    if self.object_store.save_bytes(key, gzip.compress((folder / f"{name}.csv").read_bytes())):
+                        self.log(f"STUDY_ARTIFACT {key}")
+                except Exception as exc:
+                    self.log(f"STUDY_ARTIFACT_ERROR {name} {type(exc).__name__}")

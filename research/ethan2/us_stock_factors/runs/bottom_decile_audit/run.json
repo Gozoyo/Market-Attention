@@ -1,0 +1,15 @@
+{
+  "projectId": 39649459,
+  "projectName": "ethan2",
+  "source": "/Users/Ethan/Desktop/Algorithmic Trading/math-585-final-en/research/ethan2/us_stock_factors/bottom_decile_audit.py",
+  "sourceSha256": "f66685b5afcc1856ed369a82161490addb9a09b6c63a07dc6fc2648174907239",
+  "fileSha256": {
+    "main.py": "f66685b5afcc1856ed369a82161490addb9a09b6c63a07dc6fc2648174907239"
+  },
+  "parameters": {
+    "source_run": "e17e9adea729f7e91c6a8ed8af3c503c"
+  },
+  "backtestName": "Bottom-decile negative return audit from archived counts",
+  "compileId": "e0e2dac723d66d9ffbbe5ec5c1aa3a9e-6c6cef194d41a5fe1056b0646ae110f9",
+  "backtestId": "34b7e8877320c3cf3ea27c1483b1439f"
+}

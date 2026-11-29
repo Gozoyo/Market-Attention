@@ -1,0 +1,18 @@
+{
+  "projectId": 39649459,
+  "projectName": "ethan2",
+  "source": "/Users/Ethan/Desktop/Algorithmic Trading/math-585-final-en/research/ethan2/f1_volatility/main.py",
+  "sourceSha256": "4812c199fca468abca8747bf07213de7399f6d2e67390373be938303b55e6d34",
+  "fileSha256": {
+    "main.py": "4812c199fca468abca8747bf07213de7399f6d2e67390373be938303b55e6d34",
+    "factor_lib.py": "6c3bef05f8d17c06ebd43f450d3a786260f1e131b5cfe31782be0e3498d2b501"
+  },
+  "parameters": {
+    "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20@all",
+    "position_weighting": "dv",
+    "cache_formation": "yes"
+  },
+  "backtestName": "F1 position weights | dv | 2015-2026",
+  "compileId": "ed649d9105745a48e7efecc3040a1d80-68d73243c325a3bbf7a677406784cb42",
+  "backtestId": "232fb0d0f42fecf62b547e376b0fc066"
+}

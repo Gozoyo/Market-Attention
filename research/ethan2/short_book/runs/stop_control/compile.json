@@ -1,0 +1,20 @@
+{
+  "compileId": "fb13e68cfb74f4cf86dcc4481e8c3cd0-b93b9ccfc5d710c22eb5ab903d8a77b7",
+  "state": "BuildSuccess",
+  "logs": [
+    "Warning ma_context.py Line: 1 Column: 1 - Add 'from AlgorithmImports import *' at the top of the file. Without it, QuantConnect names such as QCAlgorithm and Resolution are undefined when the algorithm loads.",
+    "Warning round6_study.py Line: 1 Column: 1 - Add 'from AlgorithmImports import *' at the top of the file. Without it, QuantConnect names such as QCAlgorithm and Resolution are undefined when the algorithm loads.",
+    "Warning qc_extract.py Line: 107 Column: 1 - Use of try/catch is discouraged as it can hide errors leading to unpredictable behavior in your strategy.",
+    "Warning combinations.py Line: 1 Column: 1 - Add 'from AlgorithmImports import *' at the top of the file. Without it, QuantConnect names such as QCAlgorithm and Resolution are undefined when the algorithm loads.",
+    "Warning combinations.py Line: 60 Column: 57 - Argument \"key\" to \"sorted\" has incompatible type overloaded function; expected \"Callable[[Any], SupportsDunderLT[Any] | SupportsDunderGT[Any]]\"; maybe \"return [s for s, _ in sorted(dollar_volume.items(), key=lambda kv: kv[1])[-10:]]\"?",
+    "Warning combinations.py Line: 115 Column: 39 - Dict entry 1 has incompatible type \"str\": \"dict[str, tuple[str, ...]]\"; expected \"str\": \"dict[str, Sequence[str]]\"",
+    "Warning combinations.py Line: 133 Column: 103 - Invalid index type \"Sequence[str]\" for \"dict[str, dict[Any, Any]]\"; expected type \"str\"",
+    "Warning main.py Line: 138 Column: 39 - \"BaseData\" has no attribute \"dollar_volume\"",
+    "Warning main.py Line: 140 Column: 37 - \"BaseData\" has no attribute \"company_reference\"",
+    "Warning main.py Line: 140 Column: 61 - \"BaseData\" has no attribute \"security_reference\"",
+    "Warning main.py Line: 154 Column: 35 - \"BaseData\" has no attribute \"dollar_volume\"; maybe \"dollar_volume: dict[Symbol, float] = {}\"?",
+    "Warning factor_lib.py Line: 1 Column: 1 - Add 'from AlgorithmImports import *' at the top of the file. Without it, QuantConnect names such as QCAlgorithm and Resolution are undefined when the algorithm loads.",
+    "Build Request Successful for Project ID: 39649459, with CompileID: fb13e68cfb74f4cf86dcc4481e8c3cd0-b93b9ccfc5d710c22eb5ab903d8a77b7, Lean Version: 2.5.0.0.18290"
+  ],
+  "success": true
+}

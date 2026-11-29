@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="54.0" y="34.0" font-family="Arial,sans-serif" font-size="22" text-anchor="start" fill="#222" font-weight="bold">Monthly returns: diagnostic portfolio vs SPY (2015–2022)</text>
+<text x="54.0" y="57.0" font-family="Arial,sans-serif" font-size="12" text-anchor="start" fill="#555" font-weight="normal">Matched months: n=94  |  fitted slope=0.71  |  correlation=0.76  |  red line is a fitted trend</text>
+<line x1="82" y1="105.0" x2="902" y2="105.0" stroke="#e5e7eb"/>
+<text x="73.0" y="109.0" font-family="Arial,sans-serif" font-size="11" text-anchor="end" fill="#555" font-weight="normal">16%</text>
+<line x1="82" y1="171.0" x2="902" y2="171.0" stroke="#e5e7eb"/>
+<text x="73.0" y="175.0" font-family="Arial,sans-serif" font-size="11" text-anchor="end" fill="#555" font-weight="normal">10%</text>
+<line x1="82" y1="237.0" x2="902" y2="237.0" stroke="#e5e7eb"/>
+<text x="73.0" y="241.0" font-family="Arial,sans-serif" font-size="11" text-anchor="end" fill="#555" font-weight="normal">4%</text>
+<line x1="82" y1="303.0" x2="902" y2="303.0" stroke="#e5e7eb"/>
+<text x="73.0" y="307.0" font-family="Arial,sans-serif" font-size="11" text-anchor="end" fill="#555" font-weight="normal">-2%</text>
+<line x1="82" y1="369.0" x2="902" y2="369.0" stroke="#e5e7eb"/>
+<text x="73.0" y="373.0" font-family="Arial,sans-serif" font-size="11" text-anchor="end" fill="#555" font-weight="normal">-8%</text>
+<line x1="82" y1="435.0" x2="902" y2="435.0" stroke="#e5e7eb"/>
+<text x="73.0" y="439.0" font-family="Arial,sans-serif" font-size="11" text-anchor="end" fill="#555" font-weight="normal">-14%</text>
+<line x1="82.0" y1="105" x2="82.0" y2="435" stroke="#f1f2f4"/>
+<text x="82.0" y="454.0" font-family="Arial,sans-serif" font-size="11" text-anchor="middle" fill="#555" font-weight="normal">-15%</text>
+<line x1="246.0" y1="105" x2="246.0" y2="435" stroke="#f1f2f4"/>
+<text x="246.0" y="454.0" font-family="Arial,sans-serif" font-size="11" text-anchor="middle" fill="#555" font-weight="normal">-9%</text>
+<line x1="410.0" y1="105" x2="410.0" y2="435" stroke="#f1f2f4"/>
+<text x="410.0" y="454.0" font-family="Arial,sans-serif" font-size="11" text-anchor="middle" fill="#555" font-weight="normal">-3%</text>
+<line x1="574.0" y1="105" x2="574.0" y2="435" stroke="#f1f2f4"/>
+<text x="574.0" y="454.0" font-family="Arial,sans-serif" font-size="11" text-anchor="middle" fill="#555" font-weight="normal">3%</text>
+<line x1="738.0" y1="105" x2="738.0" y2="435" stroke="#f1f2f4"/>
+<text x="738.0" y="454.0" font-family="Arial,sans-serif" font-size="11" text-anchor="middle" fill="#555" font-weight="normal">9%</text>
+<line x1="902.0" y1="105" x2="902.0" y2="435" stroke="#f1f2f4"/>
+<text x="902.0" y="454.0" font-family="Arial,sans-serif" font-size="11" text-anchor="middle" fill="#555" font-weight="normal">16%</text>
+<line x1="489.2" y1="105" x2="489.2" y2="435" stroke="#777" stroke-dasharray="4 4"/>
+<line x1="82" y1="278.8" x2="902" y2="278.8" stroke="#777" stroke-dasharray="4 4"/>
+<circle cx="412.9" cy="295.3" r="4" fill="#c85555" fill-opacity=".72"/>
+<circle cx="636.7" cy="224.2" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="448.0" cy="310.6" r="4" fill="#c85555" fill-opacity=".72"/>
+<circle cx="515.8" cy="236.6" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="522.1" cy="259.5" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="436.1" cy="289.4" r="4" fill="#c85555" fill-opacity=".72"/>
+<circle cx="548.6" cy="235.2" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="329.0" cy="352.0" r="4" fill="#c85555" fill-opacity=".72"/>
+<circle cx="422.2" cy="284.6" r="4" fill="#c85555" fill-opacity=".72"/>
+<circle cx="712.9" cy="172.7" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="498.8" cy="271.7" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="444.1" cy="303.3" r="4" fill="#c85555" fill-opacity=".72"/>
+<circle cx="360.0" cy="334.5" r="4" fill="#c85555" fill-opacity=".72"/>
+<circle cx="485.0" cy="289.3" r="4" fill="#c85555" fill-opacity=".72"/>
+<circle cx="666.6" cy="222.6" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="498.7" cy="290.2" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="537.4" cy="235.4" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="496.0" cy="308.8" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="584.8" cy="225.5" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="492.7" cy="256.7" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="488.8" cy="248.7" r="4" fill="#c85555" fill-opacity=".72"/>
+<circle cx="443.6" cy="289.8" r="4" fill="#c85555" fill-opacity=".72"/>
+<circle cx="586.1" cy="266.5" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="542.5" cy="247.8" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="536.3" cy="232.2" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="592.5" cy="229.1" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="492.6" cy="253.7" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="515.3" cy="262.2" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="526.3" cy="222.4" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="506.0" cy="279.8" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="543.3" cy="224.1" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="496.9" cy="259.3" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="542.2" cy="273.5" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="551.2" cy="179.6" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="569.6" cy="264.6" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="521.2" cy="280.3" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="637.4" cy="157.2" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="393.6" cy="302.8" r="4" fill="#c85555" fill-opacity=".72"/>
+<circle cx="417.2" cy="336.2" r="4" fill="#c85555" fill-opacity=".72"/>
+<circle cx="502.8" cy="273.1" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="553.1" cy="225.6" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="504.4" cy="286.6" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="586.6" cy="247.6" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="573.2" cy="208.1" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="504.9" cy="309.6" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="307.5" cy="379.7" r="4" fill="#c85555" fill-opacity=".72"/>
+<circle cx="538.0" cy="288.5" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="257.7" cy="332.9" r="4" fill="#c85555" fill-opacity=".72"/>
+<circle cx="699.8" cy="223.9" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="574.5" cy="272.5" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="536.8" cy="220.9" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="596.6" cy="212.3" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="321.5" cy="381.7" r="4" fill="#c85555" fill-opacity=".72"/>
+<circle cx="672.2" cy="214.1" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="529.0" cy="251.0" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="445.2" cy="318.0" r="4" fill="#c85555" fill-opacity=".72"/>
+<circle cx="540.4" cy="284.3" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="547.3" cy="211.4" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="584.4" cy="228.5" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="565.6" cy="210.2" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="488.2" cy="239.7" r="4" fill="#c85555" fill-opacity=".72"/>
+<circle cx="281.1" cy="325.0" r="4" fill="#c85555" fill-opacity=".72"/>
+<circle cx="160.9" cy="296.5" r="4" fill="#c85555" fill-opacity=".72"/>
+<circle cx="823.1" cy="252.2" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="614.5" cy="248.7" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="535.9" cy="233.5" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="644.1" cy="214.0" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="672.7" cy="192.3" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="390.8" cy="341.2" r="4" fill="#c85555" fill-opacity=".72"/>
+<circle cx="423.7" cy="308.2" r="4" fill="#c85555" fill-opacity=".72"/>
+<circle cx="775.2" cy="231.4" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="586.6" cy="248.3" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="462.4" cy="275.4" r="4" fill="#c85555" fill-opacity=".72"/>
+<circle cx="562.3" cy="284.8" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="608.6" cy="274.7" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="628.3" cy="244.2" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="506.5" cy="306.2" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="548.2" cy="205.2" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="553.4" cy="259.5" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="567.5" cy="211.4" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="366.7" cy="324.9" r="4" fill="#c85555" fill-opacity=".72"/>
+<circle cx="673.7" cy="149.6" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="468.1" cy="213.0" r="4" fill="#c85555" fill-opacity=".72"/>
+<circle cx="610.8" cy="296.5" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="350.5" cy="322.5" r="4" fill="#c85555" fill-opacity=".72"/>
+<circle cx="411.6" cy="295.9" r="4" fill="#c85555" fill-opacity=".72"/>
+<circle cx="588.1" cy="254.2" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="258.4" cy="346.7" r="4" fill="#c85555" fill-opacity=".72"/>
+<circle cx="495.2" cy="292.8" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="272.4" cy="316.1" r="4" fill="#c85555" fill-opacity=".72"/>
+<circle cx="731.4" cy="205.4" r="4" fill="#258a63" fill-opacity=".72"/>
+<circle cx="381.9" cy="308.6" r="4" fill="#c85555" fill-opacity=".72"/>
+<circle cx="246.1" cy="340.7" r="4" fill="#c85555" fill-opacity=".72"/>
+<circle cx="572.6" cy="291.6" r="4" fill="#258a63" fill-opacity=".72"/>
+<line x1="82.0" y1="395.6" x2="902.0" y2="147.3" stroke="#6938b5" stroke-width="3"/>
+<text x="492.0" y="490.0" font-family="Arial,sans-serif" font-size="13" text-anchor="middle" fill="#222" font-weight="normal">SPY monthly return</text>
+<text x="20" y="270.0" transform="rotate(-90 20 270.0)" font-family="Arial" font-size="13" text-anchor="middle">Portfolio monthly return</text>
+<text x="105.0" y="83.0" font-family="Arial,sans-serif" font-size="11" text-anchor="start" fill="#258a63" font-weight="normal">SPY-up months</text>
+<text x="223.0" y="83.0" font-family="Arial,sans-serif" font-size="11" text-anchor="start" fill="#c85555" font-weight="normal">SPY-down months</text>
+<text x="367.0" y="83.0" font-family="Arial,sans-serif" font-size="11" text-anchor="start" fill="#6938b5" font-weight="normal">Fitted line</text>
+</svg>

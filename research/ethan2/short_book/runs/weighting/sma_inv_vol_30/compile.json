@@ -1,0 +1,20 @@
+{
+  "compileId": "725fb21fdba08139893c40cabdb08af2-6fd5e248beb7ccfd6056856dde49eb2b",
+  "state": "BuildSuccess",
+  "logs": [
+    "Warning round6_study.py Line: 1 Column: 1 - Add 'from AlgorithmImports import *' at the top of the file. Without it, QuantConnect names such as QCAlgorithm and Resolution are undefined when the algorithm loads.",
+    "Warning short_weights.py Line: 1 Column: 1 - Add 'from AlgorithmImports import *' at the top of the file. Without it, QuantConnect names such as QCAlgorithm and Resolution are undefined when the algorithm loads.",
+    "Warning ma_context.py Line: 1 Column: 1 - Add 'from AlgorithmImports import *' at the top of the file. Without it, QuantConnect names such as QCAlgorithm and Resolution are undefined when the algorithm loads.",
+    "Warning main.py Line: 148 Column: 39 - \"BaseData\" has no attribute \"dollar_volume\"",
+    "Warning main.py Line: 150 Column: 37 - \"BaseData\" has no attribute \"company_reference\"",
+    "Warning main.py Line: 150 Column: 61 - \"BaseData\" has no attribute \"security_reference\"",
+    "Warning main.py Line: 166 Column: 35 - \"BaseData\" has no attribute \"dollar_volume\"; maybe \"dollar_volume: dict[Symbol, float] = {}\"?",
+    "Warning combinations.py Line: 1 Column: 1 - Add 'from AlgorithmImports import *' at the top of the file. Without it, QuantConnect names such as QCAlgorithm and Resolution are undefined when the algorithm loads.",
+    "Warning combinations.py Line: 60 Column: 57 - Argument \"key\" to \"sorted\" has incompatible type overloaded function; expected \"Callable[[Any], SupportsDunderLT[Any] | SupportsDunderGT[Any]]\"; maybe \"return [s for s, _ in sorted(dollar_volume.items(), key=lambda kv: kv[1])[-10:]]\"?",
+    "Warning combinations.py Line: 115 Column: 39 - Dict entry 1 has incompatible type \"str\": \"dict[str, tuple[str, ...]]\"; expected \"str\": \"dict[str, Sequence[str]]\"",
+    "Warning combinations.py Line: 133 Column: 103 - Invalid index type \"Sequence[str]\" for \"dict[str, dict[Any, Any]]\"; expected type \"str\"",
+    "Warning factor_lib.py Line: 1 Column: 1 - Add 'from AlgorithmImports import *' at the top of the file. Without it, QuantConnect names such as QCAlgorithm and Resolution are undefined when the algorithm loads.",
+    "Build Request Successful for Project ID: 39649459, with CompileID: 725fb21fdba08139893c40cabdb08af2-6fd5e248beb7ccfd6056856dde49eb2b, Lean Version: 2.5.0.0.18290"
+  ],
+  "success": true
+}

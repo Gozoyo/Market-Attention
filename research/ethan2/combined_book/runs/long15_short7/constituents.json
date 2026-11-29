@@ -1,0 +1,28 @@
+{
+  "f1": {
+    "project_id": 39649459,
+    "backtest_id": "deaa421e0c935ae08609486dea7f8aa5",
+    "name": "F1 all-window diagnostics",
+    "parameters": {
+      "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20@all"
+    }
+  },
+  "short": {
+    "project_id": 39649459,
+    "backtest_id": "a5554eb22b44cd1850b5347744e34120",
+    "name": "Short book | 7 percent cap | no stop | 2018-2026",
+    "parameters": {
+      "stops": "control",
+      "vol_target": "0.07"
+    }
+  },
+  "short_stop": {
+    "project_id": 39649459,
+    "backtest_id": "85e8220740e58fab2a31bf76a37a5c1f",
+    "name": "Short book | 7 percent cap | 3x volatility stop | 2018-2026",
+    "parameters": {
+      "stops": "wide",
+      "vol_target": "0.07"
+    }
+  }
+}

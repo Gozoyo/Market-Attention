@@ -1,0 +1,53 @@
+{
+  "source": "Month-end QuantConnect strategy equity and adjusted SPY from the F1 diagnostics",
+  "total_return": 0.07586296810000004,
+  "summary": {
+    "all": {
+      "months": 4,
+      "short_mean": 0.018775736432830425,
+      "short_median": 0.018917908532829042,
+      "short_positive_share": 0.5,
+      "spy_mean": -0.033109224108445134
+    },
+    "up": {
+      "months": 1,
+      "short_mean": -0.0037395629343419667,
+      "short_median": -0.0037395629343419667,
+      "short_positive_share": 0,
+      "spy_mean": 0.037590421129847895
+    },
+    "down": {
+      "months": 3,
+      "short_mean": 0.02628083622188789,
+      "short_median": 0.04157538000000005,
+      "short_positive_share": 0.6666666666666666,
+      "spy_mean": -0.05667577252120948
+    }
+  },
+  "months": [
+    {
+      "month": "2022-01",
+      "close": "2022-01-31",
+      "short_return": 0.04157538000000005,
+      "spy_return": -0.0527412834765032
+    },
+    {
+      "month": "2022-02",
+      "close": "2022-02-28",
+      "short_return": -0.00997071080923595,
+      "spy_return": -0.029517014514014006
+    },
+    {
+      "month": "2022-03",
+      "close": "2022-03-31",
+      "short_return": -0.0037395629343419667,
+      "spy_return": 0.037590421129847895
+    },
+    {
+      "month": "2022-04",
+      "close": "2022-04-29",
+      "short_return": 0.04723783947489957,
+      "spy_return": -0.08776901957311123
+    }
+  ]
+}

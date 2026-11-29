@@ -1,0 +1,19 @@
+{
+  "projectId": 39649459,
+  "projectName": "ethan2",
+  "source": "/Users/Ethan/Desktop/Algorithmic Trading/math-585-final-en/research/ethan2/us_stock_factors/qc_run.py",
+  "sourceSha256": "1fd16fa9592eff69620df359a4da247ac02ec37c46da42ec664e169ab7d5f12e",
+  "fileSha256": {
+    "main.py": "1fd16fa9592eff69620df359a4da247ac02ec37c46da42ec664e169ab7d5f12e",
+    "qc_extract.py": "54d859a2d3b626e042d92fe91c69a780c121cb004da97bcbf2d56b4800ddd731",
+    "round6_study.py": "20fe63a5c38be7f6fd71243c709977416c1404044f5fed4ac06ca224d8a98131",
+    "analyze.py": "cf4f85fbd0ebd34c729bc3a316c457e1abce49e4944ff5645ef1262b9deaac31",
+    "combinations.py": "78ef7313c712d6726f9618d1dc0e4b662612b5ae2f0f0232829afef1fc37673e"
+  },
+  "parameters": {
+    "factor_library": "combinations"
+  },
+  "backtestName": "Five paired stock factor combinations 2015 pilot",
+  "compileId": "9c8bfe58315dca5441a6661fdf89ddbb-d0a0e63197092a09efdff2d5be896874",
+  "backtestId": "e8648132bd6bde8ee7820c70940d33da"
+}

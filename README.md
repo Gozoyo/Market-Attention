@@ -186,6 +186,24 @@ Period return / Sharpe / maximum drawdown / drawdown duration in months; items i
 - **QC projects:** 39410093 (engine), 38861789 (Round 5 trend sleeve), 39411642 (cash return).
 - **Data:** `results_round6_3/backtests.md`, the parameters and IDs of 117 backtests.
 
+## F1.5 — F1 Short Overlay
+
+The stock study tested next-month returns across 141 months of historical U.S. listings. Low earnings yield and weak gross profitability had the clearest downside results. The follow-up traded them in a 30-name short book, tested stops and volatility targets, and combined the short sleeve with F1. The [full report](docs/23_us_stock_factors_and_short_overlay.md) records the reasoning, stock-level correlations, and results.
+
+**F1.5** is the fixed 50/50 version with standard F1 longs at a 15% volatility target and 30 inverse-volatility-weighted shorts at a 7% target, without a stop-loss.
+
+| Category won | Strategy | Annualized return | Sharpe above BIL | Max drawdown |
+|---|---|---:|---:|---:|
+| Best combined Sharpe | **F1.5**, fixed 50/50, 15% long / 7% inverse-volatility short | 9.51% | **0.956** | 8.45% |
+| Highest combined return | 12-month SPY split, 15% long / 7% original equal-weight short | **12.54%** | 0.878 | 12.31% |
+| Smallest drawdown, including standalone baselines | Fixed 50/50, 7% long / 7% original equal-weight short | 5.60% | 0.634 | **4.37%** |
+| Highest Sharpe including standalone baselines | F1 long only, 7% target | 10.34% | **0.966** | 9.91% |
+| Highest return including standalone baselines | F1 long only, 15% target | **18.23%** | 0.956 | 22.59% |
+
+The three combined leaders use no stop-loss. F1.5 earned **9.51% annualized** with an **8.45% maximum drawdown**. The allocation results replay separate QuantConnect sleeves. The [backtest ledger](results_short_overlay/backtests.md) records the cloud runs, their parameters and IDs.
+
+The [course-window comparison](results_short_overlay/guidelines.md) applies the required dates to these three overlays and lists the archived standalone F1 results. All three overlays met both stress-return thresholds. They missed the Sharpe and recovery-duration thresholds in the 2022 window.
+
 ## Round 5
 
 Round 5 tried four kinds of improvement on top of Version 4.1, using the course's momentum, portfolio models, futures and options. The rules for each were written before it ran ([16](docs/16_round5_execution_protocol.md)), the full report is in [17](docs/17_round5_report.md), and all numbers come from QuantConnect backtests.
@@ -263,6 +281,7 @@ The Sharpe here is net of the T-bill rate.
 
 | File | Content |
 |---|---|
+| [23_us_stock_factors_and_short_overlay.md](docs/23_us_stock_factors_and_short_overlay.md) | F1.5 research report covering broad U.S. stock downside tests, stops, fixed and dynamic allocations, and inverse-volatility weighting |
 | [22_round63_attempt.md](docs/22_round63_attempt.md) | Round 6.3 (an attempt, not adopted): checking against the course's final-project guidelines with a lower volatility cap, a moving-average filter with a trend sleeve, and a short-SPY hedge |
 | [21_round62_report.md](docs/21_round62_report.md) | Round 6.2 report: three ways of backing out the composite weights, backtests of the learned weights, the holdings-count experiment, and how the group's risk-management suggestions map to Round 5 |
 | [20_round62_protocol.md](docs/20_round62_protocol.md) | Round 6.2 protocol, written before the training-period monthly data were pulled |
@@ -351,6 +370,8 @@ results_round6_2/     Round 6.2 results: monthly panel, weights.json (weights, b
                       ID and statistics of every backtest), tables_en.md, monthly_pairs_vs_F1.json (month-by-month comparisons)
 qc/round6_3/          Round 6.3 (attempt): main.py (the Round 6 engine plus volatility-cap, moving-average-filter and short-SPY options), cash_series.py
 results_round6_3/     Round 6.3 (attempt): backtests.md (parameters and ID of every backtest)
+research/ethan2/      Broad U.S. factor study, short-sleeve backtests and F1 overlay replays
+results_short_overlay/  All-U.S.-stock and short overlay backtest ledger
 ```
 
 Trade-by-trade fills (`fills/`), daily return matrices and the Round 4 grid's daily returns (about 100 MB) are not in the repository. The commands below regenerate them.

@@ -1,0 +1,20 @@
+{
+  "compileId": "9c8bfe58315dca5441a6661fdf89ddbb-d0a0e63197092a09efdff2d5be896874",
+  "state": "BuildSuccess",
+  "logs": [
+    "Warning round6_study.py Line: 1 Column: 1 - Add 'from AlgorithmImports import *' at the top of the file. Without it, QuantConnect names such as QCAlgorithm and Resolution are undefined when the algorithm loads.",
+    "Warning qc_extract.py Line: 107 Column: 1 - Use of try/catch is discouraged as it can hide errors leading to unpredictable behavior in your strategy.",
+    "Warning analyze.py Line: 1 Column: 1 - Add 'from AlgorithmImports import *' at the top of the file. Without it, QuantConnect names such as QCAlgorithm and Resolution are undefined when the algorithm loads.",
+    "Warning analyze.py Line: 123 Column: 29 - Incompatible types in assignment (expression has type \"list[Any]\", target has type \"dict_keys[Any, Any]\")",
+    "Warning main.py Line: 195 Column: 58 - Argument 2 to \"save_bytes\" of \"ObjectStore\" has incompatible type \"bytes\"; expected \"list[int]\"",
+    "Warning main.py Line: 210 Column: 50 - Argument 2 to \"save_bytes\" of \"ObjectStore\" has incompatible type \"bytes\"; expected \"list[int]\"",
+    "Warning main.py Line: 98 Column: 1 - Use of try/catch is discouraged as it can hide errors leading to unpredictable behavior in your strategy.",
+    "Warning factor_lib.py Line: 1 Column: 1 - Add 'from AlgorithmImports import *' at the top of the file. Without it, QuantConnect names such as QCAlgorithm and Resolution are undefined when the algorithm loads.",
+    "Warning factor_lib.py Line: 93 Column: 63 - Use of getattr is discouraged as it prevents the syntax checker from alerting to type errors. Use typed objects when possible.",
+    "Warning factor_lib.py Line: 91 Column: 1 - Use of try/catch is discouraged as it can hide errors leading to unpredictable behavior in your strategy.",
+    "Warning combinations.py Line: 1 Column: 1 - Add 'from AlgorithmImports import *' at the top of the file. Without it, QuantConnect names such as QCAlgorithm and Resolution are undefined when the algorithm loads.",
+    "Warning combinations.py Line: 59 Column: 57 - Argument \"key\" to \"sorted\" has incompatible type overloaded function; expected \"Callable[[Any], SupportsDunderLT[Any] | SupportsDunderGT[Any]]\"; maybe \"return [s for s, _ in sorted(dollar_volume.items(), key=lambda kv: kv[1])[-10:]]\"?",
+    "Build Request Successful for Project ID: 39649459, with CompileID: 9c8bfe58315dca5441a6661fdf89ddbb-d0a0e63197092a09efdff2d5be896874, Lean Version: 2.5.0.0.18288"
+  ],
+  "success": true
+}

@@ -1,0 +1,53 @@
+{
+  "backtest": {
+    "note": null,
+    "name": "F1 all-window diagnostics",
+    "organizationId": "e3a15592dbe2edf951f72e5646f79de2",
+    "projectId": 39649459,
+    "completed": false,
+    "optimizationId": null,
+    "backtestId": "deaa421e0c935ae08609486dea7f8aa5",
+    "tradeableDates": 0,
+    "researchGuide": {
+      "minutes": 1,
+      "backtestCount": 1,
+      "parameters": 0
+    },
+    "backtestStart": "2026-11-19 00:16:52",
+    "backtestEnd": "2026-11-19 00:16:52",
+    "created": "2026-11-19 00:16:52",
+    "snapshotId": 39649472,
+    "status": "In Queue...",
+    "error": null,
+    "stacktrace": null,
+    "progress": 0,
+    "hasInitializeError": false,
+    "charts": {
+      "Strategy Equity": {
+        "name": "Strategy Equity"
+      },
+      "Benchmark": {
+        "name": "Benchmark"
+      },
+      "Portfolio Margin": {
+        "name": "Portfolio Margin"
+      },
+      "Assets Sales Volume": {
+        "name": "Assets Sales Volume"
+      }
+    },
+    "parameterSet": {
+      "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20@all"
+    },
+    "rollingWindow": null,
+    "runtimeStatistics": {},
+    "statistics": {},
+    "totalPerformance": null,
+    "nodeName": "B2-8 node 3f11328e",
+    "outOfSampleMaxEndDate": null,
+    "outOfSampleDays": null,
+    "analysis": null
+  },
+  "debugging": false,
+  "success": true
+}

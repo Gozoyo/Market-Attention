@@ -1,0 +1,12 @@
+{
+  "logs": [
+    "2020-01-02 10:00:00 SHORT_SELECT {\"signal\":\"2019-12-31\",\"universe\":8182,\"ranked\":1588,\"gate\":106,\"chosen\":30,\"target_gross\":0.6000000000000002,\"max_target\":0.02,\"effective_names\":30.000000000000036}",
+    "2020-02-03 10:00:00 SHORT_SELECT {\"signal\":\"2020-01-31\",\"universe\":8173,\"ranked\":1579,\"gate\":106,\"chosen\":30,\"target_gross\":0.6000000000000002,\"max_target\":0.02,\"effective_names\":30.000000000000036}",
+    "2020-03-02 10:00:00 SHORT_SELECT {\"signal\":\"2020-02-28\",\"universe\":8235,\"ranked\":1666,\"gate\":111,\"chosen\":30,\"target_gross\":0.6000000000000002,\"max_target\":0.02,\"effective_names\":30.000000000000036}",
+    "2020-04-01 10:00:00 SHORT_SELECT {\"signal\":\"2020-03-31\",\"universe\":8201,\"ranked\":1545,\"gate\":103,\"chosen\":30,\"target_gross\":0.6000000000000002,\"max_target\":0.02,\"effective_names\":30.000000000000036}",
+    "2020-05-01 10:00:00 SHORT_SELECT {\"signal\":\"2020-04-30\",\"universe\":8148,\"ranked\":1564,\"gate\":105,\"chosen\":30,\"target_gross\":0.6000000000000002,\"max_target\":0.02,\"effective_names\":30.000000000000036}",
+    "2020-06-01 10:00:00 SHORT_SELECT {\"signal\":\"2020-05-29\",\"universe\":8194,\"ranked\":1612,\"gate\":108,\"chosen\":30,\"target_gross\":0.6000000000000002,\"max_target\":0.02,\"effective_names\":30.000000000000036}"
+  ],
+  "length": 6,
+  "success": true
+}

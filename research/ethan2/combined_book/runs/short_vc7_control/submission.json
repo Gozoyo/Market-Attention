@@ -1,0 +1,54 @@
+{
+  "backtest": {
+    "note": null,
+    "name": "Short book | 7 percent cap | no stop | 2018-2026",
+    "organizationId": "e3a15592dbe2edf951f72e5646f79de2",
+    "projectId": 39649459,
+    "completed": false,
+    "optimizationId": null,
+    "backtestId": "a5554eb22b44cd1850b5347744e34120",
+    "tradeableDates": 0,
+    "researchGuide": {
+      "minutes": 33,
+      "backtestCount": 50,
+      "parameters": 237
+    },
+    "backtestStart": "2026-11-29 15:15:18",
+    "backtestEnd": "2026-11-29 15:15:18",
+    "created": "2026-11-29 15:15:18",
+    "snapshotId": 40187055,
+    "status": "In Queue...",
+    "error": null,
+    "stacktrace": null,
+    "progress": 0,
+    "hasInitializeError": false,
+    "charts": {
+      "Strategy Equity": {
+        "name": "Strategy Equity"
+      },
+      "Benchmark": {
+        "name": "Benchmark"
+      },
+      "Portfolio Margin": {
+        "name": "Portfolio Margin"
+      },
+      "Assets Sales Volume": {
+        "name": "Assets Sales Volume"
+      }
+    },
+    "parameterSet": {
+      "stops": "control",
+      "vol_target": "0.07"
+    },
+    "rollingWindow": null,
+    "runtimeStatistics": {},
+    "statistics": {},
+    "totalPerformance": null,
+    "nodeName": "B2-8 node 3f11328e",
+    "outOfSampleMaxEndDate": null,
+    "outOfSampleDays": null,
+    "analysis": null
+  },
+  "debugging": false,
+  "success": true
+}

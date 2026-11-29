@@ -1,0 +1,14 @@
+{
+  "projectId": 39649459,
+  "projectName": "ethan2",
+  "source": "/Users/Ethan/Desktop/Algorithmic Trading/math-585-final-en/research/ethan2/short_book/main.py",
+  "sourceSha256": "06c50d704faf9229560be4993d3f957b1362c17dccf2c69334a07012749068de",
+  "fileSha256": {
+    "main.py": "06c50d704faf9229560be4993d3f957b1362c17dccf2c69334a07012749068de",
+    "factor_lib.py": "6c3bef05f8d17c06ebd43f450d3a786260f1e131b5cfe31782be0e3498d2b501"
+  },
+  "parameters": {},
+  "backtestName": "Short factor book | 2018-2026 | frozen 30-slot rules",
+  "compileId": "94bde259a17318410e89331fb046b27a-a890bd45887af9741f2a558a142f865f",
+  "backtestId": "dbbe21351acd120fe427c322dcc30db8"
+}

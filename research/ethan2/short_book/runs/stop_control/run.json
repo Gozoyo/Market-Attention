@@ -1,0 +1,16 @@
+{
+  "projectId": 39649459,
+  "projectName": "ethan2",
+  "source": "/Users/Ethan/Desktop/Algorithmic Trading/math-585-final-en/research/ethan2/short_book/main.py",
+  "sourceSha256": "a251c3e2823fab32f484816cf3f7b69c56bb23e2658da8995eacb3a86916a7c8",
+  "fileSha256": {
+    "main.py": "a251c3e2823fab32f484816cf3f7b69c56bb23e2658da8995eacb3a86916a7c8",
+    "factor_lib.py": "6c3bef05f8d17c06ebd43f450d3a786260f1e131b5cfe31782be0e3498d2b501"
+  },
+  "parameters": {
+    "stops": "control"
+  },
+  "backtestName": "Short book stops | 2018-2026 | minute no-stop control",
+  "compileId": "fb13e68cfb74f4cf86dcc4481e8c3cd0-b93b9ccfc5d710c22eb5ab903d8a77b7",
+  "backtestId": "408abe9654b8b7f9b7e72157c11a966a"
+}

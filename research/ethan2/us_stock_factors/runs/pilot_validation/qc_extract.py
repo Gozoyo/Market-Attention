@@ -1,0 +1,174 @@
+"""QuantConnect Research entry point. Put qc/round6/factor_lib.py on sys.path.
+
+In a research notebook: from qc_extract import extract; extract()
+Defaults to 12 signal months (2015), with fiscal-history warmup.
+"""
+from collections import Counter, defaultdict
+from datetime import datetime, time, timedelta
+from pathlib import Path
+import math
+
+import pandas as pd
+from AlgorithmImports import DataNormalizationMode, Delisting, DelistingType, Fundamental, FundamentalUniverse, Resolution
+from factor_lib import fundamental_snapshot
+
+
+def midnight(day):
+    return datetime.combine(day, time.min)
+
+
+def history(qb, symbols, start, end, mode):
+    frame = qb.history(symbols, midnight(start), midnight(end), Resolution.DAILY,
+                       fill_forward=False, data_normalization_mode=mode)
+    if frame.empty:
+        return {}
+    result = {}
+    for symbol, group in frame.groupby(level=0, sort=False):
+        group = group.droplevel(0).copy()
+        group.index = pd.DatetimeIndex(group.index).date
+        if group.index.has_duplicates:
+            raise ValueError(f"Duplicate daily bars for {symbol}")
+        result[symbol] = group
+    return result
+
+
+def snapshot(qb, day, assets_by_id, audit, filing_checks=None):
+    signal = datetime.combine(day, time(16))
+    records = {}
+    universe = FundamentalUniverse().universe_symbol()
+    observed = []
+    # The daily universe file describes trading on T and becomes available on T+1.
+    # Its membership reconstructs T's listings. Financials are queried as of T's close.
+    for daily in qb.history[FundamentalUniverse]([universe], midnight(day)-timedelta(days=2),
+                                                midnight(day)+timedelta(days=2)):
+        collection = daily[universe]
+        observed.append((str(collection.time), str(collection.end_time), len(collection.data)))
+        for item in collection.data:
+            if item.time.date() != day:
+                continue
+            audit["universe_rows"] += 1
+            company, security = item.company_reference, item.security_reference
+            exchange = security.exchange_id
+            if not company.country_id or not security.security_type or not exchange:
+                audit["unclassified"] += 1
+                continue
+            if company.country_id != "USA":
+                audit["non_us"] += 1
+                continue
+            if (security.security_type != "ST00000001" or security.is_depositary_receipt
+                    or security.common_share_sub_type == "Closed End Fund"):
+                audit["non_common"] += 1
+                continue
+            if exchange not in {"NYS", "NAS", "ASE", "BTS", "IEX", "ARC"}:
+                audit["other_exchange"] += 1
+                audit[f"excluded_exchange_{exchange}"] += 1
+                continue
+            sid = item.symbol
+            if sid in records:
+                raise ValueError(f"Duplicate universe symbol on {day}: {sid}")
+            rec = fundamental_snapshot(Fundamental.for_date(signal, sid), signal)
+            if filing_checks is not None and sid.value in {"AAPL", "NFLX", "MSFT"}:
+                filing_checks[sid.value] = {
+                    field: str(rec.get(field)) for field in ("available_at", "bs_period", "bs_file")
+                }
+            period, assets = rec.get("bs_period"), rec.get("assets", math.nan)
+            prior = math.nan
+            if period is not None and pd.notna(period) and assets > 0:
+                periods = assets_by_id[sid]
+                periods.setdefault(period, assets)
+                target = period-pd.DateOffset(years=1)
+                candidates = [a for p,a in periods.items() if abs((p-target).days)<=35]
+                if len(candidates)==1:
+                    prior = candidates[0]
+            gp = rec.get("gross_profit_ttm", math.nan)
+            cash = rec.get("ocf_ttm", math.nan)
+            net = rec.get("net_income_ttm", math.nan)
+            records[sid] = dict(stock_id=str(sid.id), market_cap=rec.get("market_cap"),
+                                profitability=gp/assets if assets>0 else math.nan,
+                                low_accruals=(cash-net)/((assets+prior)/2) if assets>0 and prior>0 else math.nan)
+    if not records:
+        raise ValueError(f"Empty month-end universe on {day}. Collections: {observed}. Filters: {dict(audit)}")
+    return records
+
+
+def measure_month(qb, month, signal, end, bench, stocks, audit):
+    sessions = list(bench.loc[:signal].tail(63).index)
+    if len(sessions) != 63:
+        raise ValueError(f"Missing price warmup for {month}")
+    forward = bench.at[end] / bench.at[signal] - 1
+    symbols = list(stocks)
+    for start in range(0, len(symbols), 150):
+        batch = symbols[start:start+150]
+        prices = history(qb, batch, sessions[0], signal+timedelta(days=1), DataNormalizationMode.RAW)
+        total = history(qb, batch, signal, end+timedelta(days=1), DataNormalizationMode.ADJUSTED)
+        terminal = set()
+        until = min(qb.time, midnight(end) + timedelta(days=2))
+        for daily in qb.history[Delisting](batch, midnight(signal), until, Resolution.DAILY):
+            for symbol, event in daily.items():
+                # LEAN timestamps the final event a calendar day after the map-file exit.
+                exit_day = event.time.date() - timedelta(days=1)
+                if event.type == DelistingType.DELISTED and signal <= exit_day <= end:
+                    terminal.add(symbol)
+        for sym in batch:
+            r = stocks[sym]
+            dv = ret = math.nan
+            if sym in prices:
+                bars = prices[sym].reindex(sessions)
+                dollars = bars.close.where(bars.close > 0) * bars.volume.where(bars.volume >= 0)
+                if dollars.notna().sum() == 63:
+                    dv = dollars.mean()
+            if sym in terminal:
+                # The event Value is the last price, which cannot establish the payout.
+                status = "terminal_unknown"
+            elif sym in total and total[sym].close.get(signal, 0) > 0 and total[sym].close.get(end, 0) > 0:
+                values = total[sym].close
+                ret = values[end] / values[signal] - 1
+                status = "complete"
+            else:
+                status = "missing_endpoint"
+            audit[status] += 1
+            for factor, value in (("dollar_volume", dv), ("profitability", r["profitability"]),
+                                  ("low_accruals", r["low_accruals"])):
+                audit[factor] += math.isfinite(value)
+            r.update(month=str(month), dollar_volume=dv, forward_return=ret,
+                     market_return=forward, return_status=status)
+    return pd.DataFrame(stocks.values())
+
+
+def extract(first="2015-01", last="2015-12", out="us_stock_pilot"):
+    from QuantConnect.Research import QuantBook
+
+    first, last = pd.Period(first,"M"), pd.Period(last,"M")
+    folder = Path(out)
+    folder.mkdir(parents=True,exist_ok=True)
+    if (folder/"panel.csv").exists():
+        raise FileExistsError(folder/"panel.csv")
+    qb = QuantBook()
+    qb.settings.daily_precise_end_time = True
+    market = qb.add_equity("VTI",Resolution.DAILY).symbol
+    adjusted = DataNormalizationMode.ADJUSTED
+    warmup = first-16
+    # Derive month ends from observed benchmark bars and require a later session.
+    stop = (last+2).start_time.date()+timedelta(days=10)
+    bench = history(qb,[market],warmup.start_time.date(),stop,adjusted)[market]["close"].sort_index()
+    months = {}
+    for day in bench.index:
+        months[pd.Period(day,"M")] = day
+    if last+2 not in months:
+        raise ValueError("Cannot verify final return month is complete")
+    fiscal = defaultdict(dict)
+    audit_rows, chunks = [], []
+    for m in pd.period_range(warmup,last,freq="M"):
+        signal = months[m]
+        audit = Counter()
+        stocks = snapshot(qb,signal,fiscal,audit)
+        if m<first:
+            continue
+        end = months[m+1]
+        chunk = folder/f"{m}.csv"
+        measure_month(qb, m, signal, end, bench, stocks, audit).to_csv(chunk,index=False)
+        chunks.append(chunk)
+        audit_rows.append(dict(month=str(m),eligible=len(stocks),**audit))
+        pd.DataFrame(audit_rows).to_csv(folder/"coverage_audit.csv",index=False)
+    pd.concat([pd.read_csv(p) for p in chunks],ignore_index=True).to_csv(folder/"panel.csv",index=False)
+    return folder/"panel.csv"

@@ -1,0 +1,55 @@
+{
+  "backtest": {
+    "note": null,
+    "name": "Short weights | sma_inv_vol_30 | 7 percent volatility target | 2018-2026",
+    "organizationId": "e3a15592dbe2edf951f72e5646f79de2",
+    "projectId": 39649459,
+    "completed": false,
+    "optimizationId": null,
+    "backtestId": "ca664d2e44e3b4c40e3c3766c31e660a",
+    "tradeableDates": 0,
+    "researchGuide": {
+      "minutes": 37,
+      "backtestCount": 57,
+      "parameters": 251
+    },
+    "backtestStart": "2026-11-29 20:32:48",
+    "backtestEnd": "2026-11-29 20:32:48",
+    "created": "2026-11-29 20:32:48",
+    "snapshotId": 40198815,
+    "status": "In Queue...",
+    "error": null,
+    "stacktrace": null,
+    "progress": 0,
+    "hasInitializeError": false,
+    "charts": {
+      "Strategy Equity": {
+        "name": "Strategy Equity"
+      },
+      "Benchmark": {
+        "name": "Benchmark"
+      },
+      "Portfolio Margin": {
+        "name": "Portfolio Margin"
+      },
+      "Assets Sales Volume": {
+        "name": "Assets Sales Volume"
+      }
+    },
+    "parameterSet": {
+      "selection": "sma",
+      "weighting": "inv_vol",
+      "names": "30"
+    },
+    "rollingWindow": null,
+    "runtimeStatistics": {},
+    "statistics": {},
+    "totalPerformance": null,
+    "nodeName": "B2-8 node 3f11328e",
+    "outOfSampleMaxEndDate": null,
+    "outOfSampleDays": null,
+    "analysis": null
+  },
+  "debugging": false,
+  "success": true
+}

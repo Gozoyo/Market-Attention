@@ -1,0 +1,5474 @@
+{
+  "F1 only": {
+    "windows": {
+      "full": {
+        "total_return": 3.3840966082130803,
+        "cagr": 0.18227689831693272,
+        "max_drawdown": -0.22594973826931508,
+        "volatility": 0.1639781512261082,
+        "sharpe_vs_bil": 0.9558111736808328,
+        "avg_f1_allocation": 1.0,
+        "avg_short_allocation": 0.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      },
+      "2018\u20132019": {
+        "total_return": 0.25679408208509624,
+        "cagr": 0.12133192541442162,
+        "max_drawdown": -0.190190620876051,
+        "volatility": 0.16045222510496218,
+        "sharpe_vs_bil": 0.7003218221205184,
+        "avg_f1_allocation": 1.0,
+        "avg_short_allocation": 0.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      },
+      "2020\u20132026": {
+        "total_return": 2.4883173550114135,
+        "cagr": 0.2007895964122437,
+        "max_drawdown": -0.22594973826931508,
+        "volatility": 0.16502964993815694,
+        "sharpe_vs_bil": 1.0284739441669255,
+        "avg_f1_allocation": 1.0,
+        "avg_short_allocation": 0.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      },
+      "2020 crash": {
+        "total_return": -0.15166398716999208,
+        "cagr": -0.838051634046871,
+        "max_drawdown": -0.15671563503730135,
+        "volatility": 0.32547773148219195,
+        "sharpe_vs_bil": -5.448202207104284,
+        "avg_f1_allocation": 1.0,
+        "avg_short_allocation": 0.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      },
+      "2020 rebound": {
+        "total_return": 0.26006979791289453,
+        "cagr": 0.3476368942465593,
+        "max_drawdown": -0.09944184673255962,
+        "volatility": 0.15136882349693295,
+        "sharpe_vs_bil": 2.0351888294200955,
+        "avg_f1_allocation": 1.0,
+        "avg_short_allocation": 0.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      },
+      "2022": {
+        "total_return": -0.19376738366760882,
+        "cagr": -0.1953248787813312,
+        "max_drawdown": -0.22365635753229385,
+        "volatility": 0.1528470621035483,
+        "sharpe_vs_bil": -1.4295916955278611,
+        "avg_f1_allocation": 1.0,
+        "avg_short_allocation": 0.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      }
+    },
+    "market_months": {
+      "all": {
+        "count": 106,
+        "mean": 0.015095928860319827,
+        "positive": 0.6132075471698113
+      },
+      "up": {
+        "count": 70,
+        "mean": 0.03610216807564297,
+        "positive": 0.8142857142857143
+      },
+      "down": {
+        "count": 36,
+        "mean": -0.02574953628058628,
+        "positive": 0.2222222222222222
+      }
+    },
+    "rebalance_events": []
+  },
+  "BIL": {
+    "windows": {
+      "full": {
+        "total_return": 0.24151304796707085,
+        "cagr": 0.024811121975259143,
+        "max_drawdown": -0.0026198530956003108,
+        "volatility": 0.002725644877654078,
+        "sharpe_vs_bil": 3.6989504345781e-14,
+        "avg_f1_allocation": 0.0,
+        "avg_short_allocation": 0.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      },
+      "2018\u20132019": {
+        "total_return": 0.030542159672883873,
+        "cagr": 0.01518764554564811,
+        "max_drawdown": -0.0026198530956003108,
+        "volatility": 0.0032108432691111324,
+        "sharpe_vs_bil": -1.5590720580217449e-13,
+        "avg_f1_allocation": 0.0,
+        "avg_short_allocation": 0.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      },
+      "2020\u20132026": {
+        "total_return": 0.20471834782688925,
+        "cagr": 0.02765136890970732,
+        "max_drawdown": -0.002075613139611243,
+        "volatility": 0.0025407845228112226,
+        "sharpe_vs_bil": 1.0902386184684149e-13,
+        "avg_f1_allocation": 0.0,
+        "avg_short_allocation": 0.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      },
+      "2020 crash": {
+        "total_return": 0.0025957343125817545,
+        "cagr": 0.029108440778507827,
+        "max_drawdown": -0.0002183416433575447,
+        "volatility": 0.0031360109466381375,
+        "sharpe_vs_bil": 7.757742502543814e-13,
+        "avg_f1_allocation": 0.0,
+        "avg_short_allocation": 0.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      },
+      "2020 rebound": {
+        "total_return": -0.0005473277780855268,
+        "cagr": -0.0007063447654093169,
+        "max_drawdown": -0.0006565046448721024,
+        "volatility": 0.0015369088787331314,
+        "sharpe_vs_bil": -6.468364201903911e-13,
+        "avg_f1_allocation": 0.0,
+        "avg_short_allocation": 0.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      },
+      "2022": {
+        "total_return": 0.014037585223079851,
+        "cagr": 0.014164501663409323,
+        "max_drawdown": -0.00032803879419862625,
+        "volatility": 0.0024796335299722165,
+        "sharpe_vs_bil": 7.641849320759105e-13,
+        "avg_f1_allocation": 0.0,
+        "avg_short_allocation": 0.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      }
+    },
+    "market_months": {
+      "all": {
+        "count": 106,
+        "mean": 0.002044331247049868,
+        "positive": 0.7830188679245284
+      },
+      "up": {
+        "count": 70,
+        "mean": 0.002067219018802578,
+        "positive": 0.7714285714285715
+      },
+      "down": {
+        "count": 36,
+        "mean": 0.001999827246419598,
+        "positive": 0.8055555555555556
+      }
+    },
+    "rebalance_events": []
+  },
+  "50/50 / no stop": {
+    "windows": {
+      "full": {
+        "total_return": 1.2767467387935882,
+        "cagr": 0.0976920577240108,
+        "max_drawdown": -0.10075597921332624,
+        "volatility": 0.10343817394828735,
+        "sharpe_vs_bil": 0.7172873931739528,
+        "avg_f1_allocation": 0.4996351266247382,
+        "avg_short_allocation": 0.49543454919074426,
+        "extra_transfer_fees": 13132.030642208178,
+        "days_scaled": 124
+      },
+      "2018\u20132019": {
+        "total_return": 0.12931348766753414,
+        "cagr": 0.0628245889166732,
+        "max_drawdown": -0.061644818096638465,
+        "volatility": 0.10002986194008566,
+        "sharpe_vs_bil": 0.5083061034279096,
+        "avg_f1_allocation": 0.4983608481933215,
+        "avg_short_allocation": 0.4944942150906898,
+        "extra_transfer_fees": 4888.536967978813,
+        "days_scaled": 40
+      },
+      "2020\u20132026": {
+        "total_return": 1.016044936730495,
+        "cagr": 0.10813968243506933,
+        "max_drawdown": -0.10075597921332624,
+        "volatility": 0.1044363043488007,
+        "sharpe_vs_bil": 0.7759283136975536,
+        "avg_f1_allocation": 0.5000084300906686,
+        "avg_short_allocation": 0.49571002272151155,
+        "extra_transfer_fees": 8243.493674229365,
+        "days_scaled": 84
+      },
+      "2020 crash": {
+        "total_return": 0.0276490595233454,
+        "cagr": 0.3523861745216861,
+        "max_drawdown": -0.04222202361351579,
+        "volatility": 0.146890441299518,
+        "sharpe_vs_bil": 1.9123128342211968,
+        "avg_f1_allocation": 0.4813438652130123,
+        "avg_short_allocation": 0.5186561347869877,
+        "extra_transfer_fees": 25.511200342560187,
+        "days_scaled": 0
+      },
+      "2020 rebound": {
+        "total_return": -0.024378647377340634,
+        "cagr": -0.03135184563162363,
+        "max_drawdown": -0.08426376349055131,
+        "volatility": 0.0993144633115976,
+        "sharpe_vs_bil": -0.26131965758548836,
+        "avg_f1_allocation": 0.5059808701781748,
+        "avg_short_allocation": 0.4940191298218251,
+        "extra_transfer_fees": 641.9871796981897,
+        "days_scaled": 0
+      },
+      "2022": {
+        "total_return": -0.03581655067711964,
+        "cagr": -0.03613222787137771,
+        "max_drawdown": -0.06616706526201444,
+        "volatility": 0.09699840171934637,
+        "sharpe_vs_bil": -0.4735025589787328,
+        "avg_f1_allocation": 0.4949354513857179,
+        "avg_short_allocation": 0.5050645486142821,
+        "extra_transfer_fees": 549.1848736559041,
+        "days_scaled": 0
+      }
+    },
+    "market_months": {
+      "all": {
+        "count": 106,
+        "mean": 0.00801626557916432,
+        "positive": 0.660377358490566
+      },
+      "up": {
+        "count": 70,
+        "mean": 0.009422807817341387,
+        "positive": 0.7
+      },
+      "down": {
+        "count": 36,
+        "mean": 0.005281322338264467,
+        "positive": 0.5833333333333334
+      }
+    },
+    "rebalance_events": [
+      {
+        "date": "2018-01-02",
+        "signal": "2017-12-29",
+        "market_return": 0.21264331900259736,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 2247.191011235933
+      },
+      {
+        "date": "2018-02-01",
+        "signal": "2018-01-31",
+        "market_return": 0.2630835516203869,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 36.16849042836111
+      },
+      {
+        "date": "2018-02-12",
+        "signal": "2018-02-09",
+        "market_return": 0.15608045995038,
+        "monthly": false,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 0.8503841300494419,
+        "cost": 369.0225598453544
+      },
+      {
+        "date": "2018-03-01",
+        "signal": "2018-02-28",
+        "market_return": 0.17114138638790344,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 0.899771129609265,
+        "cost": 120.02614458929747
+      },
+      {
+        "date": "2018-03-09",
+        "signal": "2018-03-08",
+        "market_return": 0.18125427864876564,
+        "monthly": false,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 244.13486282061785
+      },
+      {
+        "date": "2018-04-02",
+        "signal": "2018-03-29",
+        "market_return": 0.13856268278780104,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 82.69275276805274
+      },
+      {
+        "date": "2018-05-01",
+        "signal": "2018-04-30",
+        "market_return": 0.13223720976099962,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 27.401737241307274
+      },
+      {
+        "date": "2018-06-01",
+        "signal": "2018-05-31",
+        "market_return": 0.143621063741719,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 92.67670015420299
+      },
+      {
+        "date": "2018-07-02",
+        "signal": "2018-06-29",
+        "market_return": 0.14507350911765182,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 2.2875939424848184
+      },
+      {
+        "date": "2018-08-01",
+        "signal": "2018-07-31",
+        "market_return": 0.16141272224382686,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 38.751422671601176
+      },
+      {
+        "date": "2018-09-04",
+        "signal": "2018-08-31",
+        "market_return": 0.1949981529649103,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 58.63371211919002
+      },
+      {
+        "date": "2018-10-01",
+        "signal": "2018-09-28",
+        "market_return": 0.18255383132200853,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 103.16193492338061
+      },
+      {
+        "date": "2018-10-31",
+        "signal": "2018-10-30",
+        "market_return": 0.06205026485052367,
+        "monthly": false,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 0.8692082299383617,
+        "cost": 351.7420926121995
+      },
+      {
+        "date": "2018-11-01",
+        "signal": "2018-10-31",
+        "market_return": 0.07172414264164484,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 0.868619268065484,
+        "cost": 6.3538018118124455
+      },
+      {
+        "date": "2018-11-09",
+        "signal": "2018-11-08",
+        "market_return": 0.1024078485843487,
+        "monthly": false,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 0.9813140674663291,
+        "cost": 279.96152397058904
+      },
+      {
+        "date": "2018-12-03",
+        "signal": "2018-11-30",
+        "market_return": 0.059227725457106306,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 41.2033233968541
+      },
+      {
+        "date": "2019-01-02",
+        "signal": "2018-12-31",
+        "market_return": -0.049239764785251494,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 105.26809803536162
+      },
+      {
+        "date": "2019-02-01",
+        "signal": "2019-01-31",
+        "market_return": -0.023739110913722383,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 86.7282086936757
+      },
+      {
+        "date": "2019-03-01",
+        "signal": "2019-02-28",
+        "market_return": 0.03482828585385933,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 50.94803829584271
+      },
+      {
+        "date": "2019-04-01",
+        "signal": "2019-03-29",
+        "market_return": 0.10830874600849372,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 48.41786591219716
+      },
+      {
+        "date": "2019-05-01",
+        "signal": "2019-04-30",
+        "market_return": 0.12446059975329948,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 27.92544983443804
+      },
+      {
+        "date": "2019-06-03",
+        "signal": "2019-05-31",
+        "market_return": 0.029388824997575336,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 115.28479168028571
+      },
+      {
+        "date": "2019-07-01",
+        "signal": "2019-06-28",
+        "market_return": 0.10934750258099779,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 112.40170236257836
+      },
+      {
+        "date": "2019-08-01",
+        "signal": "2019-07-31",
+        "market_return": 0.08348092241020177,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 11.605048604076728
+      },
+      {
+        "date": "2019-09-03",
+        "signal": "2019-08-30",
+        "market_return": 0.023198357645120016,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 51.36997961229645
+      },
+      {
+        "date": "2019-10-01",
+        "signal": "2019-09-30",
+        "market_return": 0.041202827691060984,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 24.00230364361778
+      },
+      {
+        "date": "2019-11-01",
+        "signal": "2019-10-31",
+        "market_return": 0.15531092612436126,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 74.17152911121957
+      },
+      {
+        "date": "2019-12-02",
+        "signal": "2019-11-29",
+        "market_return": 0.1674404370333824,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 79.00428766198456
+      },
+      {
+        "date": "2020-01-02",
+        "signal": "2019-12-31",
+        "market_return": 0.3122359679824711,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 142.11751437792554
+      },
+      {
+        "date": "2020-02-03",
+        "signal": "2020-01-31",
+        "market_return": 0.21446875757476458,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 38.20703363139182
+      },
+      {
+        "date": "2020-03-02",
+        "signal": "2020-02-28",
+        "market_return": 0.08321124375281408,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 25.511200342560187
+      },
+      {
+        "date": "2020-04-01",
+        "signal": "2020-03-31",
+        "market_return": -0.07981879068398734,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 127.58891345467418
+      },
+      {
+        "date": "2020-05-01",
+        "signal": "2020-04-30",
+        "market_return": 0.01577743535511411,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 55.338577481452376
+      },
+      {
+        "date": "2020-06-01",
+        "signal": "2020-05-29",
+        "market_return": 0.11291524611108983,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 52.0341129982844
+      },
+      {
+        "date": "2020-07-01",
+        "signal": "2020-06-30",
+        "market_return": 0.06377217779657962,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 56.601585949072614
+      },
+      {
+        "date": "2020-08-03",
+        "signal": "2020-07-31",
+        "market_return": 0.12955283088560687,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 62.46483812038787
+      },
+      {
+        "date": "2020-09-01",
+        "signal": "2020-08-31",
+        "market_return": 0.2182672124357805,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 72.36040796083398
+      },
+      {
+        "date": "2020-10-01",
+        "signal": "2020-09-30",
+        "market_return": 0.16411803174314676,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 41.79378967825323
+      },
+      {
+        "date": "2020-11-02",
+        "signal": "2020-10-30",
+        "market_return": 0.09733459466401273,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 48.8989948395174
+      },
+      {
+        "date": "2020-12-01",
+        "signal": "2020-11-30",
+        "market_return": 0.1741954581293501,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 124.90595921571366
+      },
+      {
+        "date": "2021-01-04",
+        "signal": "2020-12-31",
+        "market_return": 0.1723519777865632,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 14.73827290837653
+      },
+      {
+        "date": "2021-02-01",
+        "signal": "2021-01-29",
+        "market_return": 0.15045421611193155,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 56.63009602203965
+      },
+      {
+        "date": "2021-03-01",
+        "signal": "2021-02-26",
+        "market_return": 0.3023528525974817,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 1.5776667261961848
+      },
+      {
+        "date": "2021-04-01",
+        "signal": "2021-03-31",
+        "market_return": 0.5623128945449978,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 5.613355813082308
+      },
+      {
+        "date": "2021-05-03",
+        "signal": "2021-04-30",
+        "market_return": 0.4596270148433599,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 0.50120610720478
+      },
+      {
+        "date": "2021-06-01",
+        "signal": "2021-05-28",
+        "market_return": 0.402393526763015,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 9.390073919435963
+      },
+      {
+        "date": "2021-07-01",
+        "signal": "2021-06-30",
+        "market_return": 0.4088587042399765,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 45.6807121806778
+      },
+      {
+        "date": "2021-08-02",
+        "signal": "2021-07-30",
+        "market_return": 0.373753907471865,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 54.31931632920168
+      },
+      {
+        "date": "2021-09-01",
+        "signal": "2021-08-31",
+        "market_return": 0.31197414035327276,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 37.47840807540342
+      },
+      {
+        "date": "2021-10-01",
+        "signal": "2021-09-30",
+        "market_return": 0.29948593853391525,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 42.32574447244406
+      },
+      {
+        "date": "2021-11-01",
+        "signal": "2021-10-29",
+        "market_return": 0.4113551548773595,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 94.53733600000851
+      },
+      {
+        "date": "2021-12-01",
+        "signal": "2021-11-30",
+        "market_return": 0.27596806286010156,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 20.205661308486015
+      },
+      {
+        "date": "2022-01-03",
+        "signal": "2021-12-31",
+        "market_return": 0.2872881031614052,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 5.356951612047851
+      },
+      {
+        "date": "2022-02-01",
+        "signal": "2022-01-31",
+        "market_return": 0.2117783174844523,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 77.25722020561807
+      },
+      {
+        "date": "2022-03-01",
+        "signal": "2022-02-28",
+        "market_return": 0.1357111051174329,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 10.739063205895945
+      },
+      {
+        "date": "2022-04-01",
+        "signal": "2022-03-31",
+        "market_return": 0.1422176339235781,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 35.533827220089734
+      },
+      {
+        "date": "2022-05-02",
+        "signal": "2022-04-29",
+        "market_return": 0.00029265342043682807,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 89.28387153986841
+      },
+      {
+        "date": "2022-06-01",
+        "signal": "2022-05-31",
+        "market_return": -0.0031111026915231488,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 29.911802621092647
+      },
+      {
+        "date": "2022-07-01",
+        "signal": "2022-06-30",
+        "market_return": -0.1061671453576587,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 58.11445230804384
+      },
+      {
+        "date": "2022-08-01",
+        "signal": "2022-07-29",
+        "market_return": -0.05174615358066159,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 101.3311836477369
+      },
+      {
+        "date": "2022-09-01",
+        "signal": "2022-08-31",
+        "market_return": -0.11241244310200615,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 27.617408534511924
+      },
+      {
+        "date": "2022-10-03",
+        "signal": "2022-09-30",
+        "market_return": -0.1550881499751937,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 83.3674104292877
+      },
+      {
+        "date": "2022-11-01",
+        "signal": "2022-10-31",
+        "market_return": -0.14631507031073077,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 26.24297192040831
+      },
+      {
+        "date": "2022-12-01",
+        "signal": "2022-11-30",
+        "market_return": -0.09155824593508988,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 4.428710411302745
+      },
+      {
+        "date": "2023-01-03",
+        "signal": "2022-12-30",
+        "market_return": -0.18381431435816886,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 100.66775505361147
+      },
+      {
+        "date": "2023-02-01",
+        "signal": "2023-01-31",
+        "market_return": -0.06533501430671995,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 154.90995695372112
+      },
+      {
+        "date": "2023-03-01",
+        "signal": "2023-02-28",
+        "market_return": -0.080092816427217,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 19.710781739093363
+      },
+      {
+        "date": "2023-04-03",
+        "signal": "2023-03-31",
+        "market_return": -0.09237629082764276,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 29.455616637365893
+      },
+      {
+        "date": "2023-05-01",
+        "signal": "2023-04-28",
+        "market_return": 0.013678946029844985,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 29.711418569320813
+      },
+      {
+        "date": "2023-06-01",
+        "signal": "2023-05-31",
+        "market_return": 0.023287452814498844,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 103.5121269156225
+      },
+      {
+        "date": "2023-07-03",
+        "signal": "2023-06-30",
+        "market_return": 0.18451961192109656,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 77.11457683425397
+      },
+      {
+        "date": "2023-08-01",
+        "signal": "2023-07-31",
+        "market_return": 0.14578073780831802,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 67.12444142461754
+      },
+      {
+        "date": "2023-09-01",
+        "signal": "2023-08-31",
+        "market_return": 0.14940776237282338,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 48.86082526692189
+      },
+      {
+        "date": "2023-10-02",
+        "signal": "2023-09-29",
+        "market_return": 0.17186377853267065,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 118.44269775599241
+      },
+      {
+        "date": "2023-11-01",
+        "signal": "2023-10-31",
+        "market_return": 0.09193504696894883,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 136.64599539339542
+      },
+      {
+        "date": "2023-12-01",
+        "signal": "2023-11-30",
+        "market_return": 0.17295253942453814,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 113.30062609352171
+      },
+      {
+        "date": "2024-01-02",
+        "signal": "2023-12-29",
+        "market_return": 0.28108893847946015,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 141.9280830891803
+      },
+      {
+        "date": "2024-02-01",
+        "signal": "2024-01-31",
+        "market_return": 0.22374504483523583,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 24.288311039330438
+      },
+      {
+        "date": "2024-03-01",
+        "signal": "2024-02-29",
+        "market_return": 0.3016783945795627,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 144.46936834394
+      },
+      {
+        "date": "2024-04-01",
+        "signal": "2024-03-28",
+        "market_return": 0.34136836415338023,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 2.2290074406191707
+      },
+      {
+        "date": "2024-05-01",
+        "signal": "2024-04-30",
+        "market_return": 0.2243644132482736,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 106.96539423847571
+      },
+      {
+        "date": "2024-06-03",
+        "signal": "2024-05-31",
+        "market_return": 0.2803819535951009,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 88.2836968707852
+      },
+      {
+        "date": "2024-07-01",
+        "signal": "2024-06-28",
+        "market_return": 0.26453964524895324,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 92.58548432728276
+      },
+      {
+        "date": "2024-07-22",
+        "signal": "2024-07-19",
+        "market_return": 0.22291119887975963,
+        "monthly": false,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 0.8932227007098343,
+        "cost": 421.1921325104777
+      },
+      {
+        "date": "2024-08-01",
+        "signal": "2024-07-31",
+        "market_return": 0.22002366931813055,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 0.8737695273576539,
+        "cost": 88.70181091106497
+      },
+      {
+        "date": "2024-08-12",
+        "signal": "2024-08-09",
+        "market_return": 0.21244054398431267,
+        "monthly": false,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 0.9920043566361916,
+        "cost": 467.9632372632623
+      },
+      {
+        "date": "2024-09-03",
+        "signal": "2024-08-30",
+        "market_return": 0.2672993036171243,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 45.80448334501125
+      },
+      {
+        "date": "2024-10-01",
+        "signal": "2024-09-30",
+        "market_return": 0.357038689314916,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 53.09187358361669
+      },
+      {
+        "date": "2024-11-01",
+        "signal": "2024-10-31",
+        "market_return": 0.3781180965205697,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 29.705573544371873
+      },
+      {
+        "date": "2024-12-02",
+        "signal": "2024-11-29",
+        "market_return": 0.3433437656835743,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 118.78553257486783
+      },
+      {
+        "date": "2025-01-02",
+        "signal": "2024-12-31",
+        "market_return": 0.2488624663930845,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 8.331544807413593
+      },
+      {
+        "date": "2025-02-03",
+        "signal": "2025-01-31",
+        "market_return": 0.24170118277086927,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 5.703322697430849
+      },
+      {
+        "date": "2025-03-03",
+        "signal": "2025-02-28",
+        "market_return": 0.18714754727558458,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 99.02950356085785
+      },
+      {
+        "date": "2025-04-01",
+        "signal": "2025-03-31",
+        "market_return": 0.082837789414139,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 54.001636096742004
+      },
+      {
+        "date": "2025-04-10",
+        "signal": "2025-04-09",
+        "market_return": 0.07110039688736891,
+        "monthly": false,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 0.8483369722922721,
+        "cost": 694.5137290640268
+      },
+      {
+        "date": "2025-05-01",
+        "signal": "2025-04-30",
+        "market_return": 0.10493946004755661,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 0.794252043055879,
+        "cost": 232.73756768205203
+      },
+      {
+        "date": "2025-05-09",
+        "signal": "2025-05-08",
+        "market_return": 0.10778867747707865,
+        "monthly": false,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 0.9046940844657232,
+        "cost": 502.19170967140235
+      },
+      {
+        "date": "2025-06-02",
+        "signal": "2025-05-30",
+        "market_return": 0.12661142059545072,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 434.96500031254254
+      },
+      {
+        "date": "2025-07-01",
+        "signal": "2025-06-30",
+        "market_return": 0.14671411623587338,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 122.0951408885885
+      },
+      {
+        "date": "2025-08-01",
+        "signal": "2025-07-31",
+        "market_return": 0.17473974256576263,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 43.55790142901242
+      },
+      {
+        "date": "2025-09-02",
+        "signal": "2025-08-29",
+        "market_return": 0.16297944321553737,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 67.11642647976987
+      },
+      {
+        "date": "2025-10-01",
+        "signal": "2025-09-30",
+        "market_return": 0.17819024363518454,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 154.54336979053915
+      },
+      {
+        "date": "2025-11-03",
+        "signal": "2025-10-31",
+        "market_return": 0.18663959691561582,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 0.962678016569332,
+        "cost": 165.68358788918704
+      },
+      {
+        "date": "2025-12-01",
+        "signal": "2025-11-28",
+        "market_return": 0.15759457460147797,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 169.8078275816515
+      },
+      {
+        "date": "2026-01-02",
+        "signal": "2025-12-31",
+        "market_return": 0.15952329595976855,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 23.491656839381903
+      },
+      {
+        "date": "2026-02-02",
+        "signal": "2026-01-30",
+        "market_return": 0.16331728615517127,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 34.82818887801841
+      },
+      {
+        "date": "2026-03-02",
+        "signal": "2026-02-27",
+        "market_return": 0.1673659490568815,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 98.77628209046088
+      },
+      {
+        "date": "2026-04-01",
+        "signal": "2026-03-31",
+        "market_return": 0.18380988348393168,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 68.8327587894164
+      },
+      {
+        "date": "2026-05-01",
+        "signal": "2026-04-30",
+        "market_return": 0.31133470210846825,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 210.34148793388158
+      },
+      {
+        "date": "2026-06-01",
+        "signal": "2026-05-29",
+        "market_return": 0.3018777978339644,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 237.28524964675307
+      },
+      {
+        "date": "2026-07-01",
+        "signal": "2026-06-30",
+        "market_return": 0.22789430909783404,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 75.378522394225
+      },
+      {
+        "date": "2026-08-03",
+        "signal": "2026-07-31",
+        "market_return": 0.19047279655792626,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 43.955361775588244
+      },
+      {
+        "date": "2026-09-01",
+        "signal": "2026-08-31",
+        "market_return": 0.19513838309372877,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 87.63211241737008
+      },
+      {
+        "date": "2026-10-01",
+        "signal": "2026-09-30",
+        "market_return": 0.16148974874113375,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 3.2373262248001993
+      }
+    ]
+  },
+  "50/50 / stop": {
+    "windows": {
+      "full": {
+        "total_return": 1.1163090821958055,
+        "cagr": 0.08864219374500393,
+        "max_drawdown": -0.1268441768237356,
+        "volatility": 0.09901950914201767,
+        "sharpe_vs_bil": 0.6609839627195511,
+        "avg_f1_allocation": 0.49997516994608454,
+        "avg_short_allocation": 0.49558848862918586,
+        "extra_transfer_fees": 11870.87979296071,
+        "days_scaled": 143
+      },
+      "2018\u20132019": {
+        "total_return": 0.11405947095362823,
+        "cagr": 0.05560745136002199,
+        "max_drawdown": -0.05278132500013477,
+        "volatility": 0.09538100193845866,
+        "sharpe_vs_bil": 0.45689546093470546,
+        "avg_f1_allocation": 0.49860889858744456,
+        "avg_short_allocation": 0.49407808299254896,
+        "extra_transfer_fees": 4503.556920709438,
+        "days_scaled": 54
+      },
+      "2020\u20132026": {
+        "total_return": 0.8996374407052592,
+        "cagr": 0.0985295416744052,
+        "max_drawdown": -0.1268441768237356,
+        "volatility": 0.10008007111388453,
+        "sharpe_vs_bil": 0.7180003475632939,
+        "avg_f1_allocation": 0.5003754229998969,
+        "avg_short_allocation": 0.49603096622687276,
+        "extra_transfer_fees": 7367.322872251272,
+        "days_scaled": 89
+      },
+      "2020 crash": {
+        "total_return": 0.008581291389100354,
+        "cagr": 0.09919059619135218,
+        "max_drawdown": -0.04484780876953942,
+        "volatility": 0.1422100570678627,
+        "sharpe_vs_bil": 0.5266480414192272,
+        "avg_f1_allocation": 0.4832786766326846,
+        "avg_short_allocation": 0.5167213233673155,
+        "extra_transfer_fees": 17.430327516049147,
+        "days_scaled": 0
+      },
+      "2020 rebound": {
+        "total_return": -0.02403358635727204,
+        "cagr": -0.030909657819340186,
+        "max_drawdown": -0.07837636625686673,
+        "volatility": 0.09699937687432031,
+        "sharpe_vs_bil": -0.265254099040443,
+        "avg_f1_allocation": 0.506649990888684,
+        "avg_short_allocation": 0.4925562166372152,
+        "extra_transfer_fees": 628.6864807778038,
+        "days_scaled": 22
+      },
+      "2022": {
+        "total_return": -0.03134907307834045,
+        "cagr": -0.03162602392266933,
+        "max_drawdown": -0.06309572204846337,
+        "volatility": 0.09328681333069998,
+        "sharpe_vs_bil": -0.44636318462456726,
+        "avg_f1_allocation": 0.4951588941254756,
+        "avg_short_allocation": 0.5048411058745244,
+        "extra_transfer_fees": 530.0505655903835,
+        "days_scaled": 0
+      }
+    },
+    "market_months": {
+      "all": {
+        "count": 106,
+        "mean": 0.00730645082693975,
+        "positive": 0.6415094339622641
+      },
+      "up": {
+        "count": 70,
+        "mean": 0.009414139748165722,
+        "positive": 0.6714285714285714
+      },
+      "down": {
+        "count": 36,
+        "mean": 0.003208166813444805,
+        "positive": 0.5833333333333334
+      }
+    },
+    "rebalance_events": [
+      {
+        "date": "2018-01-02",
+        "signal": "2017-12-29",
+        "market_return": 0.21264331900259736,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 2247.191011235933
+      },
+      {
+        "date": "2018-02-01",
+        "signal": "2018-01-31",
+        "market_return": 0.2630835516203869,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 46.506269376841374
+      },
+      {
+        "date": "2018-02-13",
+        "signal": "2018-02-12",
+        "market_return": 0.168445984468081,
+        "monthly": false,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 0.8932701678142516,
+        "cost": 267.00054073217325
+      },
+      {
+        "date": "2018-03-01",
+        "signal": "2018-02-28",
+        "market_return": 0.17114138638790344,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 0.9228725850064182,
+        "cost": 75.56804234208539
+      },
+      {
+        "date": "2018-04-02",
+        "signal": "2018-03-29",
+        "market_return": 0.13856268278780104,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 173.91741939017083
+      },
+      {
+        "date": "2018-05-01",
+        "signal": "2018-04-30",
+        "market_return": 0.13223720976099962,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 40.1502834680723
+      },
+      {
+        "date": "2018-06-01",
+        "signal": "2018-05-31",
+        "market_return": 0.143621063741719,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 69.53107742452994
+      },
+      {
+        "date": "2018-07-02",
+        "signal": "2018-06-29",
+        "market_return": 0.14507350911765182,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 20.134897281299345
+      },
+      {
+        "date": "2018-08-01",
+        "signal": "2018-07-31",
+        "market_return": 0.16141272224382686,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 40.83836732606869
+      },
+      {
+        "date": "2018-09-04",
+        "signal": "2018-08-31",
+        "market_return": 0.1949981529649103,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 62.95088547596242
+      },
+      {
+        "date": "2018-10-01",
+        "signal": "2018-09-28",
+        "market_return": 0.18255383132200853,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 74.61578682321124
+      },
+      {
+        "date": "2018-10-31",
+        "signal": "2018-10-30",
+        "market_return": 0.06205026485052367,
+        "monthly": false,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 0.8783734538837388,
+        "cost": 318.08073727367446
+      },
+      {
+        "date": "2018-11-01",
+        "signal": "2018-10-31",
+        "market_return": 0.07172414264164484,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 0.8783332392638219,
+        "cost": 7.472699892008677
+      },
+      {
+        "date": "2018-11-09",
+        "signal": "2018-11-08",
+        "market_return": 0.1024078485843487,
+        "monthly": false,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 0.9987948728969207,
+        "cost": 291.07666748412885
+      },
+      {
+        "date": "2018-12-03",
+        "signal": "2018-11-30",
+        "market_return": 0.059227725457106306,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 16.678522770525888
+      },
+      {
+        "date": "2019-01-02",
+        "signal": "2018-12-31",
+        "market_return": -0.049239764785251494,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 102.77965830359608
+      },
+      {
+        "date": "2019-02-01",
+        "signal": "2019-01-31",
+        "market_return": -0.023739110913722383,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 80.6883037169464
+      },
+      {
+        "date": "2019-03-01",
+        "signal": "2019-02-28",
+        "market_return": 0.03482828585385933,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 40.37137337680906
+      },
+      {
+        "date": "2019-04-01",
+        "signal": "2019-03-29",
+        "market_return": 0.10830874600849372,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 52.95440427027643
+      },
+      {
+        "date": "2019-05-01",
+        "signal": "2019-04-30",
+        "market_return": 0.12446059975329948,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 27.287965438561514
+      },
+      {
+        "date": "2019-06-03",
+        "signal": "2019-05-31",
+        "market_return": 0.029388824997575336,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 108.84016100433655
+      },
+      {
+        "date": "2019-07-01",
+        "signal": "2019-06-28",
+        "market_return": 0.10934750258099779,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 113.45179144688882
+      },
+      {
+        "date": "2019-08-01",
+        "signal": "2019-07-31",
+        "market_return": 0.08348092241020177,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 10.73203177889809
+      },
+      {
+        "date": "2019-09-03",
+        "signal": "2019-08-30",
+        "market_return": 0.023198357645120016,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 65.1133919369895
+      },
+      {
+        "date": "2019-10-01",
+        "signal": "2019-09-30",
+        "market_return": 0.041202827691060984,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 17.87719878437929
+      },
+      {
+        "date": "2019-11-01",
+        "signal": "2019-10-31",
+        "market_return": 0.15531092612436126,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 72.25093585439026
+      },
+      {
+        "date": "2019-12-02",
+        "signal": "2019-11-29",
+        "market_return": 0.1674404370333824,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 59.49649650068022
+      },
+      {
+        "date": "2020-01-02",
+        "signal": "2019-12-31",
+        "market_return": 0.3122359679824711,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 136.14627369656228
+      },
+      {
+        "date": "2020-02-03",
+        "signal": "2020-01-31",
+        "market_return": 0.21446875757476458,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 18.373691383516416
+      },
+      {
+        "date": "2020-03-02",
+        "signal": "2020-02-28",
+        "market_return": 0.08321124375281408,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 17.430327516049147
+      },
+      {
+        "date": "2020-04-01",
+        "signal": "2020-03-31",
+        "market_return": -0.07981879068398734,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 117.29571302398108
+      },
+      {
+        "date": "2020-05-01",
+        "signal": "2020-04-30",
+        "market_return": 0.01577743535511411,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 56.17201693705283
+      },
+      {
+        "date": "2020-06-01",
+        "signal": "2020-05-29",
+        "market_return": 0.11291524611108983,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 60.073237204458565
+      },
+      {
+        "date": "2020-07-01",
+        "signal": "2020-06-30",
+        "market_return": 0.06377217779657962,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 69.98302554618567
+      },
+      {
+        "date": "2020-08-03",
+        "signal": "2020-07-31",
+        "market_return": 0.12955283088560687,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 55.733991579385474
+      },
+      {
+        "date": "2020-09-01",
+        "signal": "2020-08-31",
+        "market_return": 0.2182672124357805,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 69.21189192659222
+      },
+      {
+        "date": "2020-10-01",
+        "signal": "2020-09-30",
+        "market_return": 0.16411803174314676,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 0.9929205086635453,
+        "cost": 41.329875665251166
+      },
+      {
+        "date": "2020-11-02",
+        "signal": "2020-10-30",
+        "market_return": 0.09733459466401273,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 56.65366624947637
+      },
+      {
+        "date": "2020-12-01",
+        "signal": "2020-11-30",
+        "market_return": 0.1741954581293501,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 102.23306264542043
+      },
+      {
+        "date": "2021-01-04",
+        "signal": "2020-12-31",
+        "market_return": 0.1723519777865632,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 8.347394871525466
+      },
+      {
+        "date": "2021-02-01",
+        "signal": "2021-01-29",
+        "market_return": 0.15045421611193155,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 100.83750294451602
+      },
+      {
+        "date": "2021-03-01",
+        "signal": "2021-02-26",
+        "market_return": 0.3023528525974817,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 5.20606332924217
+      },
+      {
+        "date": "2021-04-01",
+        "signal": "2021-03-31",
+        "market_return": 0.5623128945449978,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 9.70533724501729
+      },
+      {
+        "date": "2021-05-03",
+        "signal": "2021-04-30",
+        "market_return": 0.4596270148433599,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 0.18892800994217396
+      },
+      {
+        "date": "2021-06-01",
+        "signal": "2021-05-28",
+        "market_return": 0.402393526763015,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 3.247282539261505
+      },
+      {
+        "date": "2021-07-01",
+        "signal": "2021-06-30",
+        "market_return": 0.4088587042399765,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 41.29560726159252
+      },
+      {
+        "date": "2021-08-02",
+        "signal": "2021-07-30",
+        "market_return": 0.373753907471865,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 41.7239722055383
+      },
+      {
+        "date": "2021-09-01",
+        "signal": "2021-08-31",
+        "market_return": 0.31197414035327276,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 33.81643997086212
+      },
+      {
+        "date": "2021-10-01",
+        "signal": "2021-09-30",
+        "market_return": 0.29948593853391525,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 34.24030991503969
+      },
+      {
+        "date": "2021-11-01",
+        "signal": "2021-10-29",
+        "market_return": 0.4113551548773595,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 87.27233987185173
+      },
+      {
+        "date": "2021-12-01",
+        "signal": "2021-11-30",
+        "market_return": 0.27596806286010156,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 29.30015518469736
+      },
+      {
+        "date": "2022-01-03",
+        "signal": "2021-12-31",
+        "market_return": 0.2872881031614052,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 2.827827292261645
+      },
+      {
+        "date": "2022-02-01",
+        "signal": "2022-01-31",
+        "market_return": 0.2117783174844523,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 74.4062266771216
+      },
+      {
+        "date": "2022-03-01",
+        "signal": "2022-02-28",
+        "market_return": 0.1357111051174329,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 21.87807562830858
+      },
+      {
+        "date": "2022-04-01",
+        "signal": "2022-03-31",
+        "market_return": 0.1422176339235781,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 21.05479300976731
+      },
+      {
+        "date": "2022-05-02",
+        "signal": "2022-04-29",
+        "market_return": 0.00029265342043682807,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 96.98696878226474
+      },
+      {
+        "date": "2022-06-01",
+        "signal": "2022-05-31",
+        "market_return": -0.0031111026915231488,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 30.58152598212473
+      },
+      {
+        "date": "2022-07-01",
+        "signal": "2022-06-30",
+        "market_return": -0.1061671453576587,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 49.855323678813875
+      },
+      {
+        "date": "2022-08-01",
+        "signal": "2022-07-29",
+        "market_return": -0.05174615358066159,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 102.31439399532974
+      },
+      {
+        "date": "2022-09-01",
+        "signal": "2022-08-31",
+        "market_return": -0.11241244310200615,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 11.204580828081816
+      },
+      {
+        "date": "2022-10-03",
+        "signal": "2022-09-30",
+        "market_return": -0.1550881499751937,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 86.11485690274276
+      },
+      {
+        "date": "2022-11-01",
+        "signal": "2022-10-31",
+        "market_return": -0.14631507031073077,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 25.801055437186733
+      },
+      {
+        "date": "2022-12-01",
+        "signal": "2022-11-30",
+        "market_return": -0.09155824593508988,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 7.024937376379967
+      },
+      {
+        "date": "2023-01-03",
+        "signal": "2022-12-30",
+        "market_return": -0.18381431435816886,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 90.58208768861368
+      },
+      {
+        "date": "2023-02-01",
+        "signal": "2023-01-31",
+        "market_return": -0.06533501430671995,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 148.94048675475642
+      },
+      {
+        "date": "2023-03-01",
+        "signal": "2023-02-28",
+        "market_return": -0.080092816427217,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 13.671315077226609
+      },
+      {
+        "date": "2023-04-03",
+        "signal": "2023-03-31",
+        "market_return": -0.09237629082764276,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 28.89221146865748
+      },
+      {
+        "date": "2023-05-01",
+        "signal": "2023-04-28",
+        "market_return": 0.013678946029844985,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 32.81462229951285
+      },
+      {
+        "date": "2023-06-01",
+        "signal": "2023-05-31",
+        "market_return": 0.023287452814498844,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 107.89685346768238
+      },
+      {
+        "date": "2023-07-03",
+        "signal": "2023-06-30",
+        "market_return": 0.18451961192109656,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 87.4639776693657
+      },
+      {
+        "date": "2023-08-01",
+        "signal": "2023-07-31",
+        "market_return": 0.14578073780831802,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 74.54704344272614
+      },
+      {
+        "date": "2023-09-01",
+        "signal": "2023-08-31",
+        "market_return": 0.14940776237282338,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 58.128618920454755
+      },
+      {
+        "date": "2023-10-02",
+        "signal": "2023-09-29",
+        "market_return": 0.17186377853267065,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 87.16567803546786
+      },
+      {
+        "date": "2023-11-01",
+        "signal": "2023-10-31",
+        "market_return": 0.09193504696894883,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 89.34816960361786
+      },
+      {
+        "date": "2023-12-01",
+        "signal": "2023-11-30",
+        "market_return": 0.17295253942453814,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 98.28371178382076
+      },
+      {
+        "date": "2024-01-02",
+        "signal": "2023-12-29",
+        "market_return": 0.28108893847946015,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 90.03604651778005
+      },
+      {
+        "date": "2024-02-01",
+        "signal": "2024-01-31",
+        "market_return": 0.22374504483523583,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 18.05586027749814
+      },
+      {
+        "date": "2024-03-01",
+        "signal": "2024-02-29",
+        "market_return": 0.3016783945795627,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 118.39471478830092
+      },
+      {
+        "date": "2024-04-01",
+        "signal": "2024-03-28",
+        "market_return": 0.34136836415338023,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 22.335067613516003
+      },
+      {
+        "date": "2024-05-01",
+        "signal": "2024-04-30",
+        "market_return": 0.2243644132482736,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 91.01639361865819
+      },
+      {
+        "date": "2024-06-03",
+        "signal": "2024-05-31",
+        "market_return": 0.2803819535951009,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 89.39549102564342
+      },
+      {
+        "date": "2024-07-01",
+        "signal": "2024-06-28",
+        "market_return": 0.26453964524895324,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 91.48522632359527
+      },
+      {
+        "date": "2024-07-25",
+        "signal": "2024-07-24",
+        "market_return": 0.20827968336475755,
+        "monthly": false,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 0.89077340316584,
+        "cost": 402.46583913010545
+      },
+      {
+        "date": "2024-08-01",
+        "signal": "2024-07-31",
+        "market_return": 0.22002366931813055,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 0.9196175943944417,
+        "cost": 108.08178490563296
+      },
+      {
+        "date": "2024-09-03",
+        "signal": "2024-08-30",
+        "market_return": 0.2672993036171243,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 295.5821743214037
+      },
+      {
+        "date": "2024-10-01",
+        "signal": "2024-09-30",
+        "market_return": 0.357038689314916,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 53.228283083066344
+      },
+      {
+        "date": "2024-11-01",
+        "signal": "2024-10-31",
+        "market_return": 0.3781180965205697,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 37.480316437548026
+      },
+      {
+        "date": "2024-12-02",
+        "signal": "2024-11-29",
+        "market_return": 0.3433437656835743,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 106.87782310717739
+      },
+      {
+        "date": "2025-01-02",
+        "signal": "2024-12-31",
+        "market_return": 0.2488624663930845,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 16.85130357509479
+      },
+      {
+        "date": "2025-02-03",
+        "signal": "2025-01-31",
+        "market_return": 0.24170118277086927,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 9.266727822832763
+      },
+      {
+        "date": "2025-03-03",
+        "signal": "2025-02-28",
+        "market_return": 0.18714754727558458,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 89.9076468180865
+      },
+      {
+        "date": "2025-04-01",
+        "signal": "2025-03-31",
+        "market_return": 0.082837789414139,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 39.269849956268445
+      },
+      {
+        "date": "2025-04-10",
+        "signal": "2025-04-09",
+        "market_return": 0.07110039688736891,
+        "monthly": false,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 0.8437971182286224,
+        "cost": 649.3484257415403
+      },
+      {
+        "date": "2025-05-01",
+        "signal": "2025-04-30",
+        "market_return": 0.10493946004755661,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 0.7838315903818147,
+        "cost": 238.84882123512216
+      },
+      {
+        "date": "2025-05-09",
+        "signal": "2025-05-08",
+        "market_return": 0.10778867747707865,
+        "monthly": false,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 0.8959063633375717,
+        "cost": 463.0405761448201
+      },
+      {
+        "date": "2025-05-12",
+        "signal": "2025-05-09",
+        "market_return": 0.10515766545489691,
+        "monthly": false,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 430.0791141849477
+      },
+      {
+        "date": "2025-06-02",
+        "signal": "2025-05-30",
+        "market_return": 0.12661142059545072,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 11.5696744939778
+      },
+      {
+        "date": "2025-07-01",
+        "signal": "2025-06-30",
+        "market_return": 0.14671411623587338,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 85.48148630210198
+      },
+      {
+        "date": "2025-08-01",
+        "signal": "2025-07-31",
+        "market_return": 0.17473974256576263,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 37.70013275695965
+      },
+      {
+        "date": "2025-09-02",
+        "signal": "2025-08-29",
+        "market_return": 0.16297944321553737,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 71.26389788393863
+      },
+      {
+        "date": "2025-10-01",
+        "signal": "2025-09-30",
+        "market_return": 0.17819024363518454,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 175.26362139941193
+      },
+      {
+        "date": "2025-11-03",
+        "signal": "2025-10-31",
+        "market_return": 0.18663959691561582,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 0.9923173624279026,
+        "cost": 66.0741348573938
+      },
+      {
+        "date": "2025-12-01",
+        "signal": "2025-11-28",
+        "market_return": 0.15759457460147797,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 59.550773933762684
+      },
+      {
+        "date": "2026-01-02",
+        "signal": "2025-12-31",
+        "market_return": 0.15952329595976855,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 11.244312514783815
+      },
+      {
+        "date": "2026-02-02",
+        "signal": "2026-01-30",
+        "market_return": 0.16331728615517127,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 14.768284601159394
+      },
+      {
+        "date": "2026-03-02",
+        "signal": "2026-02-27",
+        "market_return": 0.1673659490568815,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 86.79425431438722
+      },
+      {
+        "date": "2026-04-01",
+        "signal": "2026-03-31",
+        "market_return": 0.18380988348393168,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 62.677755574230105
+      },
+      {
+        "date": "2026-05-01",
+        "signal": "2026-04-30",
+        "market_return": 0.31133470210846825,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 198.13716487050988
+      },
+      {
+        "date": "2026-06-01",
+        "signal": "2026-05-29",
+        "market_return": 0.3018777978339644,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 220.88649628614075
+      },
+      {
+        "date": "2026-07-01",
+        "signal": "2026-06-30",
+        "market_return": 0.22789430909783404,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 56.50429324875586
+      },
+      {
+        "date": "2026-08-03",
+        "signal": "2026-07-31",
+        "market_return": 0.19047279655792626,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 51.007414349354804
+      },
+      {
+        "date": "2026-09-01",
+        "signal": "2026-08-31",
+        "market_return": 0.19513838309372877,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 43.17147756041959
+      },
+      {
+        "date": "2026-10-01",
+        "signal": "2026-09-30",
+        "market_return": 0.16148974874113375,
+        "monthly": true,
+        "f1": 0.5,
+        "short": 0.5,
+        "scale": 1.0,
+        "cost": 10.576762150041759
+      }
+    ]
+  },
+  "Dynamic / no stop": {
+    "windows": {
+      "full": {
+        "total_return": 1.7773930220572391,
+        "cagr": 0.1226906158897636,
+        "max_drawdown": -0.14495887007595398,
+        "volatility": 0.11993656083049925,
+        "sharpe_vs_bil": 0.822236971008269,
+        "avg_f1_allocation": 0.672823780693294,
+        "avg_short_allocation": 0.30864089557076124,
+        "extra_transfer_fees": 30159.675011360203,
+        "days_scaled": 392
+      },
+      "2018\u20132019": {
+        "total_return": 0.08022206098837081,
+        "cagr": 0.03941983397896731,
+        "max_drawdown": -0.14495887007595398,
+        "volatility": 0.11627832467937656,
+        "sharpe_vs_bil": 0.2609969624862102,
+        "avg_f1_allocation": 0.6903696219035794,
+        "avg_short_allocation": 0.28018837738366464,
+        "extra_transfer_fees": 8276.736243776162,
+        "days_scaled": 115
+      },
+      "2020\u20132026": {
+        "total_return": 1.5711315500407461,
+        "cagr": 0.14832101251963192,
+        "max_drawdown": -0.10731698616612428,
+        "volatility": 0.12098290297903373,
+        "sharpe_vs_bil": 0.9804325288600726,
+        "avg_f1_allocation": 0.6676836769491044,
+        "avg_short_allocation": 0.3169761411433352,
+        "extra_transfer_fees": 21882.93876758404,
+        "days_scaled": 277
+      },
+      "2020 crash": {
+        "total_return": -0.06490162580987724,
+        "cagr": -0.5241793139045701,
+        "max_drawdown": -0.07545777419558308,
+        "volatility": 0.19186275623137883,
+        "sharpe_vs_bil": -3.8826321537619872,
+        "avg_f1_allocation": 0.6643839668183676,
+        "avg_short_allocation": 0.22629489746254106,
+        "extra_transfer_fees": 649.6314030669164,
+        "days_scaled": 16
+      },
+      "2020 rebound": {
+        "total_return": 0.06466613874050675,
+        "cagr": 0.08423306813620668,
+        "max_drawdown": -0.08166238732505149,
+        "volatility": 0.11110544626436156,
+        "sharpe_vs_bil": 0.783354718577901,
+        "avg_f1_allocation": 0.6871898647036274,
+        "avg_short_allocation": 0.2914618871396758,
+        "extra_transfer_fees": 3823.999421321554,
+        "days_scaled": 35
+      },
+      "2022": {
+        "total_return": -0.04050420993923565,
+        "cagr": -0.040860320580562104,
+        "max_drawdown": -0.10731698616612428,
+        "volatility": 0.11103551023814623,
+        "sharpe_vs_bil": -0.44456715515649087,
+        "avg_f1_allocation": 0.45138031377215765,
+        "avg_short_allocation": 0.5486196862278424,
+        "extra_transfer_fees": 2142.6962526403368,
+        "days_scaled": 0
+      }
+    },
+    "market_months": {
+      "all": {
+        "count": 106,
+        "mean": 0.01011227670155448,
+        "positive": 0.6320754716981132
+      },
+      "up": {
+        "count": 70,
+        "mean": 0.018538412144452787,
+        "positive": 0.7714285714285715
+      },
+      "down": {
+        "count": 36,
+        "mean": -0.006271875548525565,
+        "positive": 0.3611111111111111
+      }
+    },
+    "rebalance_events": [
+      {
+        "date": "2018-01-02",
+        "signal": "2017-12-29",
+        "market_return": 0.21264331900259736,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 2122.612061430933
+      },
+      {
+        "date": "2018-02-01",
+        "signal": "2018-01-31",
+        "market_return": 0.2630835516203869,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 27.146717264549807
+      },
+      {
+        "date": "2018-02-07",
+        "signal": "2018-02-06",
+        "market_return": 0.19849181854990028,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.829389427770676,
+        "cost": 382.6066756414948
+      },
+      {
+        "date": "2018-02-12",
+        "signal": "2018-02-09",
+        "market_return": 0.15608045995038,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.7232214442743606,
+        "cost": 239.5550144133158
+      },
+      {
+        "date": "2018-03-01",
+        "signal": "2018-02-28",
+        "market_return": 0.17114138638790344,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.7483776266509676,
+        "cost": 53.002281456720084
+      },
+      {
+        "date": "2018-03-08",
+        "signal": "2018-03-07",
+        "market_return": 0.17338315601697496,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.9073987856871701,
+        "cost": 356.4326497865841
+      },
+      {
+        "date": "2018-04-02",
+        "signal": "2018-03-29",
+        "market_return": 0.13856268278780104,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.905302854187332,
+        "cost": 55.453542366973124
+      },
+      {
+        "date": "2018-05-01",
+        "signal": "2018-04-30",
+        "market_return": 0.13223720976099962,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 207.19839285430498
+      },
+      {
+        "date": "2018-06-01",
+        "signal": "2018-05-31",
+        "market_return": 0.143621063741719,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 68.33628999534994
+      },
+      {
+        "date": "2018-07-02",
+        "signal": "2018-06-29",
+        "market_return": 0.14507350911765182,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 1.7474007526179776
+      },
+      {
+        "date": "2018-08-01",
+        "signal": "2018-07-31",
+        "market_return": 0.16141272224382686,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 29.6271794072818
+      },
+      {
+        "date": "2018-09-04",
+        "signal": "2018-08-31",
+        "market_return": 0.1949981529649103,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 45.513205068185925
+      },
+      {
+        "date": "2018-10-01",
+        "signal": "2018-09-28",
+        "market_return": 0.18255383132200853,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 81.81519460468553
+      },
+      {
+        "date": "2018-10-25",
+        "signal": "2018-10-24",
+        "market_return": 0.05311220724857035,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.8426092266662194,
+        "cost": 378.37765064975247
+      },
+      {
+        "date": "2018-10-30",
+        "signal": "2018-10-29",
+        "market_return": 0.04264362556865042,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.7383854019270926,
+        "cost": 231.54851818224415
+      },
+      {
+        "date": "2018-11-01",
+        "signal": "2018-10-31",
+        "market_return": 0.07172414264164484,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.7147892521629466,
+        "cost": 55.187090267660096
+      },
+      {
+        "date": "2018-11-09",
+        "signal": "2018-11-08",
+        "market_return": 0.1024078485843487,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.8679965705662568,
+        "cost": 347.1699209678918
+      },
+      {
+        "date": "2018-11-26",
+        "signal": "2018-11-23",
+        "market_return": 0.032023791953456726,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.9998197238387555,
+        "cost": 289.44227865338326
+      },
+      {
+        "date": "2018-12-03",
+        "signal": "2018-11-30",
+        "market_return": 0.059227725457106306,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 20.22100516129285
+      },
+      {
+        "date": "2019-01-02",
+        "signal": "2018-12-31",
+        "market_return": -0.049239764785251494,
+        "monthly": true,
+        "f1": 0.25,
+        "short": 0.75,
+        "scale": 1.0,
+        "cost": 1230.8706514734076
+      },
+      {
+        "date": "2019-02-01",
+        "signal": "2019-01-31",
+        "market_return": -0.023739110913722383,
+        "monthly": true,
+        "f1": 0.25,
+        "short": 0.75,
+        "scale": 1.0,
+        "cost": 60.19710163655691
+      },
+      {
+        "date": "2019-03-01",
+        "signal": "2019-02-28",
+        "market_return": 0.03482828585385933,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 1156.1034852684243
+      },
+      {
+        "date": "2019-04-01",
+        "signal": "2019-03-29",
+        "market_return": 0.10830874600849372,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 31.93873402173631
+      },
+      {
+        "date": "2019-05-01",
+        "signal": "2019-04-30",
+        "market_return": 0.12446059975329948,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 18.74364798120223
+      },
+      {
+        "date": "2019-06-03",
+        "signal": "2019-05-31",
+        "market_return": 0.029388824997575336,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 78.04510116844904
+      },
+      {
+        "date": "2019-07-01",
+        "signal": "2019-06-28",
+        "market_return": 0.10934750258099779,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 73.00253974099178
+      },
+      {
+        "date": "2019-08-01",
+        "signal": "2019-07-31",
+        "market_return": 0.08348092241020177,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 7.832678125007078
+      },
+      {
+        "date": "2019-08-15",
+        "signal": "2019-08-14",
+        "market_return": 0.02631169052622706,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.8765774898780859,
+        "cost": 268.2011732571991
+      },
+      {
+        "date": "2019-09-03",
+        "signal": "2019-08-30",
+        "market_return": 0.023198357645120016,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.9614967537619353,
+        "cost": 178.87410068977624
+      },
+      {
+        "date": "2019-10-01",
+        "signal": "2019-09-30",
+        "market_return": 0.041202827691060984,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 78.39003834046889
+      },
+      {
+        "date": "2019-11-01",
+        "signal": "2019-10-31",
+        "market_return": 0.15531092612436126,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 48.53751714993268
+      },
+      {
+        "date": "2019-12-02",
+        "signal": "2019-11-29",
+        "market_return": 0.1674404370333824,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 53.006405997788534
+      },
+      {
+        "date": "2020-01-02",
+        "signal": "2019-12-31",
+        "market_return": 0.3122359679824711,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 97.99878400424495
+      },
+      {
+        "date": "2020-02-03",
+        "signal": "2020-01-31",
+        "market_return": 0.21446875757476458,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 27.665288688847795
+      },
+      {
+        "date": "2020-03-02",
+        "signal": "2020-02-28",
+        "market_return": 0.08321124375281408,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.9135448477385193,
+        "cost": 203.26585367601365
+      },
+      {
+        "date": "2020-03-16",
+        "signal": "2020-03-13",
+        "market_return": -0.023974838205599203,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.7253156626709572,
+        "cost": 446.36554939090274
+      },
+      {
+        "date": "2020-03-30",
+        "signal": "2020-03-27",
+        "market_return": -0.07877546041299321,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.8480216770383361,
+        "cost": 279.14517750241794
+      },
+      {
+        "date": "2020-04-01",
+        "signal": "2020-03-31",
+        "market_return": -0.07981879068398734,
+        "monthly": true,
+        "f1": 0.25,
+        "short": 0.75,
+        "scale": 0.8873331083361816,
+        "cost": 1209.5627180805895
+      },
+      {
+        "date": "2020-04-08",
+        "signal": "2020-04-07",
+        "market_return": -0.06317339265969668,
+        "monthly": false,
+        "f1": 0.25,
+        "short": 0.75,
+        "scale": 1.0,
+        "cost": 290.24429038283415
+      },
+      {
+        "date": "2020-05-01",
+        "signal": "2020-04-30",
+        "market_return": 0.01577743535511411,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 1279.152583972318
+      },
+      {
+        "date": "2020-06-01",
+        "signal": "2020-05-29",
+        "market_return": 0.11291524611108983,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 35.357775278389454
+      },
+      {
+        "date": "2020-07-01",
+        "signal": "2020-06-30",
+        "market_return": 0.06377217779657962,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 39.15558131434955
+      },
+      {
+        "date": "2020-08-03",
+        "signal": "2020-07-31",
+        "market_return": 0.12955283088560687,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 44.05560274422169
+      },
+      {
+        "date": "2020-09-01",
+        "signal": "2020-08-31",
+        "market_return": 0.2182672124357805,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 52.11891133780591
+      },
+      {
+        "date": "2020-09-29",
+        "signal": "2020-09-28",
+        "market_return": 0.15319037001551172,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.8951030577676042,
+        "cost": 259.5607735577505
+      },
+      {
+        "date": "2020-10-01",
+        "signal": "2020-09-30",
+        "market_return": 0.16411803174314676,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.9074961480258514,
+        "cost": 29.152371203061193
+      },
+      {
+        "date": "2020-11-02",
+        "signal": "2020-10-30",
+        "market_return": 0.09733459466401273,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 217.15724612702616
+      },
+      {
+        "date": "2020-12-01",
+        "signal": "2020-11-30",
+        "market_return": 0.1741954581293501,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 89.33638982078992
+      },
+      {
+        "date": "2021-01-04",
+        "signal": "2020-12-31",
+        "market_return": 0.1723519777865632,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 11.004484811797738
+      },
+      {
+        "date": "2021-02-01",
+        "signal": "2021-01-29",
+        "market_return": 0.15045421611193155,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 42.503755264449865
+      },
+      {
+        "date": "2021-03-01",
+        "signal": "2021-02-26",
+        "market_return": 0.3023528525974817,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 1.2065030536614358
+      },
+      {
+        "date": "2021-03-10",
+        "signal": "2021-03-09",
+        "market_return": 0.43820942232107485,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.8811841210827284,
+        "cost": 286.2660036981106
+      },
+      {
+        "date": "2021-03-30",
+        "signal": "2021-03-29",
+        "market_return": 0.5868018622657154,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.9931571144028517,
+        "cost": 265.0306756703649
+      },
+      {
+        "date": "2021-04-01",
+        "signal": "2021-03-31",
+        "market_return": 0.5623128945449978,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 22.737964392639697
+      },
+      {
+        "date": "2021-05-03",
+        "signal": "2021-04-30",
+        "market_return": 0.4596270148433599,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 0.3819150479976088
+      },
+      {
+        "date": "2021-06-01",
+        "signal": "2021-05-28",
+        "market_return": 0.402393526763015,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 7.153899281285703
+      },
+      {
+        "date": "2021-07-01",
+        "signal": "2021-06-30",
+        "market_return": 0.4088587042399765,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 34.72930629714392
+      },
+      {
+        "date": "2021-08-02",
+        "signal": "2021-07-30",
+        "market_return": 0.373753907471865,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 41.89431516453624
+      },
+      {
+        "date": "2021-09-01",
+        "signal": "2021-08-31",
+        "market_return": 0.31197414035327276,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 28.432273387676105
+      },
+      {
+        "date": "2021-10-01",
+        "signal": "2021-09-30",
+        "market_return": 0.29948593853391525,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 32.44862283882685
+      },
+      {
+        "date": "2021-11-01",
+        "signal": "2021-10-29",
+        "market_return": 0.4113551548773595,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 71.58880855841562
+      },
+      {
+        "date": "2021-12-01",
+        "signal": "2021-11-30",
+        "market_return": 0.27596806286010156,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.968743167434207,
+        "cost": 98.44226726493798
+      },
+      {
+        "date": "2022-01-03",
+        "signal": "2021-12-31",
+        "market_return": 0.2872881031614052,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 95.86214315821417
+      },
+      {
+        "date": "2022-02-01",
+        "signal": "2022-01-31",
+        "market_return": 0.2117783174844523,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 59.77333278628066
+      },
+      {
+        "date": "2022-03-01",
+        "signal": "2022-02-28",
+        "market_return": 0.1357111051174329,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 8.125095764407888
+      },
+      {
+        "date": "2022-04-01",
+        "signal": "2022-03-31",
+        "market_return": 0.1422176339235781,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 26.833967794198543
+      },
+      {
+        "date": "2022-05-02",
+        "signal": "2022-04-29",
+        "market_return": 0.00029265342043682807,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 68.03261992451735
+      },
+      {
+        "date": "2022-06-01",
+        "signal": "2022-05-31",
+        "market_return": -0.0031111026915231488,
+        "monthly": true,
+        "f1": 0.25,
+        "short": 0.75,
+        "scale": 1.0,
+        "cost": 1661.5016764514148
+      },
+      {
+        "date": "2022-07-01",
+        "signal": "2022-06-30",
+        "market_return": -0.1061671453576587,
+        "monthly": true,
+        "f1": 0.25,
+        "short": 0.75,
+        "scale": 1.0,
+        "cost": 42.76481422199868
+      },
+      {
+        "date": "2022-08-01",
+        "signal": "2022-07-29",
+        "market_return": -0.05174615358066159,
+        "monthly": true,
+        "f1": 0.25,
+        "short": 0.75,
+        "scale": 1.0,
+        "cost": 75.73119472246617
+      },
+      {
+        "date": "2022-09-01",
+        "signal": "2022-08-31",
+        "market_return": -0.11241244310200615,
+        "monthly": true,
+        "f1": 0.25,
+        "short": 0.75,
+        "scale": 1.0,
+        "cost": 20.06306327530183
+      },
+      {
+        "date": "2022-10-03",
+        "signal": "2022-09-30",
+        "market_return": -0.1550881499751937,
+        "monthly": true,
+        "f1": 0.25,
+        "short": 0.75,
+        "scale": 1.0,
+        "cost": 61.05251931655221
+      },
+      {
+        "date": "2022-11-01",
+        "signal": "2022-10-31",
+        "market_return": -0.14631507031073077,
+        "monthly": true,
+        "f1": 0.25,
+        "short": 0.75,
+        "scale": 1.0,
+        "cost": 19.663693794747815
+      },
+      {
+        "date": "2022-12-01",
+        "signal": "2022-11-30",
+        "market_return": -0.09155824593508988,
+        "monthly": true,
+        "f1": 0.25,
+        "short": 0.75,
+        "scale": 1.0,
+        "cost": 3.2921314302366227
+      },
+      {
+        "date": "2023-01-03",
+        "signal": "2022-12-30",
+        "market_return": -0.18381431435816886,
+        "monthly": true,
+        "f1": 0.25,
+        "short": 0.75,
+        "scale": 1.0,
+        "cost": 74.82819288899191
+      },
+      {
+        "date": "2023-02-01",
+        "signal": "2023-01-31",
+        "market_return": -0.06533501430671995,
+        "monthly": true,
+        "f1": 0.25,
+        "short": 0.75,
+        "scale": 1.0,
+        "cost": 118.46575539791957
+      },
+      {
+        "date": "2023-03-01",
+        "signal": "2023-02-28",
+        "market_return": -0.080092816427217,
+        "monthly": true,
+        "f1": 0.25,
+        "short": 0.75,
+        "scale": 1.0,
+        "cost": 14.414537722012028
+      },
+      {
+        "date": "2023-04-03",
+        "signal": "2023-03-31",
+        "market_return": -0.09237629082764276,
+        "monthly": true,
+        "f1": 0.25,
+        "short": 0.75,
+        "scale": 1.0,
+        "cost": 21.634987378958613
+      },
+      {
+        "date": "2023-05-01",
+        "signal": "2023-04-28",
+        "market_return": 0.013678946029844985,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 1833.2021849746816
+      },
+      {
+        "date": "2023-06-01",
+        "signal": "2023-05-31",
+        "market_return": 0.023287452814498844,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 76.02333471528254
+      },
+      {
+        "date": "2023-07-03",
+        "signal": "2023-06-30",
+        "market_return": 0.18451961192109656,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 58.12514823442325
+      },
+      {
+        "date": "2023-08-01",
+        "signal": "2023-07-31",
+        "market_return": 0.14578073780831802,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 51.56808420130983
+      },
+      {
+        "date": "2023-09-01",
+        "signal": "2023-08-31",
+        "market_return": 0.14940776237282338,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 38.127360318787396
+      },
+      {
+        "date": "2023-10-02",
+        "signal": "2023-09-29",
+        "market_return": 0.17186377853267065,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 91.29504087590612
+      },
+      {
+        "date": "2023-11-01",
+        "signal": "2023-10-31",
+        "market_return": 0.09193504696894883,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 102.34225393179804
+      },
+      {
+        "date": "2023-12-01",
+        "signal": "2023-11-30",
+        "market_return": 0.17295253942453814,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 82.27850862056948
+      },
+      {
+        "date": "2024-01-02",
+        "signal": "2023-12-29",
+        "market_return": 0.28108893847946015,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 105.76002338691615
+      },
+      {
+        "date": "2024-02-01",
+        "signal": "2024-01-31",
+        "market_return": 0.22374504483523583,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 18.71398683800362
+      },
+      {
+        "date": "2024-03-01",
+        "signal": "2024-02-29",
+        "market_return": 0.3016783945795627,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.9905380517279934,
+        "cost": 136.1901985348668
+      },
+      {
+        "date": "2024-04-01",
+        "signal": "2024-03-28",
+        "market_return": 0.34136836415338023,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 37.225023849867284
+      },
+      {
+        "date": "2024-05-01",
+        "signal": "2024-04-30",
+        "market_return": 0.2243644132482736,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.912238523233073,
+        "cost": 356.99041872657835
+      },
+      {
+        "date": "2024-06-03",
+        "signal": "2024-05-31",
+        "market_return": 0.2803819535951009,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 353.19725255086087
+      },
+      {
+        "date": "2024-07-01",
+        "signal": "2024-06-28",
+        "market_return": 0.26453964524895324,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 73.43603423889726
+      },
+      {
+        "date": "2024-07-12",
+        "signal": "2024-07-11",
+        "market_return": 0.2752880408676095,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.8451113281936218,
+        "cost": 660.0848173892591
+      },
+      {
+        "date": "2024-07-25",
+        "signal": "2024-07-24",
+        "market_return": 0.20827968336475755,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.7328066490848385,
+        "cost": 459.05361743015237
+      },
+      {
+        "date": "2024-08-01",
+        "signal": "2024-07-31",
+        "market_return": 0.22002366931813055,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.752310936907107,
+        "cost": 82.88946191198193
+      },
+      {
+        "date": "2024-08-08",
+        "signal": "2024-08-07",
+        "market_return": 0.16685879369177203,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.8595353984200818,
+        "cost": 439.3690927976277
+      },
+      {
+        "date": "2024-08-12",
+        "signal": "2024-08-09",
+        "market_return": 0.21244054398431267,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.9979170424750162,
+        "cost": 589.8258173153736
+      },
+      {
+        "date": "2024-09-03",
+        "signal": "2024-08-30",
+        "market_return": 0.2672993036171243,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 24.70768898818642
+      },
+      {
+        "date": "2024-10-01",
+        "signal": "2024-09-30",
+        "market_return": 0.357038689314916,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 43.21311402320862
+      },
+      {
+        "date": "2024-11-01",
+        "signal": "2024-10-31",
+        "market_return": 0.3781180965205697,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 24.449288197327405
+      },
+      {
+        "date": "2024-12-02",
+        "signal": "2024-11-29",
+        "market_return": 0.3433437656835743,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 98.37338938005269
+      },
+      {
+        "date": "2025-01-02",
+        "signal": "2024-12-31",
+        "market_return": 0.2488624663930845,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.9548442999087833,
+        "cost": 214.79187563387677
+      },
+      {
+        "date": "2025-02-03",
+        "signal": "2025-01-31",
+        "market_return": 0.24170118277086927,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 217.41327476780862
+      },
+      {
+        "date": "2025-03-03",
+        "signal": "2025-02-28",
+        "market_return": 0.18714754727558458,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 84.14963383739814
+      },
+      {
+        "date": "2025-03-25",
+        "signal": "2025-03-24",
+        "market_return": 0.11701732393560538,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.897842135238463,
+        "cost": 478.49327590083703
+      },
+      {
+        "date": "2025-04-01",
+        "signal": "2025-03-31",
+        "market_return": 0.082837789414139,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.9548468347935788,
+        "cost": 261.19058002345264
+      },
+      {
+        "date": "2025-04-10",
+        "signal": "2025-04-09",
+        "market_return": 0.07110039688736891,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.7349445968464546,
+        "cost": 1025.3865906512365
+      },
+      {
+        "date": "2025-05-01",
+        "signal": "2025-04-30",
+        "market_return": 0.10493946004755661,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.7630740011439068,
+        "cost": 130.49991493020207
+      },
+      {
+        "date": "2025-05-09",
+        "signal": "2025-05-08",
+        "market_return": 0.10778867747707865,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.8660249887924201,
+        "cost": 482.5620249225758
+      },
+      {
+        "date": "2025-05-12",
+        "signal": "2025-05-09",
+        "market_return": 0.10515766545489691,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 627.9519479977898
+      },
+      {
+        "date": "2025-06-02",
+        "signal": "2025-05-30",
+        "market_return": 0.12661142059545072,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 6.019950656220317
+      },
+      {
+        "date": "2025-07-01",
+        "signal": "2025-06-30",
+        "market_return": 0.14671411623587338,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 101.80201992206275
+      },
+      {
+        "date": "2025-08-01",
+        "signal": "2025-07-31",
+        "market_return": 0.17473974256576263,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 37.22243646578863
+      },
+      {
+        "date": "2025-09-02",
+        "signal": "2025-08-29",
+        "market_return": 0.16297944321553737,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 57.852417757268995
+      },
+      {
+        "date": "2025-10-01",
+        "signal": "2025-09-30",
+        "market_return": 0.17819024363518454,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 134.98873086692765
+      },
+      {
+        "date": "2025-10-14",
+        "signal": "2025-10-13",
+        "market_return": 0.16280296927222926,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.8451325070597704,
+        "cost": 821.8096164818853
+      },
+      {
+        "date": "2025-11-03",
+        "signal": "2025-10-31",
+        "market_return": 0.18663959691561582,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.7997819256652372,
+        "cost": 272.4069565744139
+      },
+      {
+        "date": "2025-11-11",
+        "signal": "2025-11-10",
+        "market_return": 0.16696633290230678,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 1099.9828020432033
+      },
+      {
+        "date": "2025-12-01",
+        "signal": "2025-11-28",
+        "market_return": 0.15759457460147797,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 13.316470760852098
+      },
+      {
+        "date": "2026-01-02",
+        "signal": "2025-12-31",
+        "market_return": 0.15952329595976855,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 21.04475889587775
+      },
+      {
+        "date": "2026-02-02",
+        "signal": "2026-01-30",
+        "market_return": 0.16331728615517127,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 31.102746126707643
+      },
+      {
+        "date": "2026-03-02",
+        "signal": "2026-02-27",
+        "market_return": 0.1673659490568815,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 88.68225826276466
+      },
+      {
+        "date": "2026-04-01",
+        "signal": "2026-03-31",
+        "market_return": 0.18380988348393168,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 60.634314571507275
+      },
+      {
+        "date": "2026-05-01",
+        "signal": "2026-04-30",
+        "market_return": 0.31133470210846825,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 183.07218370353803
+      },
+      {
+        "date": "2026-06-01",
+        "signal": "2026-05-29",
+        "market_return": 0.3018777978339644,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 214.76320913154632
+      },
+      {
+        "date": "2026-06-09",
+        "signal": "2026-06-08",
+        "market_return": 0.2607617594862506,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.8828997064071324,
+        "cost": 683.8280653930269
+      },
+      {
+        "date": "2026-06-10",
+        "signal": "2026-06-09",
+        "market_return": 0.24428327865826027,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.9861420265943276,
+        "cost": 584.6455936487764
+      },
+      {
+        "date": "2026-07-01",
+        "signal": "2026-06-30",
+        "market_return": 0.22789430909783404,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.9905890246066952,
+        "cost": 35.715848999563605
+      },
+      {
+        "date": "2026-08-03",
+        "signal": "2026-07-31",
+        "market_return": 0.19047279655792626,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 75.99487067153677
+      },
+      {
+        "date": "2026-09-01",
+        "signal": "2026-08-31",
+        "market_return": 0.19513838309372877,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 80.97842079820111
+      },
+      {
+        "date": "2026-10-01",
+        "signal": "2026-09-30",
+        "market_return": 0.16148974874113375,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 3.039417913649231
+      }
+    ]
+  },
+  "Dynamic / stop": {
+    "windows": {
+      "full": {
+        "total_return": 1.645820840256639,
+        "cagr": 0.11653481604892346,
+        "max_drawdown": -0.13908798628706487,
+        "volatility": 0.118634317651329,
+        "sharpe_vs_bil": 0.783503865812059,
+        "avg_f1_allocation": 0.6730696181362331,
+        "avg_short_allocation": 0.30861040698667475,
+        "extra_transfer_fees": 30331.19482549629,
+        "days_scaled": 326
+      },
+      "2018\u20132019": {
+        "total_return": 0.08280457411549591,
+        "cagr": 0.0406641319346801,
+        "max_drawdown": -0.13908798628706487,
+        "volatility": 0.11509839442849443,
+        "sharpe_vs_bil": 0.2728885490821795,
+        "avg_f1_allocation": 0.6909424194328515,
+        "avg_short_allocation": 0.28042580066397793,
+        "extra_transfer_fees": 8220.457098518847,
+        "days_scaled": 106
+      },
+      "2020\u20132026": {
+        "total_return": 1.4434887915189263,
+        "cagr": 0.13978960428821074,
+        "max_drawdown": -0.11314631791084173,
+        "volatility": 0.11965153511409629,
+        "sharpe_vs_bil": 0.9275198772893039,
+        "avg_f1_allocation": 0.66783373051119,
+        "avg_short_allocation": 0.3168671670218038,
+        "extra_transfer_fees": 22110.737726977444,
+        "days_scaled": 220
+      },
+      "2020 crash": {
+        "total_return": -0.07298013537808645,
+        "cagr": -0.5677494877855102,
+        "max_drawdown": -0.08209128190391202,
+        "volatility": 0.19619982640681774,
+        "sharpe_vs_bil": -4.2756509928068045,
+        "avg_f1_allocation": 0.6511275761014778,
+        "avg_short_allocation": 0.22079303851323656,
+        "extra_transfer_fees": 711.0518590239808,
+        "days_scaled": 16
+      },
+      "2020 rebound": {
+        "total_return": 0.06274402412135371,
+        "cagr": 0.0817073884222077,
+        "max_drawdown": -0.08381224840759594,
+        "volatility": 0.1118185882988922,
+        "sharpe_vs_bil": 0.7584047023415907,
+        "avg_f1_allocation": 0.6904053210135834,
+        "avg_short_allocation": 0.2919406818240258,
+        "extra_transfer_fees": 3893.0919536569854,
+        "days_scaled": 23
+      },
+      "2022": {
+        "total_return": -0.055133325362545116,
+        "cagr": -0.055614281521965236,
+        "max_drawdown": -0.11314631791084173,
+        "volatility": 0.10596549070104128,
+        "sharpe_vs_bil": -0.6165440646677226,
+        "avg_f1_allocation": 0.4515471006354885,
+        "avg_short_allocation": 0.5484528993645116,
+        "extra_transfer_fees": 2058.7949073414784,
+        "days_scaled": 0
+      }
+    },
+    "market_months": {
+      "all": {
+        "count": 106,
+        "mean": 0.009660861409629276,
+        "positive": 0.6132075471698113
+      },
+      "up": {
+        "count": 70,
+        "mean": 0.01859982921378713,
+        "positive": 0.7428571428571429
+      },
+      "down": {
+        "count": 36,
+        "mean": -0.0077204648762332195,
+        "positive": 0.3611111111111111
+      }
+    },
+    "rebalance_events": [
+      {
+        "date": "2018-01-02",
+        "signal": "2017-12-29",
+        "market_return": 0.21264331900259736,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 2122.612061430933
+      },
+      {
+        "date": "2018-02-01",
+        "signal": "2018-01-31",
+        "market_return": 0.2630835516203869,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 34.90586781059392
+      },
+      {
+        "date": "2018-02-07",
+        "signal": "2018-02-06",
+        "market_return": 0.19849181854990028,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.8422503909675659,
+        "cost": 354.02709723613225
+      },
+      {
+        "date": "2018-02-12",
+        "signal": "2018-02-09",
+        "market_return": 0.15608045995038,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.7349943468851465,
+        "cost": 241.49766681471374
+      },
+      {
+        "date": "2018-03-01",
+        "signal": "2018-02-28",
+        "market_return": 0.17114138638790344,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.7574465922783811,
+        "cost": 49.007131653721444
+      },
+      {
+        "date": "2018-03-08",
+        "signal": "2018-03-07",
+        "market_return": 0.17338315601697496,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.9117395123337618,
+        "cost": 344.40096897725016
+      },
+      {
+        "date": "2018-04-02",
+        "signal": "2018-03-29",
+        "market_return": 0.13856268278780104,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.8928017663633188,
+        "cost": 55.843049383722246
+      },
+      {
+        "date": "2018-04-25",
+        "signal": "2018-04-24",
+        "market_return": 0.13000719622773182,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 231.2884139236994
+      },
+      {
+        "date": "2018-05-01",
+        "signal": "2018-04-30",
+        "market_return": 0.13223720976099962,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 15.405143529176712
+      },
+      {
+        "date": "2018-06-01",
+        "signal": "2018-05-31",
+        "market_return": 0.143621063741719,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 51.973517004051246
+      },
+      {
+        "date": "2018-07-02",
+        "signal": "2018-06-29",
+        "market_return": 0.14507350911765182,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 15.440275098895654
+      },
+      {
+        "date": "2018-08-01",
+        "signal": "2018-07-31",
+        "market_return": 0.16141272224382686,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 31.111135336803272
+      },
+      {
+        "date": "2018-09-04",
+        "signal": "2018-08-31",
+        "market_return": 0.1949981529649103,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 48.72284208983183
+      },
+      {
+        "date": "2018-10-01",
+        "signal": "2018-09-28",
+        "market_return": 0.18255383132200853,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 59.094849010463804
+      },
+      {
+        "date": "2018-10-25",
+        "signal": "2018-10-24",
+        "market_return": 0.05311220724857035,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.8417442970608081,
+        "cost": 372.54670712258667
+      },
+      {
+        "date": "2018-10-30",
+        "signal": "2018-10-29",
+        "market_return": 0.04264362556865042,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.7406312643271193,
+        "cost": 221.58442045748234
+      },
+      {
+        "date": "2018-11-01",
+        "signal": "2018-10-31",
+        "market_return": 0.07172414264164484,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.7138414555087306,
+        "cost": 61.6693663012702
+      },
+      {
+        "date": "2018-11-09",
+        "signal": "2018-11-08",
+        "market_return": 0.1024078485843487,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.8690217880418425,
+        "cost": 347.3011564629851
+      },
+      {
+        "date": "2018-11-26",
+        "signal": "2018-11-23",
+        "market_return": 0.032023791953456726,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 284.6860587314004
+      },
+      {
+        "date": "2018-12-03",
+        "signal": "2018-11-30",
+        "market_return": 0.059227725457106306,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 17.736909729777835
+      },
+      {
+        "date": "2019-01-02",
+        "signal": "2018-12-31",
+        "market_return": -0.049239764785251494,
+        "monthly": true,
+        "f1": 0.25,
+        "short": 0.75,
+        "scale": 1.0,
+        "cost": 1210.3229185715318
+      },
+      {
+        "date": "2019-02-01",
+        "signal": "2019-01-31",
+        "market_return": -0.023739110913722383,
+        "monthly": true,
+        "f1": 0.25,
+        "short": 0.75,
+        "scale": 1.0,
+        "cost": 56.99474938865751
+      },
+      {
+        "date": "2019-03-01",
+        "signal": "2019-02-28",
+        "market_return": 0.03482828585385933,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 1160.224725351436
+      },
+      {
+        "date": "2019-04-01",
+        "signal": "2019-03-29",
+        "market_return": 0.10830874600849372,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 35.72268883592915
+      },
+      {
+        "date": "2019-05-01",
+        "signal": "2019-04-30",
+        "market_return": 0.12446059975329948,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 18.771243158145808
+      },
+      {
+        "date": "2019-06-03",
+        "signal": "2019-05-31",
+        "market_return": 0.029388824997575336,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 75.51882637361996
+      },
+      {
+        "date": "2019-07-01",
+        "signal": "2019-06-28",
+        "market_return": 0.10934750258099779,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 75.60678001714405
+      },
+      {
+        "date": "2019-08-01",
+        "signal": "2019-07-31",
+        "market_return": 0.08348092241020177,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 7.445381942670792
+      },
+      {
+        "date": "2019-08-15",
+        "signal": "2019-08-14",
+        "market_return": 0.02631169052622706,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.8744485398300562,
+        "cost": 270.8379787602462
+      },
+      {
+        "date": "2019-09-03",
+        "signal": "2019-08-30",
+        "market_return": 0.023198357645120016,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.9600820628795422,
+        "cost": 177.01138873607852
+      },
+      {
+        "date": "2019-10-01",
+        "signal": "2019-09-30",
+        "market_return": 0.041202827691060984,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 81.90041522181127
+      },
+      {
+        "date": "2019-11-01",
+        "signal": "2019-10-31",
+        "market_return": 0.15531092612436126,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 48.3896114139352
+      },
+      {
+        "date": "2019-12-02",
+        "signal": "2019-11-29",
+        "market_return": 0.1674404370333824,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 40.85575264215004
+      },
+      {
+        "date": "2020-01-02",
+        "signal": "2019-12-31",
+        "market_return": 0.3122359679824711,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 95.47562487865798
+      },
+      {
+        "date": "2020-02-03",
+        "signal": "2020-01-31",
+        "market_return": 0.21446875757476458,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 13.510802587494254
+      },
+      {
+        "date": "2020-03-02",
+        "signal": "2020-02-28",
+        "market_return": 0.08321124375281408,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.8872303505169479,
+        "cost": 264.59614253020845
+      },
+      {
+        "date": "2020-03-16",
+        "signal": "2020-03-13",
+        "market_return": -0.023974838205599203,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.6978898976013194,
+        "cost": 446.45571649377234
+      },
+      {
+        "date": "2020-03-30",
+        "signal": "2020-03-27",
+        "market_return": -0.07877546041299321,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.8043745630617403,
+        "cost": 241.59453122480772
+      },
+      {
+        "date": "2020-04-01",
+        "signal": "2020-03-31",
+        "market_return": -0.07981879068398734,
+        "monthly": true,
+        "f1": 0.25,
+        "short": 0.75,
+        "scale": 1.0,
+        "cost": 1471.7641705605201
+      },
+      {
+        "date": "2020-05-01",
+        "signal": "2020-04-30",
+        "market_return": 0.01577743535511411,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 1266.297761086491
+      },
+      {
+        "date": "2020-06-01",
+        "signal": "2020-05-29",
+        "market_return": 0.11291524611108983,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 41.395739996572956
+      },
+      {
+        "date": "2020-07-01",
+        "signal": "2020-06-30",
+        "market_return": 0.06377217779657962,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 49.247882320545614
+      },
+      {
+        "date": "2020-08-03",
+        "signal": "2020-07-31",
+        "market_return": 0.12955283088560687,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 40.19519527279772
+      },
+      {
+        "date": "2020-09-01",
+        "signal": "2020-08-31",
+        "market_return": 0.2182672124357805,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 50.885481960373
+      },
+      {
+        "date": "2020-09-11",
+        "signal": "2020-09-10",
+        "market_return": 0.1342363438879941,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.8931248481275939,
+        "cost": 263.3688217154704
+      },
+      {
+        "date": "2020-10-01",
+        "signal": "2020-09-30",
+        "market_return": 0.16411803174314676,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.8730788242156836,
+        "cost": 46.977526411414146
+      },
+      {
+        "date": "2020-10-06",
+        "signal": "2020-10-05",
+        "market_return": 0.1765929871940206,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 305.1979702231474
+      },
+      {
+        "date": "2020-11-02",
+        "signal": "2020-10-30",
+        "market_return": 0.09733459466401273,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 41.40680864290334
+      },
+      {
+        "date": "2020-12-01",
+        "signal": "2020-11-30",
+        "market_return": 0.1741954581293501,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 74.76006424194202
+      },
+      {
+        "date": "2021-01-04",
+        "signal": "2020-12-31",
+        "market_return": 0.1723519777865632,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 6.326988751068711
+      },
+      {
+        "date": "2021-02-01",
+        "signal": "2021-01-29",
+        "market_return": 0.15045421611193155,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 76.65860202512704
+      },
+      {
+        "date": "2021-03-01",
+        "signal": "2021-02-26",
+        "market_return": 0.3023528525974817,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 4.106188436271623
+      },
+      {
+        "date": "2021-03-19",
+        "signal": "2021-03-18",
+        "market_return": 0.6616277357259004,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.8999181448284678,
+        "cost": 238.7728845027741
+      },
+      {
+        "date": "2021-03-29",
+        "signal": "2021-03-26",
+        "market_return": 0.5403159855991702,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 235.20091751683503
+      },
+      {
+        "date": "2021-04-01",
+        "signal": "2021-03-31",
+        "market_return": 0.5623128945449978,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 7.886248831171542
+      },
+      {
+        "date": "2021-05-03",
+        "signal": "2021-04-30",
+        "market_return": 0.4596270148433599,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 0.14873059652745724
+      },
+      {
+        "date": "2021-06-01",
+        "signal": "2021-05-28",
+        "market_return": 0.402393526763015,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 2.5533563995268196
+      },
+      {
+        "date": "2021-07-01",
+        "signal": "2021-06-30",
+        "market_return": 0.4088587042399765,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 32.47211278392933
+      },
+      {
+        "date": "2021-08-02",
+        "signal": "2021-07-30",
+        "market_return": 0.373753907471865,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 33.2569239444565
+      },
+      {
+        "date": "2021-09-01",
+        "signal": "2021-08-31",
+        "market_return": 0.31197414035327276,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 26.602337005082518
+      },
+      {
+        "date": "2021-10-01",
+        "signal": "2021-09-30",
+        "market_return": 0.29948593853391525,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 27.20489585120231
+      },
+      {
+        "date": "2021-11-01",
+        "signal": "2021-10-29",
+        "market_return": 0.4113551548773595,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 68.62530344794504
+      },
+      {
+        "date": "2021-12-01",
+        "signal": "2021-11-30",
+        "market_return": 0.27596806286010156,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.9683270042873,
+        "cost": 99.75302388402633
+      },
+      {
+        "date": "2021-12-17",
+        "signal": "2021-12-16",
+        "market_return": 0.27784637563676307,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.8659782568911323,
+        "cost": 311.7611744350288
+      },
+      {
+        "date": "2021-12-29",
+        "signal": "2021-12-28",
+        "market_return": 0.2984032473012137,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.9916199592294891,
+        "cost": 378.05988876358606
+      },
+      {
+        "date": "2022-01-03",
+        "signal": "2021-12-31",
+        "market_return": 0.2872881031614052,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 27.57118697767146
+      },
+      {
+        "date": "2022-02-01",
+        "signal": "2022-01-31",
+        "market_return": 0.2117783174844523,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 59.400459034135565
+      },
+      {
+        "date": "2022-03-01",
+        "signal": "2022-02-28",
+        "market_return": 0.1357111051174329,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 17.075677148997784
+      },
+      {
+        "date": "2022-04-01",
+        "signal": "2022-03-31",
+        "market_return": 0.1422176339235781,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 16.344290149165317
+      },
+      {
+        "date": "2022-05-02",
+        "signal": "2022-04-29",
+        "market_return": 0.00029265342043682807,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 75.66822526906617
+      },
+      {
+        "date": "2022-06-01",
+        "signal": "2022-05-31",
+        "market_return": -0.0031111026915231488,
+        "monthly": true,
+        "f1": 0.25,
+        "short": 0.75,
+        "scale": 1.0,
+        "cost": 1650.414345768746
+      },
+      {
+        "date": "2022-07-01",
+        "signal": "2022-06-30",
+        "market_return": -0.1061671453576587,
+        "monthly": true,
+        "f1": 0.25,
+        "short": 0.75,
+        "scale": 1.0,
+        "cost": 37.43214898696169
+      },
+      {
+        "date": "2022-08-01",
+        "signal": "2022-07-29",
+        "market_return": -0.05174615358066159,
+        "monthly": true,
+        "f1": 0.25,
+        "short": 0.75,
+        "scale": 1.0,
+        "cost": 77.86870751017705
+      },
+      {
+        "date": "2022-09-01",
+        "signal": "2022-08-31",
+        "market_return": -0.11241244310200615,
+        "monthly": true,
+        "f1": 0.25,
+        "short": 0.75,
+        "scale": 1.0,
+        "cost": 8.27830694313161
+      },
+      {
+        "date": "2022-10-03",
+        "signal": "2022-09-30",
+        "market_return": -0.1550881499751937,
+        "monthly": true,
+        "f1": 0.25,
+        "short": 0.75,
+        "scale": 1.0,
+        "cost": 63.84181963512674
+      },
+      {
+        "date": "2022-11-01",
+        "signal": "2022-10-31",
+        "market_return": -0.14631507031073077,
+        "monthly": true,
+        "f1": 0.25,
+        "short": 0.75,
+        "scale": 1.0,
+        "cost": 19.605004830053076
+      },
+      {
+        "date": "2022-12-01",
+        "signal": "2022-11-30",
+        "market_return": -0.09155824593508988,
+        "monthly": true,
+        "f1": 0.25,
+        "short": 0.75,
+        "scale": 1.0,
+        "cost": 5.294735088245943
+      },
+      {
+        "date": "2023-01-03",
+        "signal": "2022-12-30",
+        "market_return": -0.18381431435816886,
+        "monthly": true,
+        "f1": 0.25,
+        "short": 0.75,
+        "scale": 1.0,
+        "cost": 68.21012030309066
+      },
+      {
+        "date": "2023-02-01",
+        "signal": "2023-01-31",
+        "market_return": -0.06533501430671995,
+        "monthly": true,
+        "f1": 0.25,
+        "short": 0.75,
+        "scale": 1.0,
+        "cost": 115.1860233170446
+      },
+      {
+        "date": "2023-03-01",
+        "signal": "2023-02-28",
+        "market_return": -0.080092816427217,
+        "monthly": true,
+        "f1": 0.25,
+        "short": 0.75,
+        "scale": 1.0,
+        "cost": 10.108223451301455
+      },
+      {
+        "date": "2023-04-03",
+        "signal": "2023-03-31",
+        "market_return": -0.09237629082764276,
+        "monthly": true,
+        "f1": 0.25,
+        "short": 0.75,
+        "scale": 1.0,
+        "cost": 21.422720738919452
+      },
+      {
+        "date": "2023-05-01",
+        "signal": "2023-04-28",
+        "market_return": 0.013678946029844985,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 1773.354423098499
+      },
+      {
+        "date": "2023-06-01",
+        "signal": "2023-05-31",
+        "market_return": 0.023287452814498844,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 80.07672778517008
+      },
+      {
+        "date": "2023-07-03",
+        "signal": "2023-06-30",
+        "market_return": 0.18451961192109656,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 66.78310061665252
+      },
+      {
+        "date": "2023-08-01",
+        "signal": "2023-07-31",
+        "market_return": 0.14578073780831802,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 58.23569370247424
+      },
+      {
+        "date": "2023-09-01",
+        "signal": "2023-08-31",
+        "market_return": 0.14940776237282338,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 46.2652902782429
+      },
+      {
+        "date": "2023-10-02",
+        "signal": "2023-09-29",
+        "market_return": 0.17186377853267065,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 68.30882234405726
+      },
+      {
+        "date": "2023-11-01",
+        "signal": "2023-10-31",
+        "market_return": 0.09193504696894883,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 68.45387176098302
+      },
+      {
+        "date": "2023-12-01",
+        "signal": "2023-11-30",
+        "market_return": 0.17295253942453814,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 73.69125825027004
+      },
+      {
+        "date": "2024-01-02",
+        "signal": "2023-12-29",
+        "market_return": 0.28108893847946015,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 69.17463578702882
+      },
+      {
+        "date": "2024-02-01",
+        "signal": "2024-01-31",
+        "market_return": 0.22374504483523583,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 14.191620785510167
+      },
+      {
+        "date": "2024-03-01",
+        "signal": "2024-02-29",
+        "market_return": 0.3016783945795627,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 93.47031081374735
+      },
+      {
+        "date": "2024-04-01",
+        "signal": "2024-03-28",
+        "market_return": 0.34136836415338023,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 18.138392192777246
+      },
+      {
+        "date": "2024-05-01",
+        "signal": "2024-04-30",
+        "market_return": 0.2243644132482736,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.9025873089347065,
+        "cost": 374.22861518594436
+      },
+      {
+        "date": "2024-06-03",
+        "signal": "2024-05-31",
+        "market_return": 0.2803819535951009,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 373.0428912639618
+      },
+      {
+        "date": "2024-07-01",
+        "signal": "2024-06-28",
+        "market_return": 0.26453964524895324,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 74.32874227571301
+      },
+      {
+        "date": "2024-07-12",
+        "signal": "2024-07-11",
+        "market_return": 0.2752880408676095,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.8625508414025626,
+        "cost": 554.233723387355
+      },
+      {
+        "date": "2024-07-25",
+        "signal": "2024-07-24",
+        "market_return": 0.20827968336475755,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.7428096867841658,
+        "cost": 468.4039592887275
+      },
+      {
+        "date": "2024-08-01",
+        "signal": "2024-07-31",
+        "market_return": 0.22002366931813055,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.7661379746214532,
+        "cost": 93.81309060798958
+      },
+      {
+        "date": "2024-08-07",
+        "signal": "2024-08-06",
+        "market_return": 0.18496395430892232,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.8707071642454702,
+        "cost": 414.8424565210007
+      },
+      {
+        "date": "2024-08-12",
+        "signal": "2024-08-09",
+        "market_return": 0.21244054398431267,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 515.4369754455984
+      },
+      {
+        "date": "2024-09-03",
+        "signal": "2024-08-30",
+        "market_return": 0.2672993036171243,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 18.79561120714061
+      },
+      {
+        "date": "2024-10-01",
+        "signal": "2024-09-30",
+        "market_return": 0.357038689314916,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 44.54261883418076
+      },
+      {
+        "date": "2024-11-01",
+        "signal": "2024-10-31",
+        "market_return": 0.3781180965205697,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 31.74631528975442
+      },
+      {
+        "date": "2024-12-02",
+        "signal": "2024-11-29",
+        "market_return": 0.3433437656835743,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 91.2982750623487
+      },
+      {
+        "date": "2025-01-02",
+        "signal": "2024-12-31",
+        "market_return": 0.2488624663930845,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.9509071223382012,
+        "cost": 219.4248723005876
+      },
+      {
+        "date": "2025-02-03",
+        "signal": "2025-01-31",
+        "market_return": 0.24170118277086927,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 224.20987949660048
+      },
+      {
+        "date": "2025-03-03",
+        "signal": "2025-02-28",
+        "market_return": 0.18714754727558458,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 78.99862678069621
+      },
+      {
+        "date": "2025-03-25",
+        "signal": "2025-03-24",
+        "market_return": 0.11701732393560538,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.8866812904450635,
+        "cost": 500.14562783390284
+      },
+      {
+        "date": "2025-04-01",
+        "signal": "2025-03-31",
+        "market_return": 0.082837789414139,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.9485484522708882,
+        "cost": 269.38341789715923
+      },
+      {
+        "date": "2025-04-10",
+        "signal": "2025-04-09",
+        "market_return": 0.07110039688736891,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.7343154289455259,
+        "cost": 941.4403648555744
+      },
+      {
+        "date": "2025-05-01",
+        "signal": "2025-04-30",
+        "market_return": 0.10493946004755661,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.7592781456954002,
+        "cost": 107.20800683880225
+      },
+      {
+        "date": "2025-05-09",
+        "signal": "2025-05-08",
+        "market_return": 0.10778867747707865,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.8611955100758624,
+        "cost": 449.93497174279764
+      },
+      {
+        "date": "2025-05-12",
+        "signal": "2025-05-09",
+        "market_return": 0.10515766545489691,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 614.0124494563788
+      },
+      {
+        "date": "2025-06-02",
+        "signal": "2025-05-30",
+        "market_return": 0.12661142059545072,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 9.946113476995379
+      },
+      {
+        "date": "2025-07-01",
+        "signal": "2025-06-30",
+        "market_return": 0.14671411623587338,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 73.66959819709882
+      },
+      {
+        "date": "2025-08-01",
+        "signal": "2025-07-31",
+        "market_return": 0.17473974256576263,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 33.10378009965643
+      },
+      {
+        "date": "2025-09-02",
+        "signal": "2025-08-29",
+        "market_return": 0.16297944321553737,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 63.08405236667022
+      },
+      {
+        "date": "2025-10-01",
+        "signal": "2025-09-30",
+        "market_return": 0.17819024363518454,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 157.5319300238043
+      },
+      {
+        "date": "2025-10-14",
+        "signal": "2025-10-13",
+        "market_return": 0.16280296927222926,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.843387839882447,
+        "cost": 789.0046021766029
+      },
+      {
+        "date": "2025-11-03",
+        "signal": "2025-10-31",
+        "market_return": 0.18663959691561582,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.7944646668529959,
+        "cost": 275.4839998781681
+      },
+      {
+        "date": "2025-11-11",
+        "signal": "2025-11-10",
+        "market_return": 0.16696633290230678,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 1066.7198551190086
+      },
+      {
+        "date": "2025-12-01",
+        "signal": "2025-11-28",
+        "market_return": 0.15759457460147797,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 5.652203024830669
+      },
+      {
+        "date": "2026-01-02",
+        "signal": "2025-12-31",
+        "market_return": 0.15952329595976855,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 10.422102110926062
+      },
+      {
+        "date": "2026-02-02",
+        "signal": "2026-01-30",
+        "market_return": 0.16331728615517127,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 13.673891201615334
+      },
+      {
+        "date": "2026-03-02",
+        "signal": "2026-02-27",
+        "market_return": 0.1673659490568815,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 80.50784142548218
+      },
+      {
+        "date": "2026-04-01",
+        "signal": "2026-03-31",
+        "market_return": 0.18380988348393168,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 57.08402817090973
+      },
+      {
+        "date": "2026-05-01",
+        "signal": "2026-04-30",
+        "market_return": 0.31133470210846825,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 178.30243791406974
+      },
+      {
+        "date": "2026-06-01",
+        "signal": "2026-05-29",
+        "market_return": 0.3018777978339644,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 206.97712579369545
+      },
+      {
+        "date": "2026-06-09",
+        "signal": "2026-06-08",
+        "market_return": 0.2607617594862506,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.8805477958308375,
+        "cost": 657.0543115711771
+      },
+      {
+        "date": "2026-06-10",
+        "signal": "2026-06-09",
+        "market_return": 0.24428327865826027,
+        "monthly": false,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.9852607375475553,
+        "cost": 559.6641353359446
+      },
+      {
+        "date": "2026-07-01",
+        "signal": "2026-06-30",
+        "market_return": 0.22789430909783404,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 0.9551509684991056,
+        "cost": 159.3480692077428
+      },
+      {
+        "date": "2026-08-03",
+        "signal": "2026-07-31",
+        "market_return": 0.19047279655792626,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 236.09348887111992
+      },
+      {
+        "date": "2026-09-01",
+        "signal": "2026-08-31",
+        "market_return": 0.19513838309372877,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 41.35185067076236
+      },
+      {
+        "date": "2026-10-01",
+        "signal": "2026-09-30",
+        "market_return": 0.16148974874113375,
+        "monthly": true,
+        "f1": 0.75,
+        "short": 0.25,
+        "scale": 1.0,
+        "cost": 10.204858880024403
+      }
+    ]
+  }
+}

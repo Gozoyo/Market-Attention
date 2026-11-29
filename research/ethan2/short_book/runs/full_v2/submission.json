@@ -1,0 +1,51 @@
+{
+  "backtest": {
+    "note": null,
+    "name": "Short factor book | 2018-2026 | frozen 30-slot rules v2",
+    "organizationId": "e3a15592dbe2edf951f72e5646f79de2",
+    "projectId": 39649459,
+    "completed": false,
+    "optimizationId": null,
+    "backtestId": "412ccdf34ba6992eec9ed537bb3b80b9",
+    "tradeableDates": 0,
+    "researchGuide": {
+      "minutes": 17,
+      "backtestCount": 21,
+      "parameters": 208
+    },
+    "backtestStart": "2026-11-29 03:17:57",
+    "backtestEnd": "2026-11-29 03:17:57",
+    "created": "2026-11-29 03:17:57",
+    "snapshotId": 40164244,
+    "status": "In Queue...",
+    "error": null,
+    "stacktrace": null,
+    "progress": 0,
+    "hasInitializeError": false,
+    "charts": {
+      "Strategy Equity": {
+        "name": "Strategy Equity"
+      },
+      "Benchmark": {
+        "name": "Benchmark"
+      },
+      "Portfolio Margin": {
+        "name": "Portfolio Margin"
+      },
+      "Assets Sales Volume": {
+        "name": "Assets Sales Volume"
+      }
+    },
+    "parameterSet": [],
+    "rollingWindow": null,
+    "runtimeStatistics": {},
+    "statistics": {},
+    "totalPerformance": null,
+    "nodeName": "B2-8 node 2ee9346b",
+    "outOfSampleMaxEndDate": null,
+    "outOfSampleDays": null,
+    "analysis": null
+  },
+  "debugging": false,
+  "success": true
+}

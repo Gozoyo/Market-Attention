@@ -1,0 +1,20 @@
+{
+  "compileId": "1ee4970e6e23c5641bdac6edce197de2-21ababc01c3ddbae193059154830cbc2",
+  "state": "BuildSuccess",
+  "logs": [
+    "Warning round6_study.py Line: 1 Column: 1 - Add 'from AlgorithmImports import *' at the top of the file. Without it, QuantConnect names such as QCAlgorithm and Resolution are undefined when the algorithm loads.",
+    "Warning short_weights.py Line: 1 Column: 1 - Add 'from AlgorithmImports import *' at the top of the file. Without it, QuantConnect names such as QCAlgorithm and Resolution are undefined when the algorithm loads.",
+    "Warning ma_context.py Line: 1 Column: 1 - Add 'from AlgorithmImports import *' at the top of the file. Without it, QuantConnect names such as QCAlgorithm and Resolution are undefined when the algorithm loads.",
+    "Warning combinations.py Line: 1 Column: 1 - Add 'from AlgorithmImports import *' at the top of the file. Without it, QuantConnect names such as QCAlgorithm and Resolution are undefined when the algorithm loads.",
+    "Warning combinations.py Line: 60 Column: 57 - Argument \"key\" to \"sorted\" has incompatible type overloaded function; expected \"Callable[[Any], SupportsDunderLT[Any] | SupportsDunderGT[Any]]\"; maybe \"return [s for s, _ in sorted(dollar_volume.items(), key=lambda kv: kv[1])[-10:]]\"?",
+    "Warning combinations.py Line: 115 Column: 39 - Dict entry 1 has incompatible type \"str\": \"dict[str, tuple[str, ...]]\"; expected \"str\": \"dict[str, Sequence[str]]\"",
+    "Warning combinations.py Line: 133 Column: 103 - Invalid index type \"Sequence[str]\" for \"dict[str, dict[Any, Any]]\"; expected type \"str\"",
+    "Warning qc_extract.py Line: 107 Column: 1 - Use of try/catch is discouraged as it can hide errors leading to unpredictable behavior in your strategy.",
+    "Warning factor_lib.py Line: 1 Column: 1 - Add 'from AlgorithmImports import *' at the top of the file. Without it, QuantConnect names such as QCAlgorithm and Resolution are undefined when the algorithm loads.",
+    "Warning factor_lib.py Line: 93 Column: 63 - Use of getattr is discouraged as it prevents the syntax checker from alerting to type errors. Use typed objects when possible.",
+    "Warning factor_lib.py Line: 91 Column: 1 - Use of try/catch is discouraged as it can hide errors leading to unpredictable behavior in your strategy.",
+    "Warning main.py Line: 101 Column: 71 - Argument \"key\" to \"sorted\" has incompatible type overloaded function; expected \"Callable[[Any], SupportsDunderLT[Any] | SupportsDunderGT[Any]]\"; maybe \"selected = sorted([s for s in securities if s.atr.is_ready], key=lambda security: security.atr)[-10:]\"?",
+    "Build Request Successful for Project ID: 39649459, with CompileID: 1ee4970e6e23c5641bdac6edce197de2-21ababc01c3ddbae193059154830cbc2, Lean Version: 2.5.0.0.18290"
+  ],
+  "success": true
+}

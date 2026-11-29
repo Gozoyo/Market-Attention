@@ -1,0 +1,197 @@
+[
+  {
+    "family": "earnings_beta",
+    "regime": "all",
+    "months": 141,
+    "entirely_negative_months": 140,
+    "bottom_decile_negative_share": 0.9986741640861682,
+    "mean_monthly_negative_share": 0.9986402606663869,
+    "exceptions": [
+      {
+        "signal_month": "2020-10",
+        "observed": 3093,
+        "negatives": 250
+      }
+    ]
+  },
+  {
+    "family": "earnings_beta",
+    "regime": "up",
+    "months": 95,
+    "entirely_negative_months": 94,
+    "bottom_decile_negative_share": 0.9980161318921017,
+    "mean_monthly_negative_share": 0.9979818605680059,
+    "exceptions": [
+      {
+        "signal_month": "2020-10",
+        "observed": 3093,
+        "negatives": 250
+      }
+    ]
+  },
+  {
+    "family": "earnings_beta",
+    "regime": "down",
+    "months": 46,
+    "entirely_negative_months": 46,
+    "bottom_decile_negative_share": 1.0,
+    "mean_monthly_negative_share": 1,
+    "exceptions": []
+  },
+  {
+    "family": "earnings_beta_growth",
+    "regime": "all",
+    "months": 141,
+    "entirely_negative_months": 140,
+    "bottom_decile_negative_share": 0.9986628789072525,
+    "mean_monthly_negative_share": 0.9986339928802053,
+    "exceptions": [
+      {
+        "signal_month": "2020-10",
+        "observed": 3084,
+        "negatives": 249
+      }
+    ]
+  },
+  {
+    "family": "earnings_beta_growth",
+    "regime": "up",
+    "months": 95,
+    "entirely_negative_months": 94,
+    "bottom_decile_negative_share": 0.9980007606533541,
+    "mean_monthly_negative_share": 0.9979725578537784,
+    "exceptions": [
+      {
+        "signal_month": "2020-10",
+        "observed": 3084,
+        "negatives": 249
+      }
+    ]
+  },
+  {
+    "family": "earnings_beta_growth",
+    "regime": "down",
+    "months": 46,
+    "entirely_negative_months": 46,
+    "bottom_decile_negative_share": 1.0,
+    "mean_monthly_negative_share": 1,
+    "exceptions": []
+  },
+  {
+    "family": "profit_accruals",
+    "regime": "all",
+    "months": 141,
+    "entirely_negative_months": 140,
+    "bottom_decile_negative_share": 0.9991611603676778,
+    "mean_monthly_negative_share": 0.9991300161327106,
+    "exceptions": [
+      {
+        "signal_month": "2020-10",
+        "observed": 2519,
+        "negatives": 221
+      }
+    ]
+  },
+  {
+    "family": "profit_accruals",
+    "regime": "up",
+    "months": 95,
+    "entirely_negative_months": 94,
+    "bottom_decile_negative_share": 0.9987504448254667,
+    "mean_monthly_negative_share": 0.9987087607864441,
+    "exceptions": [
+      {
+        "signal_month": "2020-10",
+        "observed": 2519,
+        "negatives": 221
+      }
+    ]
+  },
+  {
+    "family": "profit_accruals",
+    "regime": "down",
+    "months": 46,
+    "entirely_negative_months": 46,
+    "bottom_decile_negative_share": 1.0,
+    "mean_monthly_negative_share": 1,
+    "exceptions": []
+  },
+  {
+    "family": "value_payout_reversal",
+    "regime": "all",
+    "months": 141,
+    "entirely_negative_months": 140,
+    "bottom_decile_negative_share": 0.9974146642344388,
+    "mean_monthly_negative_share": 0.9974222082646358,
+    "exceptions": [
+      {
+        "signal_month": "2020-10",
+        "observed": 2168,
+        "negatives": 138
+      }
+    ]
+  },
+  {
+    "family": "value_payout_reversal",
+    "regime": "up",
+    "months": 95,
+    "entirely_negative_months": 94,
+    "bottom_decile_negative_share": 0.9961689362964116,
+    "mean_monthly_negative_share": 0.9961740143717227,
+    "exceptions": [
+      {
+        "signal_month": "2020-10",
+        "observed": 2168,
+        "negatives": 138
+      }
+    ]
+  },
+  {
+    "family": "value_payout_reversal",
+    "regime": "down",
+    "months": 46,
+    "entirely_negative_months": 46,
+    "bottom_decile_negative_share": 1.0,
+    "mean_monthly_negative_share": 1,
+    "exceptions": []
+  },
+  {
+    "family": "volatility_earnings_accruals",
+    "regime": "all",
+    "months": 141,
+    "entirely_negative_months": 140,
+    "bottom_decile_negative_share": 0.9986856190463286,
+    "mean_monthly_negative_share": 0.9986563608156028,
+    "exceptions": [
+      {
+        "signal_month": "2020-10",
+        "observed": 3072,
+        "negatives": 249
+      }
+    ]
+  },
+  {
+    "family": "volatility_earnings_accruals",
+    "regime": "up",
+    "months": 95,
+    "entirely_negative_months": 94,
+    "bottom_decile_negative_share": 0.9980341490601409,
+    "mean_monthly_negative_share": 0.9980057565789474,
+    "exceptions": [
+      {
+        "signal_month": "2020-10",
+        "observed": 3072,
+        "negatives": 249
+      }
+    ]
+  },
+  {
+    "family": "volatility_earnings_accruals",
+    "regime": "down",
+    "months": 46,
+    "entirely_negative_months": 46,
+    "bottom_decile_negative_share": 1.0,
+    "mean_monthly_negative_share": 1,
+    "exceptions": []
+  }
+]

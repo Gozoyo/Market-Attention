@@ -1,0 +1,55 @@
+{
+  "backtest": {
+    "note": null,
+    "name": "Five paired stock factor combinations 2015\u20132026",
+    "organizationId": "e3a15592dbe2edf951f72e5646f79de2",
+    "projectId": 39649459,
+    "completed": false,
+    "optimizationId": null,
+    "backtestId": "e17e9adea729f7e91c6a8ed8af3c503c",
+    "tradeableDates": 0,
+    "researchGuide": {
+      "minutes": 11,
+      "backtestCount": 13,
+      "parameters": 88
+    },
+    "backtestStart": "2026-11-27 19:22:25",
+    "backtestEnd": "2026-11-27 19:22:25",
+    "created": "2026-11-27 19:22:25",
+    "snapshotId": 40098145,
+    "status": "In Queue...",
+    "error": null,
+    "stacktrace": null,
+    "progress": 0,
+    "hasInitializeError": false,
+    "charts": {
+      "Strategy Equity": {
+        "name": "Strategy Equity"
+      },
+      "Benchmark": {
+        "name": "Benchmark"
+      },
+      "Portfolio Margin": {
+        "name": "Portfolio Margin"
+      },
+      "Assets Sales Volume": {
+        "name": "Assets Sales Volume"
+      }
+    },
+    "parameterSet": {
+      "factor_library": "combinations",
+      "first": "2015-01",
+      "last": "2026-09"
+    },
+    "rollingWindow": null,
+    "runtimeStatistics": {},
+    "statistics": {},
+    "totalPerformance": null,
+    "nodeName": "B2-8 node 3f11328e",
+    "outOfSampleMaxEndDate": null,
+    "outOfSampleDays": null,
+    "analysis": null
+  },
+  "debugging": false,
+  "success": true
+}

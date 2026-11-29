@@ -1,0 +1,524 @@
+{
+  "long, 15% target": {
+    "windows": {
+      "full": {
+        "total_return": 3.3840966082130803,
+        "cagr": 0.18227689831693272,
+        "max_drawdown": -0.22594973826931508,
+        "volatility": 0.1639781512261082,
+        "sharpe_vs_bil": 0.9558111736808328,
+        "avg_f1_allocation": 1.0,
+        "avg_short_allocation": 0.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      },
+      "2018\u20132019": {
+        "total_return": 0.25679408208509624,
+        "cagr": 0.12133192541442162,
+        "max_drawdown": -0.190190620876051,
+        "volatility": 0.16045222510496218,
+        "sharpe_vs_bil": 0.7003218221205184,
+        "avg_f1_allocation": 1.0,
+        "avg_short_allocation": 0.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      },
+      "2020\u20132026": {
+        "total_return": 2.4883173550114135,
+        "cagr": 0.2007895964122437,
+        "max_drawdown": -0.22594973826931508,
+        "volatility": 0.16502964993815694,
+        "sharpe_vs_bil": 1.0284739441669255,
+        "avg_f1_allocation": 1.0,
+        "avg_short_allocation": 0.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      },
+      "2020 crash": {
+        "total_return": -0.15166398716999208,
+        "cagr": -0.838051634046871,
+        "max_drawdown": -0.15671563503730135,
+        "volatility": 0.32547773148219195,
+        "sharpe_vs_bil": -5.448202207104284,
+        "avg_f1_allocation": 1.0,
+        "avg_short_allocation": 0.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      },
+      "2020 rebound": {
+        "total_return": 0.26006979791289453,
+        "cagr": 0.3476368942465593,
+        "max_drawdown": -0.09944184673255962,
+        "volatility": 0.15136882349693295,
+        "sharpe_vs_bil": 2.0351888294200955,
+        "avg_f1_allocation": 1.0,
+        "avg_short_allocation": 0.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      },
+      "2022": {
+        "total_return": -0.19376738366760882,
+        "cagr": -0.1953248787813312,
+        "max_drawdown": -0.22365635753229385,
+        "volatility": 0.1528470621035483,
+        "sharpe_vs_bil": -1.4295916955278611,
+        "avg_f1_allocation": 1.0,
+        "avg_short_allocation": 0.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      }
+    },
+    "market_months": {
+      "all": {
+        "count": 106,
+        "mean": 0.015095928860319827,
+        "positive": 0.6132075471698113
+      },
+      "up": {
+        "count": 70,
+        "mean": 0.03610216807564297,
+        "positive": 0.8142857142857143
+      },
+      "down": {
+        "count": 36,
+        "mean": -0.02574953628058628,
+        "positive": 0.2222222222222222
+      }
+    }
+  },
+  "short, 15% target": {
+    "windows": {
+      "full": {
+        "total_return": -0.018927591500000007,
+        "cagr": -0.0021625362430003348,
+        "max_drawdown": -0.46060301161291983,
+        "volatility": 0.16371778069605647,
+        "sharpe_vs_bil": -0.08153042646149203,
+        "avg_f1_allocation": 0.0,
+        "avg_short_allocation": 1.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      },
+      "2018\u20132019": {
+        "total_return": -0.048850662699999936,
+        "cagr": -0.024781397481135947,
+        "max_drawdown": -0.28600007153417084,
+        "volatility": 0.15825361073020258,
+        "sharpe_vs_bil": -0.17490059507303768,
+        "avg_f1_allocation": 0.0,
+        "avg_short_allocation": 1.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      },
+      "2020\u20132026": {
+        "total_return": 0.03145990858274872,
+        "cagr": 0.004546666760912865,
+        "max_drawdown": -0.3302331677368985,
+        "volatility": 0.16532678992685365,
+        "sharpe_vs_bil": -0.055343542119436685,
+        "avg_f1_allocation": 0.0,
+        "avg_short_allocation": 1.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      },
+      "2020 crash": {
+        "total_return": 0.23798336995062863,
+        "cagr": 9.621464033356455,
+        "max_drawdown": -0.02329887053539559,
+        "volatility": 0.3245266303216896,
+        "sharpe_vs_bil": 7.306456469849296,
+        "avg_f1_allocation": 0.0,
+        "avg_short_allocation": 1.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      },
+      "2020 rebound": {
+        "total_return": -0.25577742152197036,
+        "cagr": -0.3170088703645607,
+        "max_drawdown": -0.2684073618592483,
+        "volatility": 0.16645658529242097,
+        "sharpe_vs_bil": -2.181184831458903,
+        "avg_f1_allocation": 0.0,
+        "avg_short_allocation": 1.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      },
+      "2022": {
+        "total_return": 0.1349101295362216,
+        "cagr": 0.13620032957917116,
+        "max_drawdown": -0.11600962099882528,
+        "volatility": 0.1560456006907213,
+        "sharpe_vs_bil": 0.8024425434104226,
+        "avg_f1_allocation": 0.0,
+        "avg_short_allocation": 1.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      }
+    },
+    "market_months": {
+      "all": {
+        "count": 106,
+        "mean": 0.0009632844696430816,
+        "positive": 0.49056603773584906
+      },
+      "up": {
+        "count": 70,
+        "mean": -0.01713233481019167,
+        "positive": 0.3142857142857143
+      },
+      "down": {
+        "count": 36,
+        "mean": 0.036149210847099544,
+        "positive": 0.8333333333333334
+      }
+    }
+  },
+  "short with wide stop, 15% target": {
+    "windows": {
+      "full": {
+        "total_return": -0.1473082777,
+        "cagr": -0.01789173533417443,
+        "max_drawdown": -0.4538416502430205,
+        "volatility": 0.14761937760319924,
+        "sharpe_vs_bil": -0.21516638309277,
+        "avg_f1_allocation": 0.0,
+        "avg_short_allocation": 1.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      },
+      "2018\u20132019": {
+        "total_return": -0.07381676150000005,
+        "cagr": -0.03769177867434015,
+        "max_drawdown": -0.24943251558197932,
+        "volatility": 0.14598496176158976,
+        "sharpe_vs_bil": -0.29363307176016973,
+        "avg_f1_allocation": 0.0,
+        "avg_short_allocation": 1.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      },
+      "2020\u20132026": {
+        "total_return": -0.07934878666021117,
+        "cagr": -0.012034729036105696,
+        "max_drawdown": -0.35168459637794436,
+        "volatility": 0.14813481787555652,
+        "sharpe_vs_bil": -0.19245974173769015,
+        "avg_f1_allocation": 0.0,
+        "avg_short_allocation": 1.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      },
+      "2020 crash": {
+        "total_return": 0.1937936744355757,
+        "cagr": 6.103414945752708,
+        "max_drawdown": -0.031384364490676164,
+        "volatility": 0.27257447619711056,
+        "sharpe_vs_bil": 7.172418101762179,
+        "avg_f1_allocation": 0.0,
+        "avg_short_allocation": 1.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      },
+      "2020 rebound": {
+        "total_return": -0.25448701014333774,
+        "cagr": -0.3154800601905313,
+        "max_drawdown": -0.26994296709966525,
+        "volatility": 0.15411194304327985,
+        "sharpe_vs_bil": -2.3543866878772794,
+        "avg_f1_allocation": 0.0,
+        "avg_short_allocation": 1.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      },
+      "2022": {
+        "total_return": 0.14508402642306595,
+        "cagr": 0.1464776488670363,
+        "max_drawdown": -0.12048533128013139,
+        "volatility": 0.14325129462440583,
+        "sharpe_vs_bil": 0.9233986976481595,
+        "avg_f1_allocation": 0.0,
+        "avg_short_allocation": 1.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      }
+    },
+    "market_months": {
+      "all": {
+        "count": 106,
+        "mean": -0.0005521153395288586,
+        "positive": 0.49056603773584906
+      },
+      "up": {
+        "count": 70,
+        "mean": -0.017246024430455257,
+        "positive": 0.32857142857142857
+      },
+      "down": {
+        "count": 36,
+        "mean": 0.03190826344838358,
+        "positive": 0.8055555555555556
+      }
+    }
+  },
+  "long, 7% target": {
+    "windows": {
+      "full": {
+        "total_return": 1.3834443882326202,
+        "cagr": 0.10340237078866421,
+        "max_drawdown": -0.09906526564207707,
+        "volatility": 0.07998547208972932,
+        "sharpe_vs_bil": 0.9658088678060336,
+        "avg_f1_allocation": 1.0,
+        "avg_short_allocation": 0.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      },
+      "2018\u20132019": {
+        "total_return": 0.1280906410385294,
+        "cagr": 0.06224782359922032,
+        "max_drawdown": -0.09906526564207707,
+        "volatility": 0.08555548239969817,
+        "sharpe_vs_bil": 0.5724463426101094,
+        "avg_f1_allocation": 1.0,
+        "avg_short_allocation": 0.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      },
+      "2020\u20132026": {
+        "total_return": 1.1128128374847628,
+        "cagr": 0.11577436528954776,
+        "max_drawdown": -0.09262640289296709,
+        "volatility": 0.07829124011477899,
+        "sharpe_vs_bil": 1.0925085301054114,
+        "avg_f1_allocation": 1.0,
+        "avg_short_allocation": 0.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      },
+      "2020 crash": {
+        "total_return": -0.07697406077474156,
+        "cagr": -0.5879203330952163,
+        "max_drawdown": -0.08447393754037669,
+        "volatility": 0.17573093771066314,
+        "sharpe_vs_bil": -5.062876357218106,
+        "avg_f1_allocation": 1.0,
+        "avg_short_allocation": 0.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      },
+      "2020 rebound": {
+        "total_return": 0.12230376924395703,
+        "cagr": 0.16057795267307085,
+        "max_drawdown": -0.04660139776882566,
+        "volatility": 0.06813308249092906,
+        "sharpe_vs_bil": 2.211197991867666,
+        "avg_f1_allocation": 1.0,
+        "avg_short_allocation": 0.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      },
+      "2022": {
+        "total_return": -0.07797294323094162,
+        "cagr": -0.07864470154100223,
+        "max_drawdown": -0.09262640289296709,
+        "volatility": 0.06952016351831083,
+        "sharpe_vs_bil": -1.3389308798234425,
+        "avg_f1_allocation": 1.0,
+        "avg_short_allocation": 0.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      }
+    },
+    "market_months": {
+      "all": {
+        "count": 106,
+        "mean": 0.008480387171647275,
+        "positive": 0.6320754716981132
+      },
+      "up": {
+        "count": 70,
+        "mean": 0.018248292555549266,
+        "positive": 0.8285714285714286
+      },
+      "down": {
+        "count": 36,
+        "mean": -0.01051276218593993,
+        "positive": 0.25
+      }
+    }
+  },
+  "short, 7% target": {
+    "windows": {
+      "full": {
+        "total_return": 0.05910299110000006,
+        "cagr": 0.006526634476032189,
+        "max_drawdown": -0.22290769457166104,
+        "volatility": 0.07602779431884961,
+        "sharpe_vs_bil": -0.19935193093661568,
+        "avg_f1_allocation": 0.0,
+        "avg_short_allocation": 1.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      },
+      "2018\u20132019": {
+        "total_return": 0.0029705629000000844,
+        "cagr": 0.0014872361929960665,
+        "max_drawdown": -0.12964733311605858,
+        "volatility": 0.07566346411761767,
+        "sharpe_vs_bil": -0.1419084480410221,
+        "avg_f1_allocation": 0.0,
+        "avg_short_allocation": 1.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      },
+      "2020\u20132026": {
+        "total_return": 0.055966177150501784,
+        "cagr": 0.008007071267007726,
+        "max_drawdown": -0.15340423413878357,
+        "volatility": 0.07615591138941155,
+        "sharpe_vs_bil": -0.2160153646028423,
+        "avg_f1_allocation": 0.0,
+        "avg_short_allocation": 1.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      },
+      "2020 crash": {
+        "total_return": 0.10422166794048215,
+        "cagr": 1.9960880271628416,
+        "max_drawdown": -0.01406935805431464,
+        "volatility": 0.15504685919188102,
+        "sharpe_vs_bil": 6.911454917983587,
+        "avg_f1_allocation": 0.0,
+        "avg_short_allocation": 1.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      },
+      "2020 rebound": {
+        "total_return": -0.10468353604673064,
+        "cagr": -0.13299973265992882,
+        "max_drawdown": -0.1118418975109583,
+        "volatility": 0.07249031446882036,
+        "sharpe_vs_bil": -1.904958667077812,
+        "avg_f1_allocation": 0.0,
+        "avg_short_allocation": 1.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      },
+      "2022": {
+        "total_return": 0.06185430519317814,
+        "cagr": 0.06242661214364653,
+        "max_drawdown": -0.05542706677870024,
+        "volatility": 0.06905793348688176,
+        "sharpe_vs_bil": 0.7043146945168116,
+        "avg_f1_allocation": 0.0,
+        "avg_short_allocation": 1.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      }
+    },
+    "market_months": {
+      "all": {
+        "count": 106,
+        "mean": 0.0007766678087058123,
+        "positive": 0.5283018867924528
+      },
+      "up": {
+        "count": 70,
+        "mean": -0.007279666054508385,
+        "positive": 0.37142857142857144
+      },
+      "down": {
+        "count": 36,
+        "mean": 0.016441761431622307,
+        "positive": 0.8333333333333334
+      }
+    }
+  },
+  "short with wide stop, 7% target": {
+    "windows": {
+      "full": {
+        "total_return": -0.03755840659999998,
+        "cagr": -0.004327601021197447,
+        "max_drawdown": -0.21804128546056756,
+        "volatility": 0.06632590677049417,
+        "sharpe_vs_bil": -0.40269243577358455,
+        "avg_f1_allocation": 0.0,
+        "avg_short_allocation": 1.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      },
+      "2018\u20132019": {
+        "total_return": -0.01833550989999999,
+        "cagr": -0.00922903179696044,
+        "max_drawdown": -0.12207546835319172,
+        "volatility": 0.06994321791897601,
+        "sharpe_vs_bil": -0.3132418108073562,
+        "avg_f1_allocation": 0.0,
+        "avg_short_allocation": 1.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      },
+      "2020\u20132026": {
+        "total_return": -0.019581941583770468,
+        "cagr": -0.0028920649093145956,
+        "max_drawdown": -0.16399057519403126,
+        "volatility": 0.0652491763596314,
+        "sharpe_vs_bil": -0.4308875253160541,
+        "avg_f1_allocation": 0.0,
+        "avg_short_allocation": 1.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      },
+      "2020 crash": {
+        "total_return": 0.08783544333983939,
+        "cagr": 1.5391490633881562,
+        "max_drawdown": -0.014030542928145207,
+        "volatility": 0.12736757916776595,
+        "sharpe_vs_bil": 7.093054611048956,
+        "avg_f1_allocation": 0.0,
+        "avg_short_allocation": 1.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      },
+      "2020 rebound": {
+        "total_return": -0.11581194354724256,
+        "cagr": -0.14688300994478776,
+        "max_drawdown": -0.12622702302363753,
+        "volatility": 0.0689286191610405,
+        "sharpe_vs_bil": -2.239048084367582,
+        "avg_f1_allocation": 0.0,
+        "avg_short_allocation": 1.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      },
+      "2022": {
+        "total_return": 0.05107084128088624,
+        "cagr": 0.05154096916529527,
+        "max_drawdown": -0.05197314179259083,
+        "volatility": 0.06111909322218729,
+        "sharpe_vs_bil": 0.6196808700225374,
+        "avg_f1_allocation": 0.0,
+        "avg_short_allocation": 1.0,
+        "extra_transfer_fees": 0.0,
+        "days_scaled": 0
+      }
+    },
+    "market_months": {
+      "all": {
+        "count": 106,
+        "mean": -0.000176479709969451,
+        "positive": 0.49056603773584906
+      },
+      "up": {
+        "count": 70,
+        "mean": -0.007659945681534503,
+        "positive": 0.3
+      },
+      "down": {
+        "count": 36,
+        "mean": 0.014374704123629262,
+        "positive": 0.8611111111111112
+      }
+    }
+  }
+}

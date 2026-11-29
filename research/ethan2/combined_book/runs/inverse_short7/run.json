@@ -1,0 +1,19 @@
+{
+  "projectId": 39649459,
+  "projectName": "ethan2",
+  "source": "/Users/Ethan/Desktop/Algorithmic Trading/math-585-final-en/research/ethan2/combined_book/inverse_short_vc.py",
+  "sourceSha256": "c4b81d50b74fb8b6effbdfa0bdd2cf278d2095baca2c15b6daab4654c04d5d19",
+  "fileSha256": {
+    "main.py": "c4b81d50b74fb8b6effbdfa0bdd2cf278d2095baca2c15b6daab4654c04d5d19",
+    "factor_lib.py": "6c3bef05f8d17c06ebd43f450d3a786260f1e131b5cfe31782be0e3498d2b501",
+    "short_weights.py": "79070c0715a0887801f4d770bd1cd2a2b6965cb56173a666d9ab99b5a72db152"
+  },
+  "parameters": {
+    "selection": "sma",
+    "weighting": "inv_vol",
+    "names": "30"
+  },
+  "backtestName": "Short weights | sma_inv_vol_30 | 7 percent volatility target | 2018-2026",
+  "compileId": "951f4ca20ee4ca30859a3451192df498-6808aea5e72b11b05654a40c9035fcd6",
+  "backtestId": "ca664d2e44e3b4c40e3c3766c31e660a"
+}

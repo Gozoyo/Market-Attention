@@ -1,0 +1,15 @@
+{
+  "projectId": 39649459,
+  "projectName": "ethan2",
+  "source": "/Users/Ethan/Desktop/Algorithmic Trading/math-585-final-en/research/ethan2/us_stock_factors/qc_run.py",
+  "sourceSha256": "2c60c574273884efbccb4b9c9bd25c6fe854b0eb7cf544b787f8889e7cb35c93",
+  "fileSha256": {
+    "main.py": "2c60c574273884efbccb4b9c9bd25c6fe854b0eb7cf544b787f8889e7cb35c93",
+    "qc_extract.py": "75964aa156678c5cc5c3ccc018ac6dc2aa94ad4714c9657c578dac3101bfe171",
+    "analyze.py": "a45c68e84fe992549d085e9abb8efd992b9cc28545b5250281ba7b30c17acb81"
+  },
+  "parameters": {},
+  "backtestName": "US stock factors 2015 pilot",
+  "compileId": "d6e1ad3b4f3a2e9e287902181c4db090-0e63da8ac65a5b34fdd115638330ea66",
+  "backtestId": "c249aa3aa0fa5eafdb3df018d11a02f5"
+}

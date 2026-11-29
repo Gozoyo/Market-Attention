@@ -1,0 +1,93 @@
+{
+  "backtest": {
+    "note": "",
+    "name": "US stock factors expanded Round 6 2015 pilot",
+    "organizationId": "e3a15592dbe2edf951f72e5646f79de2",
+    "projectId": 39649459,
+    "completed": false,
+    "optimizationId": null,
+    "backtestId": "0fe0f7925dc5c0040794c206d941525b",
+    "tradeableDates": 909,
+    "researchGuide": {
+      "minutes": 7,
+      "backtestCount": 9,
+      "parameters": 35
+    },
+    "backtestStart": "2012-07-01 00:00:00",
+    "backtestEnd": "2016-02-11 23:59:59",
+    "created": "2026-11-27 06:36:43",
+    "snapshotId": 40069931,
+    "status": "In Progress...",
+    "error": null,
+    "stacktrace": null,
+    "progress": 0.992,
+    "hasInitializeError": false,
+    "charts": {
+      "Strategy Equity": {
+        "name": "Strategy Equity"
+      },
+      "Benchmark": {
+        "name": "Benchmark"
+      },
+      "Portfolio Margin": {
+        "name": "Portfolio Margin"
+      },
+      "Assets Sales Volume": {
+        "name": "Assets Sales Volume"
+      },
+      "Drawdown": {
+        "name": "Drawdown"
+      },
+      "Portfolio Turnover": {
+        "name": "Portfolio Turnover"
+      },
+      "Exposure": {
+        "name": "Exposure"
+      },
+      "Capacity": {
+        "name": "Capacity"
+      }
+    },
+    "parameterSet": {
+      "factor_library": "round6"
+    },
+    "rollingWindow": null,
+    "runtimeStatistics": {
+      "Equity": "$100,000.00",
+      "Fees": "-$0.00",
+      "Holdings": "$0.00",
+      "Net Profit": "$0.00",
+      "Probabilistic Sharpe Ratio": "0%",
+      "Return": "0.00 %",
+      "Unrealized": "$0.00",
+      "Volume": "$0.00"
+    },
+    "statistics": {},
+    "totalPerformance": null,
+    "nodeName": "B2-8 node 3f11328e",
+    "outOfSampleMaxEndDate": null,
+    "outOfSampleDays": null,
+    "analysis": [
+      {
+        "name": "AlgorithmSpeedAnalysis / HistoryRequestLoad",
+        "issue": "Most of the data being processed comes from history requests.",
+        "sample": "100% of the data points processed recently were served by history requests.",
+        "solutions": [
+          "Avoid issuing history requests on every data update; maintain the data incrementally with rolling windows or consolidators instead.",
+          "Warm up indicators with the automatic indicator warm-up or the algorithm warm-up period instead of history requests.",
+          "Reduce the period or resolution of the history requests."
+        ]
+      }
+    ],
+    "serverStatistics": {
+      "CPU Usage": "107.1%",
+      "Used RAM (MB)": "4201",
+      "Total RAM (MB)": "8192",
+      "Hostname": "BACKTESTING-com-0fe0f7925dc5c0040794c206d941525b",
+      "LEAN Version": "v2.5.0.0.18288",
+      "Up Time": "0d 00:05:06"
+    }
+  },
+  "success": true,
+  "projectUrl": "https://www.quantconnect.com/project/39649459"
+}

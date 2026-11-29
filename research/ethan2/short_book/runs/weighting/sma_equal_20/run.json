@@ -1,0 +1,19 @@
+{
+  "projectId": 39649459,
+  "projectName": "ethan2",
+  "source": "/Users/Ethan/Desktop/Algorithmic Trading/math-585-final-en/research/ethan2/short_book/main.py",
+  "sourceSha256": "9df1cb76829eae365a04d3a4d72c97105fe3651cb11aeb3c29727899dd9554cf",
+  "fileSha256": {
+    "main.py": "9df1cb76829eae365a04d3a4d72c97105fe3651cb11aeb3c29727899dd9554cf",
+    "short_weights.py": "b5d9fb32bddcd5ff15d6f79c3185547aa583b7ea01f23ee5e1acb72841cbad7e",
+    "factor_lib.py": "6c3bef05f8d17c06ebd43f450d3a786260f1e131b5cfe31782be0e3498d2b501"
+  },
+  "parameters": {
+    "selection": "sma",
+    "weighting": "equal",
+    "names": "20"
+  },
+  "backtestName": "Short weights | sma_equal_20 | 2018-2026",
+  "compileId": "9f20aeefb25b284964a6d2452120f7ee-9a94874ece3878a87a020dc5fd9bff31",
+  "backtestId": "bd0f0a3c39c2ce52f8f1b95df72798c7"
+}

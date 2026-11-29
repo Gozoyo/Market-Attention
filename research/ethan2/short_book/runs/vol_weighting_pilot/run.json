@@ -1,0 +1,21 @@
+{
+  "projectId": 39649459,
+  "projectName": "ethan2",
+  "source": "/Users/Ethan/Desktop/Algorithmic Trading/math-585-final-en/research/ethan2/short_book/main.py",
+  "sourceSha256": "3a55e77dc57fbc50aaaec194db4d3675f1dfaec85d094dd346176af25eaac0f2",
+  "fileSha256": {
+    "main.py": "3a55e77dc57fbc50aaaec194db4d3675f1dfaec85d094dd346176af25eaac0f2",
+    "short_weights.py": "79070c0715a0887801f4d770bd1cd2a2b6965cb56173a666d9ab99b5a72db152",
+    "factor_lib.py": "6c3bef05f8d17c06ebd43f450d3a786260f1e131b5cfe31782be0e3498d2b501"
+  },
+  "parameters": {
+    "start": "2020-01-02",
+    "end": "2020-03-31",
+    "weighting": "strength_inv_vol",
+    "names": "30",
+    "selection": "sma"
+  },
+  "backtestName": "Short weights | strength inverse vol | 2020 pilot",
+  "compileId": "63f73ab13241cca5ff182ea767cf7b19-6fd5e248beb7ccfd6056856dde49eb2b",
+  "backtestId": "d4f2c1db61b6d68b721bad9e6463b258"
+}

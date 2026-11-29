@@ -1,0 +1,60 @@
+{
+  "counts": {
+    "eligible": 507772,
+    "universe_rows": 1249468,
+    "unclassified": 579703,
+    "non_us": 111521,
+    "other_exchange": 33241,
+    "excluded_exchange_OTCM": 33241,
+    "non_common": 17231,
+    "complete": 503063,
+    "dollar_volume": 483219,
+    "mcap": 498266,
+    "profitability": 389056,
+    "op": 394108,
+    "low_accruals": 469351,
+    "lev": 499773,
+    "evol": 396275,
+    "ag": 470925,
+    "bm": 468308,
+    "ep": 495326,
+    "fcfp": 493200,
+    "mom": 454398,
+    "hi52": 454155,
+    "lowvol": 453966,
+    "lowbeta": 453966,
+    "shy": 328129,
+    "sue": 0,
+    "rev21": 492998,
+    "terminal_unknown": 2391,
+    "missing_endpoint": 2318
+  },
+  "sizes": {
+    "large": {
+      "complete": 165381,
+      "missing_endpoint": 184,
+      "terminal_unknown": 526
+    },
+    "small": {
+      "complete": 163719,
+      "missing_endpoint": 1481,
+      "terminal_unknown": 890
+    },
+    "mid": {
+      "complete": 164814,
+      "terminal_unknown": 953,
+      "missing_endpoint": 318
+    },
+    "unknown": {
+      "complete": 9149,
+      "missing_endpoint": 335,
+      "terminal_unknown": 22
+    }
+  },
+  "first": "2015-01-30",
+  "last": "2026-10-30",
+  "eligible_min": 3344,
+  "eligible_max": 4109,
+  "up": 95,
+  "down": 46
+}

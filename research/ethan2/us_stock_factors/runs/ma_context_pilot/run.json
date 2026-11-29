@@ -1,0 +1,20 @@
+{
+  "projectId": 39649459,
+  "projectName": "ethan2",
+  "source": "/Users/Ethan/Desktop/Algorithmic Trading/math-585-final-en/research/ethan2/us_stock_factors/qc_run.py",
+  "sourceSha256": "8c8d0ac28b45d4db7ca9f84a1840fe8d888fe421ece97a5539ce0482b0e14a7a",
+  "fileSha256": {
+    "main.py": "8c8d0ac28b45d4db7ca9f84a1840fe8d888fe421ece97a5539ce0482b0e14a7a",
+    "qc_extract.py": "5c56ffb86995ba038ea45a8c6a90b3ad944bea935be6d42dfd481446bf3df29c",
+    "round6_study.py": "20fe63a5c38be7f6fd71243c709977416c1404044f5fed4ac06ca224d8a98131",
+    "analyze.py": "cf4f85fbd0ebd34c729bc3a316c457e1abce49e4944ff5645ef1262b9deaac31",
+    "combinations.py": "17904e3e1a551462c7429a20c66c318ac58dc06e2e024f33fcc653352842eca3",
+    "ma_context.py": "f783978d077c290acba3ec90f1924051ece8370f6f5ab06bc51a758bd1f443fc"
+  },
+  "parameters": {
+    "factor_library": "profit_sma_context"
+  },
+  "backtestName": "200-day SMA by momentum and autocorrelation - 2015 pilot",
+  "compileId": "3dfaebfbd06474c2c5a7a6a0a9749a12-c6f798ce49f92702efdcb760839fc246",
+  "backtestId": "d601a698641135fb7fbee336541b93bc"
+}

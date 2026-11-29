@@ -1,0 +1,26 @@
+{
+  "f1": {
+    "project_id": 39649459,
+    "backtest_id": "deaa421e0c935ae08609486dea7f8aa5",
+    "name": "F1 all-window diagnostics",
+    "parameters": {
+      "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20@all"
+    }
+  },
+  "short": {
+    "project_id": 39649459,
+    "backtest_id": "408abe9654b8b7f9b7e72157c11a966a",
+    "name": "Short book stops | 2018-2026 | minute no-stop control",
+    "parameters": {
+      "stops": "control"
+    }
+  },
+  "short_stop": {
+    "project_id": 39649459,
+    "backtest_id": "39d5b5ce2fa94bf92e70224576c30257",
+    "name": "Short book stops | 2018-2026 | 3x volatility 5 percent floor",
+    "parameters": {
+      "stops": "wide"
+    }
+  }
+}

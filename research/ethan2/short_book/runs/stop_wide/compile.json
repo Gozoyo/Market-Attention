@@ -1,0 +1,20 @@
+{
+  "compileId": "3fc5f7287152c3d8cdb4bccd4e579b81-e7c05a2183a96e5363b6770f184397f3",
+  "state": "BuildSuccess",
+  "logs": [
+    "Warning round6_study.py Line: 1 Column: 1 - Add 'from AlgorithmImports import *' at the top of the file. Without it, QuantConnect names such as QCAlgorithm and Resolution are undefined when the algorithm loads.",
+    "Warning ma_context.py Line: 1 Column: 1 - Add 'from AlgorithmImports import *' at the top of the file. Without it, QuantConnect names such as QCAlgorithm and Resolution are undefined when the algorithm loads.",
+    "Warning combinations.py Line: 1 Column: 1 - Add 'from AlgorithmImports import *' at the top of the file. Without it, QuantConnect names such as QCAlgorithm and Resolution are undefined when the algorithm loads.",
+    "Warning combinations.py Line: 60 Column: 57 - Argument \"key\" to \"sorted\" has incompatible type overloaded function; expected \"Callable[[Any], SupportsDunderLT[Any] | SupportsDunderGT[Any]]\"; maybe \"return [s for s, _ in sorted(dollar_volume.items(), key=lambda kv: kv[1])[-10:]]\"?",
+    "Warning combinations.py Line: 115 Column: 39 - Dict entry 1 has incompatible type \"str\": \"dict[str, tuple[str, ...]]\"; expected \"str\": \"dict[str, Sequence[str]]\"",
+    "Warning combinations.py Line: 133 Column: 103 - Invalid index type \"Sequence[str]\" for \"dict[str, dict[Any, Any]]\"; expected type \"str\"",
+    "Warning main.py Line: 139 Column: 39 - \"BaseData\" has no attribute \"dollar_volume\"",
+    "Warning main.py Line: 141 Column: 37 - \"BaseData\" has no attribute \"company_reference\"",
+    "Warning main.py Line: 141 Column: 61 - \"BaseData\" has no attribute \"security_reference\"",
+    "Warning main.py Line: 155 Column: 35 - \"BaseData\" has no attribute \"dollar_volume\"; maybe \"dollar_volume: dict[Symbol, float] = {}\"?",
+    "Warning factor_lib.py Line: 1 Column: 1 - Add 'from AlgorithmImports import *' at the top of the file. Without it, QuantConnect names such as QCAlgorithm and Resolution are undefined when the algorithm loads.",
+    "Warning factor_lib.py Line: 93 Column: 63 - Use of getattr is discouraged as it prevents the syntax checker from alerting to type errors. Use typed objects when possible.",
+    "Build Request Successful for Project ID: 39649459, with CompileID: 3fc5f7287152c3d8cdb4bccd4e579b81-e7c05a2183a96e5363b6770f184397f3, Lean Version: 2.5.0.0.18290"
+  ],
+  "success": true
+}

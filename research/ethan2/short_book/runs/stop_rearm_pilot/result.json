@@ -1,0 +1,3776 @@
+{
+  "backtest": {
+    "note": null,
+    "name": "Short book stops | ticker-change verification",
+    "organizationId": "e3a15592dbe2edf951f72e5646f79de2",
+    "projectId": 39649459,
+    "completed": true,
+    "optimizationId": null,
+    "backtestId": "b638eb82e31721967fc16915c39a4d78",
+    "tradeableDates": 61,
+    "researchGuide": {
+      "minutes": 21,
+      "backtestCount": 24,
+      "parameters": 211
+    },
+    "backtestStart": "2021-01-04 00:00:00",
+    "backtestEnd": "2021-03-31 23:59:59",
+    "created": "2026-11-29 03:35:49",
+    "snapshotId": 40164777,
+    "status": "Completed.",
+    "error": null,
+    "stacktrace": null,
+    "progress": 1,
+    "hasInitializeError": false,
+    "charts": {
+      "Strategy Equity": {
+        "name": "Strategy Equity"
+      },
+      "Benchmark": {
+        "name": "Benchmark"
+      },
+      "Portfolio Margin": {
+        "name": "Portfolio Margin"
+      },
+      "Assets Sales Volume": {
+        "name": "Assets Sales Volume"
+      },
+      "Drawdown": {
+        "name": "Drawdown"
+      },
+      "Portfolio Turnover": {
+        "name": "Portfolio Turnover"
+      },
+      "Exposure": {
+        "name": "Exposure"
+      },
+      "Capacity": {
+        "name": "Capacity"
+      }
+    },
+    "parameterSet": {
+      "start": "2021-01-04",
+      "end": "2021-03-31",
+      "stops": "tight"
+    },
+    "rollingWindow": {
+      "M1_20210131": {
+        "tradeStatistics": {
+          "startDateTime": "2021-01-04T21:00:00Z",
+          "endDateTime": "2021-01-22T15:00:00Z",
+          "totalNumberOfTrades": 31,
+          "numberOfWinningTrades": 0,
+          "numberOfLosingTrades": 31,
+          "totalProfitLoss": "-5722.6483",
+          "totalProfit": "0",
+          "totalLoss": "-5722.6483",
+          "largestProfit": "0",
+          "largestLoss": "-1555.016",
+          "averageProfitLoss": "-184.6016",
+          "averageProfit": "0",
+          "averageLoss": "-184.6016",
+          "averageTradeDuration": "1.19:26:21.2903220",
+          "averageWinningTradeDuration": "00:00:00",
+          "averageLosingTradeDuration": "1.19:26:21.2903220",
+          "medianTradeDuration": "17:33:00",
+          "medianWinningTradeDuration": "00:00:00",
+          "medianLosingTradeDuration": "17:33:00",
+          "maxConsecutiveWinningTrades": 0,
+          "maxConsecutiveLosingTrades": 31,
+          "profitLossRatio": "0",
+          "winLossRatio": "0",
+          "winRate": "0",
+          "lossRate": "1",
+          "averageMAE": "-204.7175",
+          "averageMFE": "160.6184",
+          "largestMAE": "-1594.297",
+          "largestMFE": "1241.1227",
+          "maximumClosedTradeDrawdown": "-5722.6483",
+          "maximumIntraTradeDrawdown": "-5761.9293",
+          "profitLossStandardDeviation": "321.6138",
+          "profitLossDownsideDeviation": "321.6138",
+          "profitFactor": "0",
+          "sharpeRatio": "-0.5740",
+          "sortinoRatio": "-0.5740",
+          "profitToMaxDrawdownRatio": "-1",
+          "maximumEndTradeDrawdown": "2835.42",
+          "averageEndTradeDrawdown": "-345.2200",
+          "maximumDrawdownDuration": "00:00:00",
+          "totalFees": "594.2166"
+        },
+        "portfolioStatistics": {
+          "averageWinRate": "0",
+          "averageLossRate": "-0.0002",
+          "profitLossRatio": "0",
+          "winRate": "0",
+          "lossRate": "1",
+          "expectancy": "-1",
+          "startEquity": "1000000",
+          "endEquity": "993678.6698",
+          "compoundingAnnualReturn": "-0.0822",
+          "drawdown": "0.006",
+          "totalNetProfit": "-0.0063",
+          "sharpeRatio": "-4.2109",
+          "probabilisticSharpeRatio": "0.0064",
+          "sortinoRatio": "-3.1789",
+          "alpha": "-0.0537",
+          "beta": "1.8379",
+          "annualStandardDeviation": "0.0138",
+          "annualVariance": "0.0002",
+          "informationRatio": "-4.0647",
+          "trackingError": "0.0137",
+          "treynorRatio": "-0.0317",
+          "portfolioTurnover": "0.0221",
+          "valueAtRisk99": "-0.002",
+          "valueAtRisk95": "-0.002",
+          "drawdownRecovery": "0"
+        },
+        "closedTrades": []
+      },
+      "M1_20210228": {
+        "tradeStatistics": {
+          "startDateTime": "2021-02-01T21:00:00Z",
+          "endDateTime": "2021-02-08T14:31:00Z",
+          "totalNumberOfTrades": 31,
+          "numberOfWinningTrades": 0,
+          "numberOfLosingTrades": 31,
+          "totalProfitLoss": "-10258.0379",
+          "totalProfit": "0",
+          "totalLoss": "-10258.0379",
+          "largestProfit": "0",
+          "largestLoss": "-4097.789",
+          "averageProfitLoss": "-330.9044",
+          "averageProfit": "0",
+          "averageLoss": "-330.9044",
+          "averageTradeDuration": "1.03:40:03.8709675",
+          "averageWinningTradeDuration": "00:00:00",
+          "averageLosingTradeDuration": "1.03:40:03.8709675",
+          "medianTradeDuration": "17:31:00",
+          "medianWinningTradeDuration": "00:00:00",
+          "medianLosingTradeDuration": "17:31:00",
+          "maxConsecutiveWinningTrades": 0,
+          "maxConsecutiveLosingTrades": 31,
+          "profitLossRatio": "0",
+          "winLossRatio": "0",
+          "winRate": "0",
+          "lossRate": "1",
+          "averageMAE": "-357.4821",
+          "averageMFE": "228.5071",
+          "largestMAE": "-4497.131",
+          "largestMFE": "2843.3458",
+          "maximumClosedTradeDrawdown": "-10258.0379",
+          "maximumIntraTradeDrawdown": "-10657.3799",
+          "profitLossStandardDeviation": "827.1107",
+          "profitLossDownsideDeviation": "827.1107",
+          "profitFactor": "0",
+          "sharpeRatio": "-0.4001",
+          "sortinoRatio": "-0.4001",
+          "profitToMaxDrawdownRatio": "-1",
+          "maximumEndTradeDrawdown": "6559.9176",
+          "averageEndTradeDrawdown": "-559.4115",
+          "maximumDrawdownDuration": "00:00:00",
+          "totalFees": "390.9122"
+        },
+        "portfolioStatistics": {
+          "averageWinRate": "0",
+          "averageLossRate": "-0.0004",
+          "profitLossRatio": "0",
+          "winRate": "0",
+          "lossRate": "1",
+          "expectancy": "-1",
+          "startEquity": "993678.6698",
+          "endEquity": "983457.9406",
+          "compoundingAnnualReturn": "-0.1304",
+          "drawdown": "0.017",
+          "totalNetProfit": "-0.0103",
+          "sharpeRatio": "-3.0916",
+          "probabilisticSharpeRatio": "0.0663",
+          "sortinoRatio": "-3.1713",
+          "alpha": "-0.0858",
+          "beta": "2.7605",
+          "annualStandardDeviation": "0.0309",
+          "annualVariance": "0.0010",
+          "informationRatio": "-2.9858",
+          "trackingError": "0.0308",
+          "treynorRatio": "-0.0346",
+          "portfolioTurnover": "0.0153",
+          "valueAtRisk99": "-0.005",
+          "valueAtRisk95": "-0.004",
+          "drawdownRecovery": "2"
+        },
+        "closedTrades": []
+      },
+      "M1_20210331": {
+        "tradeStatistics": {
+          "startDateTime": "2021-02-01T21:00:00Z",
+          "endDateTime": "2021-03-17T13:31:00Z",
+          "totalNumberOfTrades": 36,
+          "numberOfWinningTrades": 2,
+          "numberOfLosingTrades": 34,
+          "totalProfitLoss": "-18050.3914",
+          "totalProfit": "1413.3705",
+          "totalLoss": "-19463.7619",
+          "largestProfit": "924.3138",
+          "largestLoss": "-6869.489",
+          "averageProfitLoss": "-501.3998",
+          "averageProfit": "706.6852",
+          "averageLoss": "-572.4636",
+          "averageTradeDuration": "4.00:31:01.6666668",
+          "averageWinningTradeDuration": "27.00:00:00",
+          "averageLosingTradeDuration": "2.16:04:37.0588232",
+          "medianTradeDuration": "17:31:00",
+          "medianWinningTradeDuration": "28.00:00:00",
+          "medianLosingTradeDuration": "17:31:00",
+          "maxConsecutiveWinningTrades": 2,
+          "maxConsecutiveLosingTrades": 34,
+          "profitLossRatio": "1.2345",
+          "winLossRatio": "0.0588",
+          "winRate": "0.0556",
+          "lossRate": "0.9444",
+          "averageMAE": "-757.5592",
+          "averageMFE": "1125.8168",
+          "largestMAE": "-7083.297",
+          "largestMFE": "8189.1560",
+          "maximumClosedTradeDrawdown": "-19463.7619",
+          "maximumIntraTradeDrawdown": "-22926.1657",
+          "profitLossStandardDeviation": "1334.1867",
+          "profitLossDownsideDeviation": "1338.4357",
+          "profitFactor": "0.0726",
+          "sharpeRatio": "-0.3758",
+          "sortinoRatio": "-0.3746",
+          "profitToMaxDrawdownRatio": "-0.9274",
+          "maximumEndTradeDrawdown": "15058.6451",
+          "averageEndTradeDrawdown": "-1627.2165",
+          "maximumDrawdownDuration": "00:00:00",
+          "totalFees": "742.6032"
+        },
+        "portfolioStatistics": {
+          "averageWinRate": "0.0014",
+          "averageLossRate": "-0.0007",
+          "profitLossRatio": "1.9953",
+          "winRate": "0.0323",
+          "lossRate": "0.9677",
+          "expectancy": "-0.9034",
+          "startEquity": "983457.9406",
+          "endEquity": "963691.2852",
+          "compoundingAnnualReturn": "-0.2149",
+          "drawdown": "0.047",
+          "totalNetProfit": "-0.0201",
+          "sharpeRatio": "-2.1075",
+          "probabilisticSharpeRatio": "0.1329",
+          "sortinoRatio": "-1.7487",
+          "alpha": "-0.1872",
+          "beta": "-9.9882",
+          "annualStandardDeviation": "0.0770",
+          "annualVariance": "0.0059",
+          "informationRatio": "-2.0713",
+          "trackingError": "0.0771",
+          "treynorRatio": "0.0162",
+          "portfolioTurnover": "0.0227",
+          "valueAtRisk99": "-0.012",
+          "valueAtRisk95": "-0.009",
+          "drawdownRecovery": "2"
+        },
+        "closedTrades": []
+      },
+      "M3_20210131": {
+        "tradeStatistics": {
+          "startDateTime": "2021-01-04T21:00:00Z",
+          "endDateTime": "2021-01-22T15:00:00Z",
+          "totalNumberOfTrades": 31,
+          "numberOfWinningTrades": 0,
+          "numberOfLosingTrades": 31,
+          "totalProfitLoss": "-5722.6483",
+          "totalProfit": "0",
+          "totalLoss": "-5722.6483",
+          "largestProfit": "0",
+          "largestLoss": "-1555.016",
+          "averageProfitLoss": "-184.6016",
+          "averageProfit": "0",
+          "averageLoss": "-184.6016",
+          "averageTradeDuration": "1.19:26:21.2903220",
+          "averageWinningTradeDuration": "00:00:00",
+          "averageLosingTradeDuration": "1.19:26:21.2903220",
+          "medianTradeDuration": "17:33:00",
+          "medianWinningTradeDuration": "00:00:00",
+          "medianLosingTradeDuration": "17:33:00",
+          "maxConsecutiveWinningTrades": 0,
+          "maxConsecutiveLosingTrades": 31,
+          "profitLossRatio": "0",
+          "winLossRatio": "0",
+          "winRate": "0",
+          "lossRate": "1",
+          "averageMAE": "-204.7175",
+          "averageMFE": "160.6184",
+          "largestMAE": "-1594.297",
+          "largestMFE": "1241.1227",
+          "maximumClosedTradeDrawdown": "-5722.6483",
+          "maximumIntraTradeDrawdown": "-5761.9293",
+          "profitLossStandardDeviation": "321.6138",
+          "profitLossDownsideDeviation": "321.6138",
+          "profitFactor": "0",
+          "sharpeRatio": "-0.5740",
+          "sortinoRatio": "-0.5740",
+          "profitToMaxDrawdownRatio": "-1",
+          "maximumEndTradeDrawdown": "2835.42",
+          "averageEndTradeDrawdown": "-345.2200",
+          "maximumDrawdownDuration": "00:00:00",
+          "totalFees": "594.2166"
+        },
+        "portfolioStatistics": {
+          "averageWinRate": "0",
+          "averageLossRate": "-0.0002",
+          "profitLossRatio": "0",
+          "winRate": "0",
+          "lossRate": "1",
+          "expectancy": "-1",
+          "startEquity": "1000000",
+          "endEquity": "993678.6698",
+          "compoundingAnnualReturn": "-0.0822",
+          "drawdown": "0.006",
+          "totalNetProfit": "-0.0063",
+          "sharpeRatio": "-4.2109",
+          "probabilisticSharpeRatio": "0.0064",
+          "sortinoRatio": "-3.1789",
+          "alpha": "-0.0537",
+          "beta": "1.8379",
+          "annualStandardDeviation": "0.0138",
+          "annualVariance": "0.0002",
+          "informationRatio": "-4.0647",
+          "trackingError": "0.0137",
+          "treynorRatio": "-0.0317",
+          "portfolioTurnover": "0.0221",
+          "valueAtRisk99": "-0.002",
+          "valueAtRisk95": "-0.002",
+          "drawdownRecovery": "0"
+        },
+        "closedTrades": []
+      },
+      "M3_20210228": {
+        "tradeStatistics": {
+          "startDateTime": "2021-01-04T21:00:00Z",
+          "endDateTime": "2021-02-08T14:31:00Z",
+          "totalNumberOfTrades": 62,
+          "numberOfWinningTrades": 0,
+          "numberOfLosingTrades": 62,
+          "totalProfitLoss": "-15980.6862",
+          "totalProfit": "0",
+          "totalLoss": "-15980.6862",
+          "largestProfit": "0",
+          "largestLoss": "-4097.789",
+          "averageProfitLoss": "-257.7530",
+          "averageProfit": "0",
+          "averageLoss": "-257.7530",
+          "averageTradeDuration": "1.11:33:12.5806457",
+          "averageWinningTradeDuration": "00:00:00",
+          "averageLosingTradeDuration": "1.11:33:12.5806457",
+          "medianTradeDuration": "17:31:00",
+          "medianWinningTradeDuration": "00:00:00",
+          "medianLosingTradeDuration": "17:31:00",
+          "maxConsecutiveWinningTrades": 0,
+          "maxConsecutiveLosingTrades": 62,
+          "profitLossRatio": "0",
+          "winLossRatio": "0",
+          "winRate": "0",
+          "lossRate": "1",
+          "averageMAE": "-281.0998",
+          "averageMFE": "194.5627",
+          "largestMAE": "-4497.131",
+          "largestMFE": "2843.3458",
+          "maximumClosedTradeDrawdown": "-15980.6862",
+          "maximumIntraTradeDrawdown": "-16380.0282",
+          "profitLossStandardDeviation": "626.7035",
+          "profitLossDownsideDeviation": "626.7035",
+          "profitFactor": "0",
+          "sharpeRatio": "-0.4113",
+          "sortinoRatio": "-0.4113",
+          "profitToMaxDrawdownRatio": "-1",
+          "maximumEndTradeDrawdown": "6559.9176",
+          "averageEndTradeDrawdown": "-452.3157",
+          "maximumDrawdownDuration": "00:00:00",
+          "totalFees": "985.1287"
+        },
+        "portfolioStatistics": {
+          "averageWinRate": "0",
+          "averageLossRate": "-0.0003",
+          "profitLossRatio": "0",
+          "winRate": "0",
+          "lossRate": "1",
+          "expectancy": "-1",
+          "startEquity": "1000000",
+          "endEquity": "983457.9406",
+          "compoundingAnnualReturn": "-0.1048",
+          "drawdown": "0.022",
+          "totalNetProfit": "-0.0165",
+          "sharpeRatio": "-3.2329",
+          "probabilisticSharpeRatio": "0.0092",
+          "sortinoRatio": "-2.8843",
+          "alpha": "-0.0683",
+          "beta": "2.3563",
+          "annualStandardDeviation": "0.0233",
+          "annualVariance": "0.0005",
+          "informationRatio": "-3.1166",
+          "trackingError": "0.0232",
+          "treynorRatio": "-0.0320",
+          "portfolioTurnover": "0.0186",
+          "valueAtRisk99": "-0.004",
+          "valueAtRisk95": "-0.003",
+          "drawdownRecovery": "0"
+        },
+        "closedTrades": []
+      },
+      "M3_20210331": {
+        "tradeStatistics": {
+          "startDateTime": "2021-01-04T21:00:00Z",
+          "endDateTime": "2021-03-17T13:31:00Z",
+          "totalNumberOfTrades": 98,
+          "numberOfWinningTrades": 2,
+          "numberOfLosingTrades": 96,
+          "totalProfitLoss": "-34031.0776",
+          "totalProfit": "1413.3705",
+          "totalLoss": "-35444.4481",
+          "largestProfit": "924.3138",
+          "largestLoss": "-6869.489",
+          "averageProfitLoss": "-347.2559",
+          "averageProfit": "706.6852",
+          "averageLoss": "-369.2130",
+          "averageTradeDuration": "2.09:56:53.8775518",
+          "averageWinningTradeDuration": "27.00:00:00",
+          "averageLosingTradeDuration": "1.21:39:20.0000009",
+          "medianTradeDuration": "17:31:00",
+          "medianWinningTradeDuration": "28.00:00:00",
+          "medianLosingTradeDuration": "17:31:00",
+          "maxConsecutiveWinningTrades": 2,
+          "maxConsecutiveLosingTrades": 62,
+          "profitLossRatio": "1.9140",
+          "winLossRatio": "0.0208",
+          "winRate": "0.0204",
+          "lossRate": "0.9796",
+          "averageMAE": "-456.1257",
+          "averageMFE": "536.6561",
+          "largestMAE": "-7083.297",
+          "largestMFE": "8189.1560",
+          "maximumClosedTradeDrawdown": "-34031.0776",
+          "maximumIntraTradeDrawdown": "-34031.0776",
+          "profitLossStandardDeviation": "950.3778",
+          "profitLossDownsideDeviation": "947.2928",
+          "profitFactor": "0.0399",
+          "sharpeRatio": "-0.3654",
+          "sortinoRatio": "-0.3666",
+          "profitToMaxDrawdownRatio": "-1",
+          "maximumEndTradeDrawdown": "15058.6451",
+          "averageEndTradeDrawdown": "-883.9120",
+          "maximumDrawdownDuration": "00:00:00",
+          "totalFees": "1727.7319"
+        },
+        "portfolioStatistics": {
+          "averageWinRate": "0.0014",
+          "averageLossRate": "-0.0004",
+          "profitLossRatio": "3.2364",
+          "winRate": "0.0111",
+          "lossRate": "0.9889",
+          "expectancy": "-0.9529",
+          "startEquity": "1000000",
+          "endEquity": "963691.2852",
+          "compoundingAnnualReturn": "-0.1443",
+          "drawdown": "0.047",
+          "totalNetProfit": "-0.0363",
+          "sharpeRatio": "-2.1151",
+          "probabilisticSharpeRatio": "0.0309",
+          "sortinoRatio": "-1.7604",
+          "alpha": "-0.1092",
+          "beta": "-1.9526",
+          "annualStandardDeviation": "0.0487",
+          "annualVariance": "0.0024",
+          "informationRatio": "-2.0482",
+          "trackingError": "0.0488",
+          "treynorRatio": "0.0528",
+          "portfolioTurnover": "0.0201",
+          "valueAtRisk99": "-0.008",
+          "valueAtRisk95": "-0.005",
+          "drawdownRecovery": "58"
+        },
+        "closedTrades": []
+      },
+      "M6_20210131": {
+        "tradeStatistics": {
+          "startDateTime": "2021-01-04T21:00:00Z",
+          "endDateTime": "2021-01-22T15:00:00Z",
+          "totalNumberOfTrades": 31,
+          "numberOfWinningTrades": 0,
+          "numberOfLosingTrades": 31,
+          "totalProfitLoss": "-5722.6483",
+          "totalProfit": "0",
+          "totalLoss": "-5722.6483",
+          "largestProfit": "0",
+          "largestLoss": "-1555.016",
+          "averageProfitLoss": "-184.6016",
+          "averageProfit": "0",
+          "averageLoss": "-184.6016",
+          "averageTradeDuration": "1.19:26:21.2903220",
+          "averageWinningTradeDuration": "00:00:00",
+          "averageLosingTradeDuration": "1.19:26:21.2903220",
+          "medianTradeDuration": "17:33:00",
+          "medianWinningTradeDuration": "00:00:00",
+          "medianLosingTradeDuration": "17:33:00",
+          "maxConsecutiveWinningTrades": 0,
+          "maxConsecutiveLosingTrades": 31,
+          "profitLossRatio": "0",
+          "winLossRatio": "0",
+          "winRate": "0",
+          "lossRate": "1",
+          "averageMAE": "-204.7175",
+          "averageMFE": "160.6184",
+          "largestMAE": "-1594.297",
+          "largestMFE": "1241.1227",
+          "maximumClosedTradeDrawdown": "-5722.6483",
+          "maximumIntraTradeDrawdown": "-5761.9293",
+          "profitLossStandardDeviation": "321.6138",
+          "profitLossDownsideDeviation": "321.6138",
+          "profitFactor": "0",
+          "sharpeRatio": "-0.5740",
+          "sortinoRatio": "-0.5740",
+          "profitToMaxDrawdownRatio": "-1",
+          "maximumEndTradeDrawdown": "2835.42",
+          "averageEndTradeDrawdown": "-345.2200",
+          "maximumDrawdownDuration": "00:00:00",
+          "totalFees": "594.2166"
+        },
+        "portfolioStatistics": {
+          "averageWinRate": "0",
+          "averageLossRate": "-0.0002",
+          "profitLossRatio": "0",
+          "winRate": "0",
+          "lossRate": "1",
+          "expectancy": "-1",
+          "startEquity": "1000000",
+          "endEquity": "993678.6698",
+          "compoundingAnnualReturn": "-0.0822",
+          "drawdown": "0.006",
+          "totalNetProfit": "-0.0063",
+          "sharpeRatio": "-4.2109",
+          "probabilisticSharpeRatio": "0.0064",
+          "sortinoRatio": "-3.1789",
+          "alpha": "-0.0537",
+          "beta": "1.8379",
+          "annualStandardDeviation": "0.0138",
+          "annualVariance": "0.0002",
+          "informationRatio": "-4.0647",
+          "trackingError": "0.0137",
+          "treynorRatio": "-0.0317",
+          "portfolioTurnover": "0.0221",
+          "valueAtRisk99": "-0.002",
+          "valueAtRisk95": "-0.002",
+          "drawdownRecovery": "0"
+        },
+        "closedTrades": []
+      },
+      "M6_20210228": {
+        "tradeStatistics": {
+          "startDateTime": "2021-01-04T21:00:00Z",
+          "endDateTime": "2021-02-08T14:31:00Z",
+          "totalNumberOfTrades": 62,
+          "numberOfWinningTrades": 0,
+          "numberOfLosingTrades": 62,
+          "totalProfitLoss": "-15980.6862",
+          "totalProfit": "0",
+          "totalLoss": "-15980.6862",
+          "largestProfit": "0",
+          "largestLoss": "-4097.789",
+          "averageProfitLoss": "-257.7530",
+          "averageProfit": "0",
+          "averageLoss": "-257.7530",
+          "averageTradeDuration": "1.11:33:12.5806457",
+          "averageWinningTradeDuration": "00:00:00",
+          "averageLosingTradeDuration": "1.11:33:12.5806457",
+          "medianTradeDuration": "17:31:00",
+          "medianWinningTradeDuration": "00:00:00",
+          "medianLosingTradeDuration": "17:31:00",
+          "maxConsecutiveWinningTrades": 0,
+          "maxConsecutiveLosingTrades": 62,
+          "profitLossRatio": "0",
+          "winLossRatio": "0",
+          "winRate": "0",
+          "lossRate": "1",
+          "averageMAE": "-281.0998",
+          "averageMFE": "194.5627",
+          "largestMAE": "-4497.131",
+          "largestMFE": "2843.3458",
+          "maximumClosedTradeDrawdown": "-15980.6862",
+          "maximumIntraTradeDrawdown": "-16380.0282",
+          "profitLossStandardDeviation": "626.7035",
+          "profitLossDownsideDeviation": "626.7035",
+          "profitFactor": "0",
+          "sharpeRatio": "-0.4113",
+          "sortinoRatio": "-0.4113",
+          "profitToMaxDrawdownRatio": "-1",
+          "maximumEndTradeDrawdown": "6559.9176",
+          "averageEndTradeDrawdown": "-452.3157",
+          "maximumDrawdownDuration": "00:00:00",
+          "totalFees": "985.1287"
+        },
+        "portfolioStatistics": {
+          "averageWinRate": "0",
+          "averageLossRate": "-0.0003",
+          "profitLossRatio": "0",
+          "winRate": "0",
+          "lossRate": "1",
+          "expectancy": "-1",
+          "startEquity": "1000000",
+          "endEquity": "983457.9406",
+          "compoundingAnnualReturn": "-0.1048",
+          "drawdown": "0.022",
+          "totalNetProfit": "-0.0165",
+          "sharpeRatio": "-3.2329",
+          "probabilisticSharpeRatio": "0.0092",
+          "sortinoRatio": "-2.8843",
+          "alpha": "-0.0683",
+          "beta": "2.3563",
+          "annualStandardDeviation": "0.0233",
+          "annualVariance": "0.0005",
+          "informationRatio": "-3.1166",
+          "trackingError": "0.0232",
+          "treynorRatio": "-0.0320",
+          "portfolioTurnover": "0.0186",
+          "valueAtRisk99": "-0.004",
+          "valueAtRisk95": "-0.003",
+          "drawdownRecovery": "0"
+        },
+        "closedTrades": []
+      },
+      "M6_20210331": {
+        "tradeStatistics": {
+          "startDateTime": "2021-01-04T21:00:00Z",
+          "endDateTime": "2021-03-17T13:31:00Z",
+          "totalNumberOfTrades": 98,
+          "numberOfWinningTrades": 2,
+          "numberOfLosingTrades": 96,
+          "totalProfitLoss": "-34031.0776",
+          "totalProfit": "1413.3705",
+          "totalLoss": "-35444.4481",
+          "largestProfit": "924.3138",
+          "largestLoss": "-6869.489",
+          "averageProfitLoss": "-347.2559",
+          "averageProfit": "706.6852",
+          "averageLoss": "-369.2130",
+          "averageTradeDuration": "2.09:56:53.8775518",
+          "averageWinningTradeDuration": "27.00:00:00",
+          "averageLosingTradeDuration": "1.21:39:20.0000009",
+          "medianTradeDuration": "17:31:00",
+          "medianWinningTradeDuration": "28.00:00:00",
+          "medianLosingTradeDuration": "17:31:00",
+          "maxConsecutiveWinningTrades": 2,
+          "maxConsecutiveLosingTrades": 62,
+          "profitLossRatio": "1.9140",
+          "winLossRatio": "0.0208",
+          "winRate": "0.0204",
+          "lossRate": "0.9796",
+          "averageMAE": "-456.1257",
+          "averageMFE": "536.6561",
+          "largestMAE": "-7083.297",
+          "largestMFE": "8189.1560",
+          "maximumClosedTradeDrawdown": "-34031.0776",
+          "maximumIntraTradeDrawdown": "-34031.0776",
+          "profitLossStandardDeviation": "950.3778",
+          "profitLossDownsideDeviation": "947.2928",
+          "profitFactor": "0.0399",
+          "sharpeRatio": "-0.3654",
+          "sortinoRatio": "-0.3666",
+          "profitToMaxDrawdownRatio": "-1",
+          "maximumEndTradeDrawdown": "15058.6451",
+          "averageEndTradeDrawdown": "-883.9120",
+          "maximumDrawdownDuration": "00:00:00",
+          "totalFees": "1727.7319"
+        },
+        "portfolioStatistics": {
+          "averageWinRate": "0.0014",
+          "averageLossRate": "-0.0004",
+          "profitLossRatio": "3.2364",
+          "winRate": "0.0111",
+          "lossRate": "0.9889",
+          "expectancy": "-0.9529",
+          "startEquity": "1000000",
+          "endEquity": "963691.2852",
+          "compoundingAnnualReturn": "-0.1443",
+          "drawdown": "0.047",
+          "totalNetProfit": "-0.0363",
+          "sharpeRatio": "-2.1151",
+          "probabilisticSharpeRatio": "0.0309",
+          "sortinoRatio": "-1.7604",
+          "alpha": "-0.1092",
+          "beta": "-1.9526",
+          "annualStandardDeviation": "0.0487",
+          "annualVariance": "0.0024",
+          "informationRatio": "-2.0482",
+          "trackingError": "0.0488",
+          "treynorRatio": "0.0528",
+          "portfolioTurnover": "0.0201",
+          "valueAtRisk99": "-0.008",
+          "valueAtRisk95": "-0.005",
+          "drawdownRecovery": "58"
+        },
+        "closedTrades": []
+      },
+      "M12_20210131": {
+        "tradeStatistics": {
+          "startDateTime": "2021-01-04T21:00:00Z",
+          "endDateTime": "2021-01-22T15:00:00Z",
+          "totalNumberOfTrades": 31,
+          "numberOfWinningTrades": 0,
+          "numberOfLosingTrades": 31,
+          "totalProfitLoss": "-5722.6483",
+          "totalProfit": "0",
+          "totalLoss": "-5722.6483",
+          "largestProfit": "0",
+          "largestLoss": "-1555.016",
+          "averageProfitLoss": "-184.6016",
+          "averageProfit": "0",
+          "averageLoss": "-184.6016",
+          "averageTradeDuration": "1.19:26:21.2903220",
+          "averageWinningTradeDuration": "00:00:00",
+          "averageLosingTradeDuration": "1.19:26:21.2903220",
+          "medianTradeDuration": "17:33:00",
+          "medianWinningTradeDuration": "00:00:00",
+          "medianLosingTradeDuration": "17:33:00",
+          "maxConsecutiveWinningTrades": 0,
+          "maxConsecutiveLosingTrades": 31,
+          "profitLossRatio": "0",
+          "winLossRatio": "0",
+          "winRate": "0",
+          "lossRate": "1",
+          "averageMAE": "-204.7175",
+          "averageMFE": "160.6184",
+          "largestMAE": "-1594.297",
+          "largestMFE": "1241.1227",
+          "maximumClosedTradeDrawdown": "-5722.6483",
+          "maximumIntraTradeDrawdown": "-5761.9293",
+          "profitLossStandardDeviation": "321.6138",
+          "profitLossDownsideDeviation": "321.6138",
+          "profitFactor": "0",
+          "sharpeRatio": "-0.5740",
+          "sortinoRatio": "-0.5740",
+          "profitToMaxDrawdownRatio": "-1",
+          "maximumEndTradeDrawdown": "2835.42",
+          "averageEndTradeDrawdown": "-345.2200",
+          "maximumDrawdownDuration": "00:00:00",
+          "totalFees": "594.2166"
+        },
+        "portfolioStatistics": {
+          "averageWinRate": "0",
+          "averageLossRate": "-0.0002",
+          "profitLossRatio": "0",
+          "winRate": "0",
+          "lossRate": "1",
+          "expectancy": "-1",
+          "startEquity": "1000000",
+          "endEquity": "993678.6698",
+          "compoundingAnnualReturn": "-0.0822",
+          "drawdown": "0.006",
+          "totalNetProfit": "-0.0063",
+          "sharpeRatio": "-4.2109",
+          "probabilisticSharpeRatio": "0.0064",
+          "sortinoRatio": "-3.1789",
+          "alpha": "-0.0537",
+          "beta": "1.8379",
+          "annualStandardDeviation": "0.0138",
+          "annualVariance": "0.0002",
+          "informationRatio": "-4.0647",
+          "trackingError": "0.0137",
+          "treynorRatio": "-0.0317",
+          "portfolioTurnover": "0.0221",
+          "valueAtRisk99": "-0.002",
+          "valueAtRisk95": "-0.002",
+          "drawdownRecovery": "0"
+        },
+        "closedTrades": []
+      },
+      "M12_20210228": {
+        "tradeStatistics": {
+          "startDateTime": "2021-01-04T21:00:00Z",
+          "endDateTime": "2021-02-08T14:31:00Z",
+          "totalNumberOfTrades": 62,
+          "numberOfWinningTrades": 0,
+          "numberOfLosingTrades": 62,
+          "totalProfitLoss": "-15980.6862",
+          "totalProfit": "0",
+          "totalLoss": "-15980.6862",
+          "largestProfit": "0",
+          "largestLoss": "-4097.789",
+          "averageProfitLoss": "-257.7530",
+          "averageProfit": "0",
+          "averageLoss": "-257.7530",
+          "averageTradeDuration": "1.11:33:12.5806457",
+          "averageWinningTradeDuration": "00:00:00",
+          "averageLosingTradeDuration": "1.11:33:12.5806457",
+          "medianTradeDuration": "17:31:00",
+          "medianWinningTradeDuration": "00:00:00",
+          "medianLosingTradeDuration": "17:31:00",
+          "maxConsecutiveWinningTrades": 0,
+          "maxConsecutiveLosingTrades": 62,
+          "profitLossRatio": "0",
+          "winLossRatio": "0",
+          "winRate": "0",
+          "lossRate": "1",
+          "averageMAE": "-281.0998",
+          "averageMFE": "194.5627",
+          "largestMAE": "-4497.131",
+          "largestMFE": "2843.3458",
+          "maximumClosedTradeDrawdown": "-15980.6862",
+          "maximumIntraTradeDrawdown": "-16380.0282",
+          "profitLossStandardDeviation": "626.7035",
+          "profitLossDownsideDeviation": "626.7035",
+          "profitFactor": "0",
+          "sharpeRatio": "-0.4113",
+          "sortinoRatio": "-0.4113",
+          "profitToMaxDrawdownRatio": "-1",
+          "maximumEndTradeDrawdown": "6559.9176",
+          "averageEndTradeDrawdown": "-452.3157",
+          "maximumDrawdownDuration": "00:00:00",
+          "totalFees": "985.1287"
+        },
+        "portfolioStatistics": {
+          "averageWinRate": "0",
+          "averageLossRate": "-0.0003",
+          "profitLossRatio": "0",
+          "winRate": "0",
+          "lossRate": "1",
+          "expectancy": "-1",
+          "startEquity": "1000000",
+          "endEquity": "983457.9406",
+          "compoundingAnnualReturn": "-0.1048",
+          "drawdown": "0.022",
+          "totalNetProfit": "-0.0165",
+          "sharpeRatio": "-3.2329",
+          "probabilisticSharpeRatio": "0.0092",
+          "sortinoRatio": "-2.8843",
+          "alpha": "-0.0683",
+          "beta": "2.3563",
+          "annualStandardDeviation": "0.0233",
+          "annualVariance": "0.0005",
+          "informationRatio": "-3.1166",
+          "trackingError": "0.0232",
+          "treynorRatio": "-0.0320",
+          "portfolioTurnover": "0.0186",
+          "valueAtRisk99": "-0.004",
+          "valueAtRisk95": "-0.003",
+          "drawdownRecovery": "0"
+        },
+        "closedTrades": []
+      },
+      "M12_20210331": {
+        "tradeStatistics": {
+          "startDateTime": "2021-01-04T21:00:00Z",
+          "endDateTime": "2021-03-17T13:31:00Z",
+          "totalNumberOfTrades": 98,
+          "numberOfWinningTrades": 2,
+          "numberOfLosingTrades": 96,
+          "totalProfitLoss": "-34031.0776",
+          "totalProfit": "1413.3705",
+          "totalLoss": "-35444.4481",
+          "largestProfit": "924.3138",
+          "largestLoss": "-6869.489",
+          "averageProfitLoss": "-347.2559",
+          "averageProfit": "706.6852",
+          "averageLoss": "-369.2130",
+          "averageTradeDuration": "2.09:56:53.8775518",
+          "averageWinningTradeDuration": "27.00:00:00",
+          "averageLosingTradeDuration": "1.21:39:20.0000009",
+          "medianTradeDuration": "17:31:00",
+          "medianWinningTradeDuration": "28.00:00:00",
+          "medianLosingTradeDuration": "17:31:00",
+          "maxConsecutiveWinningTrades": 2,
+          "maxConsecutiveLosingTrades": 62,
+          "profitLossRatio": "1.9140",
+          "winLossRatio": "0.0208",
+          "winRate": "0.0204",
+          "lossRate": "0.9796",
+          "averageMAE": "-456.1257",
+          "averageMFE": "536.6561",
+          "largestMAE": "-7083.297",
+          "largestMFE": "8189.1560",
+          "maximumClosedTradeDrawdown": "-34031.0776",
+          "maximumIntraTradeDrawdown": "-34031.0776",
+          "profitLossStandardDeviation": "950.3778",
+          "profitLossDownsideDeviation": "947.2928",
+          "profitFactor": "0.0399",
+          "sharpeRatio": "-0.3654",
+          "sortinoRatio": "-0.3666",
+          "profitToMaxDrawdownRatio": "-1",
+          "maximumEndTradeDrawdown": "15058.6451",
+          "averageEndTradeDrawdown": "-883.9120",
+          "maximumDrawdownDuration": "00:00:00",
+          "totalFees": "1727.7319"
+        },
+        "portfolioStatistics": {
+          "averageWinRate": "0.0014",
+          "averageLossRate": "-0.0004",
+          "profitLossRatio": "3.2364",
+          "winRate": "0.0111",
+          "lossRate": "0.9889",
+          "expectancy": "-0.9529",
+          "startEquity": "1000000",
+          "endEquity": "963691.2852",
+          "compoundingAnnualReturn": "-0.1443",
+          "drawdown": "0.047",
+          "totalNetProfit": "-0.0363",
+          "sharpeRatio": "-2.1151",
+          "probabilisticSharpeRatio": "0.0309",
+          "sortinoRatio": "-1.7604",
+          "alpha": "-0.1092",
+          "beta": "-1.9526",
+          "annualStandardDeviation": "0.0487",
+          "annualVariance": "0.0024",
+          "informationRatio": "-2.0482",
+          "trackingError": "0.0488",
+          "treynorRatio": "0.0528",
+          "portfolioTurnover": "0.0201",
+          "valueAtRisk99": "-0.008",
+          "valueAtRisk95": "-0.005",
+          "drawdownRecovery": "58"
+        },
+        "closedTrades": []
+      }
+    },
+    "runtimeStatistics": {
+      "Equity": "$963,691.29",
+      "Fees": "-$1,727.73",
+      "Holdings": "$0.00",
+      "Invalid orders": "0",
+      "max_gross": "0.2710",
+      "max_name": "0.0386",
+      "mean_gross": "0.0401",
+      "mean_names": "2.4516",
+      "Net Profit": "$-35,779.63",
+      "Probabilistic Sharpe Ratio": "3.093%",
+      "Return": "-3.63 %",
+      "Short fills": "98",
+      "Stop exits": "89",
+      "Unrealized": "$0.00",
+      "Volume": "$1,730,694.00"
+    },
+    "statistics": {
+      "Total Orders": "194",
+      "Average Win": "0.14%",
+      "Average Loss": "-0.04%",
+      "Compounding Annual Return": "-14.430%",
+      "Drawdown": "4.700%",
+      "Expectancy": "-0.953",
+      "Start Equity": "1000000",
+      "End Equity": "963691.29",
+      "Net Profit": "-3.631%",
+      "Sharpe Ratio": "-2.115",
+      "Sortino Ratio": "-1.76",
+      "Probabilistic Sharpe Ratio": "3.093%",
+      "Loss Rate": "99%",
+      "Win Rate": "1%",
+      "Profit-Loss Ratio": "3.24",
+      "Alpha": "-0.109",
+      "Beta": "-1.953",
+      "Annual Standard Deviation": "0.049",
+      "Annual Variance": "0.002",
+      "Information Ratio": "-2.048",
+      "Tracking Error": "0.049",
+      "Treynor Ratio": "0.053",
+      "Total Fees": "$1727.73",
+      "Estimated Strategy Capacity": "$1500000.00",
+      "Lowest Capacity Asset": "ROCH XF99P3MO0VOL",
+      "Portfolio Turnover": "2.01%",
+      "Drawdown Recovery": "58"
+    },
+    "totalPerformance": {
+      "tradeStatistics": {
+        "startDateTime": "2021-01-04T21:00:00Z",
+        "endDateTime": "2021-03-17T13:31:00Z",
+        "totalNumberOfTrades": 98,
+        "numberOfWinningTrades": 2,
+        "numberOfLosingTrades": 96,
+        "totalProfitLoss": "-34031.0776",
+        "totalProfit": "1413.3705",
+        "totalLoss": "-35444.4481",
+        "largestProfit": "924.3138",
+        "largestLoss": "-6869.489",
+        "averageProfitLoss": "-347.2559",
+        "averageProfit": "706.6852",
+        "averageLoss": "-369.2130",
+        "averageTradeDuration": "2.09:56:53.8775518",
+        "averageWinningTradeDuration": "27.00:00:00",
+        "averageLosingTradeDuration": "1.21:39:20.0000009",
+        "medianTradeDuration": "17:31:00",
+        "medianWinningTradeDuration": "28.00:00:00",
+        "medianLosingTradeDuration": "17:31:00",
+        "maxConsecutiveWinningTrades": 2,
+        "maxConsecutiveLosingTrades": 62,
+        "profitLossRatio": "1.9140",
+        "winLossRatio": "0.0208",
+        "winRate": "0.0204",
+        "lossRate": "0.9796",
+        "averageMAE": "-456.1257",
+        "averageMFE": "536.6561",
+        "largestMAE": "-7083.297",
+        "largestMFE": "8189.1560",
+        "maximumClosedTradeDrawdown": "-34031.0776",
+        "maximumIntraTradeDrawdown": "-34031.0776",
+        "profitLossStandardDeviation": "950.3778",
+        "profitLossDownsideDeviation": "947.2928",
+        "profitFactor": "0.0399",
+        "sharpeRatio": "-0.3654",
+        "sortinoRatio": "-0.3666",
+        "profitToMaxDrawdownRatio": "-1",
+        "maximumEndTradeDrawdown": "15058.6451",
+        "averageEndTradeDrawdown": "-883.9120",
+        "maximumDrawdownDuration": "00:00:00",
+        "totalFees": "1727.7319"
+      },
+      "portfolioStatistics": {
+        "averageWinRate": "0.0014",
+        "averageLossRate": "-0.0004",
+        "profitLossRatio": "3.2364",
+        "winRate": "0.0111",
+        "lossRate": "0.9889",
+        "expectancy": "-0.9529",
+        "startEquity": "1000000",
+        "endEquity": "963691.2852",
+        "compoundingAnnualReturn": "-0.1443",
+        "drawdown": "0.047",
+        "totalNetProfit": "-0.0363",
+        "sharpeRatio": "-2.1151",
+        "probabilisticSharpeRatio": "0.0309",
+        "sortinoRatio": "-1.7604",
+        "alpha": "-0.1092",
+        "beta": "-1.9526",
+        "annualStandardDeviation": "0.0487",
+        "annualVariance": "0.0024",
+        "informationRatio": "-2.0482",
+        "trackingError": "0.0488",
+        "treynorRatio": "0.0528",
+        "portfolioTurnover": "0.0201",
+        "valueAtRisk99": "-0.008",
+        "valueAtRisk95": "-0.005",
+        "drawdownRecovery": "58"
+      },
+      "closedTrades": [
+        {
+          "id": "4a469fac-b485-4f95-9850-a409fdbf21dd",
+          "symbols": [
+            {
+              "value": "RETA",
+              "id": "RETA WAUYF0CD0JMT",
+              "permtick": "RETA"
+            }
+          ],
+          "entryTime": "2021-01-04T21:00:00Z",
+          "entryPrice": 121.229355,
+          "direction": 1,
+          "quantity": 74,
+          "exitTime": "2021-01-05T14:31:00Z",
+          "exitPrice": 122.5007625,
+          "profitLoss": -94.08416,
+          "totalFees": 17.968310000000002,
+          "mae": -94.08416,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 94.08416,
+          "isWin": false,
+          "orderIds": [
+            1,
+            31
+          ]
+        },
+        {
+          "id": "f991d033-681a-43b0-bbc4-2e04faa4c35b",
+          "symbols": [
+            {
+              "value": "KURA",
+              "id": "KURA W5B2O133HE1X",
+              "permtick": "KURA"
+            }
+          ],
+          "entryTime": "2021-01-04T21:00:00Z",
+          "entryPrice": 33.992995,
+          "direction": 1,
+          "quantity": 264,
+          "exitTime": "2021-01-05T14:31:00Z",
+          "exitPrice": 34.3471275,
+          "profitLoss": -93.49098,
+          "totalFees": 18.02196,
+          "mae": -93.49098,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 93.49098,
+          "isWin": false,
+          "orderIds": [
+            7,
+            37
+          ]
+        },
+        {
+          "id": "0a2082e1-cb5a-4cde-abf3-5b2470661c97",
+          "symbols": [
+            {
+              "value": "ESPR",
+              "id": "ESPR VHQBBFRLJ1PH",
+              "permtick": "ESPR"
+            }
+          ],
+          "entryTime": "2021-01-04T21:00:00Z",
+          "entryPrice": 27.696145,
+          "direction": 1,
+          "quantity": 334,
+          "exitTime": "2021-01-05T14:31:00Z",
+          "exitPrice": 28.2942125,
+          "profitLoss": -199.7545,
+          "totalFees": 18.749090000000002,
+          "mae": -243.4376,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 243.4376,
+          "isWin": false,
+          "orderIds": [
+            8,
+            38
+          ]
+        },
+        {
+          "id": "a0f4bece-35c0-4eb3-984b-23a6d24a04f3",
+          "symbols": [
+            {
+              "value": "FUBO",
+              "id": "FUBO XIIFW85R4NS5",
+              "permtick": "FUBO"
+            }
+          ],
+          "entryTime": "2021-01-04T21:00:00Z",
+          "entryPrice": 24.22788,
+          "direction": 1,
+          "quantity": 339,
+          "exitTime": "2021-01-05T14:31:00Z",
+          "exitPrice": 27.743945,
+          "profitLoss": -1191.946,
+          "totalFees": 17.67207,
+          "mae": -1241.459,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 1241.4587,
+          "isWin": false,
+          "orderIds": [
+            9,
+            39
+          ]
+        },
+        {
+          "id": "e0af6096-182a-4433-8aff-96ea013e4331",
+          "symbols": [
+            {
+              "value": "WKHS",
+              "id": "WKHS W713TX4QAX5X",
+              "permtick": "WKHS"
+            }
+          ],
+          "entryTime": "2021-01-04T21:00:00Z",
+          "entryPrice": 21.40929,
+          "direction": 1,
+          "quantity": 439,
+          "exitTime": "2021-01-05T14:31:00Z",
+          "exitPrice": 21.6308,
+          "profitLoss": -97.24289,
+          "totalFees": 18.885780000000004,
+          "mae": -97.24289,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 97.24289,
+          "isWin": false,
+          "orderIds": [
+            10,
+            40
+          ]
+        },
+        {
+          "id": "0575a271-dcd1-4074-9060-b4250160f618",
+          "symbols": [
+            {
+              "value": "IMUX",
+              "id": "VTL VLS1H9WKUPGL",
+              "permtick": "IMUX"
+            }
+          ],
+          "entryTime": "2021-01-04T21:00:00Z",
+          "entryPrice": 16.141925,
+          "direction": 1,
+          "quantity": 578,
+          "exitTime": "2021-01-05T14:31:00Z",
+          "exitPrice": 16.33821,
+          "profitLoss": -113.4527,
+          "totalFees": 18.82546,
+          "mae": -160.7274,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 160.7274,
+          "isWin": false,
+          "orderIds": [
+            14,
+            44
+          ]
+        },
+        {
+          "id": "ce7c9338-9833-4c06-bdc4-b1de61793ef1",
+          "symbols": [
+            {
+              "value": "CENX",
+              "id": "CENX R735QTJ8XC9X",
+              "permtick": "CENX"
+            }
+          ],
+          "entryTime": "2021-01-04T21:00:00Z",
+          "entryPrice": 11.15442,
+          "direction": 1,
+          "quantity": 781,
+          "exitTime": "2021-01-05T14:31:00Z",
+          "exitPrice": 11.275675,
+          "profitLoss": -94.70016,
+          "totalFees": 17.58031,
+          "mae": -152.748,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 152.748,
+          "isWin": false,
+          "orderIds": [
+            17,
+            47
+          ]
+        },
+        {
+          "id": "286e8bbb-5b00-4136-8693-a45cfb3895e3",
+          "symbols": [
+            {
+              "value": "CDE",
+              "id": "CDE R735QTJ8XC9X",
+              "permtick": "CDE"
+            }
+          ],
+          "entryTime": "2021-01-04T21:00:00Z",
+          "entryPrice": 10.824585,
+          "direction": 1,
+          "quantity": 827,
+          "exitTime": "2021-01-05T14:31:00Z",
+          "exitPrice": 10.935405,
+          "profitLoss": -91.64814,
+          "totalFees": 17.89628,
+          "mae": -91.64814,
+          "mfe": 12.0618,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 103.7099,
+          "isWin": false,
+          "orderIds": [
+            18,
+            48
+          ]
+        },
+        {
+          "id": "b5b21eab-46c5-486e-8a25-64cd18bca4ee",
+          "symbols": [
+            {
+              "value": "CODX",
+              "id": "CODX WLQUC7XJGTID",
+              "permtick": "CODX"
+            }
+          ],
+          "entryTime": "2021-01-04T21:00:00Z",
+          "entryPrice": 9.965015,
+          "direction": 1,
+          "quantity": 957,
+          "exitTime": "2021-01-05T14:31:00Z",
+          "exitPrice": 10.06494,
+          "profitLoss": -95.62822,
+          "totalFees": 18.996450000000003,
+          "mae": -95.62822,
+          "mfe": 81.35936,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 176.9876,
+          "isWin": false,
+          "orderIds": [
+            21,
+            51
+          ]
+        },
+        {
+          "id": "9fae4584-eab1-4b0c-bdee-d8abbe98ffc7",
+          "symbols": [
+            {
+              "value": "PEIX",
+              "id": "FPGP RBGP9S2961YD",
+              "permtick": "PEIX"
+            }
+          ],
+          "entryTime": "2021-01-04T21:00:00Z",
+          "entryPrice": 5.69715,
+          "direction": 1,
+          "quantity": 1623,
+          "exitTime": "2021-01-05T14:31:00Z",
+          "exitPrice": 5.7528649,
+          "profitLoss": -90.42528,
+          "totalFees": 18.5505654,
+          "mae": -90.42528,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 90.42528,
+          "isWin": false,
+          "orderIds": [
+            28,
+            58
+          ]
+        },
+        {
+          "id": "b9de7824-d6d5-46de-8d8f-0001bdb2f197",
+          "symbols": [
+            {
+              "value": "PTEN",
+              "id": "PTEN R735QTJ8XC9X",
+              "permtick": "PTEN"
+            }
+          ],
+          "entryTime": "2021-01-04T21:00:00Z",
+          "entryPrice": 5.41729,
+          "direction": 1,
+          "quantity": 1653,
+          "exitTime": "2021-01-05T14:31:00Z",
+          "exitPrice": 5.51278,
+          "profitLoss": -157.845,
+          "totalFees": 18.149939999999997,
+          "mae": -235.8996,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 235.8996,
+          "isWin": false,
+          "orderIds": [
+            30,
+            60
+          ]
+        },
+        {
+          "id": "372606b6-d952-4baa-b94a-5170acd3b08b",
+          "symbols": [
+            {
+              "value": "FLR",
+              "id": "FLR S0RHS9FDXXET",
+              "permtick": "FLR"
+            }
+          ],
+          "entryTime": "2021-01-04T21:00:00Z",
+          "entryPrice": 15.81209,
+          "direction": 1,
+          "quantity": 558,
+          "exitTime": "2021-01-05T14:32:00Z",
+          "exitPrice": 16.048085,
+          "profitLoss": -131.6852,
+          "totalFees": 17.85042,
+          "mae": -199.7138,
+          "mfe": 0,
+          "duration": "17:32:00",
+          "endTradeDrawdown": 199.7138,
+          "isWin": false,
+          "orderIds": [
+            13,
+            43
+          ]
+        },
+        {
+          "id": "1bd71b2f-7183-4511-a0c1-8f0f9bd2fdde",
+          "symbols": [
+            {
+              "value": "GATO",
+              "id": "GATO XJ24U3H4NQZP",
+              "permtick": "GATO"
+            }
+          ],
+          "entryTime": "2021-01-04T21:00:00Z",
+          "entryPrice": 15.37231,
+          "direction": 1,
+          "quantity": 594,
+          "exitTime": "2021-01-05T14:32:00Z",
+          "exitPrice": 15.53776555,
+          "profitLoss": -98.2806,
+          "totalFees": 18.3611934,
+          "mae": -98.2806,
+          "mfe": 0,
+          "duration": "17:32:00",
+          "endTradeDrawdown": 98.2806,
+          "isWin": false,
+          "orderIds": [
+            15,
+            45
+          ]
+        },
+        {
+          "id": "761ec19e-3acd-424c-99d0-54360e1b9908",
+          "symbols": [
+            {
+              "value": "VRM",
+              "id": "VRM XF7ASWWBVDD1",
+              "permtick": "VRM"
+            }
+          ],
+          "entryTime": "2021-01-04T21:00:00Z",
+          "entryPrice": 39.950015,
+          "direction": 1,
+          "quantity": 222,
+          "exitTime": "2021-01-05T14:33:00Z",
+          "exitPrice": 40.37036,
+          "profitLoss": -93.31659,
+          "totalFees": 17.91318,
+          "mae": -170.9367,
+          "mfe": 150.9633,
+          "duration": "17:33:00",
+          "endTradeDrawdown": 321.9,
+          "isWin": false,
+          "orderIds": [
+            6,
+            36
+          ]
+        },
+        {
+          "id": "88da7f5e-ce31-4574-a8c6-2adcf70112a4",
+          "symbols": [
+            {
+              "value": "ARR",
+              "id": "EST TY5IXGGM1ZL1",
+              "permtick": "ARR"
+            }
+          ],
+          "entryTime": "2021-01-04T21:00:00Z",
+          "entryPrice": 10.604695,
+          "direction": 1,
+          "quantity": 857,
+          "exitTime": "2021-01-05T14:33:00Z",
+          "exitPrice": 10.71535,
+          "profitLoss": -94.83134,
+          "totalFees": 18.262669999999996,
+          "mae": -94.83134,
+          "mfe": 0,
+          "duration": "17:33:00",
+          "endTradeDrawdown": 94.83134,
+          "isWin": false,
+          "orderIds": [
+            20,
+            50
+          ]
+        },
+        {
+          "id": "fbbe0e9f-c54b-4d19-8b44-157c74a57518",
+          "symbols": [
+            {
+              "value": "RGS",
+              "id": "RGIS R735QTJ8XC9X",
+              "permtick": "RGS"
+            }
+          ],
+          "entryTime": "2021-01-04T21:00:00Z",
+          "entryPrice": 8.945525,
+          "direction": 1,
+          "quantity": 1000,
+          "exitTime": "2021-01-05T14:33:00Z",
+          "exitPrice": 9.0344875,
+          "profitLoss": -88.9625,
+          "totalFees": 17.925,
+          "mae": -88.9625,
+          "mfe": 0,
+          "duration": "17:33:00",
+          "endTradeDrawdown": 88.9625,
+          "isWin": false,
+          "orderIds": [
+            22,
+            52
+          ]
+        },
+        {
+          "id": "fea3fa1a-132a-4f3c-b4d8-a9118f519b74",
+          "symbols": [
+            {
+              "value": "KALA",
+              "id": "KALA WMCI69Z95F1H",
+              "permtick": "KALA"
+            }
+          ],
+          "entryTime": "2021-01-04T21:00:00Z",
+          "entryPrice": 6.85657,
+          "direction": 1,
+          "quantity": 1328,
+          "exitTime": "2021-01-05T14:33:00Z",
+          "exitPrice": 6.933474,
+          "profitLoss": -102.1285,
+          "totalFees": 18.337024,
+          "mae": -121.419,
+          "mfe": 0,
+          "duration": "17:33:00",
+          "endTradeDrawdown": 121.419,
+          "isWin": false,
+          "orderIds": [
+            25,
+            55
+          ]
+        },
+        {
+          "id": "037b68e9-8250-4c1c-b3e6-b45848aeb70c",
+          "symbols": [
+            {
+              "value": "UAVS",
+              "id": "ENRJ VRGUGPZORMUD",
+              "permtick": "UAVS"
+            }
+          ],
+          "entryTime": "2021-01-04T21:00:00Z",
+          "entryPrice": 5.467265,
+          "direction": 1,
+          "quantity": 1650,
+          "exitTime": "2021-01-05T14:33:00Z",
+          "exitPrice": 5.52277,
+          "profitLoss": -91.58325,
+          "totalFees": 18.166500000000003,
+          "mae": -120.0128,
+          "mfe": 104.3872,
+          "duration": "17:33:00",
+          "endTradeDrawdown": 224.4,
+          "isWin": false,
+          "orderIds": [
+            29,
+            59
+          ]
+        },
+        {
+          "id": "396b5bfb-b70c-4d58-a369-6f1d74ddb656",
+          "symbols": [
+            {
+              "value": "SSSS",
+              "id": "GSVC UW4G5KS930X1",
+              "permtick": "SSSS"
+            }
+          ],
+          "entryTime": "2021-01-04T21:00:00Z",
+          "entryPrice": 13.463265,
+          "direction": 1,
+          "quantity": 698,
+          "exitTime": "2021-01-05T14:34:00Z",
+          "exitPrice": 13.606815,
+          "profitLoss": -100.1979,
+          "totalFees": 18.9158,
+          "mae": -116.381,
+          "mfe": 9.25897,
+          "duration": "17:34:00",
+          "endTradeDrawdown": 125.64,
+          "isWin": false,
+          "orderIds": [
+            16,
+            46
+          ]
+        },
+        {
+          "id": "d8e3d208-e53d-4424-a579-c4af1893efbc",
+          "symbols": [
+            {
+              "value": "NFE",
+              "id": "NFE X1NWIMTRZWX1",
+              "permtick": "NFE"
+            }
+          ],
+          "entryTime": "2021-01-04T21:00:00Z",
+          "entryPrice": 52.55371,
+          "direction": 1,
+          "quantity": 170,
+          "exitTime": "2021-01-05T14:36:00Z",
+          "exitPrice": 53.10664,
+          "profitLoss": -93.9981,
+          "totalFees": 17.9962,
+          "mae": -123.4693,
+          "mfe": 9.1307,
+          "duration": "17:36:00",
+          "endTradeDrawdown": 132.6,
+          "isWin": false,
+          "orderIds": [
+            3,
+            33
+          ]
+        },
+        {
+          "id": "40f0d197-b27e-41e5-961b-bf03a829aeb3",
+          "symbols": [
+            {
+              "value": "CRIS",
+              "id": "CRIS RWUOUW4901GL",
+              "permtick": "CRIS"
+            }
+          ],
+          "entryTime": "2021-01-04T21:00:00Z",
+          "entryPrice": 9.025485,
+          "direction": 1,
+          "quantity": 1007,
+          "exitTime": "2021-01-05T14:36:00Z",
+          "exitPrice": 9.1245525,
+          "profitLoss": -99.76097,
+          "totalFees": 18.261945,
+          "mae": -99.76097,
+          "mfe": 86.0834,
+          "duration": "17:36:00",
+          "endTradeDrawdown": 185.8444,
+          "isWin": false,
+          "orderIds": [
+            23,
+            53
+          ]
+        },
+        {
+          "id": "95fb404a-9bb4-47df-b3a1-55804570fdb7",
+          "symbols": [
+            {
+              "value": "BEEM",
+              "id": "EVSI X3PR1N9FQHYD",
+              "permtick": "BEEM"
+            }
+          ],
+          "entryTime": "2021-01-04T21:00:00Z",
+          "entryPrice": 55.782095,
+          "direction": 1,
+          "quantity": 145,
+          "exitTime": "2021-01-05T14:38:00Z",
+          "exitPrice": 56.368315,
+          "profitLoss": -85.0019,
+          "totalFees": 16.303800000000003,
+          "mae": -122.9462,
+          "mfe": 620.9038,
+          "duration": "17:38:00",
+          "endTradeDrawdown": 743.85,
+          "isWin": false,
+          "orderIds": [
+            2,
+            32
+          ]
+        },
+        {
+          "id": "776a242c-67ea-46c7-b453-74e30a710664",
+          "symbols": [
+            {
+              "value": "MWK",
+              "id": "MWK X58W2VQW0QXX",
+              "permtick": "MWK"
+            }
+          ],
+          "entryTime": "2021-01-04T21:00:00Z",
+          "entryPrice": 17.1914,
+          "direction": 1,
+          "quantity": 524,
+          "exitTime": "2021-01-05T14:39:00Z",
+          "exitPrice": 17.36863005,
+          "profitLoss": -92.86855,
+          "totalFees": 18.0570924,
+          "mae": -92.86855,
+          "mfe": 393.7336,
+          "duration": "17:39:00",
+          "endTradeDrawdown": 486.6021,
+          "isWin": false,
+          "orderIds": [
+            12,
+            42
+          ]
+        },
+        {
+          "id": "43fbbbf3-3967-41d0-afc1-2b253598da54",
+          "symbols": [
+            {
+              "value": "FCEL",
+              "id": "ERC R735QTJ8XC9X",
+              "permtick": "FCEL"
+            }
+          ],
+          "entryTime": "2021-01-04T21:00:00Z",
+          "entryPrice": 10.604695,
+          "direction": 1,
+          "quantity": 841,
+          "exitTime": "2021-01-05T14:39:00Z",
+          "exitPrice": 10.7153675,
+          "profitLoss": -93.07557,
+          "totalFees": 17.951145,
+          "mae": -109.5865,
+          "mfe": 222.6085,
+          "duration": "17:39:00",
+          "endTradeDrawdown": 332.195,
+          "isWin": false,
+          "orderIds": [
+            19,
+            49
+          ]
+        },
+        {
+          "id": "3d187946-bcd8-4b22-9626-1e9d00c1c8c0",
+          "symbols": [
+            {
+              "value": "VUZI",
+              "id": "VUZI VXOCXY104W9X",
+              "permtick": "VUZI"
+            }
+          ],
+          "entryTime": "2021-01-04T21:00:00Z",
+          "entryPrice": 8.47576,
+          "direction": 1,
+          "quantity": 1048,
+          "exitTime": "2021-01-05T14:39:00Z",
+          "exitPrice": 8.56425005,
+          "profitLoss": -92.73757,
+          "totalFees": 17.7951448,
+          "mae": -92.73757,
+          "mfe": 194.6765,
+          "duration": "17:39:00",
+          "endTradeDrawdown": 287.4141,
+          "isWin": false,
+          "orderIds": [
+            24,
+            54
+          ]
+        },
+        {
+          "id": "42db7ecb-02d7-49d3-89a0-17e9ebd78c8a",
+          "symbols": [
+            {
+              "value": "APRN",
+              "id": "APRN WLRTSBAPJKO5",
+              "permtick": "APRN"
+            }
+          ],
+          "entryTime": "2021-01-04T21:00:00Z",
+          "entryPrice": 6.146925,
+          "direction": 1,
+          "quantity": 1556,
+          "exitTime": "2021-01-05T15:28:00Z",
+          "exitPrice": 6.2131,
+          "profitLoss": -102.9683,
+          "totalFees": 19.216600000000003,
+          "mae": -102.9683,
+          "mfe": 104.1353,
+          "duration": "18:28:00",
+          "endTradeDrawdown": 207.1036,
+          "isWin": false,
+          "orderIds": [
+            27,
+            57
+          ]
+        },
+        {
+          "id": "77e89e29-04b4-4c62-b268-65d12605ed22",
+          "symbols": [
+            {
+              "value": "BLUE",
+              "id": "BLUE VHJF6S7EZRL1",
+              "permtick": "BLUE"
+            }
+          ],
+          "entryTime": "2021-01-04T21:00:00Z",
+          "entryPrice": 44.63767,
+          "direction": 1,
+          "quantity": 209,
+          "exitTime": "2021-01-05T16:31:00Z",
+          "exitPrice": 45.102525,
+          "profitLoss": -97.1547,
+          "totalFees": 18.74939,
+          "mae": -97.1547,
+          "mfe": 143.9111,
+          "duration": "19:31:00",
+          "endTradeDrawdown": 241.0658,
+          "isWin": false,
+          "orderIds": [
+            5,
+            35
+          ]
+        },
+        {
+          "id": "ea7edd99-1825-488e-a86e-857100d537a7",
+          "symbols": [
+            {
+              "value": "SGBX",
+              "id": "SGBX WLLX3R3P31PH",
+              "permtick": "SGBX"
+            }
+          ],
+          "entryTime": "2021-01-04T21:00:00Z",
+          "entryPrice": 6.046975,
+          "direction": 1,
+          "quantity": 1452,
+          "exitTime": "2021-01-05T17:32:00Z",
+          "exitPrice": 6.1130561,
+          "profitLoss": -95.94976,
+          "totalFees": 17.659514400000003,
+          "mae": -95.94976,
+          "mfe": 547.3677,
+          "duration": "20:32:00",
+          "endTradeDrawdown": 643.3175,
+          "isWin": false,
+          "orderIds": [
+            26,
+            56
+          ]
+        },
+        {
+          "id": "ce6430b9-ae01-4123-a970-8236a30ed767",
+          "symbols": [
+            {
+              "value": "NKTR",
+              "id": "INHL R735QTJ8XC9X",
+              "permtick": "NKTR"
+            }
+          ],
+          "entryTime": "2021-01-04T21:00:00Z",
+          "entryPrice": 17.65117,
+          "direction": 1,
+          "quantity": 524,
+          "exitTime": "2021-01-05T18:15:00Z",
+          "exitPrice": 17.838895,
+          "profitLoss": -98.3679,
+          "totalFees": 18.575799999999997,
+          "mae": -98.3679,
+          "mfe": 136.8531,
+          "duration": "21:15:00",
+          "endTradeDrawdown": 235.221,
+          "isWin": false,
+          "orderIds": [
+            11,
+            41
+          ]
+        },
+        {
+          "id": "5cfde838-8c4d-4810-bb79-b4360e876719",
+          "symbols": [
+            {
+              "value": "OM",
+              "id": "OM XHVSM2QVDB39",
+              "permtick": "OM"
+            }
+          ],
+          "entryTime": "2021-01-04T21:00:00Z",
+          "entryPrice": 52.563705,
+          "direction": 1,
+          "quantity": 171,
+          "exitTime": "2021-01-22T15:00:00Z",
+          "exitPrice": 53.1166,
+          "profitLoss": -94.54504,
+          "totalFees": 43.14729,
+          "mae": -108.8064,
+          "mfe": 920.6136,
+          "duration": "17.18:00:00",
+          "endTradeDrawdown": 1029.42,
+          "isWin": false,
+          "orderIds": [
+            4,
+            34
+          ]
+        },
+        {
+          "id": "7a05ade3-ed44-4c2b-b6ed-fa6eb650ecfa",
+          "symbols": [
+            {
+              "value": "OM",
+              "id": "OM XHVSM2QVDB39",
+              "permtick": "OM"
+            }
+          ],
+          "entryTime": "2021-01-05T21:00:00Z",
+          "entryPrice": 49.81508,
+          "direction": 1,
+          "quantity": 471,
+          "exitTime": "2021-01-22T15:00:00Z",
+          "exitPrice": 53.1166,
+          "profitLoss": -1555.016,
+          "totalFees": 23.474640000000004,
+          "mae": -1594.297,
+          "mfe": 1241.1227,
+          "duration": "16.18:00:00",
+          "endTradeDrawdown": 2835.42,
+          "isWin": false,
+          "orderIds": [
+            61,
+            34
+          ]
+        },
+        {
+          "id": "da3362f7-e156-4e56-a182-bfb2f65a40ad",
+          "symbols": [
+            {
+              "value": "RETA",
+              "id": "RETA WAUYF0CD0JMT",
+              "permtick": "RETA"
+            }
+          ],
+          "entryTime": "2021-02-01T21:00:00Z",
+          "entryPrice": 104.72761,
+          "direction": 1,
+          "quantity": 41,
+          "exitTime": "2021-02-02T14:31:00Z",
+          "exitPrice": 105.8830475,
+          "profitLoss": -47.37294,
+          "totalFees": 8.645874999999998,
+          "mae": -56.06299,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 56.06299,
+          "isWin": false,
+          "orderIds": [
+            66,
+            96
+          ]
+        },
+        {
+          "id": "e1ff10a4-5ff3-4dee-8fe2-6e57b7bed6d0",
+          "symbols": [
+            {
+              "value": "OM",
+              "id": "OM XHVSM2QVDB39",
+              "permtick": "OM"
+            }
+          ],
+          "entryTime": "2021-02-01T21:00:00Z",
+          "entryPrice": 52.45376,
+          "direction": 1,
+          "quantity": 84,
+          "exitTime": "2021-02-02T14:31:00Z",
+          "exitPrice": 53.26647,
+          "profitLoss": -68.26764,
+          "totalFees": 8.85528,
+          "mae": -68.26764,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 68.26764,
+          "isWin": false,
+          "orderIds": [
+            67,
+            97
+          ]
+        },
+        {
+          "id": "af56e205-48a2-4798-b4ac-583940d5477c",
+          "symbols": [
+            {
+              "value": "BLUE",
+              "id": "BLUE VHJF6S7EZRL1",
+              "permtick": "BLUE"
+            }
+          ],
+          "entryTime": "2021-02-01T21:00:00Z",
+          "entryPrice": 45.71713,
+          "direction": 1,
+          "quantity": 98,
+          "exitTime": "2021-02-02T14:31:00Z",
+          "exitPrice": 46.193115,
+          "profitLoss": -46.64653,
+          "totalFees": 9.013060000000001,
+          "mae": -50.26126,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 50.26126,
+          "isWin": false,
+          "orderIds": [
+            68,
+            98
+          ]
+        },
+        {
+          "id": "301e51a5-fb95-47a8-a764-198385b5b84c",
+          "symbols": [
+            {
+              "value": "VRM",
+              "id": "VRM XF7ASWWBVDD1",
+              "permtick": "VRM"
+            }
+          ],
+          "entryTime": "2021-02-01T21:00:00Z",
+          "entryPrice": 40.27985,
+          "direction": 1,
+          "quantity": 113,
+          "exitTime": "2021-02-02T14:31:00Z",
+          "exitPrice": 41.2605,
+          "profitLoss": -110.8134,
+          "totalFees": 9.1869,
+          "mae": -110.8134,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 110.8134,
+          "isWin": false,
+          "orderIds": [
+            69,
+            99
+          ]
+        },
+        {
+          "id": "2e43283e-08f4-46c5-a972-c47df48bff55",
+          "symbols": [
+            {
+              "value": "DRIO",
+              "id": "DRIO W8L8B8ZCNXB9",
+              "permtick": "DRIO"
+            }
+          ],
+          "entryTime": "2021-02-01T21:00:00Z",
+          "entryPrice": 24.46776,
+          "direction": 1,
+          "quantity": 202,
+          "exitTime": "2021-02-02T14:31:00Z",
+          "exitPrice": 24.97249375,
+          "profitLoss": -101.9562,
+          "totalFees": 9.992435,
+          "mae": -104.9875,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 104.9875,
+          "isWin": false,
+          "orderIds": [
+            71,
+            101
+          ]
+        },
+        {
+          "id": "8874d2ad-7135-4b03-b66a-6c01502a81b4",
+          "symbols": [
+            {
+              "value": "FCEL",
+              "id": "ERC R735QTJ8XC9X",
+              "permtick": "FCEL"
+            }
+          ],
+          "entryTime": "2021-02-01T21:00:00Z",
+          "entryPrice": 21.86906,
+          "direction": 1,
+          "quantity": 214,
+          "exitTime": "2021-02-02T14:31:00Z",
+          "exitPrice": 22.11101,
+          "profitLoss": -51.7773,
+          "totalFees": 9.3946,
+          "mae": -51.7773,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 51.7773,
+          "isWin": false,
+          "orderIds": [
+            72,
+            102
+          ]
+        },
+        {
+          "id": "e6d52ff8-00df-4f15-9f5f-eda88054a0a2",
+          "symbols": [
+            {
+              "value": "FLR",
+              "id": "FLR S0RHS9FDXXET",
+              "permtick": "FLR"
+            }
+          ],
+          "entryTime": "2021-02-01T21:00:00Z",
+          "entryPrice": 18.000995,
+          "direction": 1,
+          "quantity": 256,
+          "exitTime": "2021-02-02T14:31:00Z",
+          "exitPrice": 18.449125,
+          "profitLoss": -114.7213,
+          "totalFees": 9.28256,
+          "mae": -114.7213,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 114.7213,
+          "isWin": false,
+          "orderIds": [
+            74,
+            104
+          ]
+        },
+        {
+          "id": "0229ec3a-ce97-4ba9-a97b-b04c62bc13c3",
+          "symbols": [
+            {
+              "value": "CODX",
+              "id": "CODX WLQUC7XJGTID",
+              "permtick": "CODX"
+            }
+          ],
+          "entryTime": "2021-02-01T21:00:00Z",
+          "entryPrice": 14.242875,
+          "direction": 1,
+          "quantity": 341,
+          "exitTime": "2021-02-02T14:31:00Z",
+          "exitPrice": 14.95753495,
+          "profitLoss": -243.699,
+          "totalFees": 9.9980859,
+          "mae": -282.0155,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 282.0155,
+          "isWin": false,
+          "orderIds": [
+            75,
+            105
+          ]
+        },
+        {
+          "id": "160de09a-09ee-4696-8746-2367cdb37f81",
+          "symbols": [
+            {
+              "value": "VUZI",
+              "id": "VUZI VXOCXY104W9X",
+              "permtick": "VUZI"
+            }
+          ],
+          "entryTime": "2021-02-01T21:00:00Z",
+          "entryPrice": 11.55422,
+          "direction": 1,
+          "quantity": 402,
+          "exitTime": "2021-02-02T14:31:00Z",
+          "exitPrice": 11.855955,
+          "profitLoss": -121.2975,
+          "totalFees": 9.43494,
+          "mae": -143.0236,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 143.0236,
+          "isWin": false,
+          "orderIds": [
+            77,
+            107
+          ]
+        },
+        {
+          "id": "2796c5bf-02a8-470a-a1e9-345737706bfe",
+          "symbols": [
+            {
+              "value": "BNGO",
+              "id": "BNGO WY1XIAJHWBQD",
+              "permtick": "BNGO"
+            }
+          ],
+          "entryTime": "2021-02-01T21:00:00Z",
+          "entryPrice": 10.75462,
+          "direction": 1,
+          "quantity": 407,
+          "exitTime": "2021-02-02T14:31:00Z",
+          "exitPrice": 12.396125,
+          "profitLoss": -668.0925,
+          "totalFees": 9.36507,
+          "mae": -668.0925,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 668.0925,
+          "isWin": false,
+          "orderIds": [
+            78,
+            108
+          ]
+        },
+        {
+          "id": "af0c85e5-75db-4e66-9844-843e3312158a",
+          "symbols": [
+            {
+              "value": "GEVO",
+              "id": "GEVO UTZNAA9346ED",
+              "permtick": "GEVO"
+            }
+          ],
+          "entryTime": "2021-02-01T21:00:00Z",
+          "entryPrice": 11.084455,
+          "direction": 1,
+          "quantity": 441,
+          "exitTime": "2021-02-02T14:31:00Z",
+          "exitPrice": 11.745745,
+          "profitLoss": -291.6289,
+          "totalFees": 9.95778,
+          "mae": -291.6289,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 291.6289,
+          "isWin": false,
+          "orderIds": [
+            79,
+            109
+          ]
+        },
+        {
+          "id": "dbba1c59-e6e1-4944-91d4-45ed01476ca8",
+          "symbols": [
+            {
+              "value": "CRIS",
+              "id": "CRIS RWUOUW4901GL",
+              "permtick": "CRIS"
+            }
+          ],
+          "entryTime": "2021-02-01T21:00:00Z",
+          "entryPrice": 10.33483,
+          "direction": 1,
+          "quantity": 445,
+          "exitTime": "2021-02-02T14:31:00Z",
+          "exitPrice": 10.7453275,
+          "profitLoss": -182.6714,
+          "totalFees": 9.342775,
+          "mae": -182.6714,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 182.6714,
+          "isWin": false,
+          "orderIds": [
+            80,
+            110
+          ]
+        },
+        {
+          "id": "f1ad377b-d134-4410-8dcc-2eb1956b396a",
+          "symbols": [
+            {
+              "value": "CENX",
+              "id": "CENX R735QTJ8XC9X",
+              "permtick": "CENX"
+            }
+          ],
+          "entryTime": "2021-02-01T21:00:00Z",
+          "entryPrice": 9.825085,
+          "direction": 1,
+          "quantity": 456,
+          "exitTime": "2021-02-02T14:31:00Z",
+          "exitPrice": 9.9249825,
+          "profitLoss": -45.55326,
+          "totalFees": 9.026520000000001,
+          "mae": -63.80124,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 63.80124,
+          "isWin": false,
+          "orderIds": [
+            81,
+            111
+          ]
+        },
+        {
+          "id": "6a125eac-9e3a-4af4-a104-95d90a84d230",
+          "symbols": [
+            {
+              "value": "UAVS",
+              "id": "ENRJ VRGUGPZORMUD",
+              "permtick": "UAVS"
+            }
+          ],
+          "entryTime": "2021-02-01T21:00:00Z",
+          "entryPrice": 11.49425,
+          "direction": 1,
+          "quantity": 462,
+          "exitTime": "2021-02-02T14:31:00Z",
+          "exitPrice": 11.87594,
+          "profitLoss": -176.3408,
+          "totalFees": 10.80156,
+          "mae": -178.2165,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 178.2165,
+          "isWin": false,
+          "orderIds": [
+            82,
+            112
+          ]
+        },
+        {
+          "id": "0803cc10-ab67-487e-800f-c276150ccd75",
+          "symbols": [
+            {
+              "value": "RGS",
+              "id": "RGIS R735QTJ8XC9X",
+              "permtick": "RGS"
+            }
+          ],
+          "entryTime": "2021-02-01T21:00:00Z",
+          "entryPrice": 10.03498,
+          "direction": 1,
+          "quantity": 468,
+          "exitTime": "2021-02-02T14:31:00Z",
+          "exitPrice": 10.23504,
+          "profitLoss": -93.62808,
+          "totalFees": 9.41616,
+          "mae": -93.62808,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 93.62808,
+          "isWin": false,
+          "orderIds": [
+            83,
+            113
+          ]
+        },
+        {
+          "id": "586b6a1b-a2bb-47dc-9167-e27375a1e63c",
+          "symbols": [
+            {
+              "value": "KALA",
+              "id": "KALA WMCI69Z95F1H",
+              "permtick": "KALA"
+            }
+          ],
+          "entryTime": "2021-02-01T21:00:00Z",
+          "entryPrice": 7.65617,
+          "direction": 1,
+          "quantity": 593,
+          "exitTime": "2021-02-02T14:31:00Z",
+          "exitPrice": 7.81395,
+          "profitLoss": -93.56354,
+          "totalFees": 9.22708,
+          "mae": -144.5912,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 144.5912,
+          "isWin": false,
+          "orderIds": [
+            86,
+            116
+          ]
+        },
+        {
+          "id": "e95ef04d-f89b-4ebe-a808-4619f4d65d33",
+          "symbols": [
+            {
+              "value": "SCYX",
+              "id": "SCYX VPEZXPK111T1",
+              "permtick": "SCYX"
+            }
+          ],
+          "entryTime": "2021-02-01T21:00:00Z",
+          "entryPrice": 7.57621,
+          "direction": 1,
+          "quantity": 610,
+          "exitTime": "2021-02-02T14:31:00Z",
+          "exitPrice": 7.863885,
+          "profitLoss": -175.4818,
+          "totalFees": 9.3635,
+          "mae": -175.4818,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 175.4818,
+          "isWin": false,
+          "orderIds": [
+            87,
+            117
+          ]
+        },
+        {
+          "id": "a9e4c9dc-84b7-49ca-b427-1721c977764c",
+          "symbols": [
+            {
+              "value": "SGBX",
+              "id": "SGBX WLLX3R3P31PH",
+              "permtick": "SGBX"
+            }
+          ],
+          "entryTime": "2021-02-01T21:00:00Z",
+          "entryPrice": 5.95702,
+          "direction": 1,
+          "quantity": 694,
+          "exitTime": "2021-02-02T14:31:00Z",
+          "exitPrice": 6.20306155,
+          "profitLoss": -170.7528,
+          "totalFees": 8.385671400000001,
+          "mae": -170.7528,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 170.7528,
+          "isWin": false,
+          "orderIds": [
+            89,
+            119
+          ]
+        },
+        {
+          "id": "8b553ae2-070a-4494-b2b0-856879f26d48",
+          "symbols": [
+            {
+              "value": "PTEN",
+              "id": "PTEN R735QTJ8XC9X",
+              "permtick": "PTEN"
+            }
+          ],
+          "entryTime": "2021-02-01T21:00:00Z",
+          "entryPrice": 6.35682,
+          "direction": 1,
+          "quantity": 714,
+          "exitTime": "2021-02-02T14:31:00Z",
+          "exitPrice": 6.53327495,
+          "profitLoss": -125.9888,
+          "totalFees": 9.2176686,
+          "mae": -137.8591,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 137.8591,
+          "isWin": false,
+          "orderIds": [
+            90,
+            120
+          ]
+        },
+        {
+          "id": "267bfc15-a46a-493f-95f3-b2e255e96b3f",
+          "symbols": [
+            {
+              "value": "ACTG",
+              "id": "ACTG SKKDFY9LC5LX",
+              "permtick": "ACTG"
+            }
+          ],
+          "entryTime": "2021-02-01T21:00:00Z",
+          "entryPrice": 5.97701,
+          "direction": 1,
+          "quantity": 771,
+          "exitTime": "2021-02-02T14:31:00Z",
+          "exitPrice": 6.04303,
+          "profitLoss": -50.90142,
+          "totalFees": 9.28284,
+          "mae": -63.98529,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 63.98529,
+          "isWin": false,
+          "orderIds": [
+            91,
+            121
+          ]
+        },
+        {
+          "id": "990407ce-2999-4f9a-b1ba-c70b39560bdb",
+          "symbols": [
+            {
+              "value": "ASMB",
+              "id": "VTUS USIH58HYZFQD",
+              "permtick": "ASMB"
+            }
+          ],
+          "entryTime": "2021-02-01T21:00:00Z",
+          "entryPrice": 5.787105,
+          "direction": 1,
+          "quantity": 778,
+          "exitTime": "2021-02-02T14:31:00Z",
+          "exitPrice": 5.842935,
+          "profitLoss": -43.43574,
+          "totalFees": 9.07148,
+          "mae": -64.49231,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 64.49231,
+          "isWin": false,
+          "orderIds": [
+            92,
+            122
+          ]
+        },
+        {
+          "id": "87c5c423-c80b-4928-bf6a-a7b58dbbcbe9",
+          "symbols": [
+            {
+              "value": "ONCT",
+              "id": "GTXI SVW0INPH0I1X",
+              "permtick": "ONCT"
+            }
+          ],
+          "entryTime": "2021-02-01T21:00:00Z",
+          "entryPrice": 6.55672,
+          "direction": 1,
+          "quantity": 780,
+          "exitTime": "2021-02-02T14:31:00Z",
+          "exitPrice": 6.62336495,
+          "profitLoss": -51.98306,
+          "totalFees": 10.366122,
+          "mae": -135.0804,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 135.0804,
+          "isWin": false,
+          "orderIds": [
+            93,
+            123
+          ]
+        },
+        {
+          "id": "d7e6c350-efec-45d2-bc5f-7e244a41110b",
+          "symbols": [
+            {
+              "value": "AQMS",
+              "id": "AQMS W2NKAYLQ27HH",
+              "permtick": "AQMS"
+            }
+          ],
+          "entryTime": "2021-02-01T21:00:00Z",
+          "entryPrice": 5.63718,
+          "direction": 1,
+          "quantity": 802,
+          "exitTime": "2021-02-02T14:31:00Z",
+          "exitPrice": 5.79288,
+          "profitLoss": -124.8714,
+          "totalFees": 9.1428,
+          "mae": -124.8714,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 124.8714,
+          "isWin": false,
+          "orderIds": [
+            94,
+            124
+          ]
+        },
+        {
+          "id": "67810033-ed19-4122-beef-263d53132afa",
+          "symbols": [
+            {
+              "value": "POWW",
+              "id": "POWW XJZM19WV9EG5",
+              "permtick": "POWW"
+            }
+          ],
+          "entryTime": "2021-02-01T21:00:00Z",
+          "entryPrice": 5.3973,
+          "direction": 1,
+          "quantity": 873,
+          "exitTime": "2021-02-02T14:31:00Z",
+          "exitPrice": 5.52276,
+          "profitLoss": -109.5266,
+          "totalFees": 9.533160000000002,
+          "mae": -109.5266,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 109.5266,
+          "isWin": false,
+          "orderIds": [
+            95,
+            125
+          ]
+        },
+        {
+          "id": "709d2ef1-a4f8-4eaa-8a39-f6154f6c9052",
+          "symbols": [
+            {
+              "value": "PEIX",
+              "id": "FPGP RBGP9S2961YD",
+              "permtick": "PEIX"
+            }
+          ],
+          "entryTime": "2021-02-01T21:00:00Z",
+          "entryPrice": 6.77661,
+          "direction": 1,
+          "quantity": 654,
+          "exitTime": "2021-02-02T14:31:00Z",
+          "exitPrice": 6.9434225,
+          "profitLoss": -109.0954,
+          "totalFees": 8.91075,
+          "mae": -109.0954,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 109.0954,
+          "isWin": false,
+          "orderIds": [
+            88,
+            126
+          ]
+        },
+        {
+          "id": "0de0c9e5-94c2-4c5d-9adc-77682c58f471",
+          "symbols": [
+            {
+              "value": "APRN",
+              "id": "APRN WLRTSBAPJKO5",
+              "permtick": "APRN"
+            }
+          ],
+          "entryTime": "2021-02-01T21:00:00Z",
+          "entryPrice": 9.585205,
+          "direction": 1,
+          "quantity": 470,
+          "exitTime": "2021-02-02T14:34:00Z",
+          "exitPrice": 9.68484,
+          "profitLoss": -46.82845,
+          "totalFees": 9.0569,
+          "mae": -46.82845,
+          "mfe": 0,
+          "duration": "17:34:00",
+          "endTradeDrawdown": 46.82845,
+          "isWin": false,
+          "orderIds": [
+            84,
+            114
+          ]
+        },
+        {
+          "id": "0c909980-e299-4b8d-92cc-6cf29b2219a4",
+          "symbols": [
+            {
+              "value": "GBR",
+              "id": "GBR R735QTJ8XC9X",
+              "permtick": "GBR"
+            }
+          ],
+          "entryTime": "2021-02-01T21:00:00Z",
+          "entryPrice": 8.12583505,
+          "direction": 1,
+          "quantity": 510,
+          "exitTime": "2021-02-03T14:51:00Z",
+          "exitPrice": 8.21421,
+          "profitLoss": -45.07122,
+          "totalFees": 8.440449,
+          "mae": -150.0241,
+          "mfe": 1109.6759,
+          "duration": "1.17:51:00",
+          "endTradeDrawdown": 1259.7,
+          "isWin": false,
+          "orderIds": [
+            85,
+            115
+          ]
+        },
+        {
+          "id": "3f15af1b-4a80-4873-bfa7-2e28f0a22e62",
+          "symbols": [
+            {
+              "value": "WKHS",
+              "id": "WKHS W713TX4QAX5X",
+              "permtick": "WKHS"
+            }
+          ],
+          "entryTime": "2021-02-01T21:00:00Z",
+          "entryPrice": 38.84057,
+          "direction": 1,
+          "quantity": 125,
+          "exitTime": "2021-02-04T15:40:00Z",
+          "exitPrice": 39.249475,
+          "profitLoss": -51.11312,
+          "totalFees": 39.9904,
+          "mae": -51.11312,
+          "mfe": 643.8212,
+          "duration": "2.18:40:00",
+          "endTradeDrawdown": 694.9344,
+          "isWin": false,
+          "orderIds": [
+            70,
+            100
+          ]
+        },
+        {
+          "id": "2b5e5a16-d93b-4bea-b23d-15e6f3060131",
+          "symbols": [
+            {
+              "value": "WKHS",
+              "id": "WKHS W713TX4QAX5X",
+              "permtick": "WKHS"
+            }
+          ],
+          "entryTime": "2021-02-03T21:00:00Z",
+          "entryPrice": 36.031975,
+          "direction": 1,
+          "quantity": 777,
+          "exitTime": "2021-02-04T15:40:00Z",
+          "exitPrice": 39.249475,
+          "profitLoss": -2499.998,
+          "totalFees": 28.010849999999998,
+          "mae": -2499.998,
+          "mfe": 1819.7146,
+          "duration": "18:40:00",
+          "endTradeDrawdown": 2499.9975,
+          "isWin": false,
+          "orderIds": [
+            127,
+            100
+          ]
+        },
+        {
+          "id": "265d32be-6e3f-4427-90cb-44119d86aea5",
+          "symbols": [
+            {
+              "value": "GATO",
+              "id": "GATO XJ24U3H4NQZP",
+              "permtick": "GATO"
+            }
+          ],
+          "entryTime": "2021-02-01T21:00:00Z",
+          "entryPrice": 14.71264,
+          "direction": 1,
+          "quantity": 246,
+          "exitTime": "2021-02-08T14:31:00Z",
+          "exitPrice": 15.1076432,
+          "profitLoss": -97.17079,
+          "totalFees": 41.531392000000004,
+          "mae": -141.145,
+          "mfe": 667.1618,
+          "duration": "6.17:31:00",
+          "endTradeDrawdown": 808.3068,
+          "isWin": false,
+          "orderIds": [
+            73,
+            103
+          ]
+        },
+        {
+          "id": "9ca86fb7-3c16-4ea0-b47a-c008be50ce88",
+          "symbols": [
+            {
+              "value": "GATO",
+              "id": "GATO XJ24U3H4NQZP",
+              "permtick": "GATO"
+            }
+          ],
+          "entryTime": "2021-02-03T21:00:00Z",
+          "entryPrice": 13.27336,
+          "direction": 1,
+          "quantity": 2234,
+          "exitTime": "2021-02-08T14:31:00Z",
+          "exitPrice": 15.1076432,
+          "profitLoss": -4097.789,
+          "totalFees": 29.667519999999996,
+          "mae": -4497.131,
+          "mfe": 2843.3458,
+          "duration": "4.17:31:00",
+          "endTradeDrawdown": 6559.9176,
+          "isWin": false,
+          "orderIds": [
+            128,
+            103
+          ]
+        },
+        {
+          "id": "d7183f2f-fb9f-47ca-b491-ae6ac367fa9f",
+          "symbols": [
+            {
+              "value": "CDE",
+              "id": "CDE R735QTJ8XC9X",
+              "permtick": "CDE"
+            }
+          ],
+          "entryTime": "2021-02-01T21:00:00Z",
+          "entryPrice": 11.13443,
+          "direction": 1,
+          "quantity": 395,
+          "exitTime": "2021-03-01T21:00:00Z",
+          "exitPrice": 8.794395,
+          "profitLoss": 924.3138,
+          "totalFees": 36.31679,
+          "mae": 0,
+          "mfe": 1190.6998,
+          "duration": "28.00:00:00",
+          "endTradeDrawdown": 991.45,
+          "isWin": true,
+          "orderIds": [
+            76,
+            130
+          ]
+        },
+        {
+          "id": "aeb29c87-63b4-44ba-8ced-15834545af3a",
+          "symbols": [
+            {
+              "value": "CDE",
+              "id": "CDE R735QTJ8XC9X",
+              "permtick": "CDE"
+            }
+          ],
+          "entryTime": "2021-02-03T21:00:00Z",
+          "entryPrice": 8.945525,
+          "direction": 1,
+          "quantity": 3236,
+          "exitTime": "2021-03-01T21:00:00Z",
+          "exitPrice": 8.794395,
+          "profitLoss": 489.0567,
+          "totalFees": 28.9622,
+          "mae": -7083.297,
+          "mfe": 2671.3989,
+          "duration": "26.00:00:00",
+          "endTradeDrawdown": 8122.36,
+          "isWin": true,
+          "orderIds": [
+            129,
+            130
+          ]
+        },
+        {
+          "id": "8d583c84-3b3b-4a0d-bab7-b6a4ffba6f6a",
+          "symbols": [
+            {
+              "value": "LUV",
+              "id": "LUV R735QTJ8XC9X",
+              "permtick": "LUV"
+            }
+          ],
+          "entryTime": "2021-03-02T21:00:00Z",
+          "entryPrice": 57.781095,
+          "direction": 1,
+          "quantity": 141,
+          "exitTime": "2021-03-03T14:31:00Z",
+          "exitPrice": 58.499225,
+          "profitLoss": -101.2563,
+          "totalFees": 16.39266,
+          "mae": -101.2563,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 101.2563,
+          "isWin": false,
+          "orderIds": [
+            132,
+            162
+          ]
+        },
+        {
+          "id": "1a094229-f734-4ef1-beac-f2ff0e9086b9",
+          "symbols": [
+            {
+              "value": "DAL",
+              "id": "DAL TSAT9G6HOJ8L",
+              "permtick": "DAL"
+            }
+          ],
+          "entryTime": "2021-03-02T21:00:00Z",
+          "entryPrice": 48.205885,
+          "direction": 1,
+          "quantity": 170,
+          "exitTime": "2021-03-03T14:31:00Z",
+          "exitPrice": 48.71433,
+          "profitLoss": -86.43565,
+          "totalFees": 16.4713,
+          "mae": -86.43565,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 86.43565,
+          "isWin": false,
+          "orderIds": [
+            133,
+            163
+          ]
+        },
+        {
+          "id": "b14e1a61-2aa4-452b-b538-7380c1a760f4",
+          "symbols": [
+            {
+              "value": "SPR",
+              "id": "SPR TNUBE7JZ7K2T",
+              "permtick": "SPR"
+            }
+          ],
+          "entryTime": "2021-03-02T21:00:00Z",
+          "entryPrice": 47.1764,
+          "direction": 1,
+          "quantity": 173,
+          "exitTime": "2021-03-03T14:31:00Z",
+          "exitPrice": 48.12400205,
+          "profitLoss": -163.9352,
+          "totalFees": 16.4703093,
+          "mae": -163.9352,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 163.9352,
+          "isWin": false,
+          "orderIds": [
+            134,
+            164
+          ]
+        },
+        {
+          "id": "80f375c2-effb-4727-94e2-4f606f2f67d5",
+          "symbols": [
+            {
+              "value": "HA",
+              "id": "HA R735QTJ8XC9X",
+              "permtick": "HA"
+            }
+          ],
+          "entryTime": "2021-03-02T21:00:00Z",
+          "entryPrice": 26.076955,
+          "direction": 1,
+          "quantity": 310,
+          "exitTime": "2021-03-03T14:31:00Z",
+          "exitPrice": 26.5132375,
+          "profitLoss": -135.2476,
+          "totalFees": 16.29515,
+          "mae": -135.2476,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 135.2476,
+          "isWin": false,
+          "orderIds": [
+            137,
+            167
+          ]
+        },
+        {
+          "id": "21405672-1ea3-4f9b-8c21-0577e68bcda5",
+          "symbols": [
+            {
+              "value": "VUZI",
+              "id": "VUZI VXOCXY104W9X",
+              "permtick": "VUZI"
+            }
+          ],
+          "entryTime": "2021-03-02T21:00:00Z",
+          "entryPrice": 22.70864,
+          "direction": 1,
+          "quantity": 317,
+          "exitTime": "2021-03-03T14:31:00Z",
+          "exitPrice": 23.20142,
+          "profitLoss": -156.2113,
+          "totalFees": 14.44252,
+          "mae": -156.2113,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 156.2113,
+          "isWin": false,
+          "orderIds": [
+            139,
+            169
+          ]
+        },
+        {
+          "id": "8910a7ff-f760-4092-961d-71e19da2f806",
+          "symbols": [
+            {
+              "value": "AAL",
+              "id": "AAL VM9RIYHM8ACL",
+              "permtick": "AAL"
+            }
+          ],
+          "entryTime": "2021-03-02T21:00:00Z",
+          "entryPrice": 21.42928,
+          "direction": 1,
+          "quantity": 383,
+          "exitTime": "2021-03-03T14:31:00Z",
+          "exitPrice": 21.90091,
+          "profitLoss": -180.6343,
+          "totalFees": 16.56858,
+          "mae": -180.6343,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 180.6343,
+          "isWin": false,
+          "orderIds": [
+            140,
+            170
+          ]
+        },
+        {
+          "id": "e7f69728-8999-4c6f-82f4-5a84e66220f3",
+          "symbols": [
+            {
+              "value": "FLR",
+              "id": "FLR S0RHS9FDXXET",
+              "permtick": "FLR"
+            }
+          ],
+          "entryTime": "2021-03-02T21:00:00Z",
+          "entryPrice": 17.35132,
+          "direction": 1,
+          "quantity": 474,
+          "exitTime": "2021-03-03T14:31:00Z",
+          "exitPrice": 17.52876,
+          "profitLoss": -84.10656,
+          "totalFees": 16.53312,
+          "mae": -84.10656,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 84.10656,
+          "isWin": false,
+          "orderIds": [
+            141,
+            171
+          ]
+        },
+        {
+          "id": "55b0cce7-1eed-4d7b-a3cb-9c22518015ab",
+          "symbols": [
+            {
+              "value": "PBF",
+              "id": "PBF VCEB57FOLXET",
+              "permtick": "PBF"
+            }
+          ],
+          "entryTime": "2021-03-02T21:00:00Z",
+          "entryPrice": 15.142425,
+          "direction": 1,
+          "quantity": 536,
+          "exitTime": "2021-03-03T14:31:00Z",
+          "exitPrice": 15.497965,
+          "profitLoss": -190.5694,
+          "totalFees": 16.65888,
+          "mae": -422.1402,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 422.1402,
+          "isWin": false,
+          "orderIds": [
+            143,
+            173
+          ]
+        },
+        {
+          "id": "44c68a41-54a9-4142-ad7d-0eca0f606d6c",
+          "symbols": [
+            {
+              "value": "SABR",
+              "id": "SABR VPSS70OE3M1X",
+              "permtick": "SABR"
+            }
+          ],
+          "entryTime": "2021-03-02T21:00:00Z",
+          "entryPrice": 14.622685,
+          "direction": 1,
+          "quantity": 572,
+          "exitTime": "2021-03-03T14:31:00Z",
+          "exitPrice": 14.77735,
+          "profitLoss": -88.46838,
+          "totalFees": 16.77676,
+          "mae": -88.46838,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 88.46838,
+          "isWin": false,
+          "orderIds": [
+            144,
+            174
+          ]
+        },
+        {
+          "id": "8f2f9a31-27be-476b-ab7f-2b72c0fb365a",
+          "symbols": [
+            {
+              "value": "CODX",
+              "id": "CODX WLQUC7XJGTID",
+              "permtick": "CODX"
+            }
+          ],
+          "entryTime": "2021-03-02T21:00:00Z",
+          "entryPrice": 13.883055,
+          "direction": 1,
+          "quantity": 585,
+          "exitTime": "2021-03-03T14:31:00Z",
+          "exitPrice": 14.317195,
+          "profitLoss": -253.9719,
+          "totalFees": 16.5438,
+          "mae": -296.5628,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 296.5628,
+          "isWin": false,
+          "orderIds": [
+            145,
+            175
+          ]
+        },
+        {
+          "id": "a0faa936-25cb-4f20-90f2-99c5ec716c9c",
+          "symbols": [
+            {
+              "value": "AGFY",
+              "id": "AGFY XLIR2IEBJNFP",
+              "permtick": "AGFY"
+            }
+          ],
+          "entryTime": "2021-03-02T21:00:00Z",
+          "entryPrice": 12.663665,
+          "direction": 1,
+          "quantity": 609,
+          "exitTime": "2021-03-03T14:31:00Z",
+          "exitPrice": 12.79635,
+          "profitLoss": -80.80516,
+          "totalFees": 15.45033,
+          "mae": -80.80516,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 80.80516,
+          "isWin": false,
+          "orderIds": [
+            146,
+            176
+          ]
+        },
+        {
+          "id": "e0974ee1-2dd1-4f54-b25d-ce7a6654d885",
+          "symbols": [
+            {
+              "value": "RGS",
+              "id": "RGIS R735QTJ8XC9X",
+              "permtick": "RGS"
+            }
+          ],
+          "entryTime": "2021-03-02T21:00:00Z",
+          "entryPrice": 12.5937,
+          "direction": 1,
+          "quantity": 641,
+          "exitTime": "2021-03-03T14:31:00Z",
+          "exitPrice": 12.72614,
+          "profitLoss": -84.89404,
+          "totalFees": 15.94808,
+          "mae": -84.89404,
+          "mfe": 201.0817,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 285.9757,
+          "isWin": false,
+          "orderIds": [
+            147,
+            177
+          ]
+        },
+        {
+          "id": "4915b8ea-decb-4c0d-8df1-d8d18401904d",
+          "symbols": [
+            {
+              "value": "BNGO",
+              "id": "BNGO WY1XIAJHWBQD",
+              "permtick": "BNGO"
+            }
+          ],
+          "entryTime": "2021-03-02T21:00:00Z",
+          "entryPrice": 9.47526,
+          "direction": 1,
+          "quantity": 787,
+          "exitTime": "2021-03-03T14:31:00Z",
+          "exitPrice": 9.59475,
+          "profitLoss": -94.03863,
+          "totalFees": 14.937260000000002,
+          "mae": -94.03863,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 94.03863,
+          "isWin": false,
+          "orderIds": [
+            148,
+            178
+          ]
+        },
+        {
+          "id": "a201779e-05fc-487e-939c-79e4ad5e1449",
+          "symbols": [
+            {
+              "value": "APRN",
+              "id": "APRN WLRTSBAPJKO5",
+              "permtick": "APRN"
+            }
+          ],
+          "entryTime": "2021-03-02T21:00:00Z",
+          "entryPrice": 8.7956,
+          "direction": 1,
+          "quantity": 875,
+          "exitTime": "2021-03-03T14:31:00Z",
+          "exitPrice": 8.94443,
+          "profitLoss": -130.2262,
+          "totalFees": 15.4525,
+          "mae": -130.2262,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 130.2262,
+          "isWin": false,
+          "orderIds": [
+            151,
+            181
+          ]
+        },
+        {
+          "id": "0e0b4708-199b-41b3-a465-2b1cd3dc9477",
+          "symbols": [
+            {
+              "value": "PTEN",
+              "id": "PTEN R735QTJ8XC9X",
+              "permtick": "PTEN"
+            }
+          ],
+          "entryTime": "2021-03-02T21:00:00Z",
+          "entryPrice": 7.586205,
+          "direction": 1,
+          "quantity": 1041,
+          "exitTime": "2021-03-03T14:31:00Z",
+          "exitPrice": 7.6738275,
+          "profitLoss": -91.21502,
+          "totalFees": 15.870045000000001,
+          "mae": -91.21502,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 91.21502,
+          "isWin": false,
+          "orderIds": [
+            153,
+            183
+          ]
+        },
+        {
+          "id": "02b13c58-8f7c-4f9b-9233-eb6402ef4b08",
+          "symbols": [
+            {
+              "value": "POWW",
+              "id": "POWW XJZM19WV9EG5",
+              "permtick": "POWW"
+            }
+          ],
+          "entryTime": "2021-03-02T21:00:00Z",
+          "entryPrice": 7.73613,
+          "direction": 1,
+          "quantity": 1044,
+          "exitTime": "2021-03-03T14:31:00Z",
+          "exitPrice": 7.8538911,
+          "profitLoss": -122.9426,
+          "totalFees": 16.2051768,
+          "mae": -122.9426,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 122.9426,
+          "isWin": false,
+          "orderIds": [
+            154,
+            184
+          ]
+        },
+        {
+          "id": "d79a332b-d093-4634-ad3d-170668cd6483",
+          "symbols": [
+            {
+              "value": "KALA",
+              "id": "KALA WMCI69Z95F1H",
+              "permtick": "KALA"
+            }
+          ],
+          "entryTime": "2021-03-02T21:00:00Z",
+          "entryPrice": 7.35632,
+          "direction": 1,
+          "quantity": 1109,
+          "exitTime": "2021-03-03T14:31:00Z",
+          "exitPrice": 7.5737675,
+          "profitLoss": -241.1493,
+          "totalFees": 16.518555,
+          "mae": -241.1493,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 241.1493,
+          "isWin": false,
+          "orderIds": [
+            155,
+            185
+          ]
+        },
+        {
+          "id": "8670089d-b67a-4aa2-b550-35e47633e438",
+          "symbols": [
+            {
+              "value": "SINO",
+              "id": "SINO U2SWXCNB28V9",
+              "permtick": "SINO"
+            }
+          ],
+          "entryTime": "2021-03-02T21:00:00Z",
+          "entryPrice": 5.3973,
+          "direction": 1,
+          "quantity": 1268,
+          "exitTime": "2021-03-03T14:31:00Z",
+          "exitPrice": 5.58286995,
+          "profitLoss": -235.3027,
+          "totalFees": 14.125393200000001,
+          "mae": -434.4168,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 434.4168,
+          "isWin": false,
+          "orderIds": [
+            157,
+            187
+          ]
+        },
+        {
+          "id": "d419d9c8-1dea-4883-9015-59f948d7a5ae",
+          "symbols": [
+            {
+              "value": "FTFT",
+              "id": "SPU UH6U2J23B3AD",
+              "permtick": "FTFT"
+            }
+          ],
+          "entryTime": "2021-03-02T21:00:00Z",
+          "entryPrice": 5.647175,
+          "direction": 1,
+          "quantity": 1315,
+          "exitTime": "2021-03-03T14:31:00Z",
+          "exitPrice": 5.87295895,
+          "profitLoss": -296.9059,
+          "totalFees": 15.2117885,
+          "mae": -356.0034,
+          "mfe": 0,
+          "duration": "17:31:00",
+          "endTradeDrawdown": 356.0034,
+          "isWin": false,
+          "orderIds": [
+            158,
+            188
+          ]
+        },
+        {
+          "id": "c8f61f73-2188-4596-a67f-58125bdc1e6a",
+          "symbols": [
+            {
+              "value": "BLUE",
+              "id": "BLUE VHJF6S7EZRL1",
+              "permtick": "BLUE"
+            }
+          ],
+          "entryTime": "2021-03-02T21:00:00Z",
+          "entryPrice": 30.7846,
+          "direction": 1,
+          "quantity": 272,
+          "exitTime": "2021-03-03T14:32:00Z",
+          "exitPrice": 31.1055325,
+          "profitLoss": -87.29364,
+          "totalFees": 16.827280000000002,
+          "mae": -87.29364,
+          "mfe": 0,
+          "duration": "17:32:00",
+          "endTradeDrawdown": 87.29364,
+          "isWin": false,
+          "orderIds": [
+            135,
+            165
+          ]
+        },
+        {
+          "id": "78bc5692-cc7f-4ad4-beaa-c4d8be29ae9c",
+          "symbols": [
+            {
+              "value": "WKHS",
+              "id": "WKHS W713TX4QAX5X",
+              "permtick": "WKHS"
+            }
+          ],
+          "entryTime": "2021-03-02T21:00:00Z",
+          "entryPrice": 16.121935,
+          "direction": 1,
+          "quantity": 496,
+          "exitTime": "2021-03-03T14:32:00Z",
+          "exitPrice": 16.28816,
+          "profitLoss": -82.4476,
+          "totalFees": 16.0952,
+          "mae": -98.24024,
+          "mfe": 0,
+          "duration": "17:32:00",
+          "endTradeDrawdown": 98.24024,
+          "isWin": false,
+          "orderIds": [
+            142,
+            172
+          ]
+        },
+        {
+          "id": "9a81fbbd-047b-4e10-b897-b26d07946478",
+          "symbols": [
+            {
+              "value": "ONCT",
+              "id": "GTXI SVW0INPH0I1X",
+              "permtick": "ONCT"
+            }
+          ],
+          "entryTime": "2021-03-02T21:00:00Z",
+          "entryPrice": 6.386805,
+          "direction": 1,
+          "quantity": 1226,
+          "exitTime": "2021-03-03T14:32:00Z",
+          "exitPrice": 6.453235,
+          "profitLoss": -81.44318,
+          "totalFees": 15.766359999999999,
+          "mae": -101.9971,
+          "mfe": 0,
+          "duration": "17:32:00",
+          "endTradeDrawdown": 101.9971,
+          "isWin": false,
+          "orderIds": [
+            156,
+            186
+          ]
+        },
+        {
+          "id": "1ef3e6c7-253e-4026-903b-84eb469f3698",
+          "symbols": [
+            {
+              "value": "ZIOP",
+              "id": "ZIOP TM78KLLUMAG5",
+              "permtick": "ZIOP"
+            }
+          ],
+          "entryTime": "2021-03-02T21:00:00Z",
+          "entryPrice": 5.067465,
+          "direction": 1,
+          "quantity": 1606,
+          "exitTime": "2021-03-03T14:32:00Z",
+          "exitPrice": 5.122585,
+          "profitLoss": -88.52272,
+          "totalFees": 16.44544,
+          "mae": -164.6712,
+          "mfe": 0,
+          "duration": "17:32:00",
+          "endTradeDrawdown": 164.6712,
+          "isWin": false,
+          "orderIds": [
+            160,
+            190
+          ]
+        },
+        {
+          "id": "71e70a44-1eda-42ac-8118-4f339686da58",
+          "symbols": [
+            {
+              "value": "ROCH",
+              "id": "ROCH XF99P3MO0VOL",
+              "permtick": "ROCH"
+            }
+          ],
+          "entryTime": "2021-03-02T21:00:00Z",
+          "entryPrice": 25.977005,
+          "direction": 1,
+          "quantity": 314,
+          "exitTime": "2021-03-03T14:33:00Z",
+          "exitPrice": 26.393195,
+          "profitLoss": -130.6837,
+          "totalFees": 16.44732,
+          "mae": -130.6837,
+          "mfe": 0,
+          "duration": "17:33:00",
+          "endTradeDrawdown": 130.6837,
+          "isWin": false,
+          "orderIds": [
+            138,
+            168
+          ]
+        },
+        {
+          "id": "6d55d8b5-fe4a-4235-8ad0-e204093fb7e1",
+          "symbols": [
+            {
+              "value": "DRIO",
+              "id": "DRIO W8L8B8ZCNXB9",
+              "permtick": "DRIO"
+            }
+          ],
+          "entryTime": "2021-03-02T21:00:00Z",
+          "entryPrice": 27.68615,
+          "direction": 1,
+          "quantity": 294,
+          "exitTime": "2021-03-03T14:41:00Z",
+          "exitPrice": 28.14381,
+          "profitLoss": -134.552,
+          "totalFees": 16.26408,
+          "mae": -134.552,
+          "mfe": 129.6981,
+          "duration": "17:41:00",
+          "endTradeDrawdown": 264.2501,
+          "isWin": false,
+          "orderIds": [
+            136,
+            166
+          ]
+        },
+        {
+          "id": "cad4ddd2-1286-456e-b34c-70a6ae54b1e6",
+          "symbols": [
+            {
+              "value": "RETA",
+              "id": "RETA WAUYF0CD0JMT",
+              "permtick": "RETA"
+            }
+          ],
+          "entryTime": "2021-03-02T21:00:00Z",
+          "entryPrice": 129.265335,
+          "direction": 1,
+          "quantity": 66,
+          "exitTime": "2021-03-03T14:46:00Z",
+          "exitPrice": 130.624975,
+          "profitLoss": -89.73624,
+          "totalFees": 17.112479999999998,
+          "mae": -89.73624,
+          "mfe": 70.31211,
+          "duration": "17:46:00",
+          "endTradeDrawdown": 160.0484,
+          "isWin": false,
+          "orderIds": [
+            131,
+            161
+          ]
+        },
+        {
+          "id": "c68b383d-b608-453d-b411-c0b5454fe437",
+          "symbols": [
+            {
+              "value": "UAVS",
+              "id": "ENRJ VRGUGPZORMUD",
+              "permtick": "UAVS"
+            }
+          ],
+          "entryTime": "2021-03-02T21:00:00Z",
+          "entryPrice": 8.07596,
+          "direction": 1,
+          "quantity": 988,
+          "exitTime": "2021-03-10T14:31:00Z",
+          "exitPrice": 9.30445945,
+          "profitLoss": -1213.757,
+          "totalFees": 44.9251238,
+          "mae": -1213.757,
+          "mfe": 3503.4085,
+          "duration": "7.17:31:00",
+          "endTradeDrawdown": 4717.1659,
+          "isWin": false,
+          "orderIds": [
+            152,
+            182
+          ]
+        },
+        {
+          "id": "cb10752a-956d-453e-9ec2-991a3a53973b",
+          "symbols": [
+            {
+              "value": "UAVS",
+              "id": "ENRJ VRGUGPZORMUD",
+              "permtick": "UAVS"
+            }
+          ],
+          "entryTime": "2021-03-03T21:00:00Z",
+          "entryPrice": 7.126435,
+          "direction": 1,
+          "quantity": 3154,
+          "exitTime": "2021-03-10T14:31:00Z",
+          "exitPrice": 9.30445945,
+          "profitLoss": -6869.489,
+          "totalFees": 22.488020000000002,
+          "mae": -6869.489,
+          "mfe": 8189.156,
+          "duration": "6.17:31:00",
+          "endTradeDrawdown": 15058.6451,
+          "isWin": false,
+          "orderIds": [
+            193,
+            182
+          ]
+        },
+        {
+          "id": "de3088b9-6b36-4732-90eb-9c9b2eb506d1",
+          "symbols": [
+            {
+              "value": "GEVO",
+              "id": "GEVO UTZNAA9346ED",
+              "permtick": "GEVO"
+            }
+          ],
+          "entryTime": "2021-03-02T21:00:00Z",
+          "entryPrice": 9.25537,
+          "direction": 1,
+          "quantity": 818,
+          "exitTime": "2021-03-10T14:32:00Z",
+          "exitPrice": 9.35466,
+          "profitLoss": -81.21922,
+          "totalFees": 40.68864,
+          "mae": -81.21922,
+          "mfe": 2900.1127,
+          "duration": "7.17:32:00",
+          "endTradeDrawdown": 2981.3319,
+          "isWin": false,
+          "orderIds": [
+            150,
+            180
+          ]
+        },
+        {
+          "id": "a5e98197-a9c6-4b37-b5cc-840620dc695a",
+          "symbols": [
+            {
+              "value": "GEVO",
+              "id": "GEVO UTZNAA9346ED",
+              "permtick": "GEVO"
+            }
+          ],
+          "entryTime": "2021-03-03T21:00:00Z",
+          "entryPrice": 8.245875,
+          "direction": 1,
+          "quantity": 2735,
+          "exitTime": "2021-03-10T14:32:00Z",
+          "exitPrice": 9.35466,
+          "profitLoss": -3032.527,
+          "totalFees": 22.56375,
+          "mae": -3032.527,
+          "mfe": 6935.6181,
+          "duration": "6.17:32:00",
+          "endTradeDrawdown": 9968.1451,
+          "isWin": false,
+          "orderIds": [
+            192,
+            180
+          ]
+        },
+        {
+          "id": "b141b913-3895-4794-9bbd-b70825e77580",
+          "symbols": [
+            {
+              "value": "CRIS",
+              "id": "CRIS RWUOUW4901GL",
+              "permtick": "CRIS"
+            }
+          ],
+          "entryTime": "2021-03-02T21:00:00Z",
+          "entryPrice": 10.124935,
+          "direction": 1,
+          "quantity": 807,
+          "exitTime": "2021-03-10T14:46:00Z",
+          "exitPrice": 10.23513,
+          "profitLoss": -88.92736,
+          "totalFees": 41.26341,
+          "mae": -108.9975,
+          "mfe": 1488.8625,
+          "duration": "7.17:46:00",
+          "endTradeDrawdown": 1597.86,
+          "isWin": false,
+          "orderIds": [
+            149,
+            179
+          ]
+        },
+        {
+          "id": "403f7058-0e62-4c57-8083-48e5c7a1deb6",
+          "symbols": [
+            {
+              "value": "CRIS",
+              "id": "CRIS RWUOUW4901GL",
+              "permtick": "CRIS"
+            }
+          ],
+          "entryTime": "2021-03-03T21:00:00Z",
+          "entryPrice": 9.705145,
+          "direction": 1,
+          "quantity": 2418,
+          "exitTime": "2021-03-10T14:46:00Z",
+          "exitPrice": 10.23513,
+          "profitLoss": -1281.504,
+          "totalFees": 23.478780000000004,
+          "mae": -1341.639,
+          "mfe": 3446.0006,
+          "duration": "6.17:46:00",
+          "endTradeDrawdown": 4787.64,
+          "isWin": false,
+          "orderIds": [
+            191,
+            179
+          ]
+        },
+        {
+          "id": "7d1d3ee2-6909-4a14-bf92-ef6ad8459be8",
+          "symbols": [
+            {
+              "value": "AREC",
+              "id": "AREC X22O81BB58BP",
+              "permtick": "AREC"
+            }
+          ],
+          "entryTime": "2021-03-02T21:00:00Z",
+          "entryPrice": 5.05747,
+          "direction": 1,
+          "quantity": 1604,
+          "exitTime": "2021-03-17T13:31:00Z",
+          "exitPrice": 5.182505,
+          "profitLoss": -200.5561,
+          "totalFees": 41.27242,
+          "mae": -200.5561,
+          "mfe": 2995.4219,
+          "duration": "14.16:31:00",
+          "endTradeDrawdown": 3195.978,
+          "isWin": false,
+          "orderIds": [
+            159,
+            189
+          ]
+        },
+        {
+          "id": "fd3c9370-3981-4cef-bf3d-c3aa999dd891",
+          "symbols": [
+            {
+              "value": "AREC",
+              "id": "AREC X22O81BB58BP",
+              "permtick": "AREC"
+            }
+          ],
+          "entryTime": "2021-03-03T21:00:00Z",
+          "entryPrice": 4.547725,
+          "direction": 1,
+          "quantity": 5014,
+          "exitTime": "2021-03-17T13:31:00Z",
+          "exitPrice": 5.182505,
+          "profitLoss": -3182.787,
+          "totalFees": 22.8137,
+          "mae": -3182.787,
+          "mfe": 6807.6332,
+          "duration": "13.16:31:00",
+          "endTradeDrawdown": 9990.4201,
+          "isWin": false,
+          "orderIds": [
+            194,
+            189
+          ]
+        }
+      ]
+    },
+    "nodeName": "B2-8 node 3f11328e",
+    "outOfSampleMaxEndDate": null,
+    "outOfSampleDays": null,
+    "analysis": [
+      {
+        "name": "FlatEquityCurveAnalysis",
+        "issue": "The equity curve is flat for several days in a row.",
+        "sample": [
+          {
+            "start": "2021-01-23T05:00:00",
+            "end": "2021-01-30T05:00:00",
+            "trading_days": 6
+          }
+        ],
+        "solutions": [
+          "Log how often each entry condition passes individually: when several conditions must align (trend, volume, indicator thresholds), it is common that they are never all true at the same time. Relax the single most restrictive condition and re-run, changing one condition per backtest instead of redesigning the strategy.",
+          "Check if you need to warm-up some data structures, including indicators, RollingWindow objects, and training data. Log how many assets pass IsReady or warm-up gates: they can silently exclude most of the universe.",
+          "Check if the algorithm subscribes to any assets. Is the universe selection actually selecting anything? Log the selection count on each rebalance.",
+          "Check custom data sources actually deliver data by logging the first points received: a reader or date-format error can silently produce no data and therefore no signals.",
+          "Check minimum-history or training-window requirements against the history the data source actually provides: if a model requires more history than exists, the trading logic may never activate.",
+          "Check if there is enough cash to satisfy the minimum order sizes."
+        ]
+      },
+      {
+        "name": "AlgorithmSpeedAnalysis / SlowExecution",
+        "issue": "The algorithm is running below 40k data points per second.",
+        "sample": "The algorithm executed at only 7k data points per second over the whole 25s run.",
+        "solutions": [
+          "Review the algorithm code for inefficiencies.",
+          "To see where the execution time is spent, set the `performance_sample_period` setting, like `self.settings.performance_sample_period = timedelta(days=1)`, and rerun to get a \"Performance\" time-breakdown chart.",
+          "If there is a universe, reduce its size.",
+          "Reduce the data resolution.",
+          "If the algorithm is training a model, reduce the amount of training data or reduce the number of epochs in the training process."
+        ]
+      },
+      {
+        "name": "PortfolioMarginUsageAnalysis",
+        "issue": "The algorithm sometimes only utilizes a small proportion of the margin available.",
+        "sample": "Number of days when the 3-day SMA of the margin usage drops below 50%: 61",
+        "solutions": [
+          "Adjust the strategy logic or position sizing to utilize more margin.",
+          "If the algorithm logic leads to periods of time when the portfolio sits in cash, consider holding a \"risk-free\" asset during these periods."
+        ]
+      },
+      {
+        "name": "PerformanceRelativeToBenchmarkAnalysis",
+        "issue": "The strategy has a lower Sharpe ratio than the benchmark.",
+        "sample": {
+          "backtestSharpe": -0.7796190214157974,
+          "benchmarkSharpe": -0.100315691301616
+        },
+        "solutions": [
+          "Try adjusting the trading rules and/or the universe to get a strategy that outperforms the benchmark."
+        ]
+      },
+      {
+        "name": "StatisticalSignificanceOfDailyReturnsAnalysis",
+        "issue": "The distribution of the strategy's daily returns in excess of the benchmark's daily returns has a p-value above 0.05. Therefore, we fail to reject the null hypothesis that the mean of this distribution is above zero.",
+        "sample": {
+          "pValue": 0.14876490247228052
+        },
+        "solutions": [
+          "Try adjusting the trading rules and/or the universe to get a strategy that outperforms the benchmark."
+        ]
+      }
+    ],
+    "serverStatistics": {
+      "CPU Usage": "165.1%",
+      "Used RAM (MB)": "2607",
+      "Total RAM (MB)": "8192",
+      "Hostname": "BACKTESTING-com-b638eb82e31721967fc16915c39a4d78",
+      "LEAN Version": "v2.5.0.0.18290",
+      "Up Time": "0d 00:00:30"
+    }
+  },
+  "success": true
+}

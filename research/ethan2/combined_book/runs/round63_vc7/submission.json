@@ -1,0 +1,53 @@
+{
+  "backtest": {
+    "note": null,
+    "name": "Round 6.3 F1 | published 7 percent volatility cap | full",
+    "organizationId": "e3a15592dbe2edf951f72e5646f79de2",
+    "projectId": 39649459,
+    "completed": false,
+    "optimizationId": null,
+    "backtestId": "11e74c6062c96f3ed41a9cb0de108470",
+    "tradeableDates": 0,
+    "researchGuide": {
+      "minutes": 29,
+      "backtestCount": 43,
+      "parameters": 122
+    },
+    "backtestStart": "2026-11-29 14:17:45",
+    "backtestEnd": "2026-11-29 14:17:45",
+    "created": "2026-11-29 14:17:45",
+    "snapshotId": 40185061,
+    "status": "In Queue...",
+    "error": null,
+    "stacktrace": null,
+    "progress": 0,
+    "hasInitializeError": false,
+    "charts": {
+      "Strategy Equity": {
+        "name": "Strategy Equity"
+      },
+      "Benchmark": {
+        "name": "Benchmark"
+      },
+      "Portfolio Margin": {
+        "name": "Portfolio Margin"
+      },
+      "Assets Sales Volume": {
+        "name": "Assets Sales Volume"
+      }
+    },
+    "parameterSet": {
+      "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20_vc7@all"
+    },
+    "rollingWindow": null,
+    "runtimeStatistics": {},
+    "statistics": {},
+    "totalPerformance": null,
+    "nodeName": "B2-8 node c0c0d659",
+    "outOfSampleMaxEndDate": null,
+    "outOfSampleDays": null,
+    "analysis": null
+  },
+  "debugging": false,
+  "success": true
+}

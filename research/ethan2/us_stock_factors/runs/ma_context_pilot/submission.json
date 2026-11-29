@@ -1,0 +1,53 @@
+{
+  "backtest": {
+    "note": null,
+    "name": "200-day SMA by momentum and autocorrelation - 2015 pilot",
+    "organizationId": "e3a15592dbe2edf951f72e5646f79de2",
+    "projectId": 39649459,
+    "completed": false,
+    "optimizationId": null,
+    "backtestId": "d601a698641135fb7fbee336541b93bc",
+    "tradeableDates": 0,
+    "researchGuide": {
+      "minutes": 16,
+      "backtestCount": 17,
+      "parameters": 107
+    },
+    "backtestStart": "2026-11-29 03:15:17",
+    "backtestEnd": "2026-11-29 03:15:17",
+    "created": "2026-11-29 03:15:17",
+    "snapshotId": 40164159,
+    "status": "In Queue...",
+    "error": null,
+    "stacktrace": null,
+    "progress": 0,
+    "hasInitializeError": false,
+    "charts": {
+      "Strategy Equity": {
+        "name": "Strategy Equity"
+      },
+      "Benchmark": {
+        "name": "Benchmark"
+      },
+      "Portfolio Margin": {
+        "name": "Portfolio Margin"
+      },
+      "Assets Sales Volume": {
+        "name": "Assets Sales Volume"
+      }
+    },
+    "parameterSet": {
+      "factor_library": "profit_sma_context"
+    },
+    "rollingWindow": null,
+    "runtimeStatistics": {},
+    "statistics": {},
+    "totalPerformance": null,
+    "nodeName": "B2-8 node bd0f4f3c",
+    "outOfSampleMaxEndDate": null,
+    "outOfSampleDays": null,
+    "analysis": null
+  },
+  "debugging": false,
+  "success": true
+}

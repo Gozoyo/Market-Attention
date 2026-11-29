@@ -1,0 +1,57 @@
+{
+  "backtest": {
+    "note": null,
+    "name": "Short weights | SMA 30 equal | 2020 six-month pilot",
+    "organizationId": "e3a15592dbe2edf951f72e5646f79de2",
+    "projectId": 39649459,
+    "completed": false,
+    "optimizationId": null,
+    "backtestId": "5dc7068b5310bff1cb5bc1a40de51ed8",
+    "tradeableDates": 0,
+    "researchGuide": {
+      "minutes": 24,
+      "backtestCount": 29,
+      "parameters": 248
+    },
+    "backtestStart": "2026-11-29 04:34:10",
+    "backtestEnd": "2026-11-29 04:34:10",
+    "created": "2026-11-29 04:34:10",
+    "snapshotId": 40166528,
+    "status": "In Queue...",
+    "error": null,
+    "stacktrace": null,
+    "progress": 0,
+    "hasInitializeError": false,
+    "charts": {
+      "Strategy Equity": {
+        "name": "Strategy Equity"
+      },
+      "Benchmark": {
+        "name": "Benchmark"
+      },
+      "Portfolio Margin": {
+        "name": "Portfolio Margin"
+      },
+      "Assets Sales Volume": {
+        "name": "Assets Sales Volume"
+      }
+    },
+    "parameterSet": {
+      "start": "2020-01-02",
+      "end": "2020-06-30",
+      "weighting": "equal",
+      "names": "30",
+      "selection": "sma"
+    },
+    "rollingWindow": null,
+    "runtimeStatistics": {},
+    "statistics": {},
+    "totalPerformance": null,
+    "nodeName": "B2-8 node c0c0d659",
+    "outOfSampleMaxEndDate": null,
+    "outOfSampleDays": null,
+    "analysis": null
+  },
+  "debugging": false,
+  "success": true
+}

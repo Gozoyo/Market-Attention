@@ -1,0 +1,51 @@
+{
+  "backtest": {
+    "note": null,
+    "name": "US stock factors 2015 coverage and delisting audit",
+    "organizationId": "e3a15592dbe2edf951f72e5646f79de2",
+    "projectId": 39649459,
+    "completed": false,
+    "optimizationId": null,
+    "backtestId": "dc7ae07a37de9add6f19b5dc69d2d650",
+    "tradeableDates": 0,
+    "researchGuide": {
+      "minutes": 5,
+      "backtestCount": 7,
+      "parameters": 55
+    },
+    "backtestStart": "2026-11-27 04:59:16",
+    "backtestEnd": "2026-11-27 04:59:16",
+    "created": "2026-11-27 04:59:16",
+    "snapshotId": 40066935,
+    "status": "In Queue...",
+    "error": null,
+    "stacktrace": null,
+    "progress": 0,
+    "hasInitializeError": false,
+    "charts": {
+      "Strategy Equity": {
+        "name": "Strategy Equity"
+      },
+      "Benchmark": {
+        "name": "Benchmark"
+      },
+      "Portfolio Margin": {
+        "name": "Portfolio Margin"
+      },
+      "Assets Sales Volume": {
+        "name": "Assets Sales Volume"
+      }
+    },
+    "parameterSet": [],
+    "rollingWindow": null,
+    "runtimeStatistics": {},
+    "statistics": {},
+    "totalPerformance": null,
+    "nodeName": "B2-8 node c0c0d659",
+    "outOfSampleMaxEndDate": null,
+    "outOfSampleDays": null,
+    "analysis": null
+  },
+  "debugging": false,
+  "success": true
+}

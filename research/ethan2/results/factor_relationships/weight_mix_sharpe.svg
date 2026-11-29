@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="560" viewBox="0 0 1120 560">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="54.0" y="34.0" font-family="Arial,sans-serif" font-size="22" text-anchor="start" fill="#222" font-weight="bold">Tested factor-weight mixes and Sharpe ratio</text>
+<text x="54.0" y="57.0" font-family="Arial,sans-serif" font-size="12" text-anchor="start" fill="#555" font-weight="normal">Same 50-name pool / 15 holdings / 30-name buffer / 20% cap; dots are archived runs, not a continuous weight optimization.</text>
+<text x="295.0" y="76.0" font-family="Arial,sans-serif" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">Training (SPY Sharpe ≈ 0.83)</text>
+<polygon points="85,475.7306695894642 505,475.7306695894642 295.0,112" fill="#fafafa" stroke="#555" stroke-width="1.5"/>
+<line x1="137.5" y1="202.9" x2="452.5" y2="202.9" stroke="#ddd"/>
+<line x1="190.0" y1="293.9" x2="400.0" y2="293.9" stroke="#ddd"/>
+<line x1="242.5" y1="384.8" x2="347.5" y2="384.8" stroke="#ddd"/>
+<text x="85.0" y="497.7" font-family="Arial,sans-serif" font-size="11" text-anchor="start" fill="#222" font-weight="normal">100% dollar volume</text>
+<text x="505.0" y="497.7" font-family="Arial,sans-serif" font-size="11" text-anchor="end" fill="#222" font-weight="normal">100% gross profitability</text>
+<text x="295.0" y="102.0" font-family="Arial,sans-serif" font-size="11" text-anchor="middle" fill="#222" font-weight="normal">100% low accruals</text>
+<circle cx="85.0" cy="475.7" r="6" fill="#789a77" fill-opacity=".82" stroke="#333" stroke-width=".6"><title>F1|dv:1|p50_k15_b30_cap20@IS; Sharpe 1.016; CAGR 15.7%</title></circle>
+<circle cx="155.0" cy="475.7" r="6" fill="#7c9876" fill-opacity=".82" stroke="#333" stroke-width=".6"><title>F1|dv:5,gpa:1|p50_k15_b30_cap20@IS; Sharpe 1.001; CAGR 15.7%</title></circle>
+<circle cx="137.5" cy="445.4" r="6" fill="#839373" fill-opacity=".82" stroke="#333" stroke-width=".6"><title>F1|dv:10,gpa:1,accr:1|p50_k15_b30_cap20@IS; Sharpe 0.975; CAGR 15.1%</title></circle>
+<circle cx="120.0" cy="415.1" r="6" fill="#898e70" fill-opacity=".82" stroke="#333" stroke-width=".6"><title>F1|dv:5,accr:1|p50_k15_b30_cap20@IS; Sharpe 0.951; CAGR 14.6%</title></circle>
+<circle cx="225.0" cy="475.7" r="6" fill="#5aaf83" fill-opacity=".82" stroke="#333" stroke-width=".6"><title>F1|dv:2,gpa:1|p50_k15_b30_cap20@IS; Sharpe 1.125; CAGR 17.2%</title></circle>
+<circle cx="190.0" cy="415.1" r="6" fill="#849172" fill-opacity=".82" stroke="#333" stroke-width=".6"><title>F1|dv:0.6666666666666666,gpa:0.1666666666666667,accr:0.1666666666666667|p50_k15_b30_cap20@IS; Sharpe 0.970; CAGR 14.8%</title></circle>
+<circle cx="155.0" cy="354.5" r="6" fill="#99836a" fill-opacity=".82" stroke="#333" stroke-width=".6"><title>F1|dv:2,accr:1|p50_k15_b30_cap20@IS; Sharpe 0.893; CAGR 13.5%</title></circle>
+<circle cx="295.0" cy="475.7" r="6" fill="#60ab81" fill-opacity=".82" stroke="#333" stroke-width=".6"><title>F1|dv:1,gpa:1|p50_k15_b30_cap20@IS; Sharpe 1.102; CAGR 17.0%</title></circle>
+<circle cx="242.5" cy="384.8" r="6" fill="#62a980" fill-opacity=".82" stroke="#333" stroke-width=".6"><title>F1|dv:0.5,gpa:0.25,accr:0.25|p50_k15_b30_cap20@IS; Sharpe 1.094; CAGR 17.0%</title></circle>
+<circle cx="242.5" cy="384.8" r="11" fill="none" stroke="#111" stroke-width="2.5"/>
+<text x="254.5" y="373.8" font-family="Arial,sans-serif" font-size="10" text-anchor="start" fill="#222" font-weight="bold">F1 50/25/25</text>
+<circle cx="190.0" cy="293.9" r="6" fill="#769b78" fill-opacity=".82" stroke="#333" stroke-width=".6"><title>F1|dv:1,accr:1|p50_k15_b30_cap20@IS; Sharpe 1.021; CAGR 15.6%</title></circle>
+<circle cx="365.0" cy="475.7" r="6" fill="#69a47d" fill-opacity=".82" stroke="#333" stroke-width=".6"><title>F1|dv:1,gpa:2|p50_k15_b30_cap20@IS; Sharpe 1.069; CAGR 16.5%</title></circle>
+<circle cx="295.0" cy="354.5" r="6" fill="#5eac82" fill-opacity=".82" stroke="#333" stroke-width=".6"><title>F1|dv:0.3333333333333333,gpa:0.3333333333333333,accr:0.3333333333333333|p50_k15_b30_cap20@IS; Sharpe 1.111; CAGR 17.1%</title></circle>
+<circle cx="225.0" cy="233.2" r="6" fill="#68a57e" fill-opacity=".82" stroke="#333" stroke-width=".6"><title>F1|dv:1,accr:2|p50_k15_b30_cap20@IS; Sharpe 1.073; CAGR 16.2%</title></circle>
+<circle cx="435.0" cy="475.7" r="6" fill="#94866c" fill-opacity=".82" stroke="#333" stroke-width=".6"><title>F1|dv:1,gpa:5|p50_k15_b30_cap20@IS; Sharpe 0.911; CAGR 13.8%</title></circle>
+<circle cx="347.5" cy="324.2" r="6" fill="#5fac81" fill-opacity=".82" stroke="#333" stroke-width=".6"><title>F1|dv:2,gpa:5,accr:5|p50_k15_b30_cap20@IS; Sharpe 1.107; CAGR 16.9%</title></circle>
+<circle cx="260.0" cy="172.6" r="6" fill="#769c78" fill-opacity=".82" stroke="#333" stroke-width=".6"><title>F1|dv:1,accr:5|p50_k15_b30_cap20@IS; Sharpe 1.024; CAGR 15.6%</title></circle>
+<circle cx="505.0" cy="475.7" r="6" fill="#839273" fill-opacity=".82" stroke="#333" stroke-width=".6"><title>F1|gpa:1|p50_k15_b30_cap20@IS; Sharpe 0.974; CAGR 14.6%</title></circle>
+<circle cx="452.5" cy="384.8" r="6" fill="#93876d" fill-opacity=".82" stroke="#333" stroke-width=".6"><title>F1|gpa:3,accr:1|p50_k15_b30_cap20@IS; Sharpe 0.916; CAGR 13.8%</title></circle>
+<circle cx="400.0" cy="293.9" r="6" fill="#70a07a" fill-opacity=".82" stroke="#333" stroke-width=".6"><title>F1|gpa:1,accr:1|p50_k15_b30_cap20@IS; Sharpe 1.044; CAGR 15.9%</title></circle>
+<circle cx="347.5" cy="202.9" r="6" fill="#6aa47d" fill-opacity=".82" stroke="#333" stroke-width=".6"><title>F1|gpa:1,accr:3|p50_k15_b30_cap20@IS; Sharpe 1.068; CAGR 16.2%</title></circle>
+<circle cx="295.0" cy="112.0" r="6" fill="#719f7a" fill-opacity=".82" stroke="#333" stroke-width=".6"><title>F1|accr:1|p50_k15_b30_cap20@IS; Sharpe 1.041; CAGR 15.8%</title></circle>
+<path d="M 217.986 468.7306695894642 L 231.986 482.7306695894642 M 217.986 482.7306695894642 L 231.986 468.7306695894642" stroke="#a21caf" stroke-width="2.5"/>
+<text x="93.0" y="523.7" font-family="Arial,sans-serif" font-size="11" text-anchor="start" fill="#7e22ce" font-weight="normal">Best tested Sharpe 1.125; CAGR 17.2%</text>
+<text x="835.0" y="76.0" font-family="Arial,sans-serif" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">Forward (SPY Sharpe ≈ 0.66)</text>
+<polygon points="625,475.7306695894642 1045,475.7306695894642 835.0,112" fill="#fafafa" stroke="#555" stroke-width="1.5"/>
+<line x1="677.5" y1="202.9" x2="992.5" y2="202.9" stroke="#ddd"/>
+<line x1="730.0" y1="293.9" x2="940.0" y2="293.9" stroke="#ddd"/>
+<line x1="782.5" y1="384.8" x2="887.5" y2="384.8" stroke="#ddd"/>
+<text x="625.0" y="497.7" font-family="Arial,sans-serif" font-size="11" text-anchor="start" fill="#222" font-weight="normal">100% dollar volume</text>
+<text x="1045.0" y="497.7" font-family="Arial,sans-serif" font-size="11" text-anchor="end" fill="#222" font-weight="normal">100% gross profitability</text>
+<text x="835.0" y="102.0" font-family="Arial,sans-serif" font-size="11" text-anchor="middle" fill="#222" font-weight="normal">100% low accruals</text>
+<circle cx="782.5" cy="384.8" r="6" fill="#849273" fill-opacity=".82" stroke="#333" stroke-width=".6"><title>F1|dv:0.5,gpa:0.25,accr:0.25|p50_k15_b30_cap20@fwd; Sharpe 0.972; CAGR 19.0%</title></circle>
+<circle cx="782.5" cy="384.8" r="11" fill="none" stroke="#111" stroke-width="2.5"/>
+<text x="794.5" y="373.8" font-family="Arial,sans-serif" font-size="10" text-anchor="start" fill="#222" font-weight="bold">F1 50/25/25</text>
+<circle cx="835.0" cy="354.5" r="6" fill="#8c8c6f" fill-opacity=".82" stroke="#333" stroke-width=".6"><title>F1|dv:1,gpa:1,accr:1|p50_k15_b30_cap20@fwd; Sharpe 0.943; CAGR 18.3%</title></circle>
+<circle cx="887.5" cy="324.2" r="6" fill="#98836a" fill-opacity=".82" stroke="#333" stroke-width=".6"><title>F1|dv:2,gpa:5,accr:5|p50_k15_b30_cap20@fwd; Sharpe 0.896; CAGR 17.3%</title></circle>
+<circle cx="940.0" cy="293.9" r="6" fill="#9f7f68" fill-opacity=".82" stroke="#333" stroke-width=".6"><title>F1|gpa:1,accr:1|p50_k15_b30_cap20@fwd; Sharpe 0.871; CAGR 16.8%</title></circle>
+<circle cx="730.0" cy="415.1" r="6" fill="#809474" fill-opacity=".82" stroke="#333" stroke-width=".6"><title>F1|dv:4,gpa:1,accr:1|p50_k15_b30_cap20@fwd; Sharpe 0.985; CAGR 19.2%</title></circle>
+<circle cx="677.5" cy="445.4" r="6" fill="#859172" fill-opacity=".82" stroke="#333" stroke-width=".6"><title>F1|dv:10,gpa:1,accr:1|p50_k15_b30_cap20@fwd; Sharpe 0.966; CAGR 18.9%</title></circle>
+<circle cx="1045.0" cy="475.7" r="6" fill="#aa7763" fill-opacity=".82" stroke="#333" stroke-width=".6"><title>F1|gpa:1|p50_k15_b30_cap20@fwd; Sharpe 0.832; CAGR 16.0%</title></circle>
+<circle cx="835.0" cy="112.0" r="6" fill="#97856b" fill-opacity=".82" stroke="#333" stroke-width=".6"><title>F1|accr:1|p50_k15_b30_cap20@fwd; Sharpe 0.902; CAGR 17.5%</title></circle>
+<circle cx="992.5" cy="384.8" r="6" fill="#ac7662" fill-opacity=".82" stroke="#333" stroke-width=".6"><title>F1|gpa:3,accr:1|p50_k15_b30_cap20@fwd; Sharpe 0.823; CAGR 15.8%</title></circle>
+<circle cx="887.5" cy="202.9" r="6" fill="#7e9675" fill-opacity=".82" stroke="#333" stroke-width=".6"><title>F1|gpa:1,accr:3|p50_k15_b30_cap20@fwd; Sharpe 0.992; CAGR 19.0%</title></circle>
+<circle cx="975.0" cy="475.7" r="6" fill="#97846b" fill-opacity=".82" stroke="#333" stroke-width=".6"><title>F1|dv:1,gpa:5|p50_k15_b30_cap20@fwd; Sharpe 0.900; CAGR 17.3%</title></circle>
+<circle cx="905.0" cy="475.7" r="6" fill="#8b8d70" fill-opacity=".82" stroke="#333" stroke-width=".6"><title>F1|dv:1,gpa:2|p50_k15_b30_cap20@fwd; Sharpe 0.947; CAGR 18.2%</title></circle>
+<circle cx="765.0" cy="233.2" r="6" fill="#93876d" fill-opacity=".82" stroke="#333" stroke-width=".6"><title>F1|dv:1,accr:2|p50_k15_b30_cap20@fwd; Sharpe 0.917; CAGR 17.7%</title></circle>
+<circle cx="835.0" cy="475.7" r="6" fill="#898e71" fill-opacity=".82" stroke="#333" stroke-width=".6"><title>F1|dv:1,gpa:1|p50_k15_b30_cap20@fwd; Sharpe 0.953; CAGR 18.6%</title></circle>
+<circle cx="730.0" cy="293.9" r="6" fill="#9e8068" fill-opacity=".82" stroke="#333" stroke-width=".6"><title>F1|dv:1,accr:1|p50_k15_b30_cap20@fwd; Sharpe 0.877; CAGR 17.2%</title></circle>
+<circle cx="800.0" cy="172.6" r="6" fill="#af7361" fill-opacity=".82" stroke="#333" stroke-width=".6"><title>F1|dv:1,accr:5|p50_k15_b30_cap20@fwd; Sharpe 0.812; CAGR 15.7%</title></circle>
+<circle cx="765.0" cy="475.7" r="6" fill="#93876c" fill-opacity=".82" stroke="#333" stroke-width=".6"><title>F1|dv:2,gpa:1|p50_k15_b30_cap20@fwd; Sharpe 0.915; CAGR 17.8%</title></circle>
+<circle cx="695.0" cy="354.5" r="6" fill="#91896d" fill-opacity=".82" stroke="#333" stroke-width=".6"><title>F1|dv:2,accr:1|p50_k15_b30_cap20@fwd; Sharpe 0.924; CAGR 18.2%</title></circle>
+<circle cx="695.0" cy="475.7" r="6" fill="#888f71" fill-opacity=".82" stroke="#333" stroke-width=".6"><title>F1|dv:5,gpa:1|p50_k15_b30_cap20@fwd; Sharpe 0.955; CAGR 18.7%</title></circle>
+<circle cx="660.0" cy="415.1" r="6" fill="#8b8d70" fill-opacity=".82" stroke="#333" stroke-width=".6"><title>F1|dv:5,accr:1|p50_k15_b30_cap20@fwd; Sharpe 0.945; CAGR 18.5%</title></circle>
+<path d="M 880.5 195.93266739736606 L 894.5 209.93266739736606 M 880.5 209.93266739736606 L 894.5 195.93266739736606" stroke="#a21caf" stroke-width="2.5"/>
+<text x="633.0" y="523.7" font-family="Arial,sans-serif" font-size="11" text-anchor="start" fill="#7e22ce" font-weight="normal">Best tested Sharpe 0.992; CAGR 19.0%</text>
+<text x="88.0" y="525.0" font-family="Arial,sans-serif" font-size="11" text-anchor="start" fill="#444" font-weight="normal">Each run’s weights sum to 100%; color runs from lower to higher Sharpe. Circle outline marks the F1 50/25/25 mix.</text>
+</svg>

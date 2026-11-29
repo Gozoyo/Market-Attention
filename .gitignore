@@ -9,3 +9,7 @@ daily_net_returns*.csv.gz
 daily_exposure*.csv.gz
 daily_ret_*.csv.gz
 R4_daily_exposure.csv.gz
+
+# Local QuantConnect authentication and project discovery
+.qc-credentials.json
+.qc-projects-cache.json

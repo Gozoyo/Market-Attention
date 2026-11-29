@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="420" viewBox="0 0 920 420">
+<rect width="100%" height="100%" fill="white"/>
+<text x="70" y="28" font-size="19" font-family="Arial">One-month returns by F1 composite-score rank</text>
+<line x1="70" y1="45.0" x2="900" y2="45.0" stroke="#ddd"/>
+<text x="62" y="49.0" text-anchor="end" font-size="11" font-family="Arial">0.14</text>
+<line x1="70" y1="125.0" x2="900" y2="125.0" stroke="#ddd"/>
+<text x="62" y="129.0" text-anchor="end" font-size="11" font-family="Arial">0.07</text>
+<line x1="70" y1="205.0" x2="900" y2="205.0" stroke="#ddd"/>
+<text x="62" y="209.0" text-anchor="end" font-size="11" font-family="Arial">0.01</text>
+<line x1="70" y1="285.0" x2="900" y2="285.0" stroke="#ddd"/>
+<text x="62" y="289.0" text-anchor="end" font-size="11" font-family="Arial">-0.06</text>
+<line x1="70" y1="365.0" x2="900" y2="365.0" stroke="#ddd"/>
+<text x="62" y="369.0" text-anchor="end" font-size="11" font-family="Arial">-0.12</text>
+<text x="70.0" y="385" text-anchor="middle" font-size="11" font-family="Arial">2015-01</text>
+<text x="201.1" y="385" text-anchor="middle" font-size="11" font-family="Arial">2015-10</text>
+<text x="332.1" y="385" text-anchor="middle" font-size="11" font-family="Arial">2016-07</text>
+<text x="463.2" y="385" text-anchor="middle" font-size="11" font-family="Arial">2017-04</text>
+<text x="594.2" y="385" text-anchor="middle" font-size="11" font-family="Arial">2018-01</text>
+<text x="725.3" y="385" text-anchor="middle" font-size="11" font-family="Arial">2018-10</text>
+<text x="856.3" y="385" text-anchor="middle" font-size="11" font-family="Arial">2019-07</text>
+<polyline fill="none" stroke="#2563eb" stroke-width="2" points="70.0,137.2 84.6,252.3 99.1,167.6 113.7,185.5 128.2,228.2 142.8,143.0 157.4,286.9 171.9,224.9 186.5,67.1 201.1,211.3 215.6,219.8 230.2,284.3 244.7,225.4 259.3,150.2 273.9,233.3 288.4,177.2 303.0,222.9 317.5,148.5 332.1,194.6 346.7,202.3 361.2,240.2 375.8,168.6 390.4,176.4 404.9,188.1 419.5,181.8 434.0,199.3 448.6,202.5 463.2,177.6 477.7,204.3 492.3,162.2 506.8,211.9 521.4,178.1 536.0,127.8 550.5,200.7 565.1,194.3 579.6,116.1 594.2,235.3 608.8,250.2 623.3,207.6 637.9,148.6 652.5,230.7 667.0,171.6 681.6,133.2 696.1,207.0 710.7,342.9 725.3,213.8 739.8,327.7 754.4,93.7 768.9,168.2 783.5,149.5 798.1,181.1 812.6,335.3 827.2,110.4 841.8,181.7 856.3,236.9 870.9,197.9 885.4,132.8 900.0,159.8"/>
+<line x1="70" y1="400" x2="92" y2="400" stroke="#2563eb" stroke-width="3"/>
+<text x="98" y="404" font-size="12" font-family="Arial">Score top 15</text>
+<polyline fill="none" stroke="#ef4444" stroke-width="2" points="70.0,146.6 84.6,238.7 99.1,196.3 113.7,213.5 128.2,255.8 142.8,201.5 157.4,292.1 171.9,275.3 186.5,95.9 201.1,222.7 215.6,237.2 230.2,285.1 244.7,211.4 259.3,138.3 273.9,199.1 288.4,207.1 303.0,226.6 317.5,167.7 332.1,208.7 346.7,225.9 361.2,240.7 375.8,169.4 390.4,190.5 404.9,191.4 419.5,152.5 434.0,218.4 448.6,212.7 463.2,215.6 477.7,197.4 492.3,178.1 506.8,220.0 521.4,196.0 536.0,228.3 550.5,177.4 565.1,216.3 579.6,121.0 594.2,272.9 608.8,256.9 623.3,216.0 637.9,173.1 652.5,211.7 667.0,180.5 681.6,185.1 696.1,207.6 710.7,273.0 725.3,192.8 739.8,305.2 754.4,105.7 768.9,179.1 783.5,204.3 798.1,158.1 812.6,281.8 827.2,142.2 841.8,207.2 856.3,232.6 870.9,205.1 885.4,189.6 900.0,169.3"/>
+<line x1="230" y1="400" x2="252" y2="400" stroke="#ef4444" stroke-width="3"/>
+<text x="258" y="404" font-size="12" font-family="Arial">Other eligible</text>
+<text x="16" y="210.0" transform="rotate(-90 16 210.0)" font-size="12" font-family="Arial">Average return</text>
+</svg>

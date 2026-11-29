@@ -1,0 +1,16 @@
+{
+  "projectId": 39649459,
+  "projectName": "ethan2",
+  "source": "/Users/Ethan/Desktop/Algorithmic Trading/math-585-final-en/research/ethan2/short_book/main.py",
+  "sourceSha256": "c63c56a569a13f19a1c90332ebb9380d07c97b733613be2b97a992d7c46c26c1",
+  "fileSha256": {
+    "main.py": "c63c56a569a13f19a1c90332ebb9380d07c97b733613be2b97a992d7c46c26c1",
+    "factor_lib.py": "6c3bef05f8d17c06ebd43f450d3a786260f1e131b5cfe31782be0e3498d2b501"
+  },
+  "parameters": {
+    "stops": "wide"
+  },
+  "backtestName": "Short book stops | 2018-2026 | 3x volatility 5 percent floor",
+  "compileId": "3fc5f7287152c3d8cdb4bccd4e579b81-e7c05a2183a96e5363b6770f184397f3",
+  "backtestId": "39d5b5ce2fa94bf92e70224576c30257"
+}

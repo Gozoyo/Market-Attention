@@ -1,0 +1,55 @@
+{
+  "backtest": {
+    "note": null,
+    "name": "Short weights | profit_equal_30 | 2018-2026",
+    "organizationId": "e3a15592dbe2edf951f72e5646f79de2",
+    "projectId": 39649459,
+    "completed": false,
+    "optimizationId": null,
+    "backtestId": "7308ac8871a259f4d0d7a2a241624fc7",
+    "tradeableDates": 0,
+    "researchGuide": {
+      "minutes": 24,
+      "backtestCount": 37,
+      "parameters": 248
+    },
+    "backtestStart": "2026-11-29 05:33:41",
+    "backtestEnd": "2026-11-29 05:33:41",
+    "created": "2026-11-29 05:33:41",
+    "snapshotId": 40168126,
+    "status": "In Queue...",
+    "error": null,
+    "stacktrace": null,
+    "progress": 0,
+    "hasInitializeError": false,
+    "charts": {
+      "Strategy Equity": {
+        "name": "Strategy Equity"
+      },
+      "Benchmark": {
+        "name": "Benchmark"
+      },
+      "Portfolio Margin": {
+        "name": "Portfolio Margin"
+      },
+      "Assets Sales Volume": {
+        "name": "Assets Sales Volume"
+      }
+    },
+    "parameterSet": {
+      "selection": "profit",
+      "weighting": "equal",
+      "names": "30"
+    },
+    "rollingWindow": null,
+    "runtimeStatistics": {},
+    "statistics": {},
+    "totalPerformance": null,
+    "nodeName": "B2-8 node 3f11328e",
+    "outOfSampleMaxEndDate": null,
+    "outOfSampleDays": null,
+    "analysis": null
+  },
+  "debugging": false,
+  "success": true
+}

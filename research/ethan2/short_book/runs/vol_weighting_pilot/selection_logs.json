@@ -1,0 +1,9 @@
+{
+  "logs": [
+    "2020-01-02 10:00:00 SHORT_SELECT {\"signal\":\"2019-12-31\",\"universe\":8181,\"ranked\":1586,\"gate\":106,\"chosen\":30,\"target_gross\":0.6,\"max_target\":0.03333333333333333,\"effective_names\":26.418747309999116}",
+    "2020-02-03 10:00:00 SHORT_SELECT {\"signal\":\"2020-01-31\",\"universe\":8172,\"ranked\":1577,\"gate\":105,\"chosen\":30,\"target_gross\":0.5999999999999999,\"max_target\":0.03333333333333333,\"effective_names\":27.62607621585789}",
+    "2020-03-02 10:00:00 SHORT_SELECT {\"signal\":\"2020-02-28\",\"universe\":8234,\"ranked\":1664,\"gate\":111,\"chosen\":30,\"target_gross\":0.6000000000000001,\"max_target\":0.03237856511865381,\"effective_names\":28.006833384441112}"
+  ],
+  "length": 3,
+  "success": true
+}

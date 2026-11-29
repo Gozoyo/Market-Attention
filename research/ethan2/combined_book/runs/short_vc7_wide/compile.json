@@ -1,0 +1,20 @@
+{
+  "compileId": "4ae82ded0a72ae066da84708d1d4f77e-946b19aca6c0cd125bc3d34dc2a10da3",
+  "state": "BuildSuccess",
+  "logs": [
+    "Warning round6_study.py Line: 1 Column: 1 - Add 'from AlgorithmImports import *' at the top of the file. Without it, QuantConnect names such as QCAlgorithm and Resolution are undefined when the algorithm loads.",
+    "Warning short_weights.py Line: 1 Column: 1 - Add 'from AlgorithmImports import *' at the top of the file. Without it, QuantConnect names such as QCAlgorithm and Resolution are undefined when the algorithm loads.",
+    "Warning ma_context.py Line: 1 Column: 1 - Add 'from AlgorithmImports import *' at the top of the file. Without it, QuantConnect names such as QCAlgorithm and Resolution are undefined when the algorithm loads.",
+    "Warning qc_extract.py Line: 107 Column: 1 - Use of try/catch is discouraged as it can hide errors leading to unpredictable behavior in your strategy.",
+    "Warning main.py Line: 142 Column: 39 - \"BaseData\" has no attribute \"dollar_volume\"",
+    "Warning main.py Line: 144 Column: 37 - \"BaseData\" has no attribute \"company_reference\"",
+    "Warning main.py Line: 144 Column: 61 - \"BaseData\" has no attribute \"security_reference\"",
+    "Warning main.py Line: 158 Column: 35 - \"BaseData\" has no attribute \"dollar_volume\"; maybe \"dollar_volume: dict[Symbol, float] = {}\"?",
+    "Warning factor_lib.py Line: 1 Column: 1 - Add 'from AlgorithmImports import *' at the top of the file. Without it, QuantConnect names such as QCAlgorithm and Resolution are undefined when the algorithm loads.",
+    "Warning factor_lib.py Line: 93 Column: 63 - Use of getattr is discouraged as it prevents the syntax checker from alerting to type errors. Use typed objects when possible.",
+    "Warning factor_lib.py Line: 91 Column: 1 - Use of try/catch is discouraged as it can hide errors leading to unpredictable behavior in your strategy.",
+    "Warning analyze.py Line: 1 Column: 1 - Add 'from AlgorithmImports import *' at the top of the file. Without it, QuantConnect names such as QCAlgorithm and Resolution are undefined when the algorithm loads.",
+    "Build Request Successful for Project ID: 39649459, with CompileID: 4ae82ded0a72ae066da84708d1d4f77e-946b19aca6c0cd125bc3d34dc2a10da3, Lean Version: 2.5.0.0.18290"
+  ],
+  "success": true
+}

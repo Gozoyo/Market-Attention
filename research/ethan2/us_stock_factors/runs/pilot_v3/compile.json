@@ -1,0 +1,15 @@
+{
+  "compileId": "7ccf48a8fc9bcb73bc97ba244fc1a360-9d58e9dc66a3364f44a9658d6a952ae5",
+  "state": "BuildSuccess",
+  "logs": [
+    "Warning analyze.py Line: 1 Column: 1 - Add 'from AlgorithmImports import *' at the top of the file. Without it, QuantConnect names such as QCAlgorithm and Resolution are undefined when the algorithm loads.",
+    "Warning analyze.py Line: 117 Column: 29 - Incompatible types in assignment (expression has type \"list[Any]\", target has type \"dict_keys[Any, Any]\")",
+    "Warning factor_lib.py Line: 1 Column: 1 - Add 'from AlgorithmImports import *' at the top of the file. Without it, QuantConnect names such as QCAlgorithm and Resolution are undefined when the algorithm loads.",
+    "Warning factor_lib.py Line: 93 Column: 63 - Use of getattr is discouraged as it prevents the syntax checker from alerting to type errors. Use typed objects when possible.",
+    "Warning factor_lib.py Line: 91 Column: 1 - Use of try/catch is discouraged as it can hide errors leading to unpredictable behavior in your strategy.",
+    "Warning main.py Line: 87 Column: 58 - Argument 2 to \"save_bytes\" of \"ObjectStore\" has incompatible type \"bytes\"; expected \"list[int]\"",
+    "Warning main.py Line: 86 Column: 1 - Use of try/catch is discouraged as it can hide errors leading to unpredictable behavior in your strategy.",
+    "Build Request Successful for Project ID: 39649459, with CompileID: 7ccf48a8fc9bcb73bc97ba244fc1a360-9d58e9dc66a3364f44a9658d6a952ae5, Lean Version: 2.5.0.0.18288"
+  ],
+  "success": true
+}

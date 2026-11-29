@@ -1,0 +1,53 @@
+{
+  "backtest": {
+    "note": null,
+    "name": "Bottom-decile negative return audit from archived counts",
+    "organizationId": "e3a15592dbe2edf951f72e5646f79de2",
+    "projectId": 39649459,
+    "completed": false,
+    "optimizationId": null,
+    "backtestId": "34b7e8877320c3cf3ea27c1483b1439f",
+    "tradeableDates": 0,
+    "researchGuide": {
+      "minutes": 13,
+      "backtestCount": 14,
+      "parameters": 88
+    },
+    "backtestStart": "2026-11-29 02:35:28",
+    "backtestEnd": "2026-11-29 02:35:28",
+    "created": "2026-11-29 02:35:28",
+    "snapshotId": 40162889,
+    "status": "In Queue...",
+    "error": null,
+    "stacktrace": null,
+    "progress": 0,
+    "hasInitializeError": false,
+    "charts": {
+      "Strategy Equity": {
+        "name": "Strategy Equity"
+      },
+      "Benchmark": {
+        "name": "Benchmark"
+      },
+      "Portfolio Margin": {
+        "name": "Portfolio Margin"
+      },
+      "Assets Sales Volume": {
+        "name": "Assets Sales Volume"
+      }
+    },
+    "parameterSet": {
+      "source_run": "e17e9adea729f7e91c6a8ed8af3c503c"
+    },
+    "rollingWindow": null,
+    "runtimeStatistics": {},
+    "statistics": {},
+    "totalPerformance": null,
+    "nodeName": "B2-8 node 3f11328e",
+    "outOfSampleMaxEndDate": null,
+    "outOfSampleDays": null,
+    "analysis": null
+  },
+  "debugging": false,
+  "success": true
+}

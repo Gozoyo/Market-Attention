@@ -1,0 +1,10 @@
+{
+  "logs": [
+    "2016-02-11 16:00:00 STUDY_ARTIFACT 39649459/us_stock_factors/0fe0f7925dc5c0040794c206d941525b/per_stock.csv.gz",
+    "2016-02-11 16:00:00 STUDY_ARTIFACT 39649459/us_stock_factors/0fe0f7925dc5c0040794c206d941525b/coverage.csv.gz",
+    "2016-02-11 16:00:00 STUDY_ARTIFACT 39649459/us_stock_factors/0fe0f7925dc5c0040794c206d941525b/downside.csv.gz",
+    "2016-02-11 16:00:00 STUDY_ARTIFACT 39649459/us_stock_factors/0fe0f7925dc5c0040794c206d941525b/audit.json.gz"
+  ],
+  "length": 4,
+  "success": true
+}

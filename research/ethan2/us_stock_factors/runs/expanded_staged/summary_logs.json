@@ -1,0 +1,7 @@
+{
+  "logs": [
+    "2026-11-25 16:00:00 STUDY_AUDIT_SUMMARY {\"counts\": {\"eligible\": 505253, \"universe_rows\": 1249475, \"unclassified\": 582843, \"non_us\": 111482, \"other_exchange\": 32666, \"excluded_exchange_OTCM\": 32666, \"non_common\": 17231, \"complete\": 500566, \"dollar_volume\": 480806, \"mcap\": 495764, \"profitability\": 386859, \"op\": 391853, \"low_accruals\": 467028, \"lev\": 497219, \"evol\": 394699, \"ag\": 468554, \"bm\": 466076, \"ep\": 492785, \"fcfp\": 490748, \"mom\": 452188, \"hi52\": 451951, \"lowvol\": 451762, \"lowbeta\": 451762, \"shy\": 326848, \"sue\": 0, \"rev21\": 490535, \"terminal_unknown\": 2372, \"missing_endpoint\": 2315}, \"sizes\": {\"large\": {\"complete\": 164552, \"missing_endpoint\": 183, \"terminal_unknown\": 518}, \"small\": {\"complete\": 162891, \"missing_endpoint\": 1479, \"terminal_unknown\": 883}, \"mid\": {\"complete\": 163999, \"terminal_unknown\": 942, \"missing_endpoint\": 317}, \"unknown\": {\"complete\": 9124, \"missing_endpoint\": 336, \"terminal_unknown\": 29}}, \"first\": \"2015-01-30\", \"last\": \"2026-10-30\", \"eligible_min\": 3327, \"eligible_max\": 4089, \"up\": 95, \"down\": 46}"
+  ],
+  "length": 1,
+  "success": true
+}

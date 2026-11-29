@@ -1,0 +1,53 @@
+{
+  "backtest": {
+    "note": null,
+    "name": "Short book stops | 2018-2026 | 3x volatility 5 percent floor",
+    "organizationId": "e3a15592dbe2edf951f72e5646f79de2",
+    "projectId": 39649459,
+    "completed": false,
+    "optimizationId": null,
+    "backtestId": "39d5b5ce2fa94bf92e70224576c30257",
+    "tradeableDates": 0,
+    "researchGuide": {
+      "minutes": 23,
+      "backtestCount": 28,
+      "parameters": 213
+    },
+    "backtestStart": "2026-11-29 04:27:19",
+    "backtestEnd": "2026-11-29 04:27:19",
+    "created": "2026-11-29 04:27:19",
+    "snapshotId": 40166306,
+    "status": "In Queue...",
+    "error": null,
+    "stacktrace": null,
+    "progress": 0,
+    "hasInitializeError": false,
+    "charts": {
+      "Strategy Equity": {
+        "name": "Strategy Equity"
+      },
+      "Benchmark": {
+        "name": "Benchmark"
+      },
+      "Portfolio Margin": {
+        "name": "Portfolio Margin"
+      },
+      "Assets Sales Volume": {
+        "name": "Assets Sales Volume"
+      }
+    },
+    "parameterSet": {
+      "stops": "wide"
+    },
+    "rollingWindow": null,
+    "runtimeStatistics": {},
+    "statistics": {},
+    "totalPerformance": null,
+    "nodeName": "B2-8 node 3f11328e",
+    "outOfSampleMaxEndDate": null,
+    "outOfSampleDays": null,
+    "analysis": null
+  },
+  "debugging": false,
+  "success": true
+}

@@ -1,0 +1,17 @@
+{
+  "projectId": 39649459,
+  "projectName": "ethan2",
+  "source": "/Users/Ethan/Desktop/Algorithmic Trading/math-585-final-en/research/ethan2/combined_book/short_vc.py",
+  "sourceSha256": "e65695467e5d5890c8b2ca2efce0e9494934ba2e7562ce1e8df40753535a8a8f",
+  "fileSha256": {
+    "main.py": "e65695467e5d5890c8b2ca2efce0e9494934ba2e7562ce1e8df40753535a8a8f",
+    "factor_lib.py": "6c3bef05f8d17c06ebd43f450d3a786260f1e131b5cfe31782be0e3498d2b501"
+  },
+  "parameters": {
+    "stops": "control",
+    "vol_target": "0.07"
+  },
+  "backtestName": "Short book | 7 percent cap | no stop | 2018-2026",
+  "compileId": "abab78e23b99ea023f0186f96233d800-946b19aca6c0cd125bc3d34dc2a10da3",
+  "backtestId": "a5554eb22b44cd1850b5347744e34120"
+}

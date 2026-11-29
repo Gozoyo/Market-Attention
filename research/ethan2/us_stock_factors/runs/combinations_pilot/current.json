@@ -1,0 +1,82 @@
+{
+  "backtest": {
+    "note": "",
+    "name": "Five paired stock factor combinations 2015 pilot",
+    "organizationId": "e3a15592dbe2edf951f72e5646f79de2",
+    "projectId": 39649459,
+    "completed": false,
+    "optimizationId": null,
+    "backtestId": "e8648132bd6bde8ee7820c70940d33da",
+    "tradeableDates": 919,
+    "researchGuide": {
+      "minutes": 11,
+      "backtestCount": 12,
+      "parameters": 88
+    },
+    "backtestStart": "2012-07-01 00:00:00",
+    "backtestEnd": "2016-02-26 23:59:59",
+    "created": "2026-11-27 19:16:10",
+    "snapshotId": 40097800,
+    "status": "In Progress...",
+    "error": null,
+    "stacktrace": null,
+    "progress": 0.96,
+    "hasInitializeError": false,
+    "charts": {
+      "Strategy Equity": {
+        "name": "Strategy Equity"
+      },
+      "Benchmark": {
+        "name": "Benchmark"
+      },
+      "Portfolio Margin": {
+        "name": "Portfolio Margin"
+      },
+      "Assets Sales Volume": {
+        "name": "Assets Sales Volume"
+      },
+      "Drawdown": {
+        "name": "Drawdown"
+      },
+      "Portfolio Turnover": {
+        "name": "Portfolio Turnover"
+      },
+      "Exposure": {
+        "name": "Exposure"
+      },
+      "Capacity": {
+        "name": "Capacity"
+      }
+    },
+    "parameterSet": {
+      "factor_library": "combinations"
+    },
+    "rollingWindow": null,
+    "runtimeStatistics": {
+      "Equity": "$100,000.00",
+      "Fees": "-$0.00",
+      "Holdings": "$0.00",
+      "Net Profit": "$0.00",
+      "Probabilistic Sharpe Ratio": "0%",
+      "Return": "0.00 %",
+      "Unrealized": "$0.00",
+      "Volume": "$0.00"
+    },
+    "statistics": {},
+    "totalPerformance": null,
+    "nodeName": "B2-8 node 3f11328e",
+    "outOfSampleMaxEndDate": null,
+    "outOfSampleDays": null,
+    "analysis": [],
+    "serverStatistics": {
+      "CPU Usage": "101.0%",
+      "Used RAM (MB)": "3123",
+      "Total RAM (MB)": "8192",
+      "Hostname": "BACKTESTING-com-e8648132bd6bde8ee7820c70940d33da",
+      "LEAN Version": "v2.5.0.0.18288",
+      "Up Time": "0d 00:03:53"
+    }
+  },
+  "success": true,
+  "projectUrl": "https://www.quantconnect.com/project/39649459"
+}

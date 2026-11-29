@@ -1,0 +1,53 @@
+{
+  "backtest": {
+    "note": null,
+    "name": "Short book stops | 2018-2026 | 1 percent v2",
+    "organizationId": "e3a15592dbe2edf951f72e5646f79de2",
+    "projectId": 39649459,
+    "completed": false,
+    "optimizationId": null,
+    "backtestId": "a01dbc8c1f807ea7a7e227f0fa24a35d",
+    "tradeableDates": 0,
+    "researchGuide": {
+      "minutes": 21,
+      "backtestCount": 25,
+      "parameters": 211
+    },
+    "backtestStart": "2026-11-29 03:36:42",
+    "backtestEnd": "2026-11-29 03:36:42",
+    "created": "2026-11-29 03:36:42",
+    "snapshotId": 40164807,
+    "status": "In Queue...",
+    "error": null,
+    "stacktrace": null,
+    "progress": 0,
+    "hasInitializeError": false,
+    "charts": {
+      "Strategy Equity": {
+        "name": "Strategy Equity"
+      },
+      "Benchmark": {
+        "name": "Benchmark"
+      },
+      "Portfolio Margin": {
+        "name": "Portfolio Margin"
+      },
+      "Assets Sales Volume": {
+        "name": "Assets Sales Volume"
+      }
+    },
+    "parameterSet": {
+      "stops": "tight"
+    },
+    "rollingWindow": null,
+    "runtimeStatistics": {},
+    "statistics": {},
+    "totalPerformance": null,
+    "nodeName": "B2-8 node 3f11328e",
+    "outOfSampleMaxEndDate": null,
+    "outOfSampleDays": null,
+    "analysis": null
+  },
+  "debugging": false,
+  "success": true
+}

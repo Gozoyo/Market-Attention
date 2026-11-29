@@ -1,0 +1,16 @@
+{
+  "projectId": 39649459,
+  "projectName": "ethan2",
+  "source": "/Users/Ethan/Desktop/Algorithmic Trading/math-585-final-en/qc/round6_3/main.py",
+  "sourceSha256": "0bf6028a2c4ef8b08d4a05e39a4afcb7cc14810f4bdbec31143d4a9e9b6fa144",
+  "fileSha256": {
+    "main.py": "0bf6028a2c4ef8b08d4a05e39a4afcb7cc14810f4bdbec31143d4a9e9b6fa144",
+    "factor_lib.py": "6c3bef05f8d17c06ebd43f450d3a786260f1e131b5cfe31782be0e3498d2b501"
+  },
+  "parameters": {
+    "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20@fwd"
+  },
+  "backtestName": "F1 forward diagnostics",
+  "compileId": "788d88a008394769b81dabf0c371b8db-ad969b0469878e6b2edc016610a4e46b",
+  "backtestId": "c61b0b609468eb1db3b2150d2db65fdb"
+}

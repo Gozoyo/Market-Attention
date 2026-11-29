@@ -1,0 +1,8 @@
+{
+  "logs": [
+    "2022-10-01 00:00:00 F1_VOL_WINDOW {\"cagr\":-0.248789,\"vol\":0.152332,\"sharpe\":-1.873069,\"max_dd\":0.141029,\"longest_underwater_months\":5.904762,\"daily_vol\":0.009596,\"var95_daily\":0.015896,\"worst_day\":-0.034643,\"window\":\"2020\\u20132026\",\"days\":126,\"avg_gross\":0.443778,\"total_return\":-0.133275}",
+    "2022-10-01 00:00:00 F1_VOL_WINDOW {\"cagr\":-0.248789,\"vol\":0.152332,\"sharpe\":-1.873069,\"max_dd\":0.141029,\"longest_underwater_months\":5.904762,\"daily_vol\":0.009596,\"var95_daily\":0.015896,\"worst_day\":-0.034643,\"window\":\"2022\",\"days\":126,\"avg_gross\":0.443778,\"total_return\":-0.133275}"
+  ],
+  "length": 2,
+  "success": true
+}

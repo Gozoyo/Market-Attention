@@ -1,0 +1,22 @@
+{
+  "logs": [
+    "2026-11-25 16:00:00 STUDY_DOWNSIDE {\"size\":\"all\",\"factor\":\"sue\",\"regime\":\"down\",\"metric\":\"hit\",\"months\":\"0\",\"mean\":\"\",\"lower95\":\"\",\"upper95\":\"\"}",
+    "2026-11-25 16:00:00 STUDY_DOWNSIDE {\"size\":\"all\",\"factor\":\"sue\",\"regime\":\"down\",\"metric\":\"gap\",\"months\":\"0\",\"mean\":\"\",\"lower95\":\"\",\"upper95\":\"\"}",
+    "2026-11-25 16:00:00 STUDY_DOWNSIDE {\"size\":\"all\",\"factor\":\"sue\",\"regime\":\"down\",\"metric\":\"loss\",\"months\":\"0\",\"mean\":\"\",\"lower95\":\"\",\"upper95\":\"\"}",
+    "2026-11-25 16:00:00 STUDY_DOWNSIDE {\"size\":\"all\",\"factor\":\"sue\",\"regime\":\"down\",\"metric\":\"peer_loss\",\"months\":\"0\",\"mean\":\"\",\"lower95\":\"\",\"upper95\":\"\"}",
+    "2026-11-25 16:00:00 STUDY_DOWNSIDE {\"size\":\"all\",\"factor\":\"rev21\",\"regime\":\"all\",\"metric\":\"hit\",\"months\":\"141\",\"mean\":\"0.18094018206360446\",\"lower95\":\"0.17380552325965243\",\"upper95\":\"0.1873975577185497\"}",
+    "2026-11-25 16:00:00 STUDY_DOWNSIDE {\"size\":\"all\",\"factor\":\"rev21\",\"regime\":\"all\",\"metric\":\"gap\",\"months\":\"141\",\"mean\":\"-0.002828234512625299\",\"lower95\":\"-0.00814575884623751\",\"upper95\":\"0.002564980503500097\"}",
+    "2026-11-25 16:00:00 STUDY_DOWNSIDE {\"size\":\"all\",\"factor\":\"rev21\",\"regime\":\"all\",\"metric\":\"loss\",\"months\":\"141\",\"mean\":\"0.5256124763206218\",\"lower95\":\"0.5032280860595424\",\"upper95\":\"0.5489007637728992\"}",
+    "2026-11-25 16:00:00 STUDY_DOWNSIDE {\"size\":\"all\",\"factor\":\"rev21\",\"regime\":\"all\",\"metric\":\"peer_loss\",\"months\":\"141\",\"mean\":\"0.48474736163299537\",\"lower95\":\"0.46226744551715787\",\"upper95\":\"0.5077976079011435\"}",
+    "2026-11-25 16:00:00 STUDY_DOWNSIDE {\"size\":\"all\",\"factor\":\"rev21\",\"regime\":\"up\",\"metric\":\"hit\",\"months\":\"95\",\"mean\":\"0.18481278481621347\",\"lower95\":\"0.17525275355164247\",\"upper95\":\"0.1945616204112331\"}",
+    "2026-11-25 16:00:00 STUDY_DOWNSIDE {\"size\":\"all\",\"factor\":\"rev21\",\"regime\":\"up\",\"metric\":\"gap\",\"months\":\"95\",\"mean\":\"0.001384778306028197\",\"lower95\":\"-0.004136175679168797\",\"upper95\":\"0.0070851839876841\"}",
+    "2026-11-25 16:00:00 STUDY_DOWNSIDE {\"size\":\"all\",\"factor\":\"rev21\",\"regime\":\"up\",\"metric\":\"loss\",\"months\":\"95\",\"mean\":\"0.4511039343848842\",\"lower95\":\"0.42937955105624137\",\"upper95\":\"0.4724588167435163\"}",
+    "2026-11-25 16:00:00 STUDY_DOWNSIDE {\"size\":\"all\",\"factor\":\"rev21\",\"regime\":\"up\",\"metric\":\"peer_loss\",\"months\":\"95\",\"mean\":\"0.39614781755826817\",\"lower95\":\"0.37020382045403044\",\"upper95\":\"0.42146512561886673\"}",
+    "2026-11-25 16:00:00 STUDY_DOWNSIDE {\"size\":\"all\",\"factor\":\"rev21\",\"regime\":\"down\",\"metric\":\"hit\",\"months\":\"46\",\"mean\":\"0.1729424155093032\",\"lower95\":\"0.15852583374183693\",\"upper95\":\"0.18697407798531288\"}",
+    "2026-11-25 16:00:00 STUDY_DOWNSIDE {\"size\":\"all\",\"factor\":\"rev21\",\"regime\":\"down\",\"metric\":\"gap\",\"months\":\"46\",\"mean\":\"-0.01152902185549665\",\"lower95\":\"-0.024369128160776035\",\"upper95\":\"0.00019129252156681946\"}",
+    "2026-11-25 16:00:00 STUDY_DOWNSIDE {\"size\":\"all\",\"factor\":\"rev21\",\"regime\":\"down\",\"metric\":\"loss\",\"months\":\"46\",\"mean\":\"0.6794888129270366\",\"lower95\":\"0.644765811985905\",\"upper95\":\"0.713324221988888\"}",
+    "2026-11-25 16:00:00 STUDY_DOWNSIDE {\"size\":\"all\",\"factor\":\"rev21\",\"regime\":\"down\",\"metric\":\"peer_loss\",\"months\":\"46\",\"mean\":\"0.667724680917758\",\"lower95\":\"0.6282525013636201\",\"upper95\":\"0.7048402615326237\"}"
+  ],
+  "length": 216,
+  "success": true
+}
