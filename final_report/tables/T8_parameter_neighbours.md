@@ -1,0 +1,42 @@
+# Table 8. Parameter neighbours: one parameter moved at a time
+
+**Panel A. Parameters of F1 (reference: F1).**
+
+| Parameter | Value in the reference | Neighbour | Backtest label | 2000–2014: annualised return / Sharpe / max drawdown | 2015–2026 | Full period 2000–2026 | Sharpe minus reference, full period [95% interval] | Sharpe minus reference, 2015–2026 [95% interval] |
+|---|---|---|---|---|---|---|---|---|
+| F1 (reference) | — | — | `F1c` | 3.6% / 0.29 / 51.3% | 18.1% / 1.02 / 22.8% | 9.8% / 0.62 / 51.3% | — | — |
+| Stock pool: the N stocks with the highest average dollar volume are the candidates | 50 | 40 | `NP40` | 3.3% / 0.27 / 50.3% | 17.5% / 0.99 / 24.3% | 9.3% / 0.60 / 50.3% | −0.02 [−0.07, +0.03] | −0.03 [−0.09, +0.03] |
+| Stock pool: the N stocks with the highest average dollar volume are the candidates | 50 | 75 | `NP75` | 4.1% / 0.32 / 47.7% | 16.9% / 0.96 / 23.3% | 9.6% / 0.61 / 47.7% | −0.01 [−0.08, +0.06] | −0.06 [−0.18, +0.06] |
+| Sell buffer: a holding is kept while its composite score ranks in the top N | 30 | 20 | `NB20` | 2.5% / 0.22 / 50.6% | 17.0% / 0.96 / 24.1% | 8.7% / 0.55 / 50.6% | −0.07 [−0.14, 0.00] | −0.05 [−0.18, +0.07] |
+| Sell buffer: a holding is kept while its composite score ranks in the top N | 30 | 45 | `NB45` | 2.7% / 0.23 / 50.1% | 18.5% / 1.05 / 22.8% | 9.4% / 0.60 / 50.1% | −0.02 [−0.09, +0.05] | +0.03 [−0.05, +0.10] |
+| Dollar-volume lookback, trading days | 63 | 42 | `ND42` | 3.5% / 0.28 / 49.8% | 17.7% / 1.00 / 23.7% | 9.5% / 0.61 / 49.8% | −0.01 [−0.06, +0.04] | −0.02 [−0.09, +0.05] |
+| Dollar-volume lookback, trading days | 63 | 126 | `ND126` | 3.9% / 0.31 / 50.0% | 17.4% / 0.98 / 22.8% | 9.7% / 0.61 / 50.0% | −0.01 [−0.05, +0.04] | −0.04 [−0.11, +0.03] |
+| Name cap: maximum weight of one stock | 20% | 15% | `CP15` | not run | 18.7% / 1.05 / 22.0% | not run | not run | +0.03 [−0.01, +0.08] |
+| Name cap: maximum weight of one stock | 20% | 10% | `CP10` | not run | 18.3% / 1.03 / 22.9% | not run | not run | +0.01 [−0.08, +0.11] |
+| Volatility cap: target for the annualised volatility of the basket | 15% | 12.5% | `VT125` | 3.6% / 0.31 / 43.6% | 15.9% / 1.01 / 19.4% | 8.9% / 0.63 / 43.6% | +0.01 [−0.03, +0.04] | 0.00 [−0.06, +0.05] |
+| Volatility cap: target for the annualised volatility of the basket | 15% | 20% | `VT20` | 3.5% / 0.26 / 61.0% | 21.8% / 1.02 / 29.6% | 11.2% / 0.61 / 61.0% | −0.01 [−0.06, +0.04] | +0.01 [−0.06, +0.08] |
+| Mid-month threshold: change in the exposure coefficient that triggers a trade between monthly rebalances | 0.10 | 0.05 | `BD05` | 3.9% / 0.31 / 48.2% | 18.2% / 1.03 / 23.4% | 10.0% / 0.63 / 48.2% | +0.01 [−0.01, +0.04] | +0.01 [−0.03, +0.04] |
+| Mid-month threshold: change in the exposure coefficient that triggers a trade between monthly rebalances | 0.10 | 0.20 | `BD20` | 3.6% / 0.29 / 47.8% | 18.8% / 1.04 / 20.9% | 10.0% / 0.63 / 47.8% | +0.01 [−0.03, +0.05] | +0.02 [−0.04, +0.09] |
+
+**Panel B. Parameters of the credit-spread switch (reference: F2).**
+
+| Parameter | Value in the reference | Neighbour | Backtest label | 2000–2014: annualised return / Sharpe / max drawdown | 2015–2026 | Full period 2000–2026 | Sharpe minus reference, full period [95% interval] | Sharpe minus reference, 2015–2026 [95% interval] |
+|---|---|---|---|---|---|---|---|---|
+| F2 (reference) | — | — | `CR12H` | 3.5% / 0.32 / 36.9% | 15.6% / 1.03 / 18.8% | 8.7% / 0.64 / 36.9% | — | — |
+| Share of the F1 exposure kept while the switch is on | 50% | 75% | `K75` | 3.6% / 0.31 / 44.5% | 16.9% / 1.04 / 20.8% | 9.3% / 0.64 / 44.5% | −0.01 [−0.07, +0.06] | 0.00 [−0.09, +0.09] |
+| Share of the F1 exposure kept while the switch is on | 50% | 25% | `K25` | 3.3% / 0.32 / 28.7% | 14.3% / 0.99 / 16.9% | 8.0% / 0.63 / 28.7% | −0.02 [−0.09, +0.06] | −0.04 [−0.14, +0.06] |
+| Averaging window of the credit spread | 12 months | 6 months | `CR6` | 2.9% / 0.27 / 39.2% | 15.0% / 0.99 / 17.5% | 8.1% / 0.60 / 39.2% | −0.04 [−0.13, +0.05] | −0.04 [−0.19, +0.10] |
+| Averaging window of the credit spread | 12 months | 24 months | `CR24` | 4.9% / 0.43 / 31.7% | 14.2% / 0.96 / 17.5% | 8.9% / 0.67 / 31.7% | +0.02 [−0.07, +0.11] | −0.07 [−0.22, +0.08] |
+
+Notes.
+
+- Each neighbour changes one parameter and leaves everything else unchanged; every row is a set of QuantConnect native backtests run with the same engine as F1 and F2. The neighbours were run to measure sensitivity only: no parameter was changed as a result.
+- Periods and linking as in Table 2 (four separate backtests with a fresh USD 10 million start; linked columns join their daily returns). The CSV file also holds the four separate periods.
+- Sharpe minus reference: difference in Sharpe ratio with a 95% interval from a paired circular block bootstrap of daily excess returns (21-day blocks, 5,000 draws, seed 20261125). An interval that contains zero means the neighbour cannot be told apart from the reference.
+- Full-period Sharpe of the 10 F1 neighbours with a full-period run: 0.55 to 0.63 (F1 0.62); of the 4 switch neighbours: 0.60 to 0.67 (F2 0.64). Across the 16 neighbours and all periods in the CSV file (104 comparisons), the interval excludes zero in 2: sell buffer 20, 2000-01 to 2009-12 (Sharpe difference −0.16, 95% interval −0.28 to −0.05); averaging window 6 months, 2015-01 to 2019-12 (Sharpe difference −0.26, 95% interval −0.52 to −0.06).
+- Name cap: run for 2015–2019 and 2020–2026 only, so the 2000–2014 and full-period cells are "not run". These two rows are compared with the F1 re-run of the same batch (backtest label `B8`, project 40066274; daily returns stored rounded to one basis point), not with the F1 of Table 2.
+- Dollar-volume lookback: the same average dollar volume ranks the pool, enters the composite score and sets the weights, so all three change together.
+- Mid-month threshold: between monthly rebalances the book is re-scaled only when the exposure coefficient, min(1, 15% ÷ basket volatility), has moved by more than the threshold since the last trade.
+- Averaging window: the switch is on when the Baa – 10-year Treasury spread is above its own average over the past 6, 12 or 24 months (182, 365 or 730 calendar days) at the month-end decision; exposure is halved while on, as in F2.
+- Definitions. All figures are computed from the daily closing equity of the backtests. Period return = total return over the window; annualised return = (1 + period return)^(252 / trading days) − 1; Sharpe = annualised mean over standard deviation of daily returns in excess of the daily return of BIL (SPDR 1–3 Month T-Bill ETF; zero before its first trading day, 2007-05-30); maximum drawdown is measured from the running peak of daily equity, the starting value included; drawdown duration = longest run of consecutive trading days below the previous peak, divided by 21; daily volatility = standard deviation of daily returns.
+- Source: QuantConnect native backtests; backtest ids, first 8 characters, in the order 2000–09, 2009–14, 2015–19, 2020–26 (name cap: 2015–19, 2020–26). Pool, sell buffer and lookback: project 39995030, run 2026-11-27. Name cap: project 40066274, run 2026-11-27 UTC. Volatility cap, mid-month threshold, share kept and averaging window: project 39995030, run 2026-11-29 (LEAN 2.5.0.0.18290). B8 (project 40066274): `577cae75`, `a213460e`. BD05 (project 39995030): `83351755`, `46511205`, `377e11df`, `a34e8566`. BD20 (project 39995030): `58195e9c`, `65a0972e`, `4424e0f4`, `c51a5ca9`. CP10 (project 40066274): `679a76f6`, `c0fd0937`. CP15 (project 40066274): `6e659ad2`, `e0ee9c74`. CR12H (project 39995030): `f20bab1c`, `af47ddc1`, `cfb02c4f`, `cfba6d18`. CR24 (project 39995030): `fa43eba4`, `b347b0a3`, `0b09762f`, `fe55d5f6`. CR6 (project 39995030): `8ec359cc`, `c8f060f7`, `9fff837f`, `2ddbddb7`. F1c (project 39995030): `5ef5b941`, `06e06762`, `06ed3576`, `85cf4675`. K25 (project 39995030): `50504271`, `8ea1046d`, `25e0a0bd`, `b14fccd3`. K75 (project 39995030): `9601d90f`, `f790e78e`, `6c20604e`, `6c73a604`. NB20 (project 39995030): `435b0cb5`, `bc02bd70`, `13af17c0`, `837b59a2`. NB45 (project 39995030): `d7f4189c`, `2c233d63`, `19420243`, `6d5af38f`. ND126 (project 39995030): `cd55bbbe`, `c561c76b`, `047986f8`, `15d672d1`. ND42 (project 39995030): `e66759ff`, `c85bf550`, `7483e099`, `b5e0c9a7`. NP40 (project 39995030): `87cf4fc8`, `309905c6`, `64229580`, `7f23f3db`. NP75 (project 39995030): `7d2c6455`, `9cc66220`, `0f5d6b0c`, `c9e28429`. VT125 (project 39995030): `f1cc58ee`, `69f11ba7`, `7b979080`, `cf335aed`. VT20 (project 39995030): `d9f82153`, `91699303`, `229bb48f`, `b9980e6a`.

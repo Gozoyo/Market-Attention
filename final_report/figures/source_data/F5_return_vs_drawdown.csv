@@ -1,0 +1,141 @@
+panel,point,kind,basis,max_drawdown,annualised_return,return_minus_line_pp
+"Full period, 2000–2026",V1,dynamic-exposure rule,locally simulated,0.354804,0.085464,1.906
+"Full period, 2000–2026",V2,dynamic-exposure rule,locally simulated,0.406188,0.089652,1.372
+"Full period, 2000–2026",V3,dynamic-exposure rule,locally simulated,0.445277,0.094683,1.101
+"Full period, 2000–2026",V4,dynamic-exposure rule,locally simulated,0.354638,0.07154,0.517
+"Full period, 2000–2026",V5,dynamic-exposure rule,locally simulated,0.26968,0.057503,0.597
+"Full period, 2000–2026",G1,dynamic-exposure rule,locally simulated,0.3701,0.087178,1.799
+"Full period, 2000–2026",G2,dynamic-exposure rule,locally simulated,0.3701,0.087386,1.82
+"Full period, 2000–2026",G3,dynamic-exposure rule,locally simulated,0.3701,0.093021,2.384
+"Full period, 2000–2026",S1,dynamic-exposure rule,locally simulated,0.433567,0.085311,0.406
+"Full period, 2000–2026",S2,dynamic-exposure rule,locally simulated,0.456386,0.086292,0.031
+"Full period, 2000–2026",S3,dynamic-exposure rule,locally simulated,0.434697,0.081699,0.023
+"Full period, 2000–2026",S4,dynamic-exposure rule,locally simulated,0.416195,0.088948,1.107
+"Full period, 2000–2026",H1,dynamic-exposure rule,locally simulated,0.412491,0.085173,0.801
+"Full period, 2000–2026",H2,dynamic-exposure rule,locally simulated,0.440655,0.084813,0.211
+"Full period, 2000–2026",H3,dynamic-exposure rule,locally simulated,0.388261,0.095958,2.346
+"Full period, 2000–2026",H4,dynamic-exposure rule,locally simulated,0.40961,0.096715,2.012
+"Full period, 2000–2026",H5,dynamic-exposure rule,locally simulated,0.410667,0.099068,2.226
+"Full period, 2000–2026",L1,dynamic-exposure rule,locally simulated,0.272105,0.077035,2.512
+"Full period, 2000–2026",L2,dynamic-exposure rule,locally simulated,0.387703,0.0863,1.391
+"Full period, 2000–2026",L3,dynamic-exposure rule,locally simulated,0.354603,0.0896,2.324
+"Full period, 2000–2026",L4,dynamic-exposure rule,locally simulated,0.320665,0.081349,2.117
+"Full period, 2000–2026",L5,dynamic-exposure rule,locally simulated,0.288171,0.084317,2.985
+"Full period, 2000–2026",L6,dynamic-exposure rule,locally simulated,0.287077,0.082583,2.829
+"Full period, 2000–2026",L7,dynamic-exposure rule,locally simulated,0.297227,0.077265,2.136
+"Full period, 2000–2026",L8,dynamic-exposure rule,locally simulated,0.288645,0.077821,2.328
+"Full period, 2000–2026",L9,dynamic-exposure rule,locally simulated,0.248585,0.078195,3.0
+"Full period, 2000–2026",O1,dynamic-exposure rule,locally simulated,0.3701,0.071594,0.241
+"Full period, 2000–2026",O2,dynamic-exposure rule,locally simulated,0.3701,0.088731,1.955
+"Full period, 2000–2026",O3,dynamic-exposure rule,locally simulated,0.3701,0.066983,-0.22
+"Full period, 2000–2026",O4,dynamic-exposure rule,locally simulated,0.3701,0.09261,2.342
+"Full period, 2000–2026",O5,dynamic-exposure rule,locally simulated,0.3701,0.079605,1.042
+"Full period, 2000–2026",O6,dynamic-exposure rule,locally simulated,0.3701,0.096833,2.765
+"Full period, 2000–2026",O7,dynamic-exposure rule,locally simulated,0.3701,0.073007,0.382
+"Full period, 2000–2026",O8,dynamic-exposure rule,locally simulated,0.3701,0.099068,2.988
+"Full period, 2000–2026",O9,dynamic-exposure rule,locally simulated,0.369983,0.087025,1.786
+"Full period, 2000–2026",O10,dynamic-exposure rule,locally simulated,0.369983,0.101738,3.257
+"Full period, 2000–2026",E1,dynamic-exposure rule,locally simulated,0.416136,0.09849,2.062
+"Full period, 2000–2026",E2,dynamic-exposure rule,locally simulated,0.355486,0.087732,2.121
+"Full period, 2000–2026",SPY,reference,benchmark,0.551666,0.081926,
+"Full period, 2000–2026",F1,reference,native backtest,0.513307,0.097835,-0.0
+"Full period, 2000–2026",F2,reference,native backtest,0.369427,0.086665,1.76
+"Full period, 2000–2026",FX80,constant fraction of F1,native backtest,0.434973,0.081525,0.0
+"Full period, 2000–2026",FX70,constant fraction of F1,native backtest,0.391704,0.073122,0.0
+"Full period, 2000–2026",FX50,constant fraction of F1,native backtest,0.296624,0.0558,0.0
+"Full period, 2000–2026",VT20,exposure setting changed,native backtest,0.610087,0.111695,
+"Full period, 2000–2026",VT125,exposure setting changed,native backtest,0.435735,0.088547,0.686
+"Full period, 2000–2026",K75,exposure setting changed,native backtest,0.445003,0.092617,0.9
+"Full period, 2000–2026",K25,exposure setting changed,native backtest,0.286677,0.080101,2.588
+"Full period, 2000–2026",CR6,exposure setting changed,native backtest,0.392174,0.080835,0.762
+"Full period, 2000–2026",CR24,exposure setting changed,native backtest,0.317146,0.088838,2.93
+"Full period, 2000–2026",CR12V,exposure setting changed,native backtest,0.354666,0.08582,1.945
+"Full period, 2000–2026",QA,other native version,native backtest,0.450712,0.103435,1.863
+"Full period, 2000–2026",QAH,other native version,native backtest,0.324804,0.089139,2.821
+"Full period, 2000–2026",SQ,other native version,native backtest,0.480651,0.102832,1.18
+"Full period, 2000–2026",SQH,other native version,native backtest,0.351156,0.090659,2.492
+"Full period, 2000–2026",U12L,other native version,native backtest,0.401429,0.096209,2.12
+"Full period, 2000–2026",SAHML,other native version,native backtest,0.44358,0.097483,1.417
+"Full period, 2000–2026",TTM,other native version,native backtest,0.510936,0.093367,-0.397
+"Full period, 2000–2026",B40,other native version,native backtest,0.504002,0.097355,0.146
+"Full period, 2000–2026",NP40,other native version,native backtest,0.503394,0.093449,-0.232
+"Full period, 2000–2026",NP75,other native version,native backtest,0.477099,0.095647,0.535
+"Full period, 2000–2026",NB20,other native version,native backtest,0.506104,0.086601,-0.973
+"Full period, 2000–2026",NB45,other native version,native backtest,0.501232,0.09382,-0.15
+"Full period, 2000–2026",ND42,other native version,native backtest,0.498308,0.095408,0.07
+"Full period, 2000–2026",ND126,other native version,native backtest,0.49968,0.096785,0.179
+"Full period, 2000–2026",BD05,other native version,native backtest,0.481562,0.099545,0.832
+"Full period, 2000–2026",BD20,other native version,native backtest,0.478118,0.100407,0.99
+"Full period, 2000–2026",V2-2M,other native version,native backtest,0.238923,0.064069,1.74
+"Full period, 2000–2026",v1.5,other native version,native backtest,0.379704,0.035179,-3.576
+"Full period, 2000–2026",T-bills only (end of the dashed line),reference,BIL series,0.007507,0.01004,0.0
+2015–2026,V1,dynamic-exposure rule,locally simulated,0.187846,0.152238,0.013
+2015–2026,V2,dynamic-exposure rule,locally simulated,0.20101,0.158916,-0.267
+2015–2026,V3,dynamic-exposure rule,locally simulated,0.211663,0.168393,-0.087
+2015–2026,V4,dynamic-exposure rule,locally simulated,0.156585,0.126367,-0.366
+2015–2026,V5,dynamic-exposure rule,locally simulated,0.106171,0.103583,0.839
+2015–2026,G1,dynamic-exposure rule,locally simulated,0.208774,0.149434,-1.775
+2015–2026,G2,dynamic-exposure rule,locally simulated,0.202814,0.15368,-0.921
+2015–2026,G3,dynamic-exposure rule,locally simulated,0.219952,0.15868,-1.655
+2015–2026,S1,dynamic-exposure rule,locally simulated,0.202677,0.160283,-0.251
+2015–2026,S2,dynamic-exposure rule,locally simulated,0.212433,0.166413,-0.34
+2015–2026,S3,dynamic-exposure rule,locally simulated,0.213529,0.152189,-1.841
+2015–2026,S4,dynamic-exposure rule,locally simulated,0.207223,0.162516,-0.355
+2015–2026,H1,dynamic-exposure rule,locally simulated,0.228413,0.148012,-3.331
+2015–2026,H2,dynamic-exposure rule,locally simulated,0.227409,0.156762,-2.384
+2015–2026,H3,dynamic-exposure rule,locally simulated,0.209979,0.155375,-1.267
+2015–2026,H4,dynamic-exposure rule,locally simulated,0.190212,0.168125,1.431
+2015–2026,H5,dynamic-exposure rule,locally simulated,0.190212,0.178156,2.434
+2015–2026,L1,dynamic-exposure rule,locally simulated,0.168024,0.129202,-0.882
+2015–2026,L2,dynamic-exposure rule,locally simulated,0.208088,0.152521,-1.416
+2015–2026,L3,dynamic-exposure rule,locally simulated,0.191895,0.149537,-0.549
+2015–2026,L4,dynamic-exposure rule,locally simulated,0.191895,0.133454,-2.157
+2015–2026,L5,dynamic-exposure rule,locally simulated,0.168024,0.141966,0.394
+2015–2026,L6,dynamic-exposure rule,locally simulated,0.172072,0.133579,-0.731
+2015–2026,L7,dynamic-exposure rule,locally simulated,0.180748,0.133902,-1.313
+2015–2026,L8,dynamic-exposure rule,locally simulated,0.199259,0.130452,-2.988
+2015–2026,L9,dynamic-exposure rule,locally simulated,0.184805,0.124469,-2.545
+2015–2026,O1,dynamic-exposure rule,locally simulated,0.18768,0.147727,-0.426
+2015–2026,O2,dynamic-exposure rule,locally simulated,0.201234,0.159798,-0.195
+2015–2026,O3,dynamic-exposure rule,locally simulated,0.188031,0.147041,-0.52
+2015–2026,O4,dynamic-exposure rule,locally simulated,0.208136,0.164561,-0.216
+2015–2026,O5,dynamic-exposure rule,locally simulated,0.206724,0.151194,-1.451
+2015–2026,O6,dynamic-exposure rule,locally simulated,0.219297,0.169289,-0.547
+2015–2026,O7,dynamic-exposure rule,locally simulated,0.213168,0.155631,-1.471
+2015–2026,O8,dynamic-exposure rule,locally simulated,0.222712,0.174708,-0.251
+2015–2026,O9,dynamic-exposure rule,locally simulated,0.200629,0.153547,-0.777
+2015–2026,O10,dynamic-exposure rule,locally simulated,0.227466,0.176249,-0.439
+2015–2026,E1,dynamic-exposure rule,locally simulated,0.209979,0.163663,-0.438
+2015–2026,E2,dynamic-exposure rule,locally simulated,0.202706,0.155833,-0.698
+2015–2026,SPY,reference,benchmark,0.337173,0.135112,
+2015–2026,F1,reference,native backtest,0.228413,0.181321,-0.0
+2015–2026,F2,reference,native backtest,0.188465,0.156043,0.349
+2015–2026,FX80,constant fraction of F1,native backtest,0.183748,0.149158,-0.0
+2015–2026,FX70,constant fraction of F1,native backtest,0.160863,0.132956,0.0
+2015–2026,FX50,constant fraction of F1,native backtest,0.113393,0.100496,-0.0
+2015–2026,VT20,exposure setting changed,native backtest,0.295574,0.217708,
+2015–2026,VT125,exposure setting changed,native backtest,0.193887,0.159378,0.292
+2015–2026,K75,exposure setting changed,native backtest,0.208337,0.169035,0.217
+2015–2026,K25,exposure setting changed,native backtest,0.168944,0.142548,0.387
+2015–2026,CR6,exposure setting changed,native backtest,0.175244,0.150455,0.732
+2015–2026,CR24,exposure setting changed,native backtest,0.174654,0.14217,-0.055
+2015–2026,CR12V,exposure setting changed,native backtest,0.188967,0.152341,-0.058
+2015–2026,QA,other native version,native backtest,0.215145,0.166751,-0.502
+2015–2026,QAH,other native version,native backtest,0.168473,0.139794,0.145
+2015–2026,SQ,other native version,native backtest,0.247639,0.186028,
+2015–2026,SQH,other native version,native backtest,0.205906,0.16054,-0.457
+2015–2026,U12L,other native version,native backtest,0.228429,0.156926,-2.44
+2015–2026,SAHML,other native version,native backtest,0.228421,0.168023,-1.33
+2015–2026,TTM,other native version,native backtest,0.233052,0.1729,
+2015–2026,B40,other native version,native backtest,0.235001,0.178914,
+2015–2026,NP40,other native version,native backtest,0.242739,0.175101,
+2015–2026,NP75,other native version,native backtest,0.233069,0.168772,
+2015–2026,NB20,other native version,native backtest,0.24111,0.170305,
+2015–2026,NB45,other native version,native backtest,0.227995,0.185461,0.444
+2015–2026,ND42,other native version,native backtest,0.236704,0.177186,
+2015–2026,ND126,other native version,native backtest,0.227573,0.174072,-0.664
+2015–2026,BD05,other native version,native backtest,0.233753,0.181662,
+2015–2026,BD20,other native version,native backtest,0.208702,0.187563,2.044
+2015–2026,V2-2M,other native version,native backtest,0.173403,0.10746,-3.437
+2015–2026,v1.5,other native version,native backtest,0.178725,0.083072,-6.253
+2015–2026,T-bills only (end of the dashed line),reference,BIL series,0.00262,0.019135,-0.0

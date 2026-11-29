@@ -1,0 +1,36 @@
+comparison,period,sharpe_difference,ci_low,ci_high,source
+F1 minus F1 without the volatility cap,2000–2009,0.1876,-0.0984,0.4678,r7_6_results.json
+F1 minus F1 without the volatility cap,Aug 2009–2014,0.0492,-0.1395,0.2497,r7_6_results.json
+F1 minus F1 without the volatility cap,2015–2019,-0.0323,-0.2751,0.2453,r7_6_results.json
+F1 minus F1 without the volatility cap,2020–Oct 2026,0.0893,-0.1737,0.3314,r7_6_results.json
+F1 minus F1 without the volatility cap,Full period,0.1996,0.0352,0.3645,r7_6_results.json
+F1 minus V4.1 (dollar volume only),2000–2009,0.1633,0.0184,0.316,r7_6_results.json
+F1 minus V4.1 (dollar volume only),Aug 2009–2014,0.0259,-0.11,0.1684,r7_6_results.json
+F1 minus V4.1 (dollar volume only),2015–2019,0.0982,-0.0545,0.2507,r7_6_results.json
+F1 minus V4.1 (dollar volume only),2020–Oct 2026,0.0295,-0.1317,0.196,r7_6_results.json
+F1 minus V4.1 (dollar volume only),Full period,0.0716,-0.0062,0.1507,r7_6_results.json
+F1 minus SPY,2000–2009,0.0255,-0.3765,0.4201,r7_6_results.json
+F1 minus SPY,Aug 2009–2014,-0.1662,-0.5861,0.247,r7_6_results.json
+F1 minus SPY,2015–2019,0.2657,-0.1755,0.7052,r7_6_results.json
+F1 minus SPY,2020–Oct 2026,0.3105,-0.2775,0.8243,r7_6_results.json
+F1 minus SPY,Full period,0.1621,-0.0933,0.4082,r7_6_results.json
+F1 minus SPY with the same 15% volatility cap,2000–2009,0.0312,-0.3183,0.3682,r7_6_results.json
+F1 minus SPY with the same 15% volatility cap,Aug 2009–2014,-0.2217,-0.6032,0.1551,r7_6_results.json
+F1 minus SPY with the same 15% volatility cap,2015–2019,0.3159,-0.1072,0.7283,r7_6_results.json
+F1 minus SPY with the same 15% volatility cap,2020–Oct 2026,0.3343,-0.1465,0.7809,r7_6_results.json
+F1 minus SPY with the same 15% volatility cap,Full period,0.1204,-0.0921,0.3252,r7_6_results.json
+F1 minus 50 equally weighted pool stocks with the same cap,2000–2009,-0.0016,-0.2626,0.2536,r7_6_results.json
+F1 minus 50 equally weighted pool stocks with the same cap,Aug 2009–2014,-0.1044,-0.4685,0.2572,r7_6_results.json
+F1 minus 50 equally weighted pool stocks with the same cap,2015–2019,0.3516,-0.0332,0.7391,r7_6_results.json
+F1 minus 50 equally weighted pool stocks with the same cap,2020–Oct 2026,0.3136,-0.1614,0.7596,r7_6_results.json
+F1 minus 50 equally weighted pool stocks with the same cap,Full period,0.1276,-0.0675,0.3065,r7_6_results.json
+F2 minus F1,2000–2009,0.121,,,衰退开关_报告.md section 14
+F2 minus F1,Aug 2009–2014,-0.171,,,衰退开关_报告.md section 14
+F2 minus F1,2015–2019,0.132,,,衰退开关_报告.md section 14
+F2 minus F1,2020–Oct 2026,-0.05,,,衰退开关_报告.md section 14
+F2 minus F1,Full period,0.026,-0.09,0.14,衰退开关_报告.md section 14
+F2 minus SPY,2000–2009,0.1449,-0.2989,0.5927,computed by make_tables_T10plus.py
+F2 minus SPY,Aug 2009–2014,-0.3375,-0.761,0.1008,computed by make_tables_T10plus.py
+F2 minus SPY,2015–2019,0.3985,-0.173,0.9958,computed by make_tables_T10plus.py
+F2 minus SPY,2020–Oct 2026,0.2608,-0.4094,0.872,computed by make_tables_T10plus.py
+F2 minus SPY,Full period,0.1874,-0.1103,0.469,computed by make_tables_T10plus.py

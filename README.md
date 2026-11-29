@@ -2,19 +2,69 @@
 
 Daily-bar backtests. The universe is each day's S&P 500 constituents at that time. Signals use the close of day t and trades fill at the close of day t+1. Parameters are set using only the 2015–2019 training period, and the strategy runs unchanged from 2020 onward.
 
-**The main version is Round 6 F1: among the 50 most-traded large US companies, pick the 15 that are heavily traded, run a profitable business and have cash behind their profits; weight them by dollar volume and cap the portfolio's volatility.**
+**The main version is Round 8 F2: among the 50 most-traded large US companies, pick the 15 that are heavily traded, run a profitable business and have cash behind their profits; weight them by dollar volume and cap the portfolio's volatility (this part is Round 6 F1, unchanged); then hold half as much while the Baa credit spread is above its own one-year average.** The final research report is [final_report/paper.pdf](final_report/paper.pdf).
 
-How the project got here: the main strategy of Rounds 1–3 was Round 3 Version B; Round 4 switched to choosing parameters by rules written in advance; Version 4.1 removed the per-stock switch and moved all numbers to QuantConnect backtests; Round 5 tried, on top of Version 4.1, new signals and portfolio models for the equity sleeve, futures and options hedges, trend sleeves, and a total-volatility target; Round 6 added two quality factors (gross profitability and low accruals) to Version 4.1's stock selection.
+How the project got here: the main strategy of Rounds 1–3 was Round 3 Version B; Round 4 switched to choosing parameters by rules written in advance; Version 4.1 removed the per-stock switch and moved all numbers to QuantConnect backtests; Round 5 tried, on top of Version 4.1, new signals and portfolio models for the equity sleeve, futures and options hedges, trend sleeves, and a total-volatility target; Round 6 added two quality factors (gross profitability and low accruals) to Version 4.1's stock selection. Round 6.2 used the training data to check F1's composite weights and number of holdings. Round 6.3 tried to meet every risk guideline in the course instructions, did not succeed, and left the main version unchanged. Round 7 tested more than 200 further versions on top of F1 (trend lines on single stocks, market trend filters, macro switches and dynamic exposure rules) and kept one rule, the credit-spread switch. Round 8 is the hand-in version: F2 = F1 plus that switch, with the final research report and the delivered code.
 
 ## Working in this repository
 
-`main` holds the Round 6 F1 version, the same as the branch `round6.2`. The tag `round5-final` marks the earlier Round 5 version. Please leave `main` as it is:
+`main` holds the Round 8 version (F2, the final report and the delivered code). The branch `round8` has the same content; `round6.2` and `round6.3` are earlier states, and the tag `round5-final` marks the Round 5 version. Please leave `main` as it is:
 
 1. Create your own branch from `main`.
 2. Add your work there. New files are best. If you change an existing file, say why in the commit message.
 3. Open a pull request when you would like it reviewed or merged into `main`.
 
-## Round 6 F1 (main version)
+## Round 8 F2 (main version)
+
+Round 8 is the version we hand in: the strategy **F2**, the final research report and the code delivered to the professor. F1's rules and parameters are unchanged; F2 adds one rule on top.
+
+- **F1** (Round 6): the selection and volatility-cap rules described in the next section.
+- **F2** = F1 + a credit-spread switch. On the last trading day of each month, compare Moody's Baa corporate yield minus the 10-year Treasury yield (FRED `BAA10Y`) with its own average over the previous 365 days. If it is above that average, every stock weight is multiplied by 0.5 for the following month; otherwise nothing changes. The 50% and the one-year window were written down before the switch's first backtest.
+
+### Where things are
+
+| What | Where |
+|---|---|
+| Final research report | [final_report/paper.pdf](final_report/paper.pdf), `final_report/paper.docx`, `final_report/paper.md` |
+| Tables and figures of the report | `final_report/tables/` (T1–T16, with CSVs and source lines), `final_report/figures/` (F1–F8) |
+| Final presentation | `final_presentation/` |
+| Delivered code (QuantConnect project `R8 F2 Final`, id 40169823) | `round8/code/main.py`, notes in `round8/code/README.md` |
+| Round 8 notes: results, how to reproduce, what changed since Round 7 | `round8/README.md` |
+
+The day-by-day research log of Rounds 7 and 8 (protocols, every attempt including the ones that failed, the independent overfitting audit) is written in Chinese and kept in the Chinese repository. Sections 7 to 9 of the report summarise it in English.
+
+### Scorecard on the six course windows
+
+QuantConnect backtests; each window is a separate backtest that starts on the window's first day with $10 million (period return / Sharpe / max drawdown):
+
+| | In-sample 2015–2019 | OOS A | OOS B | OOS C | Covid stress | Liberation Day stress | Guideline items met (of 16) |
+|---|---|---|---|---|---|---|---|
+| SPY | +72.9% / 0.83 / 19.3% | +15.5% / 2.29 / 5.4% | −20.2% / −1.72 / 21.1% | +5.7% / 0.66 / 4.5% | +2.5% / 0.32 / 33.7% | +6.0% / 0.43 / 18.8% | 10 |
+| F1 | +118.0% / 1.09 / 19.0% | +23.8% / 2.37 / 9.3% | −12.1% / −1.72 / 13.0% | +10.6% / 1.05 / 7.9% | +6.5% / 0.71 / 15.6% | +3.8% / 0.28 / 13.2% | 9 |
+| **F2** | **+104.3% / 1.23 / 14.1%** | **+23.8% / 2.37 / 9.3%** | **−5.9% / −1.73 / 6.3%** | **+10.6% / 1.05 / 7.9%** | **+1.5% / 0.24 / 12.2%** | **−0.2% / −0.26 / 11.0%** | **10** |
+
+All three pass both stress tests (period return above −15%).
+
+Long history (annualised return / Sharpe / max drawdown): from 2000 to October 2026, SPY 8.2% / 0.46 / 55.2%, F1 9.8% / 0.62 / 51.3%, F2 8.7% / 0.64 / 36.9%; from 2015 to October 2026, SPY 13.5% / 0.70 / 33.7%, F1 18.1% / 1.02 / 22.8%, F2 15.6% / 1.03 / 18.8%.
+
+### How to read these numbers
+
+- The switch is a layer of insurance. It buys smaller drawdowns and it costs return: over the full period the maximum drawdown goes from 51.3% to 36.9% and the annual return from 9.8% to 8.7%; since 2015 it costs 2.5 points a year for 4.0 points less drawdown.
+- The 50% reduction and the one-year window were fixed in advance. The choice of the credit spread among three candidate indicators was made after seeing results for 2015 onward, so no period in the data is an out-of-sample test of the switch.
+- Since 2015, F1 held at a constant 80% has about the same drawdown as F2 (18.4% against 18.8%). What F2 adds beyond simply holding less comes from 2000–2002.
+- Over the full period only the effect of the volatility cap is statistically distinguishable (Sharpe difference +0.20, 95% interval +0.04 to +0.36). For F1 against SPY and for F2 against F1 the intervals include zero.
+
+### One correction to earlier numbers
+
+The pandemic-window figures in the Round 6 section below (F1 +11.0% with a 7.3% drawdown) came from backtests that did not build the book in the first month of that window, because the constituent list was not yet available on the window's first day. The engine now builds the book on the first trading day the list is available (4 February 2020). The corrected figures are in the scorecard above (F1 +6.5% with a 15.6% drawdown). No other window changed.
+
+### Reproducing Round 8
+
+1. Open the QuantConnect project `R8 F2 Final` (id 40169823). Its code is `round8/code/main.py`.
+2. Change only the four project parameters, not the code: `start`, `end`, `switch` (`on` = F2, `off` = F1) and `universe` (`sp500`; use `top500` before August 2009). The dates of the six course windows and of the four long periods are in `round8/code/README.md`.
+3. The backtest id, run date and LEAN version behind each table of the report are in Appendix D of the report and in `final_report/tables/native_runs_used.csv`.
+
+## Round 6 F1 (the selection and volatility-cap layers of F2; main version until Round 8)
 
 The protocol was written before the round's backtests ([18](docs/18_round6_protocol.md)), and the full report is in [19](docs/19_round6_report_F1.md). All numbers come from QuantConnect backtests on QC data, with $10 million starting capital and 10 bp per side.
 
@@ -134,6 +184,58 @@ Half-year windows (each a separate backtest starting from cash; period return / 
 - **Data:** `results_round6/`, with every backtest's ID and statistics.
 - **Limitations:** the gain is modest (0.08 more training Sharpe, p = 0.06); the 2000–09 drawdown is still about 50%.
 
+## Round 6.2: are the weights robust, and how many stocks to hold
+
+Two checks made after the group meeting. They touch only the composite-score weights and the number of holdings; risk control is unchanged. The protocol was written before the monthly data were pulled ([20](docs/20_round62_protocol.md)); the full report is [21](docs/21_round62_report.md). F1 is still the main version.
+
+**Weights.** Instead of fixing 1/2, 1/4, 1/4 in advance, let the training data estimate them:
+
+- Weighting each factor by its past predictive power (IC) gives 0.35 / 0.35 / 0.30, close to equal weights. The estimate is imprecise: resampling the 58 months 10,000 times, the dollar-volume weight falls between 0.17 and 0.52 in 68% of resamples.
+- F1's 1/2, 1/4, 1/4 is inside that range, so the data cannot reject it and cannot say whether it or equal weights is better; Version 4.1 (dollar volume only) is outside the range.
+- Backtested on QC, the learned weights reach a training-period Sharpe of 1.119, which is 0.025 above F1's 1.094 and short of the 0.05 fixed in advance. F1's weights stay.
+
+![Figure 17](figures/fig17_round62_weight_cloud.png)
+
+**Holdings.** Same weights, with 5, 10, 15 or 20 holdings and a buffer of twice that number. CAGR / Sharpe / maximum drawdown:
+
+| Holdings | 2015–19 training | 2009-08 to 2014-12 | 2000–09 | Effective holdings in training |
+|---|---|---|---|---|
+| 5 | 15.2% / 0.946 / 21.4% | 15.9% / 1.097 / 14.4% | 1.4% / 0.139 / 40.4% | 5.0 |
+| 10 | 18.4% / 1.148 / 19.0% | 15.3% / 1.064 / 12.8% | 0.4% / 0.070 / 47.7% | 7.7 |
+| 15 (main version) | 17.0% / 1.094 / 19.0% | 12.6% / 0.894 / 16.4% | 0.0% / 0.049 / 49.8% | 10.2 |
+| 20 | 14.9% / 1.015 / 18.8% | 12.4% / 0.896 / 17.8% | −1.1% / −0.027 / 50.9% | 12.4 |
+
+- With 10 holdings the training-period Sharpe is 0.054 above 15 holdings (the threshold fixed in advance is 0.05), and both veto periods are passed, so by the protocol's rule it meets the condition for replacing 15.
+- That change has not been made: the main version still holds 15, and the 10-holding version has not been run from 2020 onward. The training-period edge is only 0.004 over the threshold, and that number was known before the protocol was written; see Sections 6 and 8 of the report.
+- 5 holdings is the best in the two veto periods and the worst in training; 20 holdings earns less with no meaningfully smaller drawdown.
+
+**The risk-management suggestions.** Volatility targeting, stops, market regimes, defensive assets, options hedging and leverage were all tested in some form in Round 5; Section 7 of the report maps each to the results. Not yet tested: cutting exposure on the portfolio's own drawdown, and identifying regimes with a statistical model.
+
+- **Code:** `code/round62_weights.py`, `code/round62_figures.py`, `code/round62_backtests.py`; the monthly panel is exported by `qc/round6_2/factor_ic_panel.py`. The strategy engine is still `qc/round6/main.py`; weights and the number of holdings are set through the `run` parameter.
+- **QC projects:** 39374479 (monthly panel), 39074713 (training and veto periods), 39344361 (2020 onward).
+- **Data:** `results_round6_2/`; `backtests.json` holds each backtest's parameters, ID and statistics.
+
+## Round 6.3 (an attempt, not adopted): checking against the course guidelines
+
+The main version is still Round 6 F1. This was an attempt to meet every risk guideline in the course's final-project instructions (in each evaluation period: maximum drawdown < 10%, drawdown duration < 4 months, Sharpe ≥ 0.6, daily volatility < 1%). The full record is in [22](docs/22_round63_attempt.md). The instructions say these are not hard limits.
+
+Period return / Sharpe / maximum drawdown / drawdown duration in months; items in **bold** miss the guideline:
+
+| | Training 2015–2019 | A: 2024-01 to 07 | B: 2022-04 to 10 | C: 2026-05 to 11 |
+|---|---|---|---|---|
+| F1 (15% volatility cap) | +118.7% / 1.09 / **19.0%** / **14.0** | +23.8% / 2.37 / 9.3% / 2.6 | −12.1% / **−1.72** / **13.0%** / **5.9** | +10.7% / 1.05 / 7.9% / 2.4 |
+| Volatility cap lowered to 7% | +47.4% / 0.89 / 9.9% / **14.7** | +13.0% / 2.60 / 3.4% / 1.1 | −5.6% / **−1.78** / 5.9% / **5.9** | +5.2% / 0.86 / 3.6% / 2.4 |
+| 8% cap + moving-average filter + short 30% SPY below the average | +24.8% / **0.45** / **16.3%** / **21.2** | not run | +3.6% / 0.83 / 4.7% / 3.2 | not run |
+
+- F1 as it is meets 9 of the 16 items (daily volatility, not shown in the table, is slightly above 1% in A and C).
+- A 7% volatility cap brings the drawdown under 10% in all four periods; the cost is a training-period CAGR of about 8% instead of about 17%.
+- A short-SPY hedge makes the 2022 period pass all four items, but the same rule makes the training period miss on both Sharpe and drawdown.
+- No variant meets all the requirements, so the main version is unchanged.
+
+- **Code:** `qc/round6_3/main.py` (the Round 6 engine plus the options `vc`, `mf200` and `hs`), `qc/round6_3/cash_series.py`.
+- **QC projects:** 39410093 (engine), 38861789 (Round 5 trend sleeve), 39411642 (cash return).
+- **Data:** `results_round6_3/backtests.md`, the parameters and IDs of 117 backtests.
+
 ## Round 5
 
 Round 5 tried four kinds of improvement on top of Version 4.1, using the course's momentum, portfolio models, futures and options. The rules for each were written before it ran ([16](docs/16_round5_execution_protocol.md)), the full report is in [17](docs/17_round5_report.md), and all numbers come from QuantConnect backtests.
@@ -211,6 +313,9 @@ The Sharpe here is net of the T-bill rate.
 
 | File | Content |
 |---|---|
+| [22_round63_attempt.md](docs/22_round63_attempt.md) | Round 6.3 (an attempt, not adopted): checking against the course's final-project guidelines with a lower volatility cap, a moving-average filter with a trend sleeve, and a short-SPY hedge |
+| [21_round62_report.md](docs/21_round62_report.md) | Round 6.2 report: three ways of backing out the composite weights, backtests of the learned weights, the holdings-count experiment, and how the group's risk-management suggestions map to Round 5 |
+| [20_round62_protocol.md](docs/20_round62_protocol.md) | Round 6.2 protocol, written before the training-period monthly data were pulled |
 | [19_round6_report_F1.md](docs/19_round6_report_F1.md) | Round 6 report: F1's theory, monthly process, factor admission, five construction forms, permutation test, weight grid, veto periods, results from 2020 onward |
 | [18_round6_protocol.md](docs/18_round6_protocol.md) | Round 6 protocol, written before the round's backtests |
 | [17_round5_report.md](docs/17_round5_report.md) | Full Round 5 report: equity sleeve, risk tools, shorting tools, trend sleeve, total-volatility target, final version |
@@ -270,6 +375,7 @@ code/                 Engine and strategies (pure Python: numpy, pandas, duckdb,
   build_round5_viz.py Builds the interactive chart figures/round5_vol_target.html (template round5_viz_template.html)
   round6_weight_grid_build.py, round6_weight_grid_plot.py  Round 6 weight grid: summary and chart
   round6_forward_report.py  Round 6 results from 2020 onward: tables and charts
+  round62_weights.py, round62_figures.py, round62_backtests.py  Round 6.2: weights, figures 17–18, backtest tables and figure 19
   vast_*.sh           Scripts for the full cloud runs
 results/              Round 1 results (summary.csv, turnover.csv, tables/)
 results_innovation/   Round 2 buffer experiment results
@@ -290,6 +396,11 @@ qc/round6/            Round 6 QuantConnect code: main.py (F1 and the other const
                       factor_lib.py (the 18 factors), factor_ic.py (factor IC), permutation.py (permutation test)
 results_round6/       Round 6 results: factor_admission.md, backtests.txt (all training and veto backtests), perm_F1.json,
                       weight_grid* (weight grid), forward* (2020 onward), all_monthly.json, benchmarks.txt (SPY, QQQ)
+qc/round6_2/          Round 6.2: factor_ic_panel.py (the factor-IC project plus one log line; exports the training-period monthly panel)
+results_round6_2/     Round 6.2 results: monthly panel, weights.json (weights, bootstrap, cross-validation), backtests.json (parameters,
+                      ID and statistics of every backtest), tables_en.md, monthly_pairs_vs_F1.json (month-by-month comparisons)
+qc/round6_3/          Round 6.3 (attempt): main.py (the Round 6 engine plus volatility-cap, moving-average-filter and short-SPY options), cash_series.py
+results_round6_3/     Round 6.3 (attempt): backtests.md (parameters and ID of every backtest)
 ```
 
 Trade-by-trade fills (`fills/`), daily return matrices and the Round 4 grid's daily returns (about 100 MB) are not in the repository. The commands below regenerate them.
@@ -342,6 +453,15 @@ cd code
 python -B round6_weight_grid_build.py
 python -B round6_weight_grid_plot.py
 python -B round6_forward_report.py
+```
+
+Round 6.2: put `qc/round6_2/factor_ic_panel.py` (as main.py) and `qc/round6/factor_lib.py` in one QC project, set the parameter `run` to `ic@IS`, and save the log lines that start with `R62P` as the panel file. Backtests of the learned weights and of each holdings count use the Round 6 engine with a different `run` parameter; their statistics are collected in `results_round6_2/backtests.json`. Then:
+
+```bash
+cd code
+python -B round62_weights.py ../results_round6_2/panel_IS_qc39374479_371bfea6.jsonl ../results_round6_2
+python -B round62_figures.py ../results_round6_2 ../figures --lang en --stem-a fig17_round62_weight_cloud --stem-b fig18_round62_shrinkage_cv
+python -B round62_backtests.py ../results_round6_2 ../figures --lang en
 ```
 
 ## How to read the result files
