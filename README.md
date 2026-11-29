@@ -2,19 +2,68 @@
 
 Daily-bar backtests. The universe is each day's S&P 500 constituents at that time. Signals use the close of day t and trades fill at the close of day t+1. Parameters are set using only the 2015–2019 training period, and the strategy runs unchanged from 2020 onward.
 
-**The main version is Round 6 F1: among the 50 most-traded large US companies, pick the 15 that are heavily traded, run a profitable business and have cash behind their profits; weight them by dollar volume and cap the portfolio's volatility.**
+**The main version is Round 8 F2: among the 50 most-traded large US companies, pick the 15 that are heavily traded, run a profitable business and have cash behind their profits; weight them by dollar volume and cap the portfolio's volatility (this part is Round 6 F1, unchanged); then hold half as much while the Baa credit spread is above its own one-year average.** The final research report is [final_report/paper.pdf](final_report/paper.pdf).
 
-How the project got here: the main strategy of Rounds 1–3 was Round 3 Version B; Round 4 switched to choosing parameters by rules written in advance; Version 4.1 removed the per-stock switch and moved all numbers to QuantConnect backtests; Round 5 tried, on top of Version 4.1, new signals and portfolio models for the equity sleeve, futures and options hedges, trend sleeves, and a total-volatility target; Round 6 added two quality factors (gross profitability and low accruals) to Version 4.1's stock selection. Round 6.2 used the training data to check F1's composite weights and number of holdings. Round 6.3 tried to meet every risk guideline in the course instructions, did not succeed, and left the main version unchanged.
+How the project got here: the main strategy of Rounds 1–3 was Round 3 Version B; Round 4 switched to choosing parameters by rules written in advance; Version 4.1 removed the per-stock switch and moved all numbers to QuantConnect backtests; Round 5 tried, on top of Version 4.1, new signals and portfolio models for the equity sleeve, futures and options hedges, trend sleeves, and a total-volatility target; Round 6 added two quality factors (gross profitability and low accruals) to Version 4.1's stock selection. Round 6.2 used the training data to check F1's composite weights and number of holdings. Round 6.3 tried to meet every risk guideline in the course instructions, did not succeed, and left the main version unchanged. Round 7 tested more than 200 further versions on top of F1 (trend lines on single stocks, market trend filters, macro switches and dynamic exposure rules) and kept one rule, the credit-spread switch. Round 8 is the hand-in version: F2 = F1 plus that switch, with the final research report and the delivered code.
 
 ## Working in this repository
 
-`main` holds the Round 6 F1 version. The branch `round6.2` adds the Round 6.2 checks on top of it. The tag `round5-final` marks the earlier Round 5 version. Please leave `main` as it is:
+`main` holds the Round 8 version (F2, the final report and the delivered code). The branch `round8` has the same content; `round6.2` and `round6.3` are earlier states, and the tag `round5-final` marks the Round 5 version. Please leave `main` as it is:
 
 1. Create your own branch from `main`.
 2. Add your work there. New files are best. If you change an existing file, say why in the commit message.
 3. Open a pull request when you would like it reviewed or merged into `main`.
 
-## Round 6 F1 (main version)
+## Round 8 F2 (main version)
+
+Round 8 is the version we hand in: the strategy **F2**, the final research report and the code delivered to the professor. F1's rules and parameters are unchanged; F2 adds one rule on top.
+
+- **F1** (Round 6): the selection and volatility-cap rules described in the next section.
+- **F2** = F1 + a credit-spread switch. On the last trading day of each month, compare Moody's Baa corporate yield minus the 10-year Treasury yield (FRED `BAA10Y`) with its own average over the previous 365 days. If it is above that average, every stock weight is multiplied by 0.5 for the following month; otherwise nothing changes. The 50% and the one-year window were written down before the switch's first backtest.
+
+### Where things are
+
+| What | Where |
+|---|---|
+| Final research report | [final_report/paper.pdf](final_report/paper.pdf), `final_report/paper.docx`, `final_report/paper.md` |
+| Tables and figures of the report | `final_report/tables/` (T1–T16, with CSVs and source lines), `final_report/figures/` (F1–F8) |
+| Delivered code (QuantConnect project `R8 F2 Final`, id 40169823) | `round8/code/main.py`, notes in `round8/code/README.md` |
+| Round 8 notes: results, how to reproduce, what changed since Round 7 | `round8/README.md` |
+
+The day-by-day research log of Rounds 7 and 8 (protocols, every attempt including the ones that failed, the independent overfitting audit) is written in Chinese and kept in the Chinese repository. Sections 7 to 9 of the report summarise it in English.
+
+### Scorecard on the six course windows
+
+QuantConnect backtests; each window is a separate backtest that starts on the window's first day with $10 million (period return / Sharpe / max drawdown):
+
+| | In-sample 2015–2019 | OOS A | OOS B | OOS C | Covid stress | Liberation Day stress | Guideline items met (of 16) |
+|---|---|---|---|---|---|---|---|
+| SPY | +72.9% / 0.83 / 19.3% | +15.5% / 2.29 / 5.4% | −20.2% / −1.72 / 21.1% | +5.7% / 0.66 / 4.5% | +2.5% / 0.32 / 33.7% | +6.0% / 0.43 / 18.8% | 10 |
+| F1 | +118.0% / 1.09 / 19.0% | +23.8% / 2.37 / 9.3% | −12.1% / −1.72 / 13.0% | +10.6% / 1.05 / 7.9% | +6.5% / 0.71 / 15.6% | +3.8% / 0.28 / 13.2% | 9 |
+| **F2** | **+104.3% / 1.23 / 14.1%** | **+23.8% / 2.37 / 9.3%** | **−5.9% / −1.73 / 6.3%** | **+10.6% / 1.05 / 7.9%** | **+1.5% / 0.24 / 12.2%** | **−0.2% / −0.26 / 11.0%** | **10** |
+
+All three pass both stress tests (period return above −15%).
+
+Long history (annualised return / Sharpe / max drawdown): from 2000 to October 2026, SPY 8.2% / 0.46 / 55.2%, F1 9.8% / 0.62 / 51.3%, F2 8.7% / 0.64 / 36.9%; from 2015 to October 2026, SPY 13.5% / 0.70 / 33.7%, F1 18.1% / 1.02 / 22.8%, F2 15.6% / 1.03 / 18.8%.
+
+### How to read these numbers
+
+- The switch is a layer of insurance. It buys smaller drawdowns and it costs return: over the full period the maximum drawdown goes from 51.3% to 36.9% and the annual return from 9.8% to 8.7%; since 2015 it costs 2.5 points a year for 4.0 points less drawdown.
+- The 50% reduction and the one-year window were fixed in advance. The choice of the credit spread among three candidate indicators was made after seeing results for 2015 onward, so no period in the data is an out-of-sample test of the switch.
+- Since 2015, F1 held at a constant 80% has about the same drawdown as F2 (18.4% against 18.8%). What F2 adds beyond simply holding less comes from 2000–2002.
+- Over the full period only the effect of the volatility cap is statistically distinguishable (Sharpe difference +0.20, 95% interval +0.04 to +0.36). For F1 against SPY and for F2 against F1 the intervals include zero.
+
+### One correction to earlier numbers
+
+The pandemic-window figures in the Round 6 section below (F1 +11.0% with a 7.3% drawdown) came from backtests that did not build the book in the first month of that window, because the constituent list was not yet available on the window's first day. The engine now builds the book on the first trading day the list is available (4 February 2020). The corrected figures are in the scorecard above (F1 +6.5% with a 15.6% drawdown). No other window changed.
+
+### Reproducing Round 8
+
+1. Open the QuantConnect project `R8 F2 Final` (id 40169823). Its code is `round8/code/main.py`.
+2. Change only the four project parameters, not the code: `start`, `end`, `switch` (`on` = F2, `off` = F1) and `universe` (`sp500`; use `top500` before August 2009). The dates of the six course windows and of the four long periods are in `round8/code/README.md`.
+3. The backtest id, run date and LEAN version behind each table of the report are in Appendix D of the report and in `final_report/tables/native_runs_used.csv`.
+
+## Round 6 F1 (the selection and volatility-cap layers of F2; main version until Round 8)
 
 The protocol was written before the round's backtests ([18](docs/18_round6_protocol.md)), and the full report is in [19](docs/19_round6_report_F1.md). All numbers come from QuantConnect backtests on QC data, with $10 million starting capital and 10 bp per side.
 
