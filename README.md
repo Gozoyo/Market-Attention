@@ -1,18 +1,82 @@
 # Math 585 final project: rotation among the most-traded S&P 500 large caps
 
+## F1.5 — F1 Short Overlay
+
+The stock study tested next-month returns across 141 months of historical U.S. listings. Low earnings yield and weak gross profitability had the clearest downside results. The follow-up traded them in a 30-name short book, tested stops and volatility targets, and combined the short sleeve with F1. The [full report](docs/23_us_stock_factors_and_short_overlay.md) records the reasoning, stock-level correlations, and results.
+
+**F1.5** is the fixed 50/50 version with standard F1 longs at a 15% volatility target and 30 inverse-volatility-weighted shorts at a 7% target, without a stop-loss.
+
+| Category won | Strategy | Annualized return | Sharpe above BIL | Max drawdown |
+|---|---|---:|---:|---:|
+| Best combined Sharpe | **F1.5**, fixed 50/50, 15% long / 7% inverse-volatility short | 9.51% | **0.956** | 8.45% |
+| Highest combined return | 12-month SPY split, 15% long / 7% original equal-weight short | **12.54%** | 0.878 | 12.31% |
+| Smallest drawdown, including standalone baselines | Fixed 50/50, 7% long / 7% original equal-weight short | 5.60% | 0.634 | **4.37%** |
+| Highest Sharpe including standalone baselines | F1 long only, 7% target | 10.34% | **0.966** | 9.91% |
+| Highest return including standalone baselines | F1 long only, 15% target | **18.23%** | 0.956 | 22.59% |
+
+The three combined leaders use no stop-loss. F1.5 earned **9.51% annualized** with an **8.45% maximum drawdown**. The allocation results replay separate QuantConnect sleeves. The [backtest ledger](results_short_overlay/backtests.md) records the cloud runs, their parameters and IDs.
+
+The [course-window comparison](results_short_overlay/guidelines.md) applies the required dates to these three overlays and lists the archived standalone F1 results. All three overlays met both stress-return thresholds. They missed the Sharpe and recovery-duration thresholds in the 2022 window.
+
+## Project background
+
 Daily-bar backtests. The universe is each day's S&P 500 constituents at that time. Signals use the close of day t and trades fill at the close of day t+1. Parameters are set using only the 2015–2019 training period, and the strategy runs unchanged from 2020 onward.
 
 **The main version is Round 6 F1: among the 50 most-traded large US companies, pick the 15 that are heavily traded, run a profitable business and have cash behind their profits; weight them by dollar volume and cap the portfolio's volatility.**
 
 How the project got here: the main strategy of Rounds 1–3 was Round 3 Version B; Round 4 switched to choosing parameters by rules written in advance; Version 4.1 removed the per-stock switch and moved all numbers to QuantConnect backtests; Round 5 tried, on top of Version 4.1, new signals and portfolio models for the equity sleeve, futures and options hedges, trend sleeves, and a total-volatility target; Round 6 added two quality factors (gross profitability and low accruals) to Version 4.1's stock selection. Round 6.2 used the training data to check F1's composite weights and number of holdings. Round 6.3 tried to meet every risk guideline in the course instructions, did not succeed, and left the main version unchanged.
 
-## Working in this repository
+## Round 6.3 (an attempt, not adopted): checking against the course guidelines
 
-`main` holds the Round 6 F1 version. The branch `round6.2` adds the Round 6.2 checks on top of it. The tag `round5-final` marks the earlier Round 5 version. Please leave `main` as it is:
+The main version is still Round 6 F1. This was an attempt to meet every risk guideline in the course's final-project instructions (in each evaluation period: maximum drawdown < 10%, drawdown duration < 4 months, Sharpe ≥ 0.6, daily volatility < 1%). The full record is in [22](docs/22_round63_attempt.md). The instructions say these are not hard limits.
 
-1. Create your own branch from `main`.
-2. Add your work there. New files are best. If you change an existing file, say why in the commit message.
-3. Open a pull request when you would like it reviewed or merged into `main`.
+Period return / Sharpe / maximum drawdown / drawdown duration in months; items in **bold** miss the guideline:
+
+| | Training 2015–2019 | A: 2024-01 to 07 | B: 2022-04 to 10 | C: 2026-05 to 11 |
+|---|---|---|---|---|
+| F1 (15% volatility cap) | +118.7% / 1.09 / **19.0%** / **14.0** | +23.8% / 2.37 / 9.3% / 2.6 | −12.1% / **−1.72** / **13.0%** / **5.9** | +10.7% / 1.05 / 7.9% / 2.4 |
+| Volatility cap lowered to 7% | +47.4% / 0.89 / 9.9% / **14.7** | +13.0% / 2.60 / 3.4% / 1.1 | −5.6% / **−1.78** / 5.9% / **5.9** | +5.2% / 0.86 / 3.6% / 2.4 |
+| 8% cap + moving-average filter + short 30% SPY below the average | +24.8% / **0.45** / **16.3%** / **21.2** | not run | +3.6% / 0.83 / 4.7% / 3.2 | not run |
+
+- F1 as it is meets 9 of the 16 items (daily volatility, not shown in the table, is slightly above 1% in A and C).
+- A 7% volatility cap brings the drawdown under 10% in all four periods; the cost is a training-period CAGR of about 8% instead of about 17%.
+- A short-SPY hedge makes the 2022 period pass all four items, but the same rule makes the training period miss on both Sharpe and drawdown.
+- No variant meets all the requirements, so the main version is unchanged.
+
+- **Code:** `qc/round6_3/main.py` (the Round 6 engine plus the options `vc`, `mf200` and `hs`), `qc/round6_3/cash_series.py`.
+- **QC projects:** 39410093 (engine), 38861789 (Round 5 trend sleeve), 39411642 (cash return).
+- **Data:** `results_round6_3/backtests.md`, the parameters and IDs of 117 backtests.
+
+## Round 6.2: are the weights robust, and how many stocks to hold
+
+Two checks made after the group meeting. They touch only the composite-score weights and the number of holdings; risk control is unchanged. The protocol was written before the monthly data were pulled ([20](docs/20_round62_protocol.md)); the full report is [21](docs/21_round62_report.md). F1 is still the main version.
+
+**Weights.** Instead of fixing 1/2, 1/4, 1/4 in advance, let the training data estimate them:
+
+- Weighting each factor by its past predictive power (IC) gives 0.35 / 0.35 / 0.30, close to equal weights. The estimate is imprecise: resampling the 58 months 10,000 times, the dollar-volume weight falls between 0.17 and 0.52 in 68% of resamples.
+- F1's 1/2, 1/4, 1/4 is inside that range, so the data cannot reject it and cannot say whether it or equal weights is better; Version 4.1 (dollar volume only) is outside the range.
+- Backtested on QC, the learned weights reach a training-period Sharpe of 1.119, which is 0.025 above F1's 1.094 and short of the 0.05 fixed in advance. F1's weights stay.
+
+![Figure 17](figures/fig17_round62_weight_cloud.png)
+
+**Holdings.** Same weights, with 5, 10, 15 or 20 holdings and a buffer of twice that number. CAGR / Sharpe / maximum drawdown:
+
+| Holdings | 2015–19 training | 2009-08 to 2014-12 | 2000–09 | Effective holdings in training |
+|---|---|---|---|---|
+| 5 | 15.2% / 0.946 / 21.4% | 15.9% / 1.097 / 14.4% | 1.4% / 0.139 / 40.4% | 5.0 |
+| 10 | 18.4% / 1.148 / 19.0% | 15.3% / 1.064 / 12.8% | 0.4% / 0.070 / 47.7% | 7.7 |
+| 15 (main version) | 17.0% / 1.094 / 19.0% | 12.6% / 0.894 / 16.4% | 0.0% / 0.049 / 49.8% | 10.2 |
+| 20 | 14.9% / 1.015 / 18.8% | 12.4% / 0.896 / 17.8% | −1.1% / −0.027 / 50.9% | 12.4 |
+
+- With 10 holdings the training-period Sharpe is 0.054 above 15 holdings (the threshold fixed in advance is 0.05), and both veto periods are passed, so by the protocol's rule it meets the condition for replacing 15.
+- That change has not been made: the main version still holds 15, and the 10-holding version has not been run from 2020 onward. The training-period edge is only 0.004 over the threshold, and that number was known before the protocol was written; see Sections 6 and 8 of the report.
+- 5 holdings is the best in the two veto periods and the worst in training; 20 holdings earns less with no meaningfully smaller drawdown.
+
+**The risk-management suggestions.** Volatility targeting, stops, market regimes, defensive assets, options hedging and leverage were all tested in some form in Round 5; Section 7 of the report maps each to the results. Not yet tested: cutting exposure on the portfolio's own drawdown, and identifying regimes with a statistical model.
+
+- **Code:** `code/round62_weights.py`, `code/round62_figures.py`, `code/round62_backtests.py`; the monthly panel is exported by `qc/round6_2/factor_ic_panel.py`. The strategy engine is still `qc/round6/main.py`; weights and the number of holdings are set through the `run` parameter.
+- **QC projects:** 39374479 (monthly panel), 39074713 (training and veto periods), 39344361 (2020 onward).
+- **Data:** `results_round6_2/`; `backtests.json` holds each backtest's parameters, ID and statistics.
 
 ## Round 6 F1 (main version)
 
@@ -134,76 +198,6 @@ Half-year windows (each a separate backtest starting from cash; period return / 
 - **Data:** `results_round6/`, with every backtest's ID and statistics.
 - **Limitations:** the gain is modest (0.08 more training Sharpe, p = 0.06); the 2000–09 drawdown is still about 50%.
 
-## Round 6.2: are the weights robust, and how many stocks to hold
-
-Two checks made after the group meeting. They touch only the composite-score weights and the number of holdings; risk control is unchanged. The protocol was written before the monthly data were pulled ([20](docs/20_round62_protocol.md)); the full report is [21](docs/21_round62_report.md). F1 is still the main version.
-
-**Weights.** Instead of fixing 1/2, 1/4, 1/4 in advance, let the training data estimate them:
-
-- Weighting each factor by its past predictive power (IC) gives 0.35 / 0.35 / 0.30, close to equal weights. The estimate is imprecise: resampling the 58 months 10,000 times, the dollar-volume weight falls between 0.17 and 0.52 in 68% of resamples.
-- F1's 1/2, 1/4, 1/4 is inside that range, so the data cannot reject it and cannot say whether it or equal weights is better; Version 4.1 (dollar volume only) is outside the range.
-- Backtested on QC, the learned weights reach a training-period Sharpe of 1.119, which is 0.025 above F1's 1.094 and short of the 0.05 fixed in advance. F1's weights stay.
-
-![Figure 17](figures/fig17_round62_weight_cloud.png)
-
-**Holdings.** Same weights, with 5, 10, 15 or 20 holdings and a buffer of twice that number. CAGR / Sharpe / maximum drawdown:
-
-| Holdings | 2015–19 training | 2009-08 to 2014-12 | 2000–09 | Effective holdings in training |
-|---|---|---|---|---|
-| 5 | 15.2% / 0.946 / 21.4% | 15.9% / 1.097 / 14.4% | 1.4% / 0.139 / 40.4% | 5.0 |
-| 10 | 18.4% / 1.148 / 19.0% | 15.3% / 1.064 / 12.8% | 0.4% / 0.070 / 47.7% | 7.7 |
-| 15 (main version) | 17.0% / 1.094 / 19.0% | 12.6% / 0.894 / 16.4% | 0.0% / 0.049 / 49.8% | 10.2 |
-| 20 | 14.9% / 1.015 / 18.8% | 12.4% / 0.896 / 17.8% | −1.1% / −0.027 / 50.9% | 12.4 |
-
-- With 10 holdings the training-period Sharpe is 0.054 above 15 holdings (the threshold fixed in advance is 0.05), and both veto periods are passed, so by the protocol's rule it meets the condition for replacing 15.
-- That change has not been made: the main version still holds 15, and the 10-holding version has not been run from 2020 onward. The training-period edge is only 0.004 over the threshold, and that number was known before the protocol was written; see Sections 6 and 8 of the report.
-- 5 holdings is the best in the two veto periods and the worst in training; 20 holdings earns less with no meaningfully smaller drawdown.
-
-**The risk-management suggestions.** Volatility targeting, stops, market regimes, defensive assets, options hedging and leverage were all tested in some form in Round 5; Section 7 of the report maps each to the results. Not yet tested: cutting exposure on the portfolio's own drawdown, and identifying regimes with a statistical model.
-
-- **Code:** `code/round62_weights.py`, `code/round62_figures.py`, `code/round62_backtests.py`; the monthly panel is exported by `qc/round6_2/factor_ic_panel.py`. The strategy engine is still `qc/round6/main.py`; weights and the number of holdings are set through the `run` parameter.
-- **QC projects:** 39374479 (monthly panel), 39074713 (training and veto periods), 39344361 (2020 onward).
-- **Data:** `results_round6_2/`; `backtests.json` holds each backtest's parameters, ID and statistics.
-
-## Round 6.3 (an attempt, not adopted): checking against the course guidelines
-
-The main version is still Round 6 F1. This was an attempt to meet every risk guideline in the course's final-project instructions (in each evaluation period: maximum drawdown < 10%, drawdown duration < 4 months, Sharpe ≥ 0.6, daily volatility < 1%). The full record is in [22](docs/22_round63_attempt.md). The instructions say these are not hard limits.
-
-Period return / Sharpe / maximum drawdown / drawdown duration in months; items in **bold** miss the guideline:
-
-| | Training 2015–2019 | A: 2024-01 to 07 | B: 2022-04 to 10 | C: 2026-05 to 11 |
-|---|---|---|---|---|
-| F1 (15% volatility cap) | +118.7% / 1.09 / **19.0%** / **14.0** | +23.8% / 2.37 / 9.3% / 2.6 | −12.1% / **−1.72** / **13.0%** / **5.9** | +10.7% / 1.05 / 7.9% / 2.4 |
-| Volatility cap lowered to 7% | +47.4% / 0.89 / 9.9% / **14.7** | +13.0% / 2.60 / 3.4% / 1.1 | −5.6% / **−1.78** / 5.9% / **5.9** | +5.2% / 0.86 / 3.6% / 2.4 |
-| 8% cap + moving-average filter + short 30% SPY below the average | +24.8% / **0.45** / **16.3%** / **21.2** | not run | +3.6% / 0.83 / 4.7% / 3.2 | not run |
-
-- F1 as it is meets 9 of the 16 items (daily volatility, not shown in the table, is slightly above 1% in A and C).
-- A 7% volatility cap brings the drawdown under 10% in all four periods; the cost is a training-period CAGR of about 8% instead of about 17%.
-- A short-SPY hedge makes the 2022 period pass all four items, but the same rule makes the training period miss on both Sharpe and drawdown.
-- No variant meets all the requirements, so the main version is unchanged.
-
-- **Code:** `qc/round6_3/main.py` (the Round 6 engine plus the options `vc`, `mf200` and `hs`), `qc/round6_3/cash_series.py`.
-- **QC projects:** 39410093 (engine), 38861789 (Round 5 trend sleeve), 39411642 (cash return).
-- **Data:** `results_round6_3/backtests.md`, the parameters and IDs of 117 backtests.
-
-## F1.5 — F1 Short Overlay
-
-The stock study tested next-month returns across 141 months of historical U.S. listings. Low earnings yield and weak gross profitability had the clearest downside results. The follow-up traded them in a 30-name short book, tested stops and volatility targets, and combined the short sleeve with F1. The [full report](docs/23_us_stock_factors_and_short_overlay.md) records the reasoning, stock-level correlations, and results.
-
-**F1.5** is the fixed 50/50 version with standard F1 longs at a 15% volatility target and 30 inverse-volatility-weighted shorts at a 7% target, without a stop-loss.
-
-| Category won | Strategy | Annualized return | Sharpe above BIL | Max drawdown |
-|---|---|---:|---:|---:|
-| Best combined Sharpe | **F1.5**, fixed 50/50, 15% long / 7% inverse-volatility short | 9.51% | **0.956** | 8.45% |
-| Highest combined return | 12-month SPY split, 15% long / 7% original equal-weight short | **12.54%** | 0.878 | 12.31% |
-| Smallest drawdown, including standalone baselines | Fixed 50/50, 7% long / 7% original equal-weight short | 5.60% | 0.634 | **4.37%** |
-| Highest Sharpe including standalone baselines | F1 long only, 7% target | 10.34% | **0.966** | 9.91% |
-| Highest return including standalone baselines | F1 long only, 15% target | **18.23%** | 0.956 | 22.59% |
-
-The three combined leaders use no stop-loss. F1.5 earned **9.51% annualized** with an **8.45% maximum drawdown**. The allocation results replay separate QuantConnect sleeves. The [backtest ledger](results_short_overlay/backtests.md) records the cloud runs, their parameters and IDs.
-
-The [course-window comparison](results_short_overlay/guidelines.md) applies the required dates to these three overlays and lists the archived standalone F1 results. All three overlays met both stress-return thresholds. They missed the Sharpe and recovery-duration thresholds in the 2022 window.
-
 ## Round 5
 
 Round 5 tried four kinds of improvement on top of Version 4.1, using the course's momentum, portfolio models, futures and options. The rules for each were written before it ran ([16](docs/16_round5_execution_protocol.md)), the full report is in [17](docs/17_round5_report.md), and all numbers come from QuantConnect backtests.
@@ -276,6 +270,14 @@ The Sharpe here is net of the T-bill rate.
 - At each month end, take the 10 S&P 500 constituents with the highest average dollar volume over the past 63 trading days, 10% each.
 - If a stock's return over the past 126 trading days is ≤ 0, its 10% goes to cash until the next check.
 - 2015–2026: 24.2% / Sharpe 1.11 / max drawdown 26.5% (not net of the risk-free rate). It fails in 2000–2014 (0.8% annualized, 53% drawdown).
+
+## Working in this repository
+
+`main` holds the Round 6 F1 version. The branch `round6.2` adds the Round 6.2 checks on top of it. The tag `round5-final` marks the earlier Round 5 version. Please leave `main` as it is:
+
+1. Create your own branch from `main`.
+2. Add your work there. New files are best. If you change an existing file, say why in the commit message.
+3. Open a pull request when you would like it reviewed or merged into `main`.
 
 ## Documents
 
