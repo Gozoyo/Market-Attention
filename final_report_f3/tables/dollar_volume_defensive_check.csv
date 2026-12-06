@@ -1,0 +1,9 @@
+item,value,ci_low,ci_high,months,share_rising
+corr_same_quarter,0.018537372815241378,-0.13920490382887946,0.18725245391985337,200.0,
+corr_next_quarter,-0.2558036470266421,-0.4177490258625706,-0.07873927283597469,197.0,
+corr_next_quarter_2010_2019,-0.2943361555859148,,,116.0,
+corr_next_quarter_2020_2026,-0.2138441487015704,,,81.0,
+next3m_change_after_fall_pts,0.5326190476190479,,,21.0,0.6190476190476191
+next3m_change_other_pts,-0.45409659090909094,,,176.0,0.4375
+tech_comm_share_of_all_dollar_volume_2010,0.26527181818181816,,,,
+tech_comm_share_of_all_dollar_volume_2026,0.512875,,,,

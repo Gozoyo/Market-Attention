@@ -1,0 +1,7 @@
+version,rebalance_day,nvidia_share_of_stock_book,seven_large_tech_share_of_stock_book,stock_exposure,nvidia_share_of_account,seven_large_tech_share_of_account,nvidia_return,spy_return
+F3,2026-11-02,0.14950185,0.411283589,0.436,0.065182807,0.179319645,,
+F3,2026-12-01,0.19024219,0.452984453,0.209,0.039760618,0.094673751,,
+F1,2026-11-02,0.146263,0.559024,0.444,0.064940772,0.248206656,,
+F1,2026-12-01,0.184718815,0.59044941,0.194,0.03583545,0.114547185,,
+market,2026-10-30 close to 2026-12-03 close,,,,,,-0.263044,-0.021886
+market,2026-10-06 close (Nvidia high) to 2026-12-03 close,,,,,,-0.369626,-0.051226
