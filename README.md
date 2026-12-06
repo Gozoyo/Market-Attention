@@ -14,7 +14,7 @@ How the project got here: the main strategy of Rounds 1–3 was Round 3 Version 
 
 ## Working in this repository
 
-`main` holds the Round 8 version (F2, the final report and the delivered code). The branch `round8` has the same content; `round6.2` and `round6.3` are earlier states, and the tag `round5-final` marks the Round 5 version. Please leave `main` as it is:
+`main` holds the current version (Round 9, F3) together with the Round 8 material. The branch `round8` holds the Round 8 hand-in as it was; `round6.2` and `round6.3` are earlier states, and the tag `round5-final` marks the Round 5 version. Please leave `main` as it is:
 
 1. Create your own branch from `main`.
 2. Add your work there. New files are best. If you change an existing file, say why in the commit message.
@@ -22,7 +22,7 @@ How the project got here: the main strategy of Rounds 1–3 was Round 3 Version 
 
 ## Round 8 F2 (previous version)
 
-Round 8 is the version we hand in: the strategy **F2**, the final research report and the code delivered to the professor. F1's rules and parameters are unchanged; F2 adds one rule on top.
+Round 8 was the version prepared for hand-in before Round 9: the strategy **F2**, the final research report and the code delivered to the professor. The Round 9 report in `final_report_f3/` is now the report we hand in. F1's rules and parameters are unchanged; F2 adds one rule on top.
 
 - **F1** (Round 6): the selection and volatility-cap rules described in the next section.
 - **F2** = F1 + a credit-spread switch. On the last trading day of each month, compare Moody's Baa corporate yield minus the 10-year Treasury yield (FRED `BAA10Y`) with its own average over the previous 365 days. If it is above that average, every stock weight is multiplied by 0.5 for the following month; otherwise nothing changes. The 50% and the one-year window were written down before the switch's first backtest.
