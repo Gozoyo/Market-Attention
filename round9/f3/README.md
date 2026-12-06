@@ -32,13 +32,15 @@ F3 has no credit-spread switch. Compared with F1, only the "which stocks and how
 | 2020-01-02 to 2026-12-03 (reference only) | 20.4% / 1.07 / 20.2% | 17.9% / 0.91 / 22.9% | 14.4% / 0.63 / 33.7% |
 | 2000–2009 (reference only) | 0.8% / 0.10 / 48.5% | 0.2% / 0.06 / 51.3% | −1.0% / 0.04 / 55.2% |
 
+For 2000–2009 the platform has no S&P 500 constituent list, so the universe in that run is the 500 most traded stocks of each day; BIL was listed on 2007-05-30, and before that date money outside stocks is cash without interest. That decade cannot be chained with the results from 2010 on.
+
 **The six course windows, each run on its own from cash** (period return / Sharpe / maximum drawdown)
 
 | Window | F3 | F1 | SPY |
 |---|---|---|---|
 | In-sample, 2015-01-02 to 2019-12-31 | +86.1% / 0.96 / 17.1% | +118.9% / 1.09 / 18.8% | +72.8% / 0.82 / 19.3% |
 | OOS A, 2024-01-02 to 2024-07-01 | +40.2% / 3.95 / 6.7% | +23.8% / 2.37 / 9.3% | +15.5% / 2.29 / 5.4% |
-| OOS B, 2022-04-01 to 2022-09-30 | −14.3% / −1.99 / 14.7% | −12.1% / −1.72 / 13.0% | −20.3% / −1.72 / 21.1% |
+| OOS B, 2022-04-01 to 2022-09-30 | −14.3% / −1.99 / 14.7% | −12.1% / −1.72 / 13.0% | −20.2% / −1.72 / 21.1% |
 | OOS C, 2026-05-01 to 2026-10-30 | +14.4% / 1.44 / 6.9% | +10.6% / 1.05 / 7.9% | +5.7% / 0.66 / 4.5% |
 | Covid stress, 2020-02-03 to 2020-07-31 | +1.9% / 0.26 / 15.0% | +6.5% / 0.71 / 15.6% | +2.5% / 0.32 / 33.7% |
 | Liberation Day stress, 2025-01-02 to 2025-07-01 | +2.7% / 0.15 / 13.0% | +3.8% / 0.28 / 13.2% | +6.0% / 0.43 / 18.8% |
