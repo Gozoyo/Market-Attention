@@ -1,0 +1,1801 @@
+rebalance_day,ticker,sector,target_weight
+2010-01-04,WMT,Consumer Defensive,0.103634
+2010-01-04,PEP,Consumer Defensive,0.054390
+2010-01-04,JNJ,Healthcare,0.066606
+2010-01-04,PFE,Healthcare,0.088271
+2010-01-04,WAG,Healthcare,0.026860
+2010-01-04,MRK,Healthcare,0.061775
+2010-01-04,EXC,Utilities,0.054163
+2010-01-04,GOOG,Communication Services,0.092281
+2010-01-04,DTV,Communication Services,0.027982
+2010-01-04,MSFT,Technology,0.077566
+2010-01-04,INTC,Technology,0.062237
+2010-01-04,AAPL,Technology,0.186724
+2010-01-04,IBM,Technology,0.043279
+2010-01-04,TXN,Technology,0.019717
+2010-01-04,QCOM,Technology,0.034514
+2010-02-01,WMT,Consumer Defensive,0.102175
+2010-02-01,PEP,Consumer Defensive,0.052497
+2010-02-01,JNJ,Healthcare,0.067922
+2010-02-01,PFE,Healthcare,0.082341
+2010-02-01,WAG,Healthcare,0.024796
+2010-02-01,MRK,Healthcare,0.061597
+2010-02-01,EXC,Utilities,0.056371
+2010-02-01,GOOG,Communication Services,0.097992
+2010-02-01,DTV,Communication Services,0.026632
+2010-02-01,MSFT,Technology,0.075190
+2010-02-01,INTC,Technology,0.058441
+2010-02-01,AAPL,Technology,0.198983
+2010-02-01,IBM,Technology,0.040077
+2010-02-01,QCOM,Technology,0.038686
+2010-02-01,TXN,Technology,0.016299
+2010-03-01,WMT,Consumer Defensive,0.098467
+2010-03-01,PEP,Consumer Defensive,0.056696
+2010-03-01,JNJ,Healthcare,0.073166
+2010-03-01,PFE,Healthcare,0.100685
+2010-03-01,MRK,Healthcare,0.059799
+2010-03-01,EXC,Utilities,0.055807
+2010-03-01,GOOG,Communication Services,0.100462
+2010-03-01,DTV,Communication Services,0.020617
+2010-03-01,INTC,Technology,0.050439
+2010-03-01,MSFT,Technology,0.065983
+2010-03-01,QCOM,Technology,0.040625
+2010-03-01,IBM,Technology,0.034762
+2010-03-01,AAPL,Technology,0.184185
+2010-03-01,TXN,Technology,0.014661
+2010-03-01,CSCO,Technology,0.043647
+2010-04-01,WMT,Consumer Defensive,0.094192
+2010-04-01,PEP,Consumer Defensive,0.056062
+2010-04-01,JNJ,Healthcare,0.068103
+2010-04-01,PFE,Healthcare,0.102590
+2010-04-01,MRK,Healthcare,0.056020
+2010-04-01,EXC,Utilities,0.053681
+2010-04-01,GOOG,Communication Services,0.108566
+2010-04-01,DTV,Communication Services,0.017863
+2010-04-01,INTC,Technology,0.051265
+2010-04-01,MSFT,Technology,0.064693
+2010-04-01,QCOM,Technology,0.047338
+2010-04-01,AAPL,Technology,0.183122
+2010-04-01,IBM,Technology,0.033606
+2010-04-01,TXN,Technology,0.014403
+2010-04-01,CSCO,Technology,0.048496
+2010-05-03,WMT,Consumer Defensive,0.079874
+2010-05-03,KO,Consumer Defensive,0.069416
+2010-05-03,JNJ,Healthcare,0.067052
+2010-05-03,PFE,Healthcare,0.110609
+2010-05-03,MRK,Healthcare,0.057457
+2010-05-03,EXC,Utilities,0.053247
+2010-05-03,GOOG,Communication Services,0.104110
+2010-05-03,DTV,Communication Services,0.018097
+2010-05-03,INTC,Technology,0.054308
+2010-05-03,MSFT,Technology,0.064251
+2010-05-03,QCOM,Technology,0.044175
+2010-05-03,IBM,Technology,0.032444
+2010-05-03,AAPL,Technology,0.180417
+2010-05-03,TXN,Technology,0.014731
+2010-05-03,CSCO,Technology,0.049809
+2010-06-01,WMT,Consumer Defensive,0.081730
+2010-06-01,KO,Consumer Defensive,0.064466
+2010-06-01,JNJ,Healthcare,0.068607
+2010-06-01,PFE,Healthcare,0.102201
+2010-06-01,MRK,Healthcare,0.054367
+2010-06-01,EXC,Utilities,0.052063
+2010-06-01,GOOG,Communication Services,0.105003
+2010-06-01,DTV,Communication Services,0.018454
+2010-06-01,INTC,Technology,0.056770
+2010-06-01,MSFT,Technology,0.065500
+2010-06-01,QCOM,Technology,0.033736
+2010-06-01,IBM,Technology,0.033438
+2010-06-01,AAPL,Technology,0.200000
+2010-06-01,TXN,Technology,0.013920
+2010-06-01,CSCO,Technology,0.049745
+2010-07-01,WMT,Consumer Defensive,0.087491
+2010-07-01,KO,Consumer Defensive,0.060837
+2010-07-01,JNJ,Healthcare,0.074492
+2010-07-01,PFE,Healthcare,0.092022
+2010-07-01,MRK,Healthcare,0.054510
+2010-07-01,EXC,Utilities,0.052607
+2010-07-01,GOOG,Communication Services,0.093966
+2010-07-01,DTV,Communication Services,0.022966
+2010-07-01,INTC,Technology,0.058406
+2010-07-01,MSFT,Technology,0.072302
+2010-07-01,IBM,Technology,0.035731
+2010-07-01,QCOM,Technology,0.029489
+2010-07-01,AAPL,Technology,0.200000
+2010-07-01,TXN,Technology,0.014248
+2010-07-01,CSCO,Technology,0.050935
+2010-08-02,WMT,Consumer Defensive,0.088651
+2010-08-02,KO,Consumer Defensive,0.059688
+2010-08-02,JNJ,Healthcare,0.080800
+2010-08-02,PFE,Healthcare,0.082107
+2010-08-02,MRK,Healthcare,0.052202
+2010-08-02,EXC,Utilities,0.052763
+2010-08-02,GOOG,Communication Services,0.090577
+2010-08-02,DTV,Communication Services,0.022836
+2010-08-02,INTC,Technology,0.060692
+2010-08-02,MSFT,Technology,0.074324
+2010-08-02,IBM,Technology,0.037582
+2010-08-02,TXN,Technology,0.014366
+2010-08-02,QCOM,Technology,0.029295
+2010-08-02,AAPL,Technology,0.200000
+2010-08-02,CSCO,Technology,0.054116
+2010-09-01,WMT,Consumer Defensive,0.086050
+2010-09-01,KO,Consumer Defensive,0.061037
+2010-09-01,JNJ,Healthcare,0.080780
+2010-09-01,PFE,Healthcare,0.083638
+2010-09-01,MRK,Healthcare,0.049813
+2010-09-01,EXC,Utilities,0.055623
+2010-09-01,GOOG,Communication Services,0.087132
+2010-09-01,DTV,Communication Services,0.022284
+2010-09-01,MSFT,Technology,0.071355
+2010-09-01,INTC,Technology,0.063524
+2010-09-01,IBM,Technology,0.035819
+2010-09-01,TXN,Technology,0.014373
+2010-09-01,QCOM,Technology,0.030385
+2010-09-01,AAPL,Technology,0.200000
+2010-09-01,CSCO,Technology,0.058189
+2010-10-01,WMT,Consumer Defensive,0.078689
+2010-10-01,KO,Consumer Defensive,0.062658
+2010-10-01,JNJ,Healthcare,0.074468
+2010-10-01,PFE,Healthcare,0.083533
+2010-10-01,MRK,Healthcare,0.045231
+2010-10-01,EXC,Utilities,0.057501
+2010-10-01,GOOG,Communication Services,0.092190
+2010-10-01,DTV,Communication Services,0.018815
+2010-10-01,MSFT,Technology,0.071953
+2010-10-01,INTC,Technology,0.068165
+2010-10-01,IBM,Technology,0.035840
+2010-10-01,AAPL,Technology,0.200000
+2010-10-01,TXN,Technology,0.015314
+2010-10-01,QCOM,Technology,0.034411
+2010-10-01,CSCO,Technology,0.061232
+2010-11-01,WMT,Consumer Defensive,0.074785
+2010-11-01,KO,Consumer Defensive,0.067158
+2010-11-01,JNJ,Healthcare,0.068009
+2010-11-01,PFE,Healthcare,0.082825
+2010-11-01,MRK,Healthcare,0.042262
+2010-11-01,EXC,Utilities,0.057407
+2010-11-01,GOOG,Communication Services,0.099563
+2010-11-01,DTV,Communication Services,0.016901
+2010-11-01,INTC,Technology,0.066654
+2010-11-01,MSFT,Technology,0.073810
+2010-11-01,AAPL,Technology,0.200000
+2010-11-01,IBM,Technology,0.038629
+2010-11-01,QCOM,Technology,0.033908
+2010-11-01,TXN,Technology,0.017559
+2010-11-01,CSCO,Technology,0.060531
+2010-12-01,WMT,Consumer Defensive,0.072451
+2010-12-01,KO,Consumer Defensive,0.069258
+2010-12-01,JNJ,Healthcare,0.068853
+2010-12-01,PFE,Healthcare,0.076084
+2010-12-01,MRK,Healthcare,0.048620
+2010-12-01,EXC,Utilities,0.053998
+2010-12-01,GOOG,Communication Services,0.102914
+2010-12-01,DTV,Communication Services,0.016052
+2010-12-01,MSFT,Technology,0.079355
+2010-12-01,INTC,Technology,0.060988
+2010-12-01,AAPL,Technology,0.200000
+2010-12-01,IBM,Technology,0.040048
+2010-12-01,NTAP,Technology,0.019197
+2010-12-01,TXN,Technology,0.018802
+2010-12-01,CSCO,Technology,0.073380
+2011-01-03,WMT,Consumer Defensive,0.071934
+2011-01-03,KO,Consumer Defensive,0.071560
+2011-01-03,JNJ,Healthcare,0.069889
+2011-01-03,PFE,Healthcare,0.075505
+2011-01-03,MRK,Healthcare,0.050336
+2011-01-03,EXC,Utilities,0.052269
+2011-01-03,NFLX,Communication Services,0.056262
+2011-01-03,GOOG,Communication Services,0.088906
+2011-01-03,MSFT,Technology,0.071826
+2011-01-03,INTC,Technology,0.052703
+2011-01-03,AAPL,Technology,0.200000
+2011-01-03,IBM,Technology,0.036002
+2011-01-03,TXN,Technology,0.017098
+2011-01-03,CSCO,Technology,0.070697
+2011-01-03,NTAP,Technology,0.015011
+2011-02-01,WMT,Consumer Defensive,0.074972
+2011-02-01,KO,Consumer Defensive,0.068539
+2011-02-01,JNJ,Healthcare,0.078627
+2011-02-01,PFE,Healthcare,0.084465
+2011-02-01,GILD,Healthcare,0.037875
+2011-02-01,EXC,Utilities,0.051120
+2011-02-01,NFLX,Communication Services,0.058960
+2011-02-01,GOOG,Communication Services,0.084414
+2011-02-01,MSFT,Technology,0.074648
+2011-02-01,INTC,Technology,0.053964
+2011-02-01,AAPL,Technology,0.200000
+2011-02-01,IBM,Technology,0.034746
+2011-02-01,CSCO,Technology,0.069478
+2011-02-01,TXN,Technology,0.014268
+2011-02-01,NTAP,Technology,0.013925
+2011-03-01,WMT,Consumer Defensive,0.089584
+2011-03-01,PEP,Consumer Defensive,0.054807
+2011-03-01,JNJ,Healthcare,0.075740
+2011-03-01,PFE,Healthcare,0.088929
+2011-03-01,GILD,Healthcare,0.035514
+2011-03-01,EXC,Utilities,0.049892
+2011-03-01,NFLX,Communication Services,0.063701
+2011-03-01,GOOG,Communication Services,0.078764
+2011-03-01,INTC,Technology,0.055429
+2011-03-01,MSFT,Technology,0.075368
+2011-03-01,AAPL,Technology,0.200000
+2011-03-01,IBM,Technology,0.036564
+2011-03-01,CSCO,Technology,0.067757
+2011-03-01,NTAP,Technology,0.014263
+2011-03-01,TXN,Technology,0.013687
+2011-04-01,WMT,Consumer Defensive,0.071160
+2011-04-01,PG,Consumer Defensive,0.068105
+2011-04-01,JNJ,Healthcare,0.066500
+2011-04-01,ABT,Healthcare,0.043896
+2011-04-01,PFE,Healthcare,0.089262
+2011-04-01,EXC,Utilities,0.050477
+2011-04-01,NFLX,Communication Services,0.060460
+2011-04-01,GOOG,Communication Services,0.078168
+2011-04-01,MSFT,Technology,0.074706
+2011-04-01,INTC,Technology,0.058238
+2011-04-01,FFIV,Technology,0.021148
+2011-04-01,AAPL,Technology,0.200000
+2011-04-01,IBM,Technology,0.039726
+2011-04-01,CSCO,Technology,0.063791
+2011-04-01,TXN,Technology,0.014363
+2011-05-02,WMT,Consumer Defensive,0.067489
+2011-05-02,PG,Consumer Defensive,0.068670
+2011-05-02,JNJ,Healthcare,0.070047
+2011-05-02,ABT,Healthcare,0.042367
+2011-05-02,PFE,Healthcare,0.094728
+2011-05-02,EXC,Utilities,0.051564
+2011-05-02,NFLX,Communication Services,0.061547
+2011-05-02,GOOG,Communication Services,0.074848
+2011-05-02,MSFT,Technology,0.070090
+2011-05-02,INTC,Technology,0.057019
+2011-05-02,FFIV,Technology,0.019207
+2011-05-02,AAPL,Technology,0.200000
+2011-05-02,IBM,Technology,0.038196
+2011-05-02,CSCO,Technology,0.068066
+2011-05-02,TXN,Technology,0.016162
+2011-06-01,WMT,Consumer Defensive,0.061442
+2011-06-01,PG,Consumer Defensive,0.072682
+2011-06-01,JNJ,Healthcare,0.078208
+2011-06-01,ABT,Healthcare,0.040763
+2011-06-01,PFE,Healthcare,0.097759
+2011-06-01,EXC,Utilities,0.055562
+2011-06-01,NFLX,Communication Services,0.063035
+2011-06-01,GOOG,Communication Services,0.074570
+2011-06-01,MSFT,Technology,0.067783
+2011-06-01,INTC,Technology,0.063389
+2011-06-01,AAPL,Technology,0.200000
+2011-06-01,IBM,Technology,0.038433
+2011-06-01,FFIV,Technology,0.015700
+2011-06-01,CSCO,Technology,0.055685
+2011-06-01,TXN,Technology,0.014989
+2011-07-01,WMT,Consumer Defensive,0.065388
+2011-07-01,PG,Consumer Defensive,0.073856
+2011-07-01,JNJ,Healthcare,0.083718
+2011-07-01,ABT,Healthcare,0.041380
+2011-07-01,PFE,Healthcare,0.096853
+2011-07-01,EXC,Utilities,0.054956
+2011-07-01,NFLX,Communication Services,0.060853
+2011-07-01,GOOG,Communication Services,0.075062
+2011-07-01,MSFT,Technology,0.066887
+2011-07-01,INTC,Technology,0.062050
+2011-07-01,AAPL,Technology,0.200000
+2011-07-01,IBM,Technology,0.036886
+2011-07-01,CSCO,Technology,0.055181
+2011-07-01,FFIV,Technology,0.012896
+2011-07-01,TXN,Technology,0.014035
+2011-08-01,WMT,Consumer Defensive,0.066835
+2011-08-01,PG,Consumer Defensive,0.072708
+2011-08-01,JNJ,Healthcare,0.082256
+2011-08-01,PFE,Healthcare,0.097497
+2011-08-01,ABT,Healthcare,0.038985
+2011-08-01,EXC,Utilities,0.052941
+2011-08-01,NFLX,Communication Services,0.060245
+2011-08-01,GOOG,Communication Services,0.078744
+2011-08-01,INTC,Technology,0.060280
+2011-08-01,MSFT,Technology,0.071102
+2011-08-01,IBM,Technology,0.041508
+2011-08-01,AAPL,Technology,0.200000
+2011-08-01,CSCO,Technology,0.050750
+2011-08-01,FFIV,Technology,0.012398
+2011-08-01,TXN,Technology,0.013748
+2011-09-01,WMT,Consumer Defensive,0.071247
+2011-09-01,PG,Consumer Defensive,0.071509
+2011-09-01,JNJ,Healthcare,0.083822
+2011-09-01,ABT,Healthcare,0.037413
+2011-09-01,PFE,Healthcare,0.091374
+2011-09-01,EXC,Utilities,0.054191
+2011-09-01,NFLX,Communication Services,0.049128
+2011-09-01,GOOG,Communication Services,0.091260
+2011-09-01,INTC,Technology,0.051850
+2011-09-01,MSFT,Technology,0.072542
+2011-09-01,IBM,Technology,0.048442
+2011-09-01,AAPL,Technology,0.200000
+2011-09-01,CSCO,Technology,0.049848
+2011-09-01,FFIV,Technology,0.012346
+2011-09-01,TXN,Technology,0.015028
+2011-10-03,WMT,Consumer Defensive,0.070827
+2011-10-03,PG,Consumer Defensive,0.071909
+2011-10-03,JNJ,Healthcare,0.084080
+2011-10-03,ABT,Healthcare,0.038218
+2011-10-03,PFE,Healthcare,0.086887
+2011-10-03,EXC,Utilities,0.055729
+2011-10-03,NFLX,Communication Services,0.054239
+2011-10-03,GOOG,Communication Services,0.085335
+2011-10-03,INTC,Technology,0.054291
+2011-10-03,MSFT,Technology,0.073563
+2011-10-03,IBM,Technology,0.051499
+2011-10-03,AAPL,Technology,0.200000
+2011-10-03,CSCO,Technology,0.046863
+2011-10-03,TXN,Technology,0.015409
+2011-10-03,FFIV,Technology,0.011151
+2011-11-01,WMT,Consumer Defensive,0.080274
+2011-11-01,PM,Consumer Defensive,0.063504
+2011-11-01,JNJ,Healthcare,0.082282
+2011-11-01,ABT,Healthcare,0.041793
+2011-11-01,PFE,Healthcare,0.081764
+2011-11-01,EXC,Utilities,0.058968
+2011-11-01,NFLX,Communication Services,0.051046
+2011-11-01,GOOG,Communication Services,0.082669
+2011-11-01,AAPL,Technology,0.200000
+2011-11-01,INTC,Technology,0.059774
+2011-11-01,MSFT,Technology,0.070447
+2011-11-01,IBM,Technology,0.053914
+2011-11-01,CSCO,Technology,0.047237
+2011-11-01,TXN,Technology,0.016265
+2011-11-01,FFIV,Technology,0.010064
+2011-12-01,WMT,Consumer Defensive,0.078452
+2011-12-01,PM,Consumer Defensive,0.062899
+2011-12-01,JNJ,Healthcare,0.077643
+2011-12-01,ABT,Healthcare,0.043565
+2011-12-01,PFE,Healthcare,0.088828
+2011-12-01,DUK,Utilities,0.059778
+2011-12-01,NFLX,Communication Services,0.051199
+2011-12-01,GOOG,Communication Services,0.078725
+2011-12-01,AAPL,Technology,0.200000
+2011-12-01,INTC,Technology,0.065282
+2011-12-01,MSFT,Technology,0.069103
+2011-12-01,IBM,Technology,0.050134
+2011-12-01,CSCO,Technology,0.047265
+2011-12-01,FFIV,Technology,0.009832
+2011-12-01,TXN,Technology,0.017295
+2012-01-03,WMT,Consumer Defensive,0.080128
+2012-01-03,PM,Consumer Defensive,0.060130
+2012-01-03,JNJ,Healthcare,0.077021
+2012-01-03,ABT,Healthcare,0.045205
+2012-01-03,PFE,Healthcare,0.097586
+2012-01-03,DUK,Utilities,0.061455
+2012-01-03,NFLX,Communication Services,0.037140
+2012-01-03,GOOG,Communication Services,0.094976
+2012-01-03,AAPL,Technology,0.200000
+2012-01-03,INTC,Technology,0.063449
+2012-01-03,MSFT,Technology,0.064943
+2012-01-03,IBM,Technology,0.047672
+2012-01-03,CSCO,Technology,0.044245
+2012-01-03,FFIV,Technology,0.009805
+2012-01-03,TXN,Technology,0.016244
+2012-02-01,WMT,Consumer Defensive,0.078217
+2012-02-01,PM,Consumer Defensive,0.063056
+2012-02-01,JNJ,Healthcare,0.078812
+2012-02-01,PFE,Healthcare,0.103016
+2012-02-01,ABT,Healthcare,0.044773
+2012-02-01,DUK,Utilities,0.062967
+2012-02-01,GOOG,Communication Services,0.098512
+2012-02-01,NFLX,Communication Services,0.040092
+2012-02-01,AAPL,Technology,0.200000
+2012-02-01,INTC,Technology,0.058170
+2012-02-01,IBM,Technology,0.041558
+2012-02-01,MSFT,Technology,0.067907
+2012-02-01,CSCO,Technology,0.039200
+2012-02-01,FFIV,Technology,0.009200
+2012-02-01,TXN,Technology,0.014519
+2012-03-01,WMT,Consumer Defensive,0.077445
+2012-03-01,PM,Consumer Defensive,0.061147
+2012-03-01,JNJ,Healthcare,0.077038
+2012-03-01,ABT,Healthcare,0.046793
+2012-03-01,PFE,Healthcare,0.097899
+2012-03-01,EXC,Utilities,0.060460
+2012-03-01,GOOG,Communication Services,0.090656
+2012-03-01,NFLX,Communication Services,0.044244
+2012-03-01,INTC,Technology,0.058762
+2012-03-01,AAPL,Technology,0.200000
+2012-03-01,MSFT,Technology,0.076374
+2012-03-01,IBM,Technology,0.043408
+2012-03-01,CSCO,Technology,0.042186
+2012-03-01,TXN,Technology,0.014488
+2012-03-01,FFIV,Technology,0.009100
+2012-04-02,WMT,Consumer Defensive,0.070045
+2012-04-02,PM,Consumer Defensive,0.058242
+2012-04-02,JNJ,Healthcare,0.071372
+2012-04-02,PFE,Healthcare,0.086116
+2012-04-02,ABT,Healthcare,0.047946
+2012-04-02,EXC,Utilities,0.054167
+2012-04-02,GOOG,Communication Services,0.080503
+2012-04-02,NFLX,Communication Services,0.044581
+2012-04-02,INTC,Technology,0.064891
+2012-04-02,AAPL,Technology,0.200000
+2012-04-02,MSFT,Technology,0.095057
+2012-04-02,IBM,Technology,0.049596
+2012-04-02,CSCO,Technology,0.050008
+2012-04-02,FFIV,Technology,0.010202
+2012-04-02,TXN,Technology,0.017273
+2012-05-01,WMT,Consumer Defensive,0.071744
+2012-05-01,PM,Consumer Defensive,0.052499
+2012-05-01,JNJ,Healthcare,0.066067
+2012-05-01,PFE,Healthcare,0.075774
+2012-05-01,ABT,Healthcare,0.044160
+2012-05-01,EXC,Utilities,0.050919
+2012-05-01,GOOG,Communication Services,0.109538
+2012-05-01,INTC,Technology,0.066540
+2012-05-01,CRM,Technology,0.022893
+2012-05-01,AAPL,Technology,0.200000
+2012-05-01,MSFT,Technology,0.098040
+2012-05-01,IBM,Technology,0.053444
+2012-05-01,CSCO,Technology,0.057124
+2012-05-01,FFIV,Technology,0.012032
+2012-05-01,TXN,Technology,0.019223
+2012-06-01,WMT,Consumer Defensive,0.073991
+2012-06-01,PM,Consumer Defensive,0.052783
+2012-06-01,JNJ,Healthcare,0.067090
+2012-06-01,PFE,Healthcare,0.075377
+2012-06-01,ABT,Healthcare,0.043156
+2012-06-01,SO,Utilities,0.050855
+2012-06-01,GOOG,Communication Services,0.108901
+2012-06-01,INTC,Technology,0.066982
+2012-06-01,AAPL,Technology,0.200000
+2012-06-01,CRM,Technology,0.024837
+2012-06-01,MSFT,Technology,0.094049
+2012-06-01,FFIV,Technology,0.014004
+2012-06-01,IBM,Technology,0.053512
+2012-06-01,CSCO,Technology,0.055670
+2012-06-01,TXN,Technology,0.018794
+2012-07-02,WMT,Consumer Defensive,0.085182
+2012-07-02,PM,Consumer Defensive,0.055941
+2012-07-02,JNJ,Healthcare,0.089608
+2012-07-02,ABT,Healthcare,0.039886
+2012-07-02,PFE,Healthcare,0.069039
+2012-07-02,SO,Utilities,0.053978
+2012-07-02,GOOG,Communication Services,0.084513
+2012-07-02,VZ,Communication Services,0.028015
+2012-07-02,INTC,Technology,0.064901
+2012-07-02,AAPL,Technology,0.200000
+2012-07-02,MSFT,Technology,0.090308
+2012-07-02,CRM,Technology,0.024259
+2012-07-02,FFIV,Technology,0.014005
+2012-07-02,IBM,Technology,0.049585
+2012-07-02,CSCO,Technology,0.050781
+2012-08-01,WMT,Consumer Defensive,0.091979
+2012-08-01,PM,Consumer Defensive,0.058363
+2012-08-01,JNJ,Healthcare,0.098220
+2012-08-01,ABT,Healthcare,0.041612
+2012-08-01,PFE,Healthcare,0.070645
+2012-08-01,SO,Utilities,0.055186
+2012-08-01,VZ,Communication Services,0.032952
+2012-08-01,GOOG,Communication Services,0.087558
+2012-08-01,MSFT,Technology,0.079110
+2012-08-01,INTC,Technology,0.058242
+2012-08-01,CRM,Technology,0.022628
+2012-08-01,AAPL,Technology,0.200000
+2012-08-01,IBM,Technology,0.045823
+2012-08-01,FFIV,Technology,0.013117
+2012-08-01,CSCO,Technology,0.044565
+2012-09-04,WMT,Consumer Defensive,0.091436
+2012-09-04,PM,Consumer Defensive,0.059997
+2012-09-04,JNJ,Healthcare,0.106343
+2012-09-04,PFE,Healthcare,0.070134
+2012-09-04,ABT,Healthcare,0.038643
+2012-09-04,SO,Utilities,0.056422
+2012-09-04,VZ,Communication Services,0.035676
+2012-09-04,GOOG,Communication Services,0.089071
+2012-09-04,MSFT,Technology,0.072939
+2012-09-04,INTC,Technology,0.057558
+2012-09-04,CRM,Technology,0.021458
+2012-09-04,AAPL,Technology,0.200000
+2012-09-04,IBM,Technology,0.042922
+2012-09-04,FFIV,Technology,0.011996
+2012-09-04,CSCO,Technology,0.045406
+2012-10-01,WMT,Consumer Defensive,0.083569
+2012-10-01,PM,Consumer Defensive,0.065130
+2012-10-01,JNJ,Healthcare,0.083881
+2012-10-01,ABT,Healthcare,0.040944
+2012-10-01,PFE,Healthcare,0.076385
+2012-10-01,SO,Utilities,0.052910
+2012-10-01,VZ,Communication Services,0.032285
+2012-10-01,GOOG,Communication Services,0.098042
+2012-10-01,MSFT,Technology,0.076061
+2012-10-01,INTC,Technology,0.063461
+2012-10-01,AAPL,Technology,0.200000
+2012-10-01,CRM,Technology,0.021849
+2012-10-01,IBM,Technology,0.044968
+2012-10-01,FFIV,Technology,0.012792
+2012-10-01,CSCO,Technology,0.047725
+2012-11-01,WMT,Consumer Defensive,0.076286
+2012-11-01,PM,Consumer Defensive,0.065046
+2012-11-01,JNJ,Healthcare,0.078316
+2012-11-01,ABT,Healthcare,0.045371
+2012-11-01,PFE,Healthcare,0.069762
+2012-11-01,SO,Utilities,0.048152
+2012-11-01,GOOG,Communication Services,0.106966
+2012-11-01,VZ,Communication Services,0.029177
+2012-11-01,MSFT,Technology,0.084396
+2012-11-01,INTC,Technology,0.067742
+2012-11-01,AAPL,Technology,0.200000
+2012-11-01,CRM,Technology,0.020850
+2012-11-01,IBM,Technology,0.046963
+2012-11-01,FFIV,Technology,0.011997
+2012-11-01,CSCO,Technology,0.048978
+2012-12-03,WMT,Consumer Defensive,0.076577
+2012-12-03,PM,Consumer Defensive,0.064342
+2012-12-03,JNJ,Healthcare,0.074861
+2012-12-03,PFE,Healthcare,0.069523
+2012-12-03,ABT,Healthcare,0.048021
+2012-12-03,SO,Utilities,0.047384
+2012-12-03,VZ,Communication Services,0.028840
+2012-12-03,GOOG,Communication Services,0.102297
+2012-12-03,MSFT,Technology,0.095686
+2012-12-03,INTC,Technology,0.069099
+2012-12-03,AAPL,Technology,0.200000
+2012-12-03,CRM,Technology,0.017929
+2012-12-03,IBM,Technology,0.048203
+2012-12-03,FFIV,Technology,0.012098
+2012-12-03,CSCO,Technology,0.045139
+2013-01-02,WMT,Consumer Defensive,0.081028
+2013-01-02,PM,Consumer Defensive,0.055592
+2013-01-02,JNJ,Healthcare,0.075898
+2013-01-02,ABT,Healthcare,0.049538
+2013-01-02,PFE,Healthcare,0.069281
+2013-01-02,SO,Utilities,0.048016
+2013-01-02,VZ,Communication Services,0.029173
+2013-01-02,GOOG,Communication Services,0.096440
+2013-01-02,MSFT,Technology,0.098706
+2013-01-02,INTC,Technology,0.066338
+2013-01-02,AAPL,Technology,0.200000
+2013-01-02,IBM,Technology,0.051301
+2013-01-02,CRM,Technology,0.018006
+2013-01-02,FFIV,Technology,0.011236
+2013-01-02,CSCO,Technology,0.049445
+2013-02-01,WMT,Consumer Defensive,0.079358
+2013-02-01,PM,Consumer Defensive,0.056727
+2013-02-01,JNJ,Healthcare,0.073444
+2013-02-01,ABT,Healthcare,0.046621
+2013-02-01,PFE,Healthcare,0.081980
+2013-02-01,SO,Utilities,0.050974
+2013-02-01,GOOG,Communication Services,0.090028
+2013-02-01,VZ,Communication Services,0.032960
+2013-02-01,MSFT,Technology,0.096547
+2013-02-01,INTC,Technology,0.063454
+2013-02-01,AAPL,Technology,0.200000
+2013-02-01,CRM,Technology,0.017938
+2013-02-01,IBM,Technology,0.049224
+2013-02-01,CSCO,Technology,0.050446
+2013-02-01,FFIV,Technology,0.010298
+2013-03-01,WMT,Consumer Defensive,0.087407
+2013-03-01,PM,Consumer Defensive,0.060264
+2013-03-01,JNJ,Healthcare,0.074866
+2013-03-01,PFE,Healthcare,0.084719
+2013-03-01,ABT,Healthcare,0.044905
+2013-03-01,DUK,Utilities,0.051524
+2013-03-01,GOOG,Communication Services,0.100742
+2013-03-01,VZ,Communication Services,0.034238
+2013-03-01,MSFT,Technology,0.083267
+2013-03-01,INTC,Technology,0.055251
+2013-03-01,AAPL,Technology,0.200000
+2013-03-01,ACN,Technology,0.012625
+2013-03-01,IBM,Technology,0.046398
+2013-03-01,CRM,Technology,0.015758
+2013-03-01,CSCO,Technology,0.048035
+2013-04-01,WMT,Consumer Defensive,0.085186
+2013-04-01,PM,Consumer Defensive,0.064870
+2013-04-01,JNJ,Healthcare,0.078919
+2013-04-01,ABT,Healthcare,0.041670
+2013-04-01,PFE,Healthcare,0.093940
+2013-04-01,EXC,Utilities,0.052520
+2013-04-01,GOOG,Communication Services,0.105932
+2013-04-01,VZ,Communication Services,0.036495
+2013-04-01,MSFT,Technology,0.074113
+2013-04-01,INTC,Technology,0.050657
+2013-04-01,AAPL,Technology,0.200000
+2013-04-01,CRM,Technology,0.016318
+2013-04-01,IBM,Technology,0.044085
+2013-04-01,ACN,Technology,0.011460
+2013-04-01,CSCO,Technology,0.043834
+2013-05-01,WMT,Consumer Defensive,0.089366
+2013-05-01,PM,Consumer Defensive,0.064700
+2013-05-01,JNJ,Healthcare,0.072089
+2013-05-01,BMY,Healthcare,0.035660
+2013-05-01,PFE,Healthcare,0.088248
+2013-05-01,ABT,Healthcare,0.028376
+2013-05-01,EXC,Utilities,0.053496
+2013-05-01,GOOG,Communication Services,0.109279
+2013-05-01,VZ,Communication Services,0.038229
+2013-05-01,MSFT,Technology,0.089079
+2013-05-01,INTC,Technology,0.054129
+2013-05-01,AAPL,Technology,0.200000
+2013-05-01,IBM,Technology,0.048929
+2013-05-01,CRM,Technology,0.015880
+2013-05-01,ACN,Technology,0.012540
+2013-06-03,WMT,Consumer Defensive,0.080254
+2013-06-03,PM,Consumer Defensive,0.065020
+2013-06-03,JNJ,Healthcare,0.070480
+2013-06-03,BMY,Healthcare,0.039945
+2013-06-03,CELG,Healthcare,0.033264
+2013-06-03,PFE,Healthcare,0.091831
+2013-06-03,EXC,Utilities,0.055018
+2013-06-03,GOOG,Communication Services,0.106924
+2013-06-03,VZ,Communication Services,0.035404
+2013-06-03,MSFT,Technology,0.093677
+2013-06-03,INTC,Technology,0.051476
+2013-06-03,AAPL,Technology,0.200000
+2013-06-03,IBM,Technology,0.049425
+2013-06-03,CRM,Technology,0.014497
+2013-06-03,ACN,Technology,0.012785
+2013-07-01,WMT,Consumer Defensive,0.077679
+2013-07-01,PM,Consumer Defensive,0.065151
+2013-07-01,JNJ,Healthcare,0.061825
+2013-07-01,BMY,Healthcare,0.035116
+2013-07-01,CELG,Healthcare,0.027409
+2013-07-01,PFE,Healthcare,0.124874
+2013-07-01,EXC,Utilities,0.057729
+2013-07-01,GOOG,Communication Services,0.109156
+2013-07-01,VZ,Communication Services,0.034519
+2013-07-01,MSFT,Technology,0.088551
+2013-07-01,INTC,Technology,0.048573
+2013-07-01,AAPL,Technology,0.200000
+2013-07-01,IBM,Technology,0.042965
+2013-07-01,CRM,Technology,0.013775
+2013-07-01,ACN,Technology,0.012676
+2013-08-01,WMT,Consumer Defensive,0.074592
+2013-08-01,PM,Consumer Defensive,0.068234
+2013-08-01,JNJ,Healthcare,0.063970
+2013-08-01,BMY,Healthcare,0.036221
+2013-08-01,CELG,Healthcare,0.028118
+2013-08-01,PFE,Healthcare,0.127966
+2013-08-01,SO,Utilities,0.060487
+2013-08-01,GOOG,Communication Services,0.110091
+2013-08-01,VZ,Communication Services,0.028187
+2013-08-01,MSFT,Technology,0.075008
+2013-08-01,INTC,Technology,0.040750
+2013-08-01,AAPL,Technology,0.200000
+2013-08-01,ORCL,Technology,0.038441
+2013-08-01,IBM,Technology,0.035812
+2013-08-01,ACN,Technology,0.012122
+2013-09-03,WMT,Consumer Defensive,0.074936
+2013-09-03,PM,Consumer Defensive,0.068412
+2013-09-03,JNJ,Healthcare,0.068574
+2013-09-03,BMY,Healthcare,0.029356
+2013-09-03,CELG,Healthcare,0.027645
+2013-09-03,PFE,Healthcare,0.122181
+2013-09-03,SO,Utilities,0.060901
+2013-09-03,GOOG,Communication Services,0.109469
+2013-09-03,VZ,Communication Services,0.029934
+2013-09-03,MSFT,Technology,0.079597
+2013-09-03,INTC,Technology,0.040872
+2013-09-03,AAPL,Technology,0.200000
+2013-09-03,IBM,Technology,0.035750
+2013-09-03,ORCL,Technology,0.039167
+2013-09-03,ACN,Technology,0.013205
+2013-10-01,WMT,Consumer Defensive,0.073484
+2013-10-01,PM,Consumer Defensive,0.068600
+2013-10-01,JNJ,Healthcare,0.081600
+2013-10-01,CELG,Healthcare,0.037489
+2013-10-01,BMY,Healthcare,0.032325
+2013-10-01,PFE,Healthcare,0.082312
+2013-10-01,SO,Utilities,0.060313
+2013-10-01,GOOG,Communication Services,0.103801
+2013-10-01,VZ,Communication Services,0.035304
+2013-10-01,MSFT,Technology,0.094429
+2013-10-01,INTC,Technology,0.040704
+2013-10-01,AAPL,Technology,0.200000
+2013-10-01,IBM,Technology,0.037601
+2013-10-01,ORCL,Technology,0.038247
+2013-10-01,ACN,Technology,0.013789
+2013-11-01,WMT,Consumer Defensive,0.074804
+2013-11-01,PM,Consumer Defensive,0.066433
+2013-11-01,JNJ,Healthcare,0.077485
+2013-11-01,CELG,Healthcare,0.041072
+2013-11-01,BMY,Healthcare,0.034089
+2013-11-01,PFE,Healthcare,0.079219
+2013-11-01,SO,Utilities,0.061097
+2013-11-01,GOOG,Communication Services,0.105298
+2013-11-01,VZ,Communication Services,0.039569
+2013-11-01,MSFT,Technology,0.091057
+2013-11-01,AAPL,Technology,0.200000
+2013-11-01,INTC,Technology,0.038599
+2013-11-01,IBM,Technology,0.042825
+2013-11-01,BRCM,Technology,0.014045
+2013-11-01,ORCL,Technology,0.034407
+2013-12-02,WMT,Consumer Defensive,0.072085
+2013-12-02,PM,Consumer Defensive,0.069056
+2013-12-02,JNJ,Healthcare,0.071174
+2013-12-02,CELG,Healthcare,0.046865
+2013-12-02,BMY,Healthcare,0.038930
+2013-12-02,PFE,Healthcare,0.083217
+2013-12-02,SO,Utilities,0.063974
+2013-12-02,GOOG,Communication Services,0.104585
+2013-12-02,VZ,Communication Services,0.039530
+2013-12-02,MSFT,Technology,0.083368
+2013-12-02,AAPL,Technology,0.200000
+2013-12-02,INTC,Technology,0.036985
+2013-12-02,IBM,Technology,0.044655
+2013-12-02,BRCM,Technology,0.012700
+2013-12-02,ORCL,Technology,0.032876
+2014-01-02,WMT,Consumer Defensive,0.068323
+2014-01-02,PM,Consumer Defensive,0.063902
+2014-01-02,JNJ,Healthcare,0.102941
+2014-01-02,CELG,Healthcare,0.068458
+2014-01-02,BMY,Healthcare,0.057104
+2014-01-02,SO,Utilities,0.059261
+2014-01-02,VZ,Communication Services,0.019333
+2014-01-02,FB,Communication Services,0.127888
+2014-01-02,GOOG,Communication Services,0.060954
+2014-01-02,AAPL,Technology,0.200000
+2014-01-02,MSFT,Technology,0.063002
+2014-01-02,INTC,Technology,0.030856
+2014-01-02,IBM,Technology,0.039613
+2014-01-02,ORCL,Technology,0.027924
+2014-01-02,BRCM,Technology,0.010439
+2014-02-03,WMT,Consumer Defensive,0.068686
+2014-02-03,PM,Consumer Defensive,0.068839
+2014-02-03,JNJ,Healthcare,0.101272
+2014-02-03,CELG,Healthcare,0.069569
+2014-02-03,BMY,Healthcare,0.061614
+2014-02-03,SO,Utilities,0.057403
+2014-02-03,VZ,Communication Services,0.020415
+2014-02-03,FB,Communication Services,0.116836
+2014-02-03,GOOG,Communication Services,0.064696
+2014-02-03,MSFT,Technology,0.062473
+2014-02-03,INTC,Technology,0.033627
+2014-02-03,AAPL,Technology,0.200000
+2014-02-03,IBM,Technology,0.038356
+2014-02-03,ORCL,Technology,0.026636
+2014-02-03,BRCM,Technology,0.009577
+2014-03-03,WMT,Consumer Defensive,0.071229
+2014-03-03,PM,Consumer Defensive,0.067945
+2014-03-03,CELG,Healthcare,0.045873
+2014-03-03,GILD,Healthcare,0.083834
+2014-03-03,JNJ,Healthcare,0.068551
+2014-03-03,BMY,Healthcare,0.041017
+2014-03-03,EXC,Utilities,0.052304
+2014-03-03,FB,Communication Services,0.108326
+2014-03-03,GOOG,Communication Services,0.070679
+2014-03-03,VZ,Communication Services,0.035418
+2014-03-03,MSFT,Technology,0.059802
+2014-03-03,INTC,Technology,0.032463
+2014-03-03,AAPL,Technology,0.200000
+2014-03-03,IBM,Technology,0.036753
+2014-03-03,ORCL,Technology,0.025806
+2014-04-01,WMT,Consumer Defensive,0.071927
+2014-04-01,PM,Consumer Defensive,0.066851
+2014-04-01,CELG,Healthcare,0.046092
+2014-04-01,GILD,Healthcare,0.084026
+2014-04-01,MRK,Healthcare,0.056815
+2014-04-01,JNJ,Healthcare,0.063196
+2014-04-01,EXC,Utilities,0.051395
+2014-04-01,FB,Communication Services,0.107369
+2014-04-01,GOOG,Communication Services,0.073779
+2014-04-01,VZ,Communication Services,0.043391
+2014-04-01,MSFT,Technology,0.051174
+2014-04-01,INTC,Technology,0.027738
+2014-04-01,AAPL,Technology,0.200000
+2014-04-01,IBM,Technology,0.034024
+2014-04-01,ORCL,Technology,0.022222
+2014-05-01,WMT,Consumer Defensive,0.071886
+2014-05-01,PM,Consumer Defensive,0.062021
+2014-05-01,GILD,Healthcare,0.100685
+2014-05-01,CELG,Healthcare,0.046006
+2014-05-01,MRK,Healthcare,0.051658
+2014-05-01,JNJ,Healthcare,0.062218
+2014-05-01,EXC,Utilities,0.053435
+2014-05-01,FB,Communication Services,0.122085
+2014-05-01,VZ,Communication Services,0.044369
+2014-05-01,GOOG,Communication Services,0.064422
+2014-05-01,MSFT,Technology,0.049366
+2014-05-01,AAPL,Technology,0.189073
+2014-05-01,INTC,Technology,0.025800
+2014-05-01,IBM,Technology,0.033681
+2014-05-01,ORCL,Technology,0.023295
+2014-06-02,WMT,Consumer Defensive,0.071186
+2014-06-02,PM,Consumer Defensive,0.057283
+2014-06-02,CELG,Healthcare,0.044054
+2014-06-02,JNJ,Healthcare,0.061913
+2014-06-02,MRK,Healthcare,0.050980
+2014-06-02,GILD,Healthcare,0.105012
+2014-06-02,EXC,Utilities,0.059013
+2014-06-02,FB,Communication Services,0.129722
+2014-06-02,GOOG,Communication Services,0.055515
+2014-06-02,VZ,Communication Services,0.036322
+2014-06-02,MSFT,Technology,0.047984
+2014-06-02,INTC,Technology,0.027003
+2014-06-02,AAPL,Technology,0.195768
+2014-06-02,IBM,Technology,0.033144
+2014-06-02,ORCL,Technology,0.025101
+2014-07-01,WMT,Consumer Defensive,0.069875
+2014-07-01,PM,Consumer Defensive,0.062035
+2014-07-01,CELG,Healthcare,0.042667
+2014-07-01,JNJ,Healthcare,0.064443
+2014-07-01,MRK,Healthcare,0.053865
+2014-07-01,GILD,Healthcare,0.105018
+2014-07-01,EXC,Utilities,0.062410
+2014-07-01,FB,Communication Services,0.130012
+2014-07-01,GOOG,Communication Services,0.046098
+2014-07-01,VZ,Communication Services,0.029183
+2014-07-01,INTC,Technology,0.033348
+2014-07-01,MSFT,Technology,0.045479
+2014-07-01,AAPL,Technology,0.200000
+2014-07-01,IBM,Technology,0.030708
+2014-07-01,ORCL,Technology,0.024861
+2014-08-01,WMT,Consumer Defensive,0.073216
+2014-08-01,PM,Consumer Defensive,0.066187
+2014-08-01,AGN,Healthcare,0.050048
+2014-08-01,JNJ,Healthcare,0.063038
+2014-08-01,MRK,Healthcare,0.051384
+2014-08-01,GILD,Healthcare,0.098067
+2014-08-01,EXC,Utilities,0.062378
+2014-08-01,FB,Communication Services,0.122884
+2014-08-01,GOOG,Communication Services,0.042852
+2014-08-01,VZ,Communication Services,0.027875
+2014-08-01,INTC,Technology,0.040480
+2014-08-01,MSFT,Technology,0.048993
+2014-08-01,AAPL,Technology,0.200000
+2014-08-01,IBM,Technology,0.029291
+2014-08-01,ORCL,Technology,0.023307
+2014-09-02,WMT,Consumer Defensive,0.077458
+2014-09-02,PM,Consumer Defensive,0.067520
+2014-09-02,ABBV,Healthcare,0.057442
+2014-09-02,JNJ,Healthcare,0.063708
+2014-09-02,GILD,Healthcare,0.112789
+2014-09-02,AGN,Healthcare,0.038410
+2014-09-02,EXC,Utilities,0.061070
+2014-09-02,FB,Communication Services,0.113526
+2014-09-02,GOOG,Communication Services,0.040996
+2014-09-02,VZ,Communication Services,0.027249
+2014-09-02,INTC,Technology,0.045976
+2014-09-02,MSFT,Technology,0.050100
+2014-09-02,AAPL,Technology,0.193784
+2014-09-02,IBM,Technology,0.028126
+2014-09-02,ORCL,Technology,0.021845
+2014-10-01,WMT,Consumer Defensive,0.060082
+2014-10-01,KO,Consumer Defensive,0.079306
+2014-10-01,ABBV,Healthcare,0.056387
+2014-10-01,WAG,Healthcare,0.047466
+2014-10-01,JNJ,Healthcare,0.052889
+2014-10-01,GILD,Healthcare,0.113162
+2014-10-01,SO,Utilities,0.057020
+2014-10-01,FB,Communication Services,0.110454
+2014-10-01,GOOG,Communication Services,0.039604
+2014-10-01,VZ,Communication Services,0.027753
+2014-10-01,INTC,Technology,0.048055
+2014-10-01,MSFT,Technology,0.066419
+2014-10-01,AAPL,Technology,0.200000
+2014-10-01,CRM,Technology,0.012399
+2014-10-01,IBM,Technology,0.029005
+2014-11-03,WMT,Consumer Defensive,0.054079
+2014-11-03,KO,Consumer Defensive,0.080709
+2014-11-03,ABBV,Healthcare,0.059455
+2014-11-03,WAG,Healthcare,0.043020
+2014-11-03,JNJ,Healthcare,0.057477
+2014-11-03,GILD,Healthcare,0.117962
+2014-11-03,SO,Utilities,0.058766
+2014-11-03,FB,Communication Services,0.107252
+2014-11-03,GOOG,Communication Services,0.041129
+2014-11-03,VZ,Communication Services,0.026920
+2014-11-03,INTC,Technology,0.045029
+2014-11-03,MSFT,Technology,0.065012
+2014-11-03,AAPL,Technology,0.200000
+2014-11-03,IBM,Technology,0.030817
+2014-11-03,CRM,Technology,0.012372
+2014-12-01,WMT,Consumer Defensive,0.057851
+2014-12-01,KO,Consumer Defensive,0.076150
+2014-12-01,ABBV,Healthcare,0.055824
+2014-12-01,JNJ,Healthcare,0.059751
+2014-12-01,AGN,Healthcare,0.042663
+2014-12-01,GILD,Healthcare,0.124340
+2014-12-01,SO,Utilities,0.060954
+2014-12-01,FB,Communication Services,0.106335
+2014-12-01,GOOG,Communication Services,0.042207
+2014-12-01,VZ,Communication Services,0.027240
+2014-12-01,INTC,Technology,0.042035
+2014-12-01,MSFT,Technology,0.063038
+2014-12-01,AAPL,Technology,0.200000
+2014-12-01,IBM,Technology,0.030769
+2014-12-01,CRM,Technology,0.010844
+2015-01-02,WMT,Consumer Defensive,0.061502
+2015-01-02,KO,Consumer Defensive,0.075523
+2015-01-02,ABBV,Healthcare,0.050251
+2015-01-02,JNJ,Healthcare,0.064078
+2015-01-02,AGN,Healthcare,0.046177
+2015-01-02,GILD,Healthcare,0.133075
+2015-01-02,SO,Utilities,0.065109
+2015-01-02,FB,Communication Services,0.095988
+2015-01-02,GOOG,Communication Services,0.046858
+2015-01-02,VZ,Communication Services,0.030525
+2015-01-02,INTC,Technology,0.039904
+2015-01-02,MSFT,Technology,0.052838
+2015-01-02,AAPL,Technology,0.197721
+2015-01-02,IBM,Technology,0.030203
+2015-01-02,CRM,Technology,0.010247
+2015-02-02,WMT,Consumer Defensive,0.086258
+2015-02-02,PM,Consumer Defensive,0.056764
+2015-02-02,JNJ,Healthcare,0.068298
+2015-02-02,AGN,Healthcare,0.047486
+2015-02-02,ABBV,Healthcare,0.039094
+2015-02-02,GILD,Healthcare,0.138028
+2015-02-02,SO,Utilities,0.063388
+2015-02-02,FB,Communication Services,0.083382
+2015-02-02,GOOG,Communication Services,0.048268
+2015-02-02,VZ,Communication Services,0.032537
+2015-02-02,INTC,Technology,0.040718
+2015-02-02,MSFT,Technology,0.057602
+2015-02-02,AAPL,Technology,0.200000
+2015-02-02,IBM,Technology,0.028047
+2015-02-02,CRM,Technology,0.010130
+2015-03-02,WMT,Consumer Defensive,0.084172
+2015-03-02,PEP,Consumer Defensive,0.059903
+2015-03-02,GILD,Healthcare,0.122834
+2015-03-02,CELG,Healthcare,0.048807
+2015-03-02,JNJ,Healthcare,0.071012
+2015-03-02,ABBV,Healthcare,0.044451
+2015-03-02,SO,Utilities,0.062950
+2015-03-02,FB,Communication Services,0.078246
+2015-03-02,GOOG,Communication Services,0.050494
+2015-03-02,VZ,Communication Services,0.034451
+2015-03-02,INTC,Technology,0.039869
+2015-03-02,MSFT,Technology,0.062774
+2015-03-02,AAPL,Technology,0.200000
+2015-03-02,IBM,Technology,0.029377
+2015-03-02,CRM,Technology,0.010660
+2015-04-01,WMT,Consumer Defensive,0.078607
+2015-04-01,PEP,Consumer Defensive,0.060597
+2015-04-01,GILD,Healthcare,0.101865
+2015-04-01,ABBV,Healthcare,0.052498
+2015-04-01,CELG,Healthcare,0.050828
+2015-04-01,JNJ,Healthcare,0.068987
+2015-04-01,SO,Utilities,0.060777
+2015-04-01,FB,Communication Services,0.087985
+2015-04-01,GOOG,Communication Services,0.052689
+2015-04-01,VZ,Communication Services,0.034707
+2015-04-01,INTC,Technology,0.044366
+2015-04-01,MSFT,Technology,0.066084
+2015-04-01,AAPL,Technology,0.200000
+2015-04-01,IBM,Technology,0.029290
+2015-04-01,CRM,Technology,0.010719
+2015-05-01,WMT,Consumer Defensive,0.076138
+2015-05-01,PEP,Consumer Defensive,0.059828
+2015-05-01,GILD,Healthcare,0.092918
+2015-05-01,ABBV,Healthcare,0.061903
+2015-05-01,CELG,Healthcare,0.053359
+2015-05-01,JNJ,Healthcare,0.067497
+2015-05-01,SO,Utilities,0.058879
+2015-05-01,GOOG,Communication Services,0.054320
+2015-05-01,FB,Communication Services,0.094328
+2015-05-01,VZ,Communication Services,0.035283
+2015-05-01,INTC,Technology,0.040334
+2015-05-01,MSFT,Technology,0.066173
+2015-05-01,AAPL,Technology,0.200000
+2015-05-01,IBM,Technology,0.027258
+2015-05-01,CRM,Technology,0.011780
+2015-06-01,WMT,Consumer Defensive,0.062121
+2015-06-01,PG,Consumer Defensive,0.073018
+2015-06-01,ABBV,Healthcare,0.062566
+2015-06-01,GILD,Healthcare,0.097637
+2015-06-01,CELG,Healthcare,0.053073
+2015-06-01,JNJ,Healthcare,0.064952
+2015-06-01,SO,Utilities,0.056213
+2015-06-01,FB,Communication Services,0.096473
+2015-06-01,GOOG,Communication Services,0.052561
+2015-06-01,VZ,Communication Services,0.035582
+2015-06-01,INTC,Technology,0.040363
+2015-06-01,MSFT,Technology,0.065685
+2015-06-01,AAPL,Technology,0.200000
+2015-06-01,IBM,Technology,0.025392
+2015-06-01,CRM,Technology,0.014364
+2015-07-01,WMT,Consumer Defensive,0.060451
+2015-07-01,PG,Consumer Defensive,0.067843
+2015-07-01,ABBV,Healthcare,0.062076
+2015-07-01,GILD,Healthcare,0.107647
+2015-07-01,CELG,Healthcare,0.048035
+2015-07-01,JNJ,Healthcare,0.068116
+2015-07-01,SO,Utilities,0.055706
+2015-07-01,FB,Communication Services,0.103322
+2015-07-01,VZ,Communication Services,0.038953
+2015-07-01,GOOG,Communication Services,0.051885
+2015-07-01,INTC,Technology,0.036135
+2015-07-01,MSFT,Technology,0.061872
+2015-07-01,AAPL,Technology,0.200000
+2015-07-01,IBM,Technology,0.024137
+2015-07-01,CRM,Technology,0.013822
+2015-08-03,WMT,Consumer Defensive,0.058270
+2015-08-03,PG,Consumer Defensive,0.066102
+2015-08-03,GILD,Healthcare,0.113626
+2015-08-03,ABBV,Healthcare,0.056369
+2015-08-03,CELG,Healthcare,0.050885
+2015-08-03,JNJ,Healthcare,0.065987
+2015-08-03,SO,Utilities,0.056111
+2015-08-03,FB,Communication Services,0.109736
+2015-08-03,VZ,Communication Services,0.032970
+2015-08-03,GOOG,Communication Services,0.058516
+2015-08-03,INTC,Technology,0.039190
+2015-08-03,MSFT,Technology,0.056519
+2015-08-03,AAPL,Technology,0.200000
+2015-08-03,IBM,Technology,0.023774
+2015-08-03,CRM,Technology,0.011943
+2015-09-01,WMT,Consumer Defensive,0.056600
+2015-09-01,PG,Consumer Defensive,0.067805
+2015-09-01,GILD,Healthcare,0.104720
+2015-09-01,CELG,Healthcare,0.051320
+2015-09-01,JNJ,Healthcare,0.065885
+2015-09-01,ABBV,Healthcare,0.053211
+2015-09-01,SO,Utilities,0.054693
+2015-09-01,FB,Communication Services,0.121875
+2015-09-01,GOOG,Communication Services,0.065999
+2015-09-01,VZ,Communication Services,0.030864
+2015-09-01,MSFT,Technology,0.049404
+2015-09-01,INTC,Technology,0.033345
+2015-09-01,AAPL,Technology,0.200000
+2015-09-01,MU,Technology,0.022534
+2015-09-01,IBM,Technology,0.021744
+2015-10-01,WMT,Consumer Defensive,0.056549
+2015-10-01,PG,Consumer Defensive,0.070454
+2015-10-01,GILD,Healthcare,0.099487
+2015-10-01,CELG,Healthcare,0.053833
+2015-10-01,JNJ,Healthcare,0.066298
+2015-10-01,ABBV,Healthcare,0.051649
+2015-10-01,SO,Utilities,0.054169
+2015-10-01,FB,Communication Services,0.125818
+2015-10-01,GOOG,Communication Services,0.069611
+2015-10-01,VZ,Communication Services,0.029401
+2015-10-01,MSFT,Technology,0.049564
+2015-10-01,INTC,Technology,0.032789
+2015-10-01,AAPL,Technology,0.200000
+2015-10-01,IBM,Technology,0.021259
+2015-10-01,MU,Technology,0.019119
+2015-11-02,WMT,Consumer Defensive,0.067538
+2015-11-02,PG,Consumer Defensive,0.067253
+2015-11-02,GILD,Healthcare,0.100598
+2015-11-02,CELG,Healthcare,0.051536
+2015-11-02,JNJ,Healthcare,0.071019
+2015-11-02,ABBV,Healthcare,0.054633
+2015-11-02,SO,Utilities,0.053198
+2015-11-02,FB,Communication Services,0.118659
+2015-11-02,GOOG,Communication Services,0.065889
+2015-11-02,VZ,Communication Services,0.029881
+2015-11-02,AAPL,Technology,0.200000
+2015-11-02,MSFT,Technology,0.051848
+2015-11-02,INTC,Technology,0.030641
+2015-11-02,IBM,Technology,0.021131
+2015-11-02,MU,Technology,0.016177
+2015-12-01,WMT,Consumer Defensive,0.072224
+2015-12-01,PG,Consumer Defensive,0.065857
+2015-12-01,GILD,Healthcare,0.104246
+2015-12-01,JNJ,Healthcare,0.074433
+2015-12-01,ABBV,Healthcare,0.057343
+2015-12-01,CELG,Healthcare,0.057597
+2015-12-01,NEE,Utilities,0.053098
+2015-12-01,FB,Communication Services,0.116625
+2015-12-01,GOOG,Communication Services,0.062222
+2015-12-01,VZ,Communication Services,0.027009
+2015-12-01,AAPL,Technology,0.186558
+2015-12-01,MSFT,Technology,0.055938
+2015-12-01,INTC,Technology,0.030666
+2015-12-01,IBM,Technology,0.021672
+2015-12-01,MU,Technology,0.014513
+2016-01-04,WMT,Consumer Defensive,0.076205
+2016-01-04,PG,Consumer Defensive,0.067510
+2016-01-04,PFE,Healthcare,0.098101
+2016-01-04,GILD,Healthcare,0.081164
+2016-01-04,JNJ,Healthcare,0.063060
+2016-01-04,ABBV,Healthcare,0.043850
+2016-01-04,NEE,Utilities,0.053850
+2016-01-04,FB,Communication Services,0.111529
+2016-01-04,GOOG,Communication Services,0.067697
+2016-01-04,VZ,Communication Services,0.026378
+2016-01-04,AAPL,Technology,0.173990
+2016-01-04,MSFT,Technology,0.066939
+2016-01-04,INTC,Technology,0.028979
+2016-01-04,IBM,Technology,0.023063
+2016-01-04,EMC,Technology,0.017683
+2016-02-01,WMT,Consumer Defensive,0.072561
+2016-02-01,PG,Consumer Defensive,0.072676
+2016-02-01,PFE,Healthcare,0.095886
+2016-02-01,GILD,Healthcare,0.074282
+2016-02-01,JNJ,Healthcare,0.063864
+2016-02-01,ABBV,Healthcare,0.040937
+2016-02-01,NEE,Utilities,0.054873
+2016-02-01,FB,Communication Services,0.120902
+2016-02-01,GOOG,Communication Services,0.066946
+2016-02-01,VZ,Communication Services,0.028243
+2016-02-01,AAPL,Technology,0.177080
+2016-02-01,MSFT,Technology,0.070756
+2016-02-01,INTC,Technology,0.026949
+2016-02-01,IBM,Technology,0.022077
+2016-02-01,TXN,Technology,0.011968
+2016-03-01,WMT,Consumer Defensive,0.074795
+2016-03-01,PG,Consumer Defensive,0.074890
+2016-03-01,GILD,Healthcare,0.077186
+2016-03-01,PFE,Healthcare,0.082557
+2016-03-01,JNJ,Healthcare,0.067141
+2016-03-01,ABBV,Healthcare,0.036699
+2016-03-01,NEE,Utilities,0.058785
+2016-03-01,FB,Communication Services,0.124060
+2016-03-01,GOOG,Communication Services,0.068486
+2016-03-01,VZ,Communication Services,0.029571
+2016-03-01,TWC,Communication Services,0.011784
+2016-03-01,AAPL,Technology,0.170020
+2016-03-01,MSFT,Technology,0.074023
+2016-03-01,INTC,Technology,0.026993
+2016-03-01,IBM,Technology,0.023011
+2016-04-01,WMT,Consumer Defensive,0.074330
+2016-04-01,PG,Consumer Defensive,0.078093
+2016-04-01,GILD,Healthcare,0.079769
+2016-04-01,PFE,Healthcare,0.088942
+2016-04-01,JNJ,Healthcare,0.068042
+2016-04-01,ABBV,Healthcare,0.034095
+2016-04-01,NEE,Utilities,0.061303
+2016-04-01,FB,Communication Services,0.124171
+2016-04-01,GOOG,Communication Services,0.064014
+2016-04-01,VZ,Communication Services,0.028923
+2016-04-01,TWC,Communication Services,0.013090
+2016-04-01,AAPL,Technology,0.162180
+2016-04-01,MSFT,Technology,0.070153
+2016-04-01,INTC,Technology,0.028172
+2016-04-01,IBM,Technology,0.024725
+2016-05-02,WMT,Consumer Defensive,0.071281
+2016-05-02,PG,Consumer Defensive,0.082074
+2016-05-02,GILD,Healthcare,0.075360
+2016-05-02,PFE,Healthcare,0.102233
+2016-05-02,JNJ,Healthcare,0.062272
+2016-05-02,CELG,Healthcare,0.039977
+2016-05-02,NEE,Utilities,0.063201
+2016-05-02,FB,Communication Services,0.127082
+2016-05-02,GOOG,Communication Services,0.061695
+2016-05-02,VZ,Communication Services,0.027165
+2016-05-02,TWC,Communication Services,0.015577
+2016-05-02,AAPL,Technology,0.150269
+2016-05-02,MSFT,Technology,0.067705
+2016-05-02,INTC,Technology,0.028677
+2016-05-02,IBM,Technology,0.025431
+2016-06-01,WMT,Consumer Defensive,0.074678
+2016-06-01,PG,Consumer Defensive,0.082116
+2016-06-01,GILD,Healthcare,0.068346
+2016-06-01,PFE,Healthcare,0.099599
+2016-06-01,CELG,Healthcare,0.034817
+2016-06-01,JNJ,Healthcare,0.058726
+2016-06-01,MRK,Healthcare,0.034271
+2016-06-01,SO,Utilities,0.063199
+2016-06-01,FB,Communication Services,0.122887
+2016-06-01,GOOG,Communication Services,0.056680
+2016-06-01,VZ,Communication Services,0.027094
+2016-06-01,MSFT,Technology,0.061916
+2016-06-01,AAPL,Technology,0.161846
+2016-06-01,INTC,Technology,0.028397
+2016-06-01,IBM,Technology,0.025428
+2016-07-01,WMT,Consumer Defensive,0.080220
+2016-07-01,PG,Consumer Defensive,0.077343
+2016-07-01,GILD,Healthcare,0.066373
+2016-07-01,PFE,Healthcare,0.092452
+2016-07-01,JNJ,Healthcare,0.064042
+2016-07-01,MRK,Healthcare,0.039014
+2016-07-01,CELG,Healthcare,0.035751
+2016-07-01,SO,Utilities,0.063234
+2016-07-01,FB,Communication Services,0.117467
+2016-07-01,GOOG,Communication Services,0.055903
+2016-07-01,VZ,Communication Services,0.027913
+2016-07-01,AAPL,Technology,0.161267
+2016-07-01,MSFT,Technology,0.066577
+2016-07-01,INTC,Technology,0.029167
+2016-07-01,IBM,Technology,0.023275
+2016-08-01,WMT,Consumer Defensive,0.062259
+2016-08-01,TGT,Consumer Defensive,0.045427
+2016-08-01,PG,Consumer Defensive,0.058857
+2016-08-01,GILD,Healthcare,0.080793
+2016-08-01,PFE,Healthcare,0.081746
+2016-08-01,JNJ,Healthcare,0.079792
+2016-08-01,MRK,Healthcare,0.048114
+2016-08-01,SO,Utilities,0.066129
+2016-08-01,FB,Communication Services,0.109653
+2016-08-01,GOOG,Communication Services,0.053560
+2016-08-01,VZ,Communication Services,0.029897
+2016-08-01,AAPL,Technology,0.157540
+2016-08-01,MSFT,Technology,0.070689
+2016-08-01,INTC,Technology,0.032602
+2016-08-01,IBM,Technology,0.022942
+2016-09-01,WMT,Consumer Defensive,0.061332
+2016-09-01,PG,Consumer Defensive,0.066215
+2016-09-01,TGT,Consumer Defensive,0.038772
+2016-09-01,GILD,Healthcare,0.081947
+2016-09-01,JNJ,Healthcare,0.078988
+2016-09-01,PFE,Healthcare,0.073731
+2016-09-01,MRK,Healthcare,0.056672
+2016-09-01,SO,Utilities,0.067142
+2016-09-01,FB,Communication Services,0.104946
+2016-09-01,GOOG,Communication Services,0.052507
+2016-09-01,VZ,Communication Services,0.031251
+2016-09-01,AAPL,Technology,0.151906
+2016-09-01,MSFT,Technology,0.074987
+2016-09-01,INTC,Technology,0.035178
+2016-09-01,IBM,Technology,0.024427
+2016-10-03,WMT,Consumer Defensive,0.040121
+2016-10-03,PG,Consumer Defensive,0.112688
+2016-10-03,TGT,Consumer Defensive,0.025793
+2016-10-03,GILD,Healthcare,0.082687
+2016-10-03,JNJ,Healthcare,0.073977
+2016-10-03,MRK,Healthcare,0.057766
+2016-10-03,PFE,Healthcare,0.065967
+2016-10-03,SO,Utilities,0.064716
+2016-10-03,FB,Communication Services,0.102991
+2016-10-03,GOOG,Communication Services,0.049512
+2016-10-03,VZ,Communication Services,0.029333
+2016-10-03,AAPL,Technology,0.170770
+2016-10-03,MSFT,Technology,0.064994
+2016-10-03,INTC,Technology,0.035683
+2016-10-03,IBM,Technology,0.023006
+2016-11-01,WMT,Consumer Defensive,0.038952
+2016-11-01,PG,Consumer Defensive,0.123699
+2016-11-01,TGT,Consumer Defensive,0.022683
+2016-11-01,GILD,Healthcare,0.071556
+2016-11-01,JNJ,Healthcare,0.073178
+2016-11-01,MRK,Healthcare,0.065283
+2016-11-01,PFE,Healthcare,0.063885
+2016-11-01,SO,Utilities,0.062705
+2016-11-01,FB,Communication Services,0.095016
+2016-11-01,GOOG,Communication Services,0.053632
+2016-11-01,VZ,Communication Services,0.029399
+2016-11-01,AAPL,Technology,0.177211
+2016-11-01,MSFT,Technology,0.064467
+2016-11-01,INTC,Technology,0.034651
+2016-11-01,IBM,Technology,0.023683
+2016-12-01,WMT,Consumer Defensive,0.037520
+2016-12-01,PG,Consumer Defensive,0.120553
+2016-12-01,TGT,Consumer Defensive,0.022469
+2016-12-01,GILD,Healthcare,0.067457
+2016-12-01,JNJ,Healthcare,0.076064
+2016-12-01,PFE,Healthcare,0.073423
+2016-12-01,MRK,Healthcare,0.061064
+2016-12-01,SO,Utilities,0.059217
+2016-12-01,FB,Communication Services,0.102477
+2016-12-01,GOOG,Communication Services,0.056758
+2016-12-01,VZ,Communication Services,0.027429
+2016-12-01,MSFT,Technology,0.066748
+2016-12-01,AAPL,Technology,0.173747
+2016-12-01,INTC,Technology,0.032720
+2016-12-01,IBM,Technology,0.022354
+2017-01-03,WMT,Consumer Defensive,0.049772
+2017-01-03,PG,Consumer Defensive,0.083381
+2017-01-03,TGT,Consumer Defensive,0.030302
+2017-01-03,GILD,Healthcare,0.067726
+2017-01-03,PFE,Healthcare,0.080393
+2017-01-03,JNJ,Healthcare,0.078953
+2017-01-03,MRK,Healthcare,0.063763
+2017-01-03,NEE,Utilities,0.058640
+2017-01-03,FB,Communication Services,0.104997
+2017-01-03,GOOG,Communication Services,0.059331
+2017-01-03,VZ,Communication Services,0.027122
+2017-01-03,MSFT,Technology,0.074157
+2017-01-03,AAPL,Technology,0.163059
+2017-01-03,INTC,Technology,0.033252
+2017-01-03,IBM,Technology,0.025153
+2017-02-01,WMT,Consumer Defensive,0.069498
+2017-02-01,PG,Consumer Defensive,0.087280
+2017-02-01,GILD,Healthcare,0.067662
+2017-02-01,PFE,Healthcare,0.085428
+2017-02-01,JNJ,Healthcare,0.077704
+2017-02-01,MRK,Healthcare,0.065017
+2017-02-01,NEE,Utilities,0.055880
+2017-02-01,FB,Communication Services,0.104958
+2017-02-01,GOOG,Communication Services,0.058192
+2017-02-01,VZ,Communication Services,0.028609
+2017-02-01,NVDA,Technology,0.064434
+2017-02-01,AAPL,Technology,0.127167
+2017-02-01,INTC,Technology,0.027492
+2017-02-01,MSFT,Technology,0.058068
+2017-02-01,IBM,Technology,0.022611
+2017-03-01,WMT,Consumer Defensive,0.071501
+2017-03-01,PG,Consumer Defensive,0.090756
+2017-03-01,GILD,Healthcare,0.072207
+2017-03-01,PFE,Healthcare,0.077951
+2017-03-01,MRK,Healthcare,0.063122
+2017-03-01,JNJ,Healthcare,0.074713
+2017-03-01,NEE,Utilities,0.054957
+2017-03-01,FB,Communication Services,0.096564
+2017-03-01,GOOG,Communication Services,0.052868
+2017-03-01,VZ,Communication Services,0.031030
+2017-03-01,INTC,Technology,0.030407
+2017-03-01,NVDA,Technology,0.073933
+2017-03-01,AAPL,Technology,0.130847
+2017-03-01,MSFT,Technology,0.055874
+2017-03-01,IBM,Technology,0.023270
+2017-04-03,WMT,Consumer Defensive,0.072087
+2017-04-03,PG,Consumer Defensive,0.090693
+2017-04-03,GILD,Healthcare,0.066697
+2017-04-03,JNJ,Healthcare,0.077658
+2017-04-03,PFE,Healthcare,0.075413
+2017-04-03,MRK,Healthcare,0.061390
+2017-04-03,NEE,Utilities,0.054737
+2017-04-03,FB,Communication Services,0.092793
+2017-04-03,GOOG,Communication Services,0.052170
+2017-04-03,VZ,Communication Services,0.030883
+2017-04-03,INTC,Technology,0.033807
+2017-04-03,AAPL,Technology,0.138357
+2017-04-03,NVDA,Technology,0.071770
+2017-04-03,MSFT,Technology,0.056484
+2017-04-03,IBM,Technology,0.025062
+2017-05-01,WMT,Consumer Defensive,0.072168
+2017-05-01,PG,Consumer Defensive,0.089503
+2017-05-01,GILD,Healthcare,0.063908
+2017-05-01,JNJ,Healthcare,0.080016
+2017-05-01,PFE,Healthcare,0.075027
+2017-05-01,MRK,Healthcare,0.055961
+2017-05-01,NEE,Utilities,0.057868
+2017-05-01,FB,Communication Services,0.091539
+2017-05-01,GOOG,Communication Services,0.052210
+2017-05-01,VZ,Communication Services,0.031399
+2017-05-01,AAPL,Technology,0.140537
+2017-05-01,INTC,Technology,0.035486
+2017-05-01,NVDA,Technology,0.067603
+2017-05-01,MSFT,Technology,0.059077
+2017-05-01,IBM,Technology,0.027699
+2017-06-01,WMT,Consumer Defensive,0.070907
+2017-06-01,PG,Consumer Defensive,0.080574
+2017-06-01,JNJ,Healthcare,0.078605
+2017-06-01,PFE,Healthcare,0.075708
+2017-06-01,GILD,Healthcare,0.054621
+2017-06-01,MRK,Healthcare,0.058510
+2017-06-01,NEE,Utilities,0.057548
+2017-06-01,FB,Communication Services,0.095625
+2017-06-01,GOOG,Communication Services,0.057107
+2017-06-01,VZ,Communication Services,0.030185
+2017-06-01,AAPL,Technology,0.143285
+2017-06-01,INTC,Technology,0.031643
+2017-06-01,NVDA,Technology,0.078110
+2017-06-01,MSFT,Technology,0.058839
+2017-06-01,IBM,Technology,0.028733
+2017-07-03,WMT,Consumer Defensive,0.077834
+2017-07-03,PG,Consumer Defensive,0.069423
+2017-07-03,GILD,Healthcare,0.057050
+2017-07-03,JNJ,Healthcare,0.072581
+2017-07-03,PFE,Healthcare,0.070455
+2017-07-03,MRK,Healthcare,0.056822
+2017-07-03,NEE,Utilities,0.053715
+2017-07-03,FB,Communication Services,0.097782
+2017-07-03,GOOG,Communication Services,0.061187
+2017-07-03,VZ,Communication Services,0.027617
+2017-07-03,AAPL,Technology,0.142663
+2017-07-03,INTC,Technology,0.027554
+2017-07-03,NVDA,Technology,0.099546
+2017-07-03,MSFT,Technology,0.060864
+2017-07-03,IBM,Technology,0.024906
+2017-08-01,WMT,Consumer Defensive,0.077745
+2017-08-01,PG,Consumer Defensive,0.063899
+2017-08-01,GILD,Healthcare,0.056976
+2017-08-01,PFE,Healthcare,0.063860
+2017-08-01,JNJ,Healthcare,0.070822
+2017-08-01,MRK,Healthcare,0.055547
+2017-08-01,NEE,Utilities,0.052094
+2017-08-01,FB,Communication Services,0.106532
+2017-08-01,GOOG,Communication Services,0.065169
+2017-08-01,CMCSA,Communication Services,0.026742
+2017-08-01,AAPL,Technology,0.138488
+2017-08-01,MSFT,Technology,0.059661
+2017-08-01,INTC,Technology,0.025117
+2017-08-01,NVDA,Technology,0.115344
+2017-08-01,IBM,Technology,0.022004
+2017-09-01,WMT,Consumer Defensive,0.079717
+2017-09-01,PG,Consumer Defensive,0.061749
+2017-09-01,GILD,Healthcare,0.067167
+2017-09-01,JNJ,Healthcare,0.069377
+2017-09-01,MRK,Healthcare,0.051837
+2017-09-01,PFE,Healthcare,0.056679
+2017-09-01,NEE,Utilities,0.051487
+2017-09-01,FB,Communication Services,0.106579
+2017-09-01,GOOG,Communication Services,0.066080
+2017-09-01,CMCSA,Communication Services,0.026295
+2017-09-01,AAPL,Technology,0.142916
+2017-09-01,INTC,Technology,0.026641
+2017-09-01,NVDA,Technology,0.115587
+2017-09-01,MSFT,Technology,0.057692
+2017-09-01,IBM,Technology,0.020197
+2017-10-02,WMT,Consumer Defensive,0.074474
+2017-10-02,PG,Consumer Defensive,0.066379
+2017-10-02,GILD,Healthcare,0.072094
+2017-10-02,JNJ,Healthcare,0.068719
+2017-10-02,PFE,Healthcare,0.057525
+2017-10-02,MRK,Healthcare,0.049552
+2017-10-02,NEE,Utilities,0.052871
+2017-10-02,FB,Communication Services,0.106578
+2017-10-02,GOOG,Communication Services,0.061056
+2017-10-02,CMCSA,Communication Services,0.031375
+2017-10-02,AAPL,Technology,0.154195
+2017-10-02,INTC,Technology,0.027015
+2017-10-02,NVDA,Technology,0.106139
+2017-10-02,MSFT,Technology,0.051755
+2017-10-02,IBM,Technology,0.020273
+2017-11-01,WMT,Consumer Defensive,0.074283
+2017-11-01,PG,Consumer Defensive,0.065702
+2017-11-01,GILD,Healthcare,0.077285
+2017-11-01,JNJ,Healthcare,0.072138
+2017-11-01,PFE,Healthcare,0.058897
+2017-11-01,MRK,Healthcare,0.055026
+2017-11-01,NEE,Utilities,0.054194
+2017-11-01,FB,Communication Services,0.096547
+2017-11-01,GOOG,Communication Services,0.057622
+2017-11-01,CMCSA,Communication Services,0.035452
+2017-11-01,AAPL,Technology,0.152196
+2017-11-01,INTC,Technology,0.031197
+2017-11-01,NVDA,Technology,0.097785
+2017-11-01,MSFT,Technology,0.049637
+2017-11-01,IBM,Technology,0.022040
+2017-12-01,WMT,Consumer Defensive,0.075788
+2017-12-01,PG,Consumer Defensive,0.059896
+2017-12-01,CELG,Healthcare,0.075981
+2017-12-01,GILD,Healthcare,0.062066
+2017-12-01,JNJ,Healthcare,0.066116
+2017-12-01,MRK,Healthcare,0.057147
+2017-12-01,NEE,Utilities,0.055853
+2017-12-01,FB,Communication Services,0.097437
+2017-12-01,GOOG,Communication Services,0.054498
+2017-12-01,CMCSA,Communication Services,0.036804
+2017-12-01,INTC,Technology,0.035363
+2017-12-01,NVDA,Technology,0.096361
+2017-12-01,AAPL,Technology,0.152730
+2017-12-01,MSFT,Technology,0.051329
+2017-12-01,IBM,Technology,0.022633
+2018-01-02,WMT,Consumer Defensive,0.078645
+2018-01-02,PG,Consumer Defensive,0.056279
+2018-01-02,CELG,Healthcare,0.077696
+2018-01-02,MRK,Healthcare,0.059547
+2018-01-02,GILD,Healthcare,0.054160
+2018-01-02,JNJ,Healthcare,0.065215
+2018-01-02,NEE,Utilities,0.059678
+2018-01-02,FB,Communication Services,0.099496
+2018-01-02,GOOG,Communication Services,0.056104
+2018-01-02,CMCSA,Communication Services,0.035439
+2018-01-02,AAPL,Technology,0.145530
+2018-01-02,INTC,Technology,0.040592
+2018-01-02,NVDA,Technology,0.088990
+2018-01-02,MSFT,Technology,0.057893
+2018-01-02,IBM,Technology,0.024736
+2018-02-01,WMT,Consumer Defensive,0.077170
+2018-02-01,PG,Consumer Defensive,0.055782
+2018-02-01,CELG,Healthcare,0.062058
+2018-02-01,MRK,Healthcare,0.059643
+2018-02-01,GILD,Healthcare,0.052372
+2018-02-01,JNJ,Healthcare,0.070705
+2018-02-01,NEE,Utilities,0.063747
+2018-02-01,FB,Communication Services,0.107865
+2018-02-01,GOOG,Communication Services,0.051608
+2018-02-01,CMCSA,Communication Services,0.031457
+2018-02-01,INTC,Technology,0.044970
+2018-02-01,AAPL,Technology,0.151416
+2018-02-01,NVDA,Technology,0.085826
+2018-02-01,MSFT,Technology,0.060516
+2018-02-01,IBM,Technology,0.024866
+2018-03-01,WMT,Consumer Defensive,0.074650
+2018-03-01,PG,Consumer Defensive,0.054913
+2018-03-01,JNJ,Healthcare,0.096496
+2018-03-01,CELG,Healthcare,0.070471
+2018-03-01,MRK,Healthcare,0.069998
+2018-03-01,NEE,Utilities,0.062121
+2018-03-01,FB,Communication Services,0.111108
+2018-03-01,GOOG,Communication Services,0.057667
+2018-03-01,CMCSA,Communication Services,0.029695
+2018-03-01,INTC,Technology,0.035099
+2018-03-01,MU,Technology,0.043973
+2018-03-01,NVDA,Technology,0.078248
+2018-03-01,AAPL,Technology,0.137436
+2018-03-01,MSFT,Technology,0.058297
+2018-03-01,IBM,Technology,0.019827
+2018-04-02,WMT,Consumer Defensive,0.070224
+2018-04-02,PG,Consumer Defensive,0.053098
+2018-04-02,JNJ,Healthcare,0.086253
+2018-04-02,AMGN,Healthcare,0.075718
+2018-04-02,CELG,Healthcare,0.061757
+2018-04-02,NEE,Utilities,0.058316
+2018-04-02,FB,Communication Services,0.133194
+2018-04-02,GOOG,Communication Services,0.056882
+2018-04-02,CMCSA,Communication Services,0.024767
+2018-04-02,NVDA,Technology,0.079614
+2018-04-02,INTC,Technology,0.034707
+2018-04-02,AAPL,Technology,0.132042
+2018-04-02,MSFT,Technology,0.061471
+2018-04-02,MU,Technology,0.054575
+2018-04-02,IBM,Technology,0.017383
+2018-05-01,WMT,Consumer Defensive,0.066946
+2018-05-01,PG,Consumer Defensive,0.053130
+2018-05-01,JNJ,Healthcare,0.084310
+2018-05-01,AMGN,Healthcare,0.078809
+2018-05-01,CELG,Healthcare,0.054404
+2018-05-01,NEE,Utilities,0.052847
+2018-05-01,FB,Communication Services,0.143005
+2018-05-01,GOOG,Communication Services,0.060368
+2018-05-01,CMCSA,Communication Services,0.024242
+2018-05-01,NVDA,Technology,0.078826
+2018-05-01,INTC,Technology,0.032466
+2018-05-01,MSFT,Technology,0.065442
+2018-05-01,AAPL,Technology,0.130465
+2018-05-01,MU,Technology,0.059205
+2018-05-01,IBM,Technology,0.015534
+2018-06-01,WMT,Consumer Defensive,0.066395
+2018-06-01,PG,Consumer Defensive,0.055097
+2018-06-01,JNJ,Healthcare,0.083732
+2018-06-01,AMGN,Healthcare,0.077038
+2018-06-01,CELG,Healthcare,0.058920
+2018-06-01,NEE,Utilities,0.052644
+2018-06-01,FB,Communication Services,0.143804
+2018-06-01,GOOG,Communication Services,0.057405
+2018-06-01,CMCSA,Communication Services,0.022671
+2018-06-01,NVDA,Technology,0.077720
+2018-06-01,INTC,Technology,0.033301
+2018-06-01,AAPL,Technology,0.120976
+2018-06-01,MU,Technology,0.072872
+2018-06-01,MSFT,Technology,0.061893
+2018-06-01,IBM,Technology,0.015534
+2018-07-02,WMT,Consumer Defensive,0.065808
+2018-07-02,PG,Consumer Defensive,0.057632
+2018-07-02,JNJ,Healthcare,0.083149
+2018-07-02,ABBV,Healthcare,0.081840
+2018-07-02,CELG,Healthcare,0.056622
+2018-07-02,NEE,Utilities,0.054701
+2018-07-02,FB,Communication Services,0.132115
+2018-07-02,GOOG,Communication Services,0.066601
+2018-07-02,CMCSA,Communication Services,0.028966
+2018-07-02,NVDA,Technology,0.072359
+2018-07-02,INTC,Technology,0.034515
+2018-07-02,AAPL,Technology,0.120005
+2018-07-02,MU,Technology,0.067454
+2018-07-02,MSFT,Technology,0.061840
+2018-07-02,ADBE,Technology,0.016396
+2018-08-01,WMT,Consumer Defensive,0.063832
+2018-08-01,PG,Consumer Defensive,0.055967
+2018-08-01,JNJ,Healthcare,0.083795
+2018-08-01,ABBV,Healthcare,0.080496
+2018-08-01,CELG,Healthcare,0.056487
+2018-08-01,NEE,Utilities,0.055437
+2018-08-01,FB,Communication Services,0.118669
+2018-08-01,GOOG,Communication Services,0.061479
+2018-08-01,TWTR,Communication Services,0.033867
+2018-08-01,CMCSA,Communication Services,0.024785
+2018-08-01,NVDA,Technology,0.072819
+2018-08-01,INTC,Technology,0.035457
+2018-08-01,AAPL,Technology,0.117456
+2018-08-01,MU,Technology,0.070265
+2018-08-01,MSFT,Technology,0.069191
+2018-09-04,WMT,Consumer Defensive,0.062690
+2018-09-04,PG,Consumer Defensive,0.055241
+2018-09-04,JNJ,Healthcare,0.086977
+2018-09-04,BIIB,Healthcare,0.061420
+2018-09-04,ABBV,Healthcare,0.062334
+2018-09-04,NEE,Utilities,0.054005
+2018-09-04,FB,Communication Services,0.128996
+2018-09-04,GOOG,Communication Services,0.060664
+2018-09-04,TWTR,Communication Services,0.035690
+2018-09-04,CMCSA,Communication Services,0.022556
+2018-09-04,NVDA,Technology,0.071045
+2018-09-04,MSFT,Technology,0.070338
+2018-09-04,INTC,Technology,0.035403
+2018-09-04,AAPL,Technology,0.136510
+2018-09-04,MU,Technology,0.056132
+2018-10-01,WMT,Consumer Defensive,0.060902
+2018-10-01,PG,Consumer Defensive,0.052547
+2018-10-01,JNJ,Healthcare,0.090057
+2018-10-01,BIIB,Healthcare,0.061294
+2018-10-01,ABBV,Healthcare,0.055508
+2018-10-01,NEE,Utilities,0.052322
+2018-10-01,FB,Communication Services,0.142742
+2018-10-01,GOOG,Communication Services,0.064986
+2018-10-01,TWTR,Communication Services,0.028252
+2018-10-01,MSFT,Technology,0.059903
+2018-10-01,NVDA,Technology,0.058442
+2018-10-01,AMD,Technology,0.064470
+2018-10-01,INTC,Technology,0.026401
+2018-10-01,AAPL,Technology,0.138900
+2018-10-01,MU,Technology,0.043276
+2018-11-01,WMT,Consumer Defensive,0.060655
+2018-11-01,PG,Consumer Defensive,0.052956
+2018-11-01,JNJ,Healthcare,0.078087
+2018-11-01,MRK,Healthcare,0.058754
+2018-11-01,UNH,Healthcare,0.067302
+2018-11-01,SO,Utilities,0.050784
+2018-11-01,FB,Communication Services,0.087356
+2018-11-01,GOOG,Communication Services,0.047681
+2018-11-01,NFLX,Communication Services,0.084663
+2018-11-01,MSFT,Technology,0.065836
+2018-11-01,INTC,Technology,0.026535
+2018-11-01,NVDA,Technology,0.063629
+2018-11-01,AMD,Technology,0.070803
+2018-11-01,MU,Technology,0.035587
+2018-11-01,AAPL,Technology,0.149371
+2018-12-03,WMT,Consumer Defensive,0.055215
+2018-12-03,PG,Consumer Defensive,0.057366
+2018-12-03,JNJ,Healthcare,0.074678
+2018-12-03,MRK,Healthcare,0.061901
+2018-12-03,UNH,Healthcare,0.068743
+2018-12-03,PCG,Utilities,0.053584
+2018-12-03,FB,Communication Services,0.080447
+2018-12-03,GOOG,Communication Services,0.047320
+2018-12-03,NFLX,Communication Services,0.084258
+2018-12-03,MSFT,Technology,0.073090
+2018-12-03,NVDA,Technology,0.060630
+2018-12-03,INTC,Technology,0.026162
+2018-12-03,MU,Technology,0.030267
+2018-12-03,AMD,Technology,0.066362
+2018-12-03,AAPL,Technology,0.159977
+2019-01-02,WMT,Consumer Defensive,0.056092
+2019-01-02,PG,Consumer Defensive,0.062331
+2019-01-02,JNJ,Healthcare,0.082859
+2019-01-02,MRK,Healthcare,0.063206
+2019-01-02,UNH,Healthcare,0.066317
+2019-01-02,PCG,Utilities,0.055360
+2019-01-02,FB,Communication Services,0.077888
+2019-01-02,GOOG,Communication Services,0.047969
+2019-01-02,NFLX,Communication Services,0.084331
+2019-01-02,MSFT,Technology,0.086168
+2019-01-02,NVDA,Technology,0.060315
+2019-01-02,INTC,Technology,0.027246
+2019-01-02,AAPL,Technology,0.157215
+2019-01-02,AMD,Technology,0.047421
+2019-01-02,MU,Technology,0.025284
+2019-02-01,WMT,Consumer Defensive,0.055840
+2019-02-01,PG,Consumer Defensive,0.065480
+2019-02-01,JNJ,Healthcare,0.087042
+2019-02-01,MRK,Healthcare,0.070421
+2019-02-01,UNH,Healthcare,0.069864
+2019-02-01,NEE,Utilities,0.052906
+2019-02-01,FB,Communication Services,0.078459
+2019-02-01,GOOG,Communication Services,0.042553
+2019-02-01,NFLX,Communication Services,0.083249
+2019-02-01,MSFT,Technology,0.084385
+2019-02-01,NVDA,Technology,0.060236
+2019-02-01,INTC,Technology,0.027117
+2019-02-01,AAPL,Technology,0.152773
+2019-02-01,MU,Technology,0.025223
+2019-02-01,AMD,Technology,0.044453
+2019-03-01,WMT,Consumer Defensive,0.057868
+2019-03-01,PG,Consumer Defensive,0.067735
+2019-03-01,JNJ,Healthcare,0.089665
+2019-03-01,MRK,Healthcare,0.071848
+2019-03-01,UNH,Healthcare,0.078638
+2019-03-01,NEE,Utilities,0.055522
+2019-03-01,FB,Communication Services,0.076423
+2019-03-01,GOOG,Communication Services,0.044623
+2019-03-01,NFLX,Communication Services,0.083150
+2019-03-01,MSFT,Technology,0.082087
+2019-03-01,NVDA,Technology,0.056966
+2019-03-01,MU,Technology,0.028771
+2019-03-01,AMD,Technology,0.044786
+2019-03-01,AAPL,Technology,0.133808
+2019-03-01,INTC,Technology,0.028110
+2019-04-01,WMT,Consumer Defensive,0.057058
+2019-04-01,PG,Consumer Defensive,0.068686
+2019-04-01,LLY,Healthcare,0.108369
+2019-04-01,UNH,Healthcare,0.056118
+2019-04-01,JNJ,Healthcare,0.047720
+2019-04-01,MRK,Healthcare,0.045038
+2019-04-01,NEE,Utilities,0.056109
+2019-04-01,FB,Communication Services,0.073491
+2019-04-01,GOOG,Communication Services,0.042937
+2019-04-01,NFLX,Communication Services,0.080134
+2019-04-01,MSFT,Technology,0.078647
+2019-04-01,NVDA,Technology,0.065224
+2019-04-01,MU,Technology,0.033593
+2019-04-01,AAPL,Technology,0.137639
+2019-04-01,AMD,Technology,0.049237
+2019-05-01,WMT,Consumer Defensive,0.055726
+2019-05-01,PG,Consumer Defensive,0.066384
+2019-05-01,LLY,Healthcare,0.108344
+2019-05-01,UNH,Healthcare,0.071415
+2019-05-01,JNJ,Healthcare,0.043673
+2019-05-01,MRK,Healthcare,0.043137
+2019-05-01,NEE,Utilities,0.056120
+2019-05-01,FB,Communication Services,0.079772
+2019-05-01,GOOG,Communication Services,0.046724
+2019-05-01,NFLX,Communication Services,0.069415
+2019-05-01,MSFT,Technology,0.075685
+2019-05-01,NVDA,Technology,0.063027
+2019-05-01,MU,Technology,0.033126
+2019-05-01,AMD,Technology,0.049762
+2019-05-01,AAPL,Technology,0.137691
+2019-06-03,WMT,Consumer Defensive,0.115327
+2019-06-03,LLY,Healthcare,0.088122
+2019-06-03,JNJ,Healthcare,0.049186
+2019-06-03,MRK,Healthcare,0.044843
+2019-06-03,UNH,Healthcare,0.077930
+2019-06-03,NEE,Utilities,0.054292
+2019-06-03,FB,Communication Services,0.074784
+2019-06-03,GOOG,Communication Services,0.048640
+2019-06-03,NFLX,Communication Services,0.064494
+2019-06-03,QCOM,Technology,0.038477
+2019-06-03,MSFT,Technology,0.071777
+2019-06-03,NVDA,Technology,0.054974
+2019-06-03,AAPL,Technology,0.142102
+2019-06-03,AMD,Technology,0.047737
+2019-06-03,MU,Technology,0.027317
+2019-07-01,WMT,Consumer Defensive,0.114765
+2019-07-01,JNJ,Healthcare,0.064405
+2019-07-01,MRK,Healthcare,0.057606
+2019-07-01,UNH,Healthcare,0.090317
+2019-07-01,LLY,Healthcare,0.037135
+2019-07-01,NEE,Utilities,0.054113
+2019-07-01,FB,Communication Services,0.081223
+2019-07-01,GOOG,Communication Services,0.049181
+2019-07-01,NFLX,Communication Services,0.060407
+2019-07-01,QCOM,Technology,0.041665
+2019-07-01,MSFT,Technology,0.076641
+2019-07-01,AAPL,Technology,0.141400
+2019-07-01,NVDA,Technology,0.049681
+2019-07-01,AMD,Technology,0.054941
+2019-07-01,MU,Technology,0.026520
+2019-08-01,WMT,Consumer Defensive,0.050909
+2019-08-01,PG,Consumer Defensive,0.064488
+2019-08-01,JNJ,Healthcare,0.085743
+2019-08-01,MRK,Healthcare,0.068831
+2019-08-01,UNH,Healthcare,0.085362
+2019-08-01,NEE,Utilities,0.054967
+2019-08-01,FB,Communication Services,0.083478
+2019-08-01,GOOG,Communication Services,0.049547
+2019-08-01,NFLX,Communication Services,0.063729
+2019-08-01,MSFT,Technology,0.085099
+2019-08-01,AAPL,Technology,0.140714
+2019-08-01,QCOM,Technology,0.030655
+2019-08-01,MU,Technology,0.031667
+2019-08-01,NVDA,Technology,0.047767
+2019-08-01,AMD,Technology,0.057042
+2019-09-03,WMT,Consumer Defensive,0.053016
+2019-09-03,PG,Consumer Defensive,0.069262
+2019-09-03,JNJ,Healthcare,0.088584
+2019-09-03,MRK,Healthcare,0.069358
+2019-09-03,UNH,Healthcare,0.077246
+2019-09-03,NEE,Utilities,0.057829
+2019-09-03,FB,Communication Services,0.082164
+2019-09-03,GOOG,Communication Services,0.045985
+2019-09-03,NFLX,Communication Services,0.063280
+2019-09-03,AAPL,Technology,0.143727
+2019-09-03,MU,Technology,0.032395
+2019-09-03,NVDA,Technology,0.045399
+2019-09-03,QCOM,Technology,0.022267
+2019-09-03,AMD,Technology,0.059739
+2019-09-03,MSFT,Technology,0.089749
+2019-10-01,WMT,Consumer Defensive,0.053545
+2019-10-01,PG,Consumer Defensive,0.071762
+2019-10-01,JNJ,Healthcare,0.083361
+2019-10-01,MRK,Healthcare,0.065619
+2019-10-01,UNH,Healthcare,0.081845
+2019-10-01,NEE,Utilities,0.060423
+2019-10-01,FB,Communication Services,0.075200
+2019-10-01,GOOG,Communication Services,0.046240
+2019-10-01,NFLX,Communication Services,0.069643
+2019-10-01,AAPL,Technology,0.153699
+2019-10-01,MU,Technology,0.032734
+2019-10-01,NVDA,Technology,0.043912
+2019-10-01,MSFT,Technology,0.090018
+2019-10-01,AMD,Technology,0.053020
+2019-10-01,QCOM,Technology,0.018979
+2019-11-01,WMT,Consumer Defensive,0.057007
+2019-11-01,PG,Consumer Defensive,0.071560
+2019-11-01,JNJ,Healthcare,0.086842
+2019-11-01,MRK,Healthcare,0.057321
+2019-11-01,UNH,Healthcare,0.084634
+2019-11-01,NEE,Utilities,0.063684
+2019-11-01,FB,Communication Services,0.070505
+2019-11-01,GOOG,Communication Services,0.044922
+2019-11-01,NFLX,Communication Services,0.069578
+2019-11-01,AAPL,Technology,0.167001
+2019-11-01,MSFT,Technology,0.091039
+2019-11-01,NVDA,Technology,0.044142
+2019-11-01,AMD,Technology,0.049445
+2019-11-01,MU,Technology,0.027389
+2019-11-01,QCOM,Technology,0.014928
+2019-12-02,WMT,Consumer Defensive,0.053306
+2019-12-02,PG,Consumer Defensive,0.067614
+2019-12-02,JNJ,Healthcare,0.083543
+2019-12-02,UNH,Healthcare,0.090495
+2019-12-02,MRK,Healthcare,0.056612
+2019-12-02,NEE,Utilities,0.065547
+2019-12-02,FB,Communication Services,0.072620
+2019-12-02,GOOG,Communication Services,0.046287
+2019-12-02,NFLX,Communication Services,0.068878
+2019-12-02,MSFT,Technology,0.086773
+2019-12-02,QCOM,Technology,0.017995
+2019-12-02,AMD,Technology,0.049824
+2019-12-02,AAPL,Technology,0.167702
+2019-12-02,NVDA,Technology,0.046610
+2019-12-02,MU,Technology,0.026193
