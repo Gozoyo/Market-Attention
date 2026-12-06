@@ -1,8 +1,14 @@
 # Math 585 final project: rotation among the most-traded S&P 500 large caps
 
+**Current main version: Round 9, F3 (fixed on 2026-12-05).** Five sectors (technology, communication services, consumer defensive, healthcare, utilities), 15 names, sector money and stock weights by dollar volume, a 15% volatility cap, no credit-spread switch.
+
+- Research report: `final_report_f3/` (`paper.pdf`, `paper.docx`, `paper.md`)
+- Hand-over package (rules, code, data): `round9/f3/`
+- The previous version (Round 8, F2), its report, code and slide deck remain in `final_report/`, `round8/` and `final_presentation/`. The slide deck is still the F2 version and will be updated; paper trading runs F2 until the close of 2026-12-11 and its results will be added to the report afterwards.
+
 Daily-bar backtests. The universe is each day's S&P 500 constituents at that time. Signals use the close of day t and trades fill at the close of day t+1. Parameters are set using only the 2015–2019 training period, and the strategy runs unchanged from 2020 onward.
 
-**The main version is Round 8 F2: among the 50 most-traded large US companies, pick the 15 that are heavily traded, run a profitable business and have cash behind their profits; weight them by dollar volume and cap the portfolio's volatility (this part is Round 6 F1, unchanged); then hold half as much while the Baa credit spread is above its own one-year average.** The final research report is [final_report/paper.pdf](final_report/paper.pdf).
+**The previous version is Round 8 F2: among the 50 most-traded large US companies, pick the 15 that are heavily traded, run a profitable business and have cash behind their profits; weight them by dollar volume and cap the portfolio's volatility (this part is Round 6 F1, unchanged); then hold half as much while the Baa credit spread is above its own one-year average.** The final research report is [final_report/paper.pdf](final_report/paper.pdf).
 
 How the project got here: the main strategy of Rounds 1–3 was Round 3 Version B; Round 4 switched to choosing parameters by rules written in advance; Version 4.1 removed the per-stock switch and moved all numbers to QuantConnect backtests; Round 5 tried, on top of Version 4.1, new signals and portfolio models for the equity sleeve, futures and options hedges, trend sleeves, and a total-volatility target; Round 6 added two quality factors (gross profitability and low accruals) to Version 4.1's stock selection. Round 6.2 used the training data to check F1's composite weights and number of holdings. Round 6.3 tried to meet every risk guideline in the course instructions, did not succeed, and left the main version unchanged. Round 7 tested more than 200 further versions on top of F1 (trend lines on single stocks, market trend filters, macro switches and dynamic exposure rules) and kept one rule, the credit-spread switch. Round 8 is the hand-in version: F2 = F1 plus that switch, with the final research report and the delivered code.
 
@@ -14,7 +20,7 @@ How the project got here: the main strategy of Rounds 1–3 was Round 3 Version 
 2. Add your work there. New files are best. If you change an existing file, say why in the commit message.
 3. Open a pull request when you would like it reviewed or merged into `main`.
 
-## Round 8 F2 (main version)
+## Round 8 F2 (previous version)
 
 Round 8 is the version we hand in: the strategy **F2**, the final research report and the code delivered to the professor. F1's rules and parameters are unchanged; F2 adds one rule on top.
 
