@@ -1,0 +1,9 @@
+{
+  "project_id": 40675207,
+  "input_key": "40675207/ml-gh-v1/input.json",
+  "input_sha256": "21f5d0c97fb6a8a31cc4789d4c5c51317121b4298039409be6ab4d5aab147b53",
+  "created_utc": "2026-12-08T17:39:27.620285+00:00",
+  "parent_project_id": 40672265,
+  "native_url": "https://www.quantconnect.com/project/40675207",
+  "note": "LEAN runtime version will be read from official run logs; B/EW reruns verify equivalence."
+}

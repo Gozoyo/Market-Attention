@@ -1,0 +1,20 @@
+test_cap_redistribution (fixture_module.RiskFixtures.test_cap_redistribution) ... ok
+test_column_order_and_equal_covariance (fixture_module.RiskFixtures.test_column_order_and_equal_covariance) ... ok
+test_future_prices_do_not_change_past_budgets (fixture_module.RiskFixtures.test_future_prices_do_not_change_past_budgets) ... ok
+test_inverse_variance_and_two_asset_hrp (fixture_module.RiskFixtures.test_inverse_variance_and_two_asset_hrp) ... ok
+test_missing_covariance_is_rejected (fixture_module.RiskFixtures.test_missing_covariance_is_rejected) ... ok
+test_future_label_perturbation_and_purged_folds (fixture_module.SupervisedFixture.test_future_label_perturbation_and_purged_folds) ... ok
+test_five_account_contrast_order (fixture_module.AnalysisChecks.test_five_account_contrast_order) ... ok
+test_five_identical_accounts_have_zero_effect (fixture_module.AnalysisChecks.test_five_identical_accounts_have_zero_effect) ... ok
+test_independent_risk_replay_with_binding_cap (fixture_module.AnalysisChecks.test_independent_risk_replay_with_binding_cap) ... ok
+test_completed_longest_and_short_censored_tail (fixture_module.BoundaryFixtures.test_completed_longest_and_short_censored_tail) ... ok
+test_continuous_anchor_zero_fee_turnover_and_initial_once (fixture_module.BoundaryFixtures.test_continuous_anchor_zero_fee_turnover_and_initial_once) ... ok
+test_joint_blocks_preserve_identical_account_contrasts (fixture_module.BoundaryFixtures.test_joint_blocks_preserve_identical_account_contrasts) ... ok
+test_official_or_independently_pinned_archive_sha (fixture_module.BoundaryFixtures.test_official_or_independently_pinned_archive_sha) ... ok
+test_sharpe_contrast_is_difference_of_account_sharpes (fixture_module.BoundaryFixtures.test_sharpe_contrast_is_difference_of_account_sharpes) ... ok
+test_unrecovered_and_equal_high_reset (fixture_module.BoundaryFixtures.test_unrecovered_and_equal_high_reset) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.936s
+
+OK

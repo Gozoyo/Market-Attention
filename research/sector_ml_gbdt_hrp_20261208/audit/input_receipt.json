@@ -1,0 +1,7 @@
+{
+  "status": "PASS_INDEPENDENT_RISK_AND_INPUT_LINEAGE",
+  "risk_budgets_checked": 5032,
+  "maximum_weight_difference": 2.220446049250313e-16,
+  "gbdt_quarters": 20,
+  "scope": "Independent correlation/recursive/capping replay; inherited B/EW inputs exact; supervised date metadata checked. Synthetic future-label invariance separately tested; tree forecasts are not independently reimplemented."
+}

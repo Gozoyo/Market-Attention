@@ -1,0 +1,52 @@
+{
+  "status": "COMPLETE_ACCEPTED_NATIVE_GBDT_HRP_ANALYSIS",
+  "accounts": {
+    "B": {
+      "backtest_id": "e2b9a88d76fb0986ce4d907c3c7ad779",
+      "account_sha256": "e83929a3934c5119abad215749b65699cbc028b2b396e1c3d0517de919cc1b05",
+      "receipt_sha256": "cd930d26bfd67fbbe8aa94f20e6eddba6efda460b438c457c40fa19a6ef2ff3b",
+      "audit_sha256": "29f7dbb7fed5525a27ff71cccf4b8c3db9ec562ac6e58cb366223d20191b82f8"
+    },
+    "EW": {
+      "backtest_id": "2523d792e657842867ca6421faffd8ff",
+      "account_sha256": "4506f22920940b777631fcd0bde8d6c6b33bcb97209d55bfb6b0b52c97b7de2f",
+      "receipt_sha256": "729bb9353fdc731e459b47dbd26ebc4746730ded47d30403361f684153fd3b40",
+      "audit_sha256": "04959f58635f33ea56a69e8aa146d7d3072430965a1466d26cd9f2d06ed39a06"
+    },
+    "G": {
+      "backtest_id": "1e947f45074b8bc938b64a792c6e1d47",
+      "account_sha256": "c11fa6c538a912ec73625b83c5d940fcd782db68a387349a9f91a8dcdbe21826",
+      "receipt_sha256": "d59a7fdd91f059fe4b9b13ed9e8f03cc5711a7b97d61e5cdd03d50c2ccde7fa7",
+      "audit_sha256": "8b0892f76c1004bb56367326b7b9991938f6f6122bf5be878bb04fa3879e8cc0"
+    },
+    "H": {
+      "backtest_id": "2112c09683ebf134afa698818b643dd1",
+      "account_sha256": "ef34285ea7f21e70447326e48c57b7a4a915c832bd31fa9d74059b0beffb86e5",
+      "receipt_sha256": "ca88cb38d41c44573e003dd042051b31537111633e68527cf85bfc71d91093fd",
+      "audit_sha256": "922b24e0b219bc0db65d85584e0689f9ea32b6012bb13c90c9b35ceb9acaeec6"
+    },
+    "IV": {
+      "backtest_id": "a36316d6db8f38bfd7e0f76605faa6a9",
+      "account_sha256": "0833e4bd256bfce4447791d51cc93ddfb8a94d6d7cd352e0a435cb11ffaac8a0",
+      "receipt_sha256": "a1a1ae787ef1f6799daea7be923144fb20d2196c524efc45a84932403a043c58",
+      "audit_sha256": "f846c7a98782a296fa60b6538ba6a9845021ee2809b7be7d10a9d591b56ab12c"
+    }
+  },
+  "analysis_sha256": "b728d5abebdde9e66c8a98bc986387b5872d1e304ae4e07b19ba95de1ab073fe",
+  "base_analysis_sha256": "28103715e9cd4deb8ec2781fff291bfb598985015947fb04f7bbb9b63bf2405b",
+  "input_sha256": "21f5d0c97fb6a8a31cc4789d4c5c51317121b4298039409be6ab4d5aab147b53",
+  "primary_sessions": 1258,
+  "rows": 65,
+  "outputs": {
+    "prediction_summary.csv": "1a09472ae0d9570688c9f780dfef254f752051979bd53e0beb17d5e815e2a837",
+    "prediction_monthly_aggregates.csv": "6262dfff4065318590f489a8d4318c95e6002772242ad30b7ea35e52b81b7e13",
+    "gbdt_quarterly_summary.csv": "29ed2f5d5e0261674d0bfb8e32463219c7ebe595f64daf55e22f2919601de12a",
+    "risk_allocation_summary.csv": "eead4dfae68297d15b7bbbdbe1b3f7d119b0efe53f293ccdbe42147cc9553de9",
+    "results.csv": "745da03437df95921c6e0e232d24657092acec575e31c8c66da267ea64b9f8c5",
+    "effects.csv": "655c0f2e2fadfb25cbe0e2c785d91a808f5e7f01589aafeb701ea6a1d7314e9b",
+    "primary_sharpe_intervals.csv": "4b1d9d9d0de5eae0118d0acaca6aa0e8e0120f4fdd4a6063a28777f4bc49c345",
+    "monthly_concentration.csv": "17e4614b8957fa234328e1d78502535e01dd5036103a69ec6ee56bc4dcfb6868",
+    "paired_daily_returns_cloud_only.csv": "27b36c31b74bbe3863c7a0da44f40e6eae20af2fa55a5ff64287c89bcc9b94a1",
+    "control_reproduction.json": "0252fe23215666603e54a3dda8e2c1c346047b40d85bfe788a3e3b65bfc159a1"
+  }
+}

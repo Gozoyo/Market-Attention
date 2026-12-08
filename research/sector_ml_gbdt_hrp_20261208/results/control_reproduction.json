@@ -1,0 +1,20 @@
+[
+  {
+    "case": "B",
+    "same_dates": true,
+    "max_abs_nav_difference": 0.0,
+    "old_fills": 1763,
+    "new_fills": 1763,
+    "fills_exactly_equal": true,
+    "decisions_exactly_equal": false
+  },
+  {
+    "case": "EW",
+    "same_dates": true,
+    "max_abs_nav_difference": 0.0,
+    "old_fills": 1773,
+    "new_fills": 1773,
+    "fills_exactly_equal": true,
+    "decisions_exactly_equal": true
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "input_sha": "21f5d0c97fb6a8a31cc4789d4c5c51317121b4298039409be6ab4d5aab147b53",
+  "files": {
+    "model.py": "b079ada31ae9adca2bc7d4b01586f979927ae905dc62f0e90529f32dffbf5273",
+    "policy.py": "e130c7dff422aec45e0ab6da4dafca37c4f7c0dc67599d35c4ff936de38afcd9",
+    "main.py": "831213305ea3b1fff47c10d6e0878712df6a0edd5ecc925dd47f1bdebd14b0ba",
+    "challengers.py": "22f80f5592b2345e3e4f917fb021fd8db54e0a417b40bc8961993859be55267e",
+    "protocol.md": "6f92e5798f51eacbc81232d11260f87ee1cc7ff4c8076d312541e341c6b9a10e",
+    "test_challengers.py": "c48470d03b277e7c945738b551aed40d42fcf8ac75e84a5682c85ba8dc569a1b",
+    "audit/audit_native_result.py": "234c5a4f0ea4178d3fd559db41f3d5d60ba65cdfaad30b57c04ffaa0d2e298f5",
+    "qc_prepare.py": "100ba4c92bba960ea5790f8c59564230e7d41cfde20d413a4cdad0cab8ee6cc4",
+    "qc_driver.py": "fdc875c45eba02b19d1309a7a0659047b5303e1a99112c1370121f509903a4fb"
+  },
+  "arms": [
+    "B",
+    "EW",
+    "G",
+    "H",
+    "IV"
+  ],
+  "primary_period": "2015-2019",
+  "frozen_utc": "2026-12-08T17:39:27.620410+00:00"
+}

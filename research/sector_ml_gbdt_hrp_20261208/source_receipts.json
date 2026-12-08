@@ -1,0 +1,44 @@
+{
+  "feature_adjusted_close.csv": {
+    "object_store_key": "40675207/ml-gh-v1/source/feature_adjusted_close.csv",
+    "sha256": "802a64a4f64a18b87481d56ca7f4a351d1ce43822cba4dd349dc733ec451ee4d",
+    "rows": 2768,
+    "columns": [
+      "BIL",
+      "SPY",
+      "XLB",
+      "XLC",
+      "XLE",
+      "XLF",
+      "XLI",
+      "XLK",
+      "XLP",
+      "XLRE",
+      "XLU",
+      "XLV",
+      "XLY"
+    ],
+    "storage": "QC only"
+  },
+  "feature_raw_dv.csv": {
+    "object_store_key": "40675207/ml-gh-v1/source/feature_raw_dv.csv",
+    "sha256": "145b161baa683fcf0ee045e295a79f77d950270ec15a3a1a5e4af2f245fffd45",
+    "rows": 2768,
+    "columns": [
+      "BIL",
+      "SPY",
+      "XLB",
+      "XLC",
+      "XLE",
+      "XLF",
+      "XLI",
+      "XLK",
+      "XLP",
+      "XLRE",
+      "XLU",
+      "XLV",
+      "XLY"
+    ],
+    "storage": "QC only"
+  }
+}

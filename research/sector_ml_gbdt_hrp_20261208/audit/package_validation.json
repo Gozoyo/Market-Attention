@@ -1,0 +1,17 @@
+{
+  "status": "PASS_PUBLICATION_PACKAGE",
+  "frozen_local_files": 9,
+  "cloud_only_resources_omitted": 27,
+  "exported_hashes_verified": 27,
+  "accepted_accounts": [
+    "B",
+    "EW",
+    "G",
+    "H",
+    "IV"
+  ],
+  "independent_metric_cells_matched": 455,
+  "result_rows": 65,
+  "local_markdown_links_valid": true,
+  "scope": "Aggregate/provenance validation only; raw native account audits were executed inside QC."
+}

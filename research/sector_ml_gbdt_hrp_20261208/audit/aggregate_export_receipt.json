@@ -1,0 +1,32 @@
+{
+  "sha256": {
+    "results/results.csv": "745da03437df95921c6e0e232d24657092acec575e31c8c66da267ea64b9f8c5",
+    "results/effects.csv": "655c0f2e2fadfb25cbe0e2c785d91a808f5e7f01589aafeb701ea6a1d7314e9b",
+    "results/primary_sharpe_intervals.csv": "4b1d9d9d0de5eae0118d0acaca6aa0e8e0120f4fdd4a6063a28777f4bc49c345",
+    "results/control_reproduction.json": "0252fe23215666603e54a3dda8e2c1c346047b40d85bfe788a3e3b65bfc159a1",
+    "results/analysis_receipt.json": "9dfcac443e58e815662074bcd6a03975fbdbadabdb3fe550ef5d97690d107df9",
+    "results/prediction_summary.csv": "1a09472ae0d9570688c9f780dfef254f752051979bd53e0beb17d5e815e2a837",
+    "results/prediction_monthly_aggregates.csv": "6262dfff4065318590f489a8d4318c95e6002772242ad30b7ea35e52b81b7e13",
+    "results/gbdt_quarterly_summary.csv": "29ed2f5d5e0261674d0bfb8e32463219c7ebe595f64daf55e22f2919601de12a",
+    "results/risk_allocation_summary.csv": "eead4dfae68297d15b7bbbdbe1b3f7d119b0efe53f293ccdbe42147cc9553de9",
+    "results/monthly_concentration.csv": "17e4614b8957fa234328e1d78502535e01dd5036103a69ec6ee56bc4dcfb6868",
+    "audit/input_receipt.json": "67bb4f660ecd4cec61734753c542193719fd9f0a75fda809f5257b9252446837",
+    "audit/native/B/receipt.json": "29f7dbb7fed5525a27ff71cccf4b8c3db9ec562ac6e58cb366223d20191b82f8",
+    "audit/native/B/metrics.csv": "f32415310c24e2ab10e89e3f0903f08f5dda48aaca42f91721c6057582ec6b72",
+    "data/receipt_B.json": "cd930d26bfd67fbbe8aa94f20e6eddba6efda460b438c457c40fa19a6ef2ff3b",
+    "audit/native/EW/receipt.json": "04959f58635f33ea56a69e8aa146d7d3072430965a1466d26cd9f2d06ed39a06",
+    "audit/native/EW/metrics.csv": "2c5c265eb371ea488fdb4eeed1b204c862df89a49901e4318123f3e0c21adb49",
+    "data/receipt_EW.json": "729bb9353fdc731e459b47dbd26ebc4746730ded47d30403361f684153fd3b40",
+    "audit/native/G/receipt.json": "8b0892f76c1004bb56367326b7b9991938f6f6122bf5be878bb04fa3879e8cc0",
+    "audit/native/G/metrics.csv": "bf20cba17ea1ec56f60e4ac05508f644b8ebd9ea7af44370d23db6707524b38f",
+    "data/receipt_G.json": "d59a7fdd91f059fe4b9b13ed9e8f03cc5711a7b97d61e5cdd03d50c2ccde7fa7",
+    "audit/native/H/receipt.json": "922b24e0b219bc0db65d85584e0689f9ea32b6012bb13c90c9b35ceb9acaeec6",
+    "audit/native/H/metrics.csv": "aa540078f1aad76e0e41101091b2f22eb450b6f48fbe2534c819fb271bcf6bf6",
+    "data/receipt_H.json": "ca88cb38d41c44573e003dd042051b31537111633e68527cf85bfc71d91093fd",
+    "audit/native/IV/receipt.json": "f846c7a98782a296fa60b6538ba6a9845021ee2809b7be7d10a9d591b56ab12c",
+    "audit/native/IV/metrics.csv": "c04aa017a400057571159dcd8cfdca77304869501ebd9436d7d7ac4b11aa6305",
+    "data/receipt_IV.json": "a1a1ae787ef1f6799daea7be923144fb20d2196c524efc45a84932403a043c58",
+    "results/gbdt_fit_metadata.json": "717ec496f5fb49ef5e57f85c602d36d874ab6167d913d3482448ec98400e4ab6"
+  },
+  "scope": "Derived summaries and official/audit receipts only; no raw provider data or native account ledgers exported"
+}

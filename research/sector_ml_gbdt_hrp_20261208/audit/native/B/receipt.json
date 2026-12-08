@@ -1,0 +1,30 @@
+{
+  "status": "PASS_native_internal_account_and_frozen_policy",
+  "case": "B",
+  "analysis_run_purpose": "development_full",
+  "backtest_id": "e2b9a88d76fb0986ce4d907c3c7ad779",
+  "source_quality": "official_completed_receipt_plus_native_account",
+  "account_sha256": "e83929a3934c5119abad215749b65699cbc028b2b396e1c3d0517de919cc1b05",
+  "official_receipt_sha256": "cd930d26bfd67fbbe8aa94f20e6eddba6efda460b438c457c40fa19a6ef2ff3b",
+  "frozen_manifest_sha256": "232bf535979c44c1c4691f9e380f2e7334e2784bffec1314706ea86c24ec1b9a",
+  "export_receipt_sha256": "60d1547cb8057255b134b5173d1a04ff65b1b5100f0d4d3bfa1ed3d124215a5e",
+  "input_sha256": "21f5d0c97fb6a8a31cc4789d4c5c51317121b4298039409be6ab4d5aab147b53",
+  "script_sha256": "234c5a4f0ea4178d3fd559db41f3d5d60ba65cdfaad30b57c04ffaa0d2e298f5",
+  "daily_observations": 2516,
+  "decisions": 186,
+  "fills": 1763,
+  "rejected_orders": 0,
+  "unexplained_cash_days": 0,
+  "maximum_unexplained_cash": 1.6825651982799172e-09,
+  "split_quantity_gaps": 0,
+  "terminal_minus_last_observed_nav": 0.0,
+  "total_fees": 874480.0737650001,
+  "total_funding": 0.0,
+  "limits": [
+    "Native event ledger and official Completed parameters are checked; official API order-event pagination is not independently compared by this script.",
+    "Minute sizing price is logged and integer-floor checked; quote timestamp/age is not exported.",
+    "Signal returns and BIL excess use the frozen adjusted-price ratio proxy, not a claimed exact reinvestment accounting identity.",
+    "Daily financing carries the previous observed cash across calendar days; intraday and intermediate action cash changes are not measured.",
+    "Metrics remain descriptive development results, including the previously observed historical period."
+  ]
+}

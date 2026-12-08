@@ -1,0 +1,42 @@
+[
+  {
+    "case": "B",
+    "backtest_id": "e2b9a88d76fb0986ce4d907c3c7ad779",
+    "status": "Completed.",
+    "compile_id": "1c986424ab319e798060e768389277e5-c3ac199003b1142696756f74613a33c1",
+    "days": 2516,
+    "rejects": 0
+  },
+  {
+    "case": "EW",
+    "backtest_id": "2523d792e657842867ca6421faffd8ff",
+    "status": "Completed.",
+    "compile_id": "1c986424ab319e798060e768389277e5-c3ac199003b1142696756f74613a33c1",
+    "days": 2516,
+    "rejects": 0
+  },
+  {
+    "case": "G",
+    "backtest_id": "1e947f45074b8bc938b64a792c6e1d47",
+    "status": "Completed.",
+    "compile_id": "1c986424ab319e798060e768389277e5-c3ac199003b1142696756f74613a33c1",
+    "days": 2516,
+    "rejects": 0
+  },
+  {
+    "case": "H",
+    "backtest_id": "2112c09683ebf134afa698818b643dd1",
+    "status": "Completed.",
+    "compile_id": "1c986424ab319e798060e768389277e5-c3ac199003b1142696756f74613a33c1",
+    "days": 2516,
+    "rejects": 0
+  },
+  {
+    "case": "IV",
+    "backtest_id": "a36316d6db8f38bfd7e0f76605faa6a9",
+    "status": "Completed.",
+    "compile_id": "1c986424ab319e798060e768389277e5-c3ac199003b1142696756f74613a33c1",
+    "days": 2516,
+    "rejects": 0
+  }
+]
