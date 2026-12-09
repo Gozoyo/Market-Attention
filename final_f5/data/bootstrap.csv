@@ -1,0 +1,16 @@
+comparison,period,sharpe_diff,lo95,hi95
+F5 - F3,IS 2010-2019 (granted),0.049,-0.12,0.217
+F5 - F3,course IS 2015-2019,0.011,-0.227,0.263
+F5 - F3,2000-2009 (top 500),0.01,-0.148,0.168
+F5 - F3,2020-2026,-0.135,-0.385,0.132
+G2 regime switch - F5,IS 2010-2019 (granted),-0.045,-0.212,0.125
+G2 regime switch - F5,course IS 2015-2019,0.006,-0.256,0.251
+G2 regime switch - F5,2000-2009 (top 500),0.033,-0.254,0.344
+G2 regime switch - F5,2020-2026,0.122,-0.13,0.367
+F3 + always-on junk short (B3) - F3,IS 2010-2019 (granted),-0.01,-0.218,0.209
+F3 + always-on junk short (B3) - F3,course IS 2015-2019,-0.05,-0.349,0.221
+F3 + always-on junk short (B3) - F3,2000-2009 (top 500),-0.187,-0.42,0.038
+F3 + always-on junk short (B3) - F3,2020-2026,0.042,-0.235,0.3
+F3 + panic junk hedge (B4) - F3,IS 2010-2019 (granted),-0.201,-0.513,0.133
+F3 + panic junk hedge (B4) - F3,2000-2009 (top 500),0.208,-0.359,0.764
+F3 + panic junk hedge (B4) - F3,2020-2026,-0.037,-0.506,0.467

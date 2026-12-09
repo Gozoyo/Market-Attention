@@ -1,0 +1,81 @@
+PC1 share by period and state (mean):
+                  mean  count
+period    panic              
+2010-2019 False  0.346    108
+          True   0.539     12
+2020-2026 False  0.292     72
+          True   0.422     12
+PC1 share overall by period: {'2010-2019': 0.365, '2020-2026': 0.31}
+effective bets (mean): {'bets_f3': {'2010-2019': 2.63, '2020-2026': 2.24}, 'bets_f5': {'2010-2019': 2.9, '2020-2026': 3.05}}
+largest single weight (mean): {'top_weight_f3': {'2010-2019': 0.179, '2020-2026': 0.184}, 'top_weight_f5': {'2010-2019': 0.124, '2020-2026': 0.152}}
+sector budgets mean/min/max:
+period                              2010-2019  2020-2026
+budget_Consumer Defensive     mean      0.140      0.086
+                              min       0.113      0.045
+                              max       0.185      0.113
+budget_Healthcare             mean      0.241      0.169
+                              min       0.186      0.090
+                              max       0.298      0.238
+budget_Utilities              mean      0.056      0.040
+                              min       0.047      0.028
+                              max       0.067      0.062
+budget_Communication Services mean      0.172      0.164
+                              min       0.109      0.109
+                              max       0.248      0.208
+budget_Technology             mean      0.390      0.540
+                              min       0.272      0.405
+                              max       0.529      0.720
+{
+ "bets_f5_all": 2.962392156862745,
+ "bets_f3_all": 2.4683431372549016,
+ "top_f5_all": 0.13561568627450982,
+ "top_f3_all": 0.18119019607843134,
+ "pc1_panic": 0.4807166666666666,
+ "pc1_calm": 0.3243316666666667,
+ "tech_min": 27,
+ "tech_max": 72,
+ "periods": [
+  "2010-2019",
+  "2020-2026"
+ ],
+ "sectors_is": [
+  {
+   "sector": "Technology",
+   "total": 0.5424100000000001,
+   "budget": 0.390115
+  },
+  {
+   "sector": "Healthcare",
+   "total": 0.3159900000000001,
+   "budget": 0.24147583333333333
+  },
+  {
+   "sector": "Communication Services",
+   "total": 0.22158,
+   "budget": 0.17212
+  },
+  {
+   "sector": "Consumer Defensive",
+   "total": 0.23811999999999997,
+   "budget": 0.13979583333333334
+  },
+  {
+   "sector": "Utilities",
+   "total": 0.12494999999999999,
+   "budget": 0.056490000000000005
+  }
+ ],
+ "sector_period": "2010-2019"
+}
+                                  total  avg_weight  positive
+period    sector                                             
+2010-2019 Communication Services  0.222       0.144     0.630
+          Consumer Defensive      0.238       0.201     0.588
+          Healthcare              0.316       0.262     0.672
+          Technology              0.542       0.297     0.597
+          Utilities               0.125       0.095     0.610
+2020-2026 Communication Services  0.256       0.139     0.663
+          Consumer Defensive      0.207       0.150     0.602
+          Healthcare              0.191       0.254     0.566
+          Technology              0.732       0.395     0.639
+          Utilities               0.026       0.061     0.530
