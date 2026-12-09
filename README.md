@@ -1,6 +1,16 @@
 # Math 585 final project: rotation among the most-traded S&P 500 large caps
 
-**Current main version: Round 9, F3 (fixed on 2026-12-05).** Five sectors (technology, communication services, consumer defensive, healthcare, utilities), 15 names, sector money and stock weights by dollar volume, a 15% volatility cap, no credit-spread switch.
+**Final strategy — F5, “Follow the Market’s Attention”.** F3's attention-plus-fundamentals selection, with weights from Hierarchical Risk Parity (√(dollar-volume weight × HRP weight)) and total exposure from a HAR volatility forecast (exposure = min(1, 15% / max(forecast, last month's volatility))). In-sample 2010–2019: Sharpe 1.12, max drawdown 13.6%, daily vol 0.72%.
+
+- Presentation: `final_presentation_f5/Math585_F5_Final_Presentation.pptx` (and `.pdf`)
+- Submit the concise standalone report. [PDF](final_report_f5/submission.pdf) · [Word](final_report_f5/submission.docx) · [Markdown](final_report_f5/submission.md)
+- The [extended research paper](final_report_f5/paper.pdf) contains the full set of experiments.
+- Code, data and analysis scripts: `final_f5/` (see its README); QuantConnect project "Math585 F5 Final (Attention DV, HRP, HAR)", id 40728674
+- Round 14 (regime switch with a short leg, kept as the future route): `round14/`
+
+The sections below describe the earlier versions.
+
+**Earlier baseline: Round 9, F3 (fixed on 2026-12-05).** Five sectors (technology, communication services, consumer defensive, healthcare, utilities), 15 names, sector money and stock weights by dollar volume, a 15% volatility cap, no credit-spread switch.
 
 - Research report: `final_report_f3/` (`paper.pdf`, `paper.docx`, `paper.md`)
 - Hand-over package (rules, code, data): `round9/f3/`

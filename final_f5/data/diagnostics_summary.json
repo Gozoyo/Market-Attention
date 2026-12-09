@@ -1,0 +1,42 @@
+{
+ "bets_f5_all": 2.962392156862745,
+ "bets_f3_all": 2.4683431372549016,
+ "top_f5_all": 0.13561568627450982,
+ "top_f3_all": 0.18119019607843134,
+ "pc1_panic": 0.4807166666666666,
+ "pc1_calm": 0.3243316666666667,
+ "tech_min": 27,
+ "tech_max": 72,
+ "periods": [
+  "2010-2019",
+  "2020-2026"
+ ],
+ "sectors_is": [
+  {
+   "sector": "Technology",
+   "total": 0.5424100000000001,
+   "budget": 0.390115
+  },
+  {
+   "sector": "Healthcare",
+   "total": 0.3159900000000001,
+   "budget": 0.24147583333333333
+  },
+  {
+   "sector": "Communication Services",
+   "total": 0.22158,
+   "budget": 0.17212
+  },
+  {
+   "sector": "Consumer Defensive",
+   "total": 0.23811999999999997,
+   "budget": 0.13979583333333334
+  },
+  {
+   "sector": "Utilities",
+   "total": 0.12494999999999999,
+   "budget": 0.056490000000000005
+  }
+ ],
+ "sector_period": "2010-2019"
+}
