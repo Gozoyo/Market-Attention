@@ -104,10 +104,10 @@ function divider(section, num, title, keywords, notes) {
 
 // ------------------------------------------------------------------ cover
 let s = slide("COVER", "Opening", "Follow the Market's Attention",
-  "One sentence: buy what the market trades most, if the business really earns money; two risk models decide how much to hold. Long-only US large caps; idle money in T-bills.");
+  "One sentence: buy what the market trades most, if the business really earns money; two risk models decide how much to hold. US large caps; idle money in T-bills.");
 s.addText([
   { text: "Buy what the market trades most, if the business earns it.", options: { breakLine: true } },
-  { text: "HRP and a HAR volatility forecast decide how much to hold. Long only.", options: { breakLine: true } },
+  { text: "HRP and a HAR volatility forecast decide how much to hold.", options: { breakLine: true } },
   { text: " ", options: { breakLine: true, fontSize: 12 } },
   { text: "Zhengyue Guo · Haici Song · Ethan Cheng · Advait Bhaskar Pandit", options: { breakLine: true, fontSize: 16 } },
   { text: "Math 585 Final Project · Duke University · December 2026", options: { fontSize: 16 } },
@@ -116,7 +116,7 @@ s.addText([
 // ------------------------------------------------------------------ team
 s = slide("CONTENT", "Opening", "Team roles", "Roles as agreed by the team.");
 [["Zhengyue Guo", "ML Method, Risk Control", "HRP weights, HAR volatility forecast, re-entry rule, code verification"],
- ["Haici Song", "Long Strategy and testing", "stock selection: dollar volume, profitability, accruals, sectors; long-only tests"],
+ ["Haici Song", "Long Strategy and testing", "stock selection: dollar volume, profitability, accruals, sectors; long-side tests"],
  ["Ethan Cheng", "Short-Long and testing", "short-leg and hedge designs, panic and earnings-regime tests"],
  ["Advait Bhaskar Pandit", "Reasoning and test Supporting", "literature behind each indicator, parameter reasoning, test support"]].forEach((t, i) => {
   const y = 1.5 + i * 1.3;
@@ -130,7 +130,7 @@ s = slide("CONTENT", "Opening", "The talk in four parts",
   "The whole talk follows one logic: pick the stocks the market's attention points to, check the business, size the risk, then discuss the opposite side and how we got here.");
 [["1", "Picking the stocks", "Dollar volume · Gross profitability · Accruals · Five sectors", "including the designs we tried"],
  ["2", "Setting the weights", "HRP · HAR volatility forecast · 15% volatility target", "the two tools we apply, and the results"],
- ["3", "The short side we tested", "PCA · Always-on short · Panic hedge · Bust hedge", "long-short did not do well enough; we stay long only"],
+ ["3", "The short side", "PCA · Always-on short · Panic hedge · Bust hedge", "when shorting helps, and when it hurts"],
  ["4", "How the strategy evolved", "14 rounds of research", "what each step added and taught us"]].forEach((t, i) => {
   const x = 0.6 + i * 3.08;
   box(s, x, 1.5, 2.9, 4.3, "part" + i);
@@ -291,25 +291,25 @@ bars(s, [{ name: OURS, labels: W, values: [75.3, 30.4, -13.0, 13.6, -1.9, -1.5] 
 note(s, "Out-of-sample: ahead of the S&P 500 in all three windows. Stress windows: both losses under 2% (guide: no worse than −15%).");
 
 s = slide("CONTENT", "Part 2 · Results", "A harder decade: 2000–2009",
-  "Bonus criterion: another regime. In 2000–09 (top-500 universe; index lists unavailable) we lost less than the baseline and the S&P 500. A long-only book cannot make money when the market falls twice; it can lose less.");
+  "Bonus criterion: another regime. In 2000–09 (top-500 universe; index lists unavailable) we lost less than the baseline and the S&P 500. Holding stocks alone cannot make money when the market falls twice; it can lose less, and here a short side helped.");
 img(s, "equity_bear", 0.6, 1.3, 7.8, 5.6, "2000-2009 growth of 10 million");
 big(s, 8.8, 1.4, 3.9, "39.9%", "our max drawdown (baseline 48.5%, S&P 55.2%)", C.accent1, "h1");
 big(s, 8.8, 3.2, 3.9, "+1.1%", "a year (S&P −1.0%)", C.accent1, "h2");
 s.addText("The panic hedge (green line) did best here: Part 3.", TXT({ x: 8.8, y: 5.2, w: 3.9, h: 1.0, fontSize: 16, color: C.text2 }));
 
 // ================================================================== PART 3: short side
-divider("Part 3 · The short side we tested", 3, "The short side we tested",
-  "PCA · Always-on short · Panic hedge · Bust hedge\nOur strategy is long only. We tested long-short versions; the results were not good enough.",
-  "Part 3: our strategy stays long only. We tested the opposite side, shorting the most traded stocks whose fundamentals do not support the attention. The results were not good enough in 2010-19; it may help in a long bear market.");
+divider("Part 3 · The short side", 3, "The short side",
+  "PCA · Always-on short · Panic hedge · Bust hedge\nShort the attention that the business does not support",
+  "Part 3: the other side of the same idea, shorting the most traded stocks whose fundamentals do not support the attention. The version we run today holds stocks, because in 2010-19 the short side did not pay. We still think it is useful: in the long declines of 2000-09 it helped a lot.");
 
-s = slide("CONTENT", "Part 3 · The short side we tested", "PCA: in a panic, stocks move as one",
+s = slide("CONTENT", "Part 3 · The short side", "PCA: in a panic, stocks move as one",
   "The first principal component (PC1, the market factor) of the 100 most traded stocks explains much more of their movement in panic months. Diversification inside a long book fails exactly then; only holding less or shorting helps. Reporting only, not a trading rule (Kritzman et al. 2011).");
 img(s, "pca_bets", 0.6, 1.3, 7.8, 5.6, "PC1 share and independent bets");
 big(s, 8.8, 1.4, 1.9, (100 * diag.pc1_panic).toFixed(0) + "%", "PC1 share in panic months", C.accent4, "p1");
 big(s, 10.8, 1.4, 1.9, (100 * diag.pc1_calm).toFixed(0) + "%", "in calm months", C.accent5, "p2");
 s.addText("In a panic, owning different stocks helps little. Only holding less, or shorting, does.", TXT({ x: 8.8, y: 3.4, w: 3.9, h: 2, fontSize: 18, color: C.text2 }));
 
-s = slide("CONTENT", "Part 3 · The short side we tested", "We tested three long-short versions",
+s = slide("CONTENT", "Part 3 · The short side", "Three ways to add a short side",
   "The short basket: the 10 most traded stocks with the weakest profitability and accruals ranks (the opposite of our long side). Three timings were tested on top of the baseline, each with 0.5% a year borrowing cost.");
 table(s, [
   ["Design", "Short leg on when", "Sharpe / max drawdown 2010–19"],
@@ -318,30 +318,30 @@ table(s, [
   ["Panic hedge", "S&P below 200-day average and volatile; sized to beta", "0.87 / 17.4%"],
   ["Bust hedge", "panic AND more than half the crowd reports falling earnings", "1.08 / 16.6%"],
 ], { x: 0.6, y: 1.5, w: 12.1, colW: [3.0, 5.9, 3.2], fontSize: 18, rowH: 0.8 });
-note(s, "In-sample, every long-short version had a lower Sharpe and a deeper drawdown than our long-only strategy. So we stay long only.", 5.8);
+note(s, "In 2010–19 each short version had a lower Sharpe and a deeper drawdown: the sell-offs were V-shaped. The next slides show where it helps.", 5.8);
 
-s = slide("CONTENT", "Part 3 · The short side we tested", "The V-shape problem: when the short is on",
-  "Shaded: days the panic hedge was on. In 2000–09 the declines lasted, and the hedge added 36% over the long-only baseline. In 2010–19 every panic was a V: the hedge turned on near the bottom and lost on the rebound, costing 26%. The bust hedge waits for earnings to fall too: 179 days in 2000–09, 1 day in 2010–19.");
+s = slide("CONTENT", "Part 3 · The short side", "The V-shape problem: when the short is on",
+  "Shaded: days the panic hedge was on. In 2000–09 the declines lasted, and the hedge added 36% over the baseline. In 2010–19 every panic was a V: the hedge turned on near the bottom and lost on the rebound, costing 26%. The bust hedge waits for earnings to fall too: 179 days in 2000–09, 1 day in 2010–19.");
 img(s, "hedge_v", 0.6, 1.25, 9.9, 4.7, "S&P 500 with hedge-on days, and what the hedge added");
-big(s, 10.7, 1.4, 2.1, "+36%", "panic hedge vs long-only, 2000–09: long declines", C.accent3, "v1");
+big(s, 10.7, 1.4, 2.1, "+36%", "panic hedge vs baseline, 2000–09: long declines", C.accent3, "v1");
 big(s, 10.7, 3.4, 2.1, "−26%", "2010–19: V-shaped sell-offs, short loses on the rebound", C.accent2, "v2");
 note(s, "Shorting helps when a fall keeps going and hurts when it snaps back. The hard part is telling the two apart in time.", 6.25);
 
-s = slide("CONTENT", "Part 3 · The short side we tested", "Perhaps it works in a bear market",
+s = slide("CONTENT", "Part 3 · The short side", "Perhaps it works in a bear market",
   "Perhaps it works well in a bear market, but we are not using it: our data period is dominated by V-shaped recoveries, where a short leg pays for insurance never claimed. With one bust caught (2002) and one missed (2008), we are not sure how to judge it. Future route.");
 const YR = ["2002", "2008"];
-bars(s, [{ name: OURS + " (long only)", labels: YR, values: [-14.8, -19.5] }, { name: "Always-on short", labels: YR, values: [-14.2, -23.2] },
+bars(s, [{ name: OURS, labels: YR, values: [-14.8, -19.5] }, { name: "Always-on short", labels: YR, values: [-14.2, -23.2] },
          { name: "Panic hedge", labels: YR, values: [-1.9, 4.5] }, { name: "Bust hedge", labels: YR, values: [3.2, -22.8] },
          { name: SPX, labels: YR, values: [-22.0, -36.8] }],
   Object.assign({ x: 0.6, y: 1.3, w: 7.0, h: 5.4, chartColors: [HEX.accent1, HEX.accent2, HEX.accent3, HEX.accent4, HEX.accent5], legendPos: "b", legendFontSize: 12 },
     chartTitle("Return in the two bust years, %")));
 box(s, 8.0, 1.4, 4.7, 5.2, "future");
 s.addText([
-  { text: "Why we do not use it", options: { bold: true, breakLine: true } },
-  { text: "2010–2026 is mostly V-shaped recoveries: a short leg pays for insurance never claimed.", options: { breakLine: true, color: C.text2 } },
-  { text: "The bust hedge caught 2002 but missed 2008: earnings were filed too late. It was on for 1 day in 2010–19.", options: { breakLine: true, color: C.text2 } },
-  { text: "We are not sure how to judge it.", options: { breakLine: true, color: C.text2 } },
-  { text: "Future route: a faster earnings signal (analyst revisions) to time it.", options: { bold: true, color: C.accent1 } },
+  { text: "Why we think it is useful", options: { bold: true, breakLine: true } },
+  { text: "In long declines it pays: the panic hedge gained in 2008 and lost little in 2002.", options: { breakLine: true, color: C.text2 } },
+  { text: "In V-shaped sell-offs it costs: 2010–19 was mostly V-shapes. The bust hedge caught 2002 but missed 2008 (earnings filed too late).", options: { breakLine: true, color: C.text2 } },
+  { text: "The hard part is timing, not the idea.", options: { breakLine: true, color: C.text2 } },
+  { text: "Next step: a faster earnings signal (analyst revisions) to time it.", options: { bold: true, color: C.accent1 } },
 ], TXT({ x: 8.25, y: 1.6, w: 4.25, h: 4.9, fontSize: 17, paraSpaceAfter: 12 }));
 
 // ================================================================== PART 4: evolution
@@ -394,14 +394,14 @@ col2(6.8, "What could break it", ["A long bear market led by the most traded sto
 s.addText([{ text: "QuantConnect project 40728674", options: { bold: true } }, { text: "  ·  one main.py  ·  checked day by day against the tested runs: zero difference in " + (L00 ? "8" : "7") + " runs" + (L00 ? "" : " (2000–09 still running)") }],
   TXT({ x: 0.6, y: 5.6, w: 12.1, h: 0.6, fontSize: 16, color: C.text2 }));
 
-s = slide("COVER", "Conclusion", "Follow the market's attention, long only.",
-  "Close: the strategy is long only. Attention picks, fundamentals check, HRP and HAR size. The short side is our view of what could come next, not part of the strategy.");
+s = slide("COVER", "Conclusion", "Follow the market's attention.",
+  "Close: attention picks, fundamentals check, HRP and HAR size. The version we run today holds stocks; we think the short side is useful in long declines and is the next step.");
 s.addText([
   { text: "Attention picks. Fundamentals check. HRP and HAR size.", options: { breakLine: true, bold: true, color: C.accent1 } },
   { text: "2010–2019: return 13.4% (S&P 13.5%) · Sharpe 1.12 (0.90) · max drawdown 13.6% (19.3%)", options: { breakLine: true } },
   { text: "Lower drawdown than our baseline in every period", options: { breakLine: true } },
   { text: " ", options: { breakLine: true, fontSize: 10 } },
-  { text: "Our view, not yet part of the strategy: ride the trend when the market rises; a short side could help when it falls, once a bust can be told from a V in time.", options: { breakLine: true, fontSize: 16, italic: true } },
+  { text: "How we see it: ride the trend when the market rises; when it falls for real, a short side helps. The open question is telling a real fall from a V in time.", options: { breakLine: true, fontSize: 16, italic: true } },
   { text: " ", options: { breakLine: true, fontSize: 10 } },
   { text: "Thank you. Questions?", options: { bold: true, fontSize: 24, color: C.text1 } },
 ], { placeholder: "body" });
