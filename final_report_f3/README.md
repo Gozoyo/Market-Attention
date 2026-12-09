@@ -1,32 +1,18 @@
-# final_report_f3 (Round 9, the report on F3)
+# F3 research report
 
-The research report of the Math 585 final project in its Round 9 form: *Dollar Volume, Quality and Sector Balance — A long-only U.S. large-cap strategy (F3)*. F3 is the main version of the strategy since Round 9. The Round 8 report, which was written around the earlier version F2, is kept unchanged in `english/round8_en/final_report/`.
+*Dollar Volume, Quality and Sector Balance* is the Math 585 report on the Round 9 strategy. The paper covers stock selection, sector allocation, returns against SPY, risk controls, execution costs, and the available observations from the earlier F2 paper account.
 
-| File | What it is |
+| File | Contents |
 |---|---|
-| `paper.pdf` | The report as a PDF: 50 pages, of which 26 are the body (Executive summary to Conclusion) |
-| `paper.docx` | The same report as a Word file. The table of contents is a Word field; Word fills it in when the file is opened |
-| `paper.md` | The Markdown source of the report: 47 numbered tables, 7 figures, 35 references, 5 appendices |
-| `references.md` | The reference list, written from `paper.md` |
-| `tables/` | The 28 source tables, each as `.md` and `.csv`, with the working `.csv` files behind them. Every table in the report names its source file in the line below it. `backtests_used` and `backtests_more` list the QuantConnect backtest behind every table (Appendix D of the report). `round8_carried/` holds the Round 8 tables that the report still quotes |
-| `figures/` | The 7 figures as PNG and PDF, with SVG versions in `svg/`, the plotted data in `source_data/` and the checks of each figure in `qa/`. `figures/README.md` says where each figure sits in the report |
+| [Report PDF](paper.pdf) | Formatted report |
+| [Word document](paper.docx) | Editable report |
+| [Markdown source](paper.md) | Report text, tables, figure, and source links |
+| [Research bibliography](references.md) | Full Round 9 bibliography. The paper lists the works cited in the condensed text. |
+| [Source tables](tables/) | Backtest results, sensitivity tests, additional risk measures, and supporting calculations |
+| [Figures](figures/README.md) | The equity and drawdown figure, additional exhibits, and their underlying data |
 
-## What the numbers are
+The standalone [course-window scorecard](tables/course_windows.md) and the continuous [design-period](tables/perf_2010_2019.md) and [reference-period](tables/perf_2020_2026.md) results use different starting states. Each run started with $10 million. The base fee was 10 basis points per side. The 2000–2009 comparison used a different equity universe.
 
-All results are QuantConnect backtests with USD 10 million of starting capital and 10 basis points per side on every trade. Where a figure is an estimate and not a backtest result, the report says so at that place: the "fully invested" series of Section 5.2 and Appendix C.6, which is backed out of the daily returns of a backtest, and the 38 market-level exposure rules listed in Appendix C.10, which were simulated locally in an earlier round.
+The [strategy handover](../round9/f3/README.md), [delivered code](../round9/f3/code/main.py), [backtest catalog](tables/backtests_used.md), and [additional runs](tables/backtests_more.md) provide the implementation and audit trail. The original detailed report is available in [the Round 9 archive](https://github.com/nrsdjjd-spec/math-585-final-en/blob/0c7febc9455ee0cfd65cb1dd19299ca0d7ae9442/final_report_f3/paper.pdf).
 
-The report covers three periods. The rules were set on 2010–2019. The years from 2 January 2020 to 3 December 2026 were run afterwards with nothing changed and are shown as a reference. The decade 2000–2009 is a second reference, run on a different universe, and was not used to choose a version.
-
-## Status of this copy
-
-This copy was made on 2026-12-05. Three things are not in the report yet.
-
-- The results of the paper-trading week. Section 7.5 gives the set-up and the first trading day (4 December 2026); the week ends on 11 December.
-- The blind out-of-sample window of the course.
-- The capacity of F3, which has not been measured (Sections 7.2 and 10).
-
-The date on the title page is provisional.
-
-## Notes
-
-A few source notes inside `tables/` point to working documents with Chinese file names (for example `round9/第九轮A_十年重估报告.md`). Those documents are the Chinese research log and are kept in the Chinese repository, together with the drafts, the scripts that build the tables and figures, and the reports of the checks. The F3 code and data for the team are in `english/round9_en/round9/f3/`.
+The F2 account record in the paper covers the first trading day of the week ending December 11, 2026. Full-week results, the course’s blind window, and an F3 capacity measurement are outstanding.

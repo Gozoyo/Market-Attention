@@ -1,6 +1,6 @@
 # References
 
-The 35 references cited in `paper.md`. 27 are carried from our Round 8 report, where each was checked field by field against Crossref on 2026-11-27. 8 were added in this round; those with a DOI were checked against Crossref on 2026-12-05. 1 of the 35 has no DOI (a publisher document) and could not be checked that way. This file is written from `paper.md`; do not edit it by hand.
+Full bibliography of the original Round 9 report. The condensed report includes the works cited in its text. 27 are carried from our Round 8 report, where each was checked field by field against Crossref on 2026-11-27. 8 were added in this round; those with a DOI were checked against Crossref on 2026-12-05. 1 of the 35 has no DOI (a publisher document) and could not be checked that way.
 
 - Amihud, Y. (2002). Illiquidity and stock returns: cross-section and time-series effects. *Journal of Financial Markets*, 5(1), 31–56. https://doi.org/10.1016/S1386-4181(01)00024-6
 - Asness, C. S., Frazzini, A., & Pedersen, L. H. (2019). Quality minus junk. *Review of Accounting Studies*, 24(1), 34–112. https://doi.org/10.1007/s11142-018-9470-2

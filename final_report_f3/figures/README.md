@@ -1,5 +1,7 @@
 # Figures of the F3 report
 
+The condensed F3 report uses `equity_drawdown`. This directory also preserves the exhibits from the original report.
+
 Seven figures, all drawn by `_work/make_figs_f3.py` (Python / matplotlib) from QuantConnect output that Round 9 brought back and from the tables in `../tables/`. Nothing is simulated. One panel is an estimate and is labelled so: panel (b) of `cap_covid`, the 21-day volatility of the stock book, is backed out of the daily returns of the backtest and the stock exposure at the previous close (the formula is in the notes of `../tables/cap_effect.md`).
 
 Rebuild:
@@ -8,7 +10,7 @@ Rebuild:
 ~/.local/share/nature-skills/venv/bin/python final_report_f3/_work/make_figs_f3.py
 ```
 
-| File | In the text | What it shows | Plotted data |
+| File | Location in the original Round 9 report | What it shows | Plotted data |
 |---|---|---|---|
 | `equity_drawdown` | Section 3.2 | Growth of USD 1 (log scale) and drawdown of SPY, F1 and F3; (a, c) 2010–2019, (b, d) 2020–2026 | `source_data/equity_drawdown.csv` |
 | `yearly` | Appendix C.1 (Section 3.4) | Calendar-year returns of SPY, F1 and F3, 2010–2026 | `source_data/yearly.csv` |
