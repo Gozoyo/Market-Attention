@@ -12,7 +12,12 @@ import pandas as pd
 from metrics import RAW, DATA, load, file_for, STRATS
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.join(HERE, "..", "figures")
+# DECK=1 draws the slide versions: plain names instead of version codes, no chart titles (the slide title
+# carries the message), larger type; written to final_presentation_f5/figures.
+DECK = os.environ.get("DECK") == "1"
+OUT = os.path.join(HERE, "..", "..", "final_presentation_f5", "figures") if DECK else os.path.join(HERE, "..", "figures")
+N = ({"F5": "Our strategy", "F3": "Baseline", "B4": "Panic hedge", "G2": "Bust hedge", "SPY": "S&P 500"} if DECK
+     else {"F5": "F5", "F3": "F3", "B4": "B4", "G2": "G2", "SPY": "SPY"})
 os.makedirs(OUT, exist_ok=True)
 
 # Validated categorical order (dataviz reference palette); SPY is the recessive gray benchmark.
@@ -22,6 +27,8 @@ plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 9, "axes.edgecol
                      "axes.labelcolor": INK2, "xtick.color": INK2, "ytick.color": INK2, "axes.grid": True,
                      "grid.color": GRID, "grid.linewidth": 0.6, "axes.spines.top": False,
                      "axes.spines.right": False, "legend.frameon": False, "lines.linewidth": 1.6})
+if DECK:
+    plt.rcParams.update({"font.size": 11})
 
 PANICS = [("2010-05-06", "2010-07-02", "Flash crash /\nEuro debt"), ("2011-08-01", "2011-10-03", "US downgrade"),
           ("2015-08-17", "2016-02-11", "China deval.\n/ oil"), ("2018-10-01", "2018-12-24", "Fed tightening")]
@@ -35,6 +42,8 @@ def save(fig, name):
 
 
 def title(ax, text, sub=None):
+    if DECK:
+        return
     ax.set_title(text, loc="left", fontsize=11, color=INK, fontweight="bold", pad=30 if sub else 6)
     if sub:
         ax.text(0, 1.065, sub, transform=ax.transAxes, fontsize=8.5, color=INK2)
@@ -72,15 +81,15 @@ def equity(suffix, names, fname, head, sub, shade=True):
     for lab in names:
         df, _ = load(file_for(STRATS[lab_full(lab)], suffix))
         eq = (1 + df["r"]).cumprod() * 10
-        a1.plot(eq.index, eq, color=C[lab], label=lab, lw=1.8 if lab == "F5" else 1.3)
+        a1.plot(eq.index, eq, color=C[lab], label=N[lab], lw=1.8 if lab == "F5" else 1.3)
         dd = -(1 - eq / eq.cummax()) * 100
         a2.plot(dd.index, dd, color=C[lab], lw=1.2 if lab == "F5" else 0.9)
-        label_end(a1, eq.index[-1], eq.iloc[-1], "%s %.1fM" % (lab, eq.iloc[-1]), C[lab])
+        label_end(a1, eq.index[-1], eq.iloc[-1], "%s %.1fM" % (N[lab], eq.iloc[-1]), C[lab])
         if not spy_done:
             s = (1 + df["spy"]).cumprod() * 10
-            a1.plot(s.index, s, color=C["SPY"], lw=1.0, label="SPY")
+            a1.plot(s.index, s, color=C["SPY"], lw=1.0, label=N["SPY"])
             a2.plot(s.index, -(1 - s / s.cummax()) * 100, color=C["SPY"], lw=0.8)
-            label_end(a1, s.index[-1], s.iloc[-1], "SPY %.1fM" % s.iloc[-1], C["SPY"])
+            label_end(a1, s.index[-1], s.iloc[-1], "%s %.1fM" % (N["SPY"], s.iloc[-1]), C["SPY"])
             spy_done = True
     if shade:
         for a, b, t in PANICS:
@@ -90,11 +99,14 @@ def equity(suffix, names, fname, head, sub, shade=True):
                     transform=a1.get_xaxis_transform())
     a1.set_ylabel("USD million (start 10)")
     a2.set_ylabel("drawdown %")
-    a1.legend(loc="upper left", ncol=5, bbox_to_anchor=(0, 1))
+    if not DECK:                          # on slides the end labels name the lines
+        a1.legend(loc="upper left", ncol=5, bbox_to_anchor=(0, 1))
     title(a1, head, sub)
     a2.xaxis.set_major_locator(mdates.YearLocator(1 if suffix != "L00" else 2))
     a2.xaxis.set_major_formatter(mdates.DateFormatter("%Y"))
-    a1.set_xlim(right=a1.get_xlim()[1] + 200)
+    a1.set_xlim(right=a1.get_xlim()[1] + (650 if DECK else 200))
+    end, start = mdates.date2num(df.index[-1]) + 40, mdates.date2num(df.index[0]) - 40
+    a2.set_xticks([t for t in a2.get_xticks() if start <= t <= end])   # no year ticks past the data
     save(fig, fname)
 
 
@@ -109,7 +121,7 @@ def yearly():
     x = np.arange(len(y))
     w = 0.26
     for i, k in enumerate(["F5", "F3", "SPY"]):
-        ax.bar(x + (i - 1) * w, y[k], w - 0.03, color=C[k], label=k)
+        ax.bar(x + (i - 1) * w, y[k], w - 0.03, color=C[k], label=N[k])
     for i, v in enumerate(y["F5"]):
         ax.text(i - w, v + (1 if v >= 0 else -1), "%.0f" % v, ha="center", va="bottom" if v >= 0 else "top",
                 fontsize=7, color=INK)
@@ -127,7 +139,7 @@ def rolling():
     r = r.reindex(pd.bdate_range(r.index[0], r.index[-1]))          # gaps between runs break the lines
     fig, ax = plt.subplots(figsize=(8, 3.2))
     for k in ["SPY", "F3", "F5"]:
-        ax.plot(r.index, r[k], color=C[k], lw=1.6 if k == "F5" else 1.0, label=k)
+        ax.plot(r.index, r[k], color=C[k], lw=1.6 if k == "F5" else 1.0, label=N[k])
     ax.axhline(0.6, color=INK2, lw=0.8, ls="--")
     ax.text(1.0, 0.6, " guideline 0.6", fontsize=7.5, color=INK2, va="center",
             transform=ax.get_yaxis_transform())
@@ -157,18 +169,20 @@ def covid():
     eq = (1 + pd.Series(p["r"], index=d)).cumprod()
     spy = (1 + pd.Series(p["spy"], index=d)).cumprod()
     fig, (a1, a2, a3) = plt.subplots(3, 1, figsize=(8, 6.4), sharex=True)
-    a1.plot(d, (eq - 1) * 100, color=C["F5"], label="F5")
-    a1.plot(d, (spy - 1) * 100, color=C["SPY"], lw=1.0, label="SPY")
-    label_end(a1, d[-1], (eq.iloc[-1] - 1) * 100, "F5 %.1f%%" % ((eq.iloc[-1] - 1) * 100), C["F5"])
-    label_end(a1, d[-1], (spy.iloc[-1] - 1) * 100, "SPY %.1f%%" % ((spy.iloc[-1] - 1) * 100), C["SPY"])
+    a1.plot(d, (eq - 1) * 100, color=C["F5"], label=N["F5"])
+    a1.plot(d, (spy - 1) * 100, color=C["SPY"], lw=1.0, label=N["SPY"])
+    label_end(a1, d[-1], (eq.iloc[-1] - 1) * 100, "%s %.1f%%" % (N["F5"], (eq.iloc[-1] - 1) * 100), C["F5"])
+    label_end(a1, d[-1], (spy.iloc[-1] - 1) * 100, "%s %.1f%%" % (N["SPY"], (spy.iloc[-1] - 1) * 100), C["SPY"])
     a1.set_ylabel("cumulative %")
-    a1.legend(loc="lower left", ncol=2)
-    a2.plot(d, v21, color=C["F3"], lw=1.2, label="last 21 days (F3's input)")
-    a2.plot(d, vf, color=C["F5"], lw=1.2, label="HAR forecast of next 21 days")
+    if not DECK:
+        a1.legend(loc="lower left", ncol=2)
+    a1.set_xlim(right=a1.get_xlim()[1] + (35 if DECK else 0))
+    a2.plot(d, v21, color=C["F3"], lw=1.2, label="measured: last 21 days" if DECK else "last 21 days (F3's input)")
+    a2.plot(d, vf, color=C["F5"], lw=1.2, label="forecast: next 21 days" if DECK else "HAR forecast of next 21 days")
     a2.axhline(15, color=INK2, ls="--", lw=0.8)
     a2.text(d[2], 17, "15% target", fontsize=7.5, color=INK2)
     a2.set_ylabel("book volatility %")
-    a2.legend(loc="upper right", bbox_to_anchor=(1, 1.02))
+    a2.legend(loc="upper right", bbox_to_anchor=(1, 1.3) if DECK else (1, 1.02), ncol=2 if DECK else 1)
     a3.step(d, el * 100, where="post", color=C["F5"])
     a3.fill_between(d, el * 100, step="post", color=C["F5"], alpha=0.12)
     a3.set_ylabel("stock exposure %")
@@ -178,7 +192,8 @@ def covid():
     a3.annotate("low %.0f%% on %s" % (el.min() * 100, low.date()), (low, el.min() * 100), xytext=(8, -14),
                 textcoords="offset points", fontsize=8, color=INK)
     back = el[low:][el[low:] >= 0.9]
-    a2.annotate("forecast falls while\nmeasured vol spikes:\nthe max() keeps F3's alarm", (pd.Timestamp("2020-03-20"), 9),
+    a2.annotate("forecast too low,\nmeasured risk high:\nwe use the higher one" if DECK else
+                "forecast falls while\nmeasured vol spikes:\nthe max() keeps F3's alarm", (pd.Timestamp("2020-03-20"), 9),
                 xytext=(pd.Timestamp("2020-06-12"), 44), textcoords="data", fontsize=7.5, color=INK,
                 arrowprops=dict(arrowstyle="-", color=INK2, lw=0.6))
     if len(back):
@@ -188,6 +203,7 @@ def covid():
     title(a1, "When to come back: the Covid crash, Feb-Jul 2020",
           "Exposure = min(1, 15% / max(forecast, last 21 days)); it rises only when both estimates fall")
     a3.xaxis.set_major_formatter(mdates.DateFormatter("%b %Y"))
+    a3.set_xticks([t for t in a3.get_xticks() if t <= mdates.date2num(d[-1]) + 5])
     save(fig, "covid_reentry")
 
 
@@ -211,15 +227,16 @@ def pca_and_bets(b):
                     ("2022-01-01", "2022-10-31", "2022"), ("2025-03-01", "2025-04-30", "2025")]:
         a1.axvspan(pd.Timestamp(a), pd.Timestamp(z), color="#f2f2f2", zorder=0)
         a1.text(pd.Timestamp(a), 3, t, fontsize=6.5, color=INK2)
-    a1.set_ylabel("PC1 share %")
+    a1.set_ylabel("market factor share %" if DECK else "PC1 share %")
     a1.set_ylim(0, max(80, b["pc1"].max() * 105))
     title(a1, "PCA: in a panic, the crowd moves as one",
           "Share of the 100 most traded stocks' 63-day correlation explained by the first principal component")
-    a2.plot(b.index, b["f5"], color=C["F5"], label="F5 weights")
-    a2.plot(b.index, b["f3"], color=C["F3"], lw=1.0, label="F3 weights (attention only)")
-    a2.set_ylabel("effective bets")
-    a2.legend(loc="upper left", ncol=2)
-    a2.text(1.0, 1.02, "F5 mean %.2f vs F3 %.2f (out of 15 names)" % (b["f5"].mean(), b["f3"].mean()),
+    a2.plot(b.index, b["f5"], color=C["F5"], label="our weights" if DECK else "F5 weights")
+    a2.plot(b.index, b["f3"], color=C["F3"], lw=1.0, label="baseline weights (by trading volume)" if DECK else "F3 weights (attention only)")
+    a2.set_ylabel("independent bets" if DECK else "effective bets")
+    a2.legend(loc="upper left", ncol=2, bbox_to_anchor=(0, 1.22) if DECK else None)
+    if not DECK:
+      a2.text(1.0, 1.02, ("average %.1f vs %.1f independent bets (out of 15 stocks)" if DECK else "F5 mean %.2f vs F3 %.2f (out of 15 names)") % (b["f5"].mean(), b["f3"].mean()),
             transform=a2.transAxes, ha="right", fontsize=8, color=INK2)
     a2.xaxis.set_major_locator(mdates.YearLocator(2))
     a2.xaxis.set_major_formatter(mdates.DateFormatter("%Y"))
