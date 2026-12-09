@@ -6,7 +6,7 @@
 
 | Deliverable | Where |
 |---|---|
-| a. Presentation (22 slides, team roles on slide 2) | `../final_presentation_f5/Math585_F5_Final_Presentation.pptx` (and `.pdf`) |
+| a. Presentation (17 slides) | `../final_presentation_f5/Math585_F5_Final_Presentation.pptx` (and `.pdf`) |
 | b. Standalone research report | [PDF](../final_report_f5/submission.pdf) · [Word](../final_report_f5/submission.docx) · [Source](../final_report_f5/submission.md) |
 | c. Data and supporting materials | this folder |
 | d. Final QuantConnect project | "Math585 F5 Final (Attention DV, HRP, HAR)", project id 40728674 |
