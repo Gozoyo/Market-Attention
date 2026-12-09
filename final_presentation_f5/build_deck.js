@@ -140,18 +140,6 @@ s = slide("CONTENT", "Opening", "The talk in four parts",
 });
 
 
-// ------------------------------------------------------------------ professor
-s = slide("CONTENT", "Opening", "Your questions, our answers", "Each comment from the last review and where it is answered.");
-table(s, [
-  ["Question", "Answer", "Slide"],
-  ["Sectors, not the whole market?", "5 sectors; dollar volume sets each sector's budget", "8, 9"],
-  ["Justify the indicators", "math, market reason and risk role for each", "6"],
-  ["When to come back?", "only when measured and forecast risk have both fallen", "13, 17"],
-  ["Reason from bad periods", "every in-sample drawdown traced to its cause", "16"],
-  ["Explain, not only backtest", "each change has a reason; one post-hoc rule disclosed", "13, 28"],
-  ["Consistency, not surprise", "lower drawdown in every period; 80% of years Sharpe ≥ 0.6", "14, 18"],
-], { x: 0.6, y: 1.5, w: 12.1, colW: [4.0, 7.1, 1.0], fontSize: 17, rowH: 0.68 });
-
 // ================================================================== PART 1: stocks
 divider("Part 1 · Picking the stocks", 1, "Picking the stocks",
   "Dollar volume · Gross profitability · Accruals · Five sectors\nWhere is the money, and does the business deserve it?",
