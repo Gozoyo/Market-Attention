@@ -63,6 +63,7 @@ Every order pays 10 bp of traded value, the T-bill ETF included. Total costs ove
 
 - **The Sharpe improvement over F3 is not statistically significant** (Section 4.4). Our claim is about drawdowns and consistency.
 - **One post-hoc rule.** The maximum in the cap was added after seeing the Covid result of F5a. It has no parameter and was run once on all periods, but it was not registered in advance.
+- **The sector set was chosen with 2020–2026 visible.** In Round 9 the eight combinations of sectors, number of names and sizing were defined on 2010–2019 before being run on 2020–2026, but the team picked F3 among them after seeing both periods. The years since 2020 are therefore not an untouched test of the sector step.
 - **2000–2009 uses a different universe** (the 500 most traded stocks), because index membership before 2010 is not available on the platform.
 - **The out-of-sample windows do not meet the 10% drawdown and 4-month duration guidelines.** In-sample the maximum drawdown is 13.6%.
 - **Short six-month windows started from cash** penalise any strategy whose risk control needs history (Section 8.3).

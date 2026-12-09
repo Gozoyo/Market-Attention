@@ -2,7 +2,7 @@
 
 > 2026-12-09. Registered design: `protocol.md`, written before any Round 14 backtest, plus Amendment 1, written after the trial run. QuantConnect project `R14 Regime` (id 40725242); engine `code/main.py` (SHA-256 prefix 325ebd45d5ffb4c9) = the F5 engine plus the options `regime`, `rhedge`, `rsize` and `sup`. Run ids are in `results/runs.json` and the daily series are in `../final_f5/data/raw/r14_*.json`.
 >
-> **Team decision after this round:** the main strategy stays **F5** ("follow the market's attention: dollar-volume selection, HRP sizing, HAR volatility cap"). The protocol's rule would have adopted G2, but G2's in-sample advantage over F5 (+0.005 Sharpe) comes from a part that never acted in the in-sample window (Section 3). The regime switch is reported as the strategy's **bear-market extension and future route**, together with Round 11's B3 and B4 short legs.
+> **Team decision after this round:** the main strategy stays **F5** ("follow the market's attention: dollar-volume selection, HRP sizing, HAR volatility cap"). The protocol's rule would have adopted G2, but G2's in-sample advantage over F5 (+0.005 Sharpe) comes from a part that acted on only one day of the in-sample window (Section 3). The regime switch is reported as the strategy's **bear-market extension and future route**, together with Round 11's B3 and B4 short legs.
 
 ## 1. The idea
 
@@ -46,7 +46,7 @@ G2 in the course windows (return %, Sharpe, MDD %): OOS A 40.2, 3.95, 6.7; OOS B
 | 2010–2019 | 6 of 120: Jan to Apr 2010, May to Jun 2016 | 12.6% | **0.0%** |
 | 2020–2026 | 16 of 84: Jun 2020 to May 2021, Mar to Jul 2023 | 18.6% | 0.2% |
 
-- **The in-sample window cannot judge the idea.** From 2010 to 2019 the bust hedge was never on. The 2011, 2015–16 and 2018 sell-offs were *panics with intact support*, which are exactly the V-shaped corrections the design says not to hedge. G2's in-sample result is therefore F3's result with a different label: the regime switch is *correct* in-sample, because it stays out of the way, but it is *untested*.
+- **The in-sample window cannot judge the idea.** From 2010 to 2019 the bust hedge was on for a single day (28 June 2016, after the Brexit vote; 1 of 2,516 sessions). The 2011, 2015–16 and 2018 sell-offs were *panics with intact support*, which are exactly the V-shaped corrections the design says not to hedge. G2's in-sample result is therefore F3's result with a different label: the regime switch is *correct* in-sample, because it stays out of the way, but it is *untested*.
 - **It worked once, for the reason it was built for.** In 2001–02 the crowd's earnings fell, the support axis turned in November 2001, and G2 returned **+3.2% in 2002** against F3's −15.8% and SPY's −22.0%.
 - **It was late once, for a reason we knew in advance.** In 2008 earnings are filed one to three months late and a trailing-12-month sum turns about two quarters after the newest quarter. The share of the crowd with falling TTM income stayed at 26–39% until **May 2009**, after the market's low, so the hedge never acted in 2008. The quarterly measure (G1q, Amendment 1) did not fix this and was worse overall.
 - **One bust and one miss are not a sample.** The data period 2010–2026 is dominated by V-shaped recoveries (2011, 2015–16, 2018, 2020, 2022–23, 2025). A rule that only helps in a slow, earnings-led bear market cannot be validated on it, and we cannot yet say how to judge it. We therefore keep it out of the main strategy and present it as the future route (Section 4).
