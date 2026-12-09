@@ -4,6 +4,7 @@
 
 - Presentation: `final_presentation_f5/Math585_F5_Final_Presentation.pptx` (and `.pdf`)
 - Submit the standalone F5 report, revised from the 24-page sector study. [PDF](final_report_f5/submission.pdf) · [Word](final_report_f5/submission.docx) · [Markdown](final_report_f5/submission.md)
+- [Blind test results and daily returns](https://github.com/nrsdjjd-spec/math-585-final-en/tree/f9aa809cb0b45fac53d8c3a69bb89d10e155155e/blind_period), March 6–December 6, 2023.
 - The [extended research paper](final_report_f5/paper.pdf) contains the full set of experiments.
 - Code, data and analysis scripts: `final_f5/` (see its README); QuantConnect project "Math585 F5 Final (Attention DV, HRP, HAR)", id 40728674
 - Round 14 (regime switch with a short leg, kept as the future route): `round14/`
