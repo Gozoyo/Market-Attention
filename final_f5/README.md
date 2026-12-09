@@ -33,8 +33,8 @@ python diagnostics.py    # PCA, effective bets, sectors
 python charts.py         # figures
 cd ../../final_report_f5
 python assemble.py       # paper_full.md, Section 10 and appendices filled from the data
-node build_docx.js --submission  # submission.docx from submission.md (needs the docx npm package)
-soffice --headless --convert-to pdf submission.docx  # submission.pdf
+python figures/plot_comparisons.py  # F5 overlays on the three original exhibits (pandas and Matplotlib)
+python build_submission.py         # submission.docx and PDF from the 24-page Word template (python-docx, pypdf, soffice)
 node build_docx.js       # extended research edition, paper.docx
 cd ../final_presentation_f5
 node build_deck.js <path to apply_theme.js>   # the deck (needs pptxgenjs)
