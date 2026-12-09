@@ -1,0 +1,8 @@
+feature,positive_quarters,negative_quarters,zero_quarters,consecutive_active_sign_reversals,minimum_scaled_coefficient,maximum_scaled_coefficient
+mom63_excess,0,0,20,0,-0.0,-0.0
+mom126_excess,0,8,12,0,-0.001446792505881986,-0.0
+price_sma200,0,8,12,0,-0.0009677578045152164,-0.0
+vol21_vol63,5,0,15,0,0.0,0.00013986980009365153
+drawdown63,0,6,14,0,-0.0008484349134838985,-0.0
+dv_change,0,0,20,0,0.0,0.0
+mom63_x_dv_change,8,0,12,0,0.0,0.002437174571851604

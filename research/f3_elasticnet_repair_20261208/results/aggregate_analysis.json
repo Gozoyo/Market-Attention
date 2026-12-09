@@ -1,0 +1,4772 @@
+{
+  "status": "PASS_NATIVE_F3_REPAIR_EN_ANALYSIS",
+  "audit": {
+    "DV": {
+      "status": "PASS",
+      "max_cash_bridge_error_usd": 2.3283064365386963e-09,
+      "max_quantity_bridge_error": 0.0,
+      "max_nav_identity_error_usd": 1.1175870895385742e-08,
+      "max_fee_10bp_error_usd": 4.547473508864641e-13,
+      "fractional_split_events": 2,
+      "simultaneous_split_dividend_sids": 0,
+      "corporate_action_counts": {
+        "dividend": 1986,
+        "split": 26,
+        "delisting": 8,
+        "mapping": 7
+      },
+      "monthly_decisions": 120,
+      "reason_counts": {
+        "monthly": 120,
+        "volatility": 98,
+        "corporate_exit": 1
+      },
+      "decision_count": 219
+    },
+    "EW": {
+      "status": "PASS",
+      "max_cash_bridge_error_usd": 1.8044374883174896e-09,
+      "max_quantity_bridge_error": 0.0,
+      "max_nav_identity_error_usd": 1.1175870895385742e-08,
+      "max_fee_10bp_error_usd": 1.8189894035458565e-12,
+      "fractional_split_events": 2,
+      "simultaneous_split_dividend_sids": 0,
+      "corporate_action_counts": {
+        "dividend": 1986,
+        "split": 26,
+        "delisting": 8,
+        "mapping": 7
+      },
+      "monthly_decisions": 120,
+      "reason_counts": {
+        "monthly": 120,
+        "volatility": 75,
+        "corporate_exit": 1
+      },
+      "decision_count": 196
+    },
+    "EN": {
+      "status": "PASS",
+      "max_cash_bridge_error_usd": 1.949956640601158e-09,
+      "max_quantity_bridge_error": 0.0,
+      "max_nav_identity_error_usd": 1.1175870895385742e-08,
+      "max_fee_10bp_error_usd": 4.547473508864641e-13,
+      "fractional_split_events": 2,
+      "simultaneous_split_dividend_sids": 0,
+      "corporate_action_counts": {
+        "dividend": 1986,
+        "split": 26,
+        "delisting": 8,
+        "mapping": 7
+      },
+      "monthly_decisions": 120,
+      "reason_counts": {
+        "monthly": 120,
+        "volatility": 76,
+        "corporate_exit": 1
+      },
+      "decision_count": 197
+    }
+  },
+  "provenance": {
+    "DV": {
+      "backtest_id": "e4422fa05f19379e58328ee6707ae414",
+      "compile_id": "1ac19082970228cac5a152feec2200c9-e71c1b173b178822543d9d5f9c650f64",
+      "input_sha256": "c81446f56c47d67a6be4fd1cc7bc92ea0c603449c583349f31f62c784b2b09ef",
+      "source_sha256": {
+        "frozen_payload_0.py": "db89acb3eba7f121230e6af31a1241da1b8de1c6e821de78acf1993853f3d7d9",
+        "frozen_payload_1.py": "e5d9dc425b06c8ee855fdd17d4c4134783503d066fcadeb34bda33ed71420e09",
+        "frozen_payload_2.py": "8634e06f1513dc3ab0773a540051eb13f6a7db118fa2601797f0236838590bfc",
+        "frozen_payload_3.py": "58dfff0ead99fd5d6568300e623946847f91e7a5ce27183bf611275d6e27df65",
+        "frozen_payload_4.py": "6e76e34a1350e220af5453f2aa44c94bff7c8c7c2721084f7f6ebe00ef2b0802",
+        "frozen_payload_5.py": "417384a15e821a1bf8b7bbe50eb8ee9c78f7a503e44d26d81e713dccd9703c0b",
+        "frozen_payload_6.py": "24770d0ca617352205e333e18ea0728cd2085e0003743828cda4c82ca348b572",
+        "frozen_payload_7.py": "c460984fe0aa9b858af3feb4e62b94a4efd59da0b815514cf00ff6dda5e98842",
+        "frozen_payload_8.py": "8f882ae18a0f56ecd179d3712a17824bbc940791665610696290ed6e4d9d1293",
+        "frozen_payload_9.py": "8ca25ebaf56c5c503665daf117fa318a45a808fdb2c0c6eda33b5fad1dc27d59",
+        "frozen_payload_10.py": "e3df5113c100bb20a23b5a97dffdbfbe33829fdc273cb4ed80ed8d6709c8b7dd",
+        "frozen_payload_11.py": "775f282c371a0c41bbae22a029bc198c5311c1505d32e54c18cc9ac4e631921b",
+        "frozen_payload_12.py": "8e602082faf913f9479bb208041b490320c29316af13d2284809cda723515bae",
+        "frozen_payload_13.py": "238bf8fc26e7a6ba4338d22424d31b4311790745e6ea152af2a8ee69b7c38f9e",
+        "frozen_payload_14.py": "121312db67bb36d98f8e59e7a6270c19aaf37f4ed04fd8571c67f8b53c595a0a",
+        "frozen_payload_15.py": "ba929ad3a573e8579516c1792a80a1a97d8b3a4825d62408c6c3a43187edcb97",
+        "execution_input.py": "3086f43fa057c5554733ee8e8e3f300c8ffae611b575af3faf2f74cdc2e4b6c9",
+        "main.py": "f193024194e8432c9d9bac41933c21cb90fbd873afe432e31d8f2585fbdb3cfd"
+      },
+      "account_sha256": "ac1e1d235264fe714610ea0fc287f877f230f5d3d4b001f0aa2719f8daaf83c3",
+      "account_hash_basis": "exact_native_archive_utf8",
+      "receipt_sha256": "010c262c01ef3327cd588184f4814779a62e58a50e3652910f821b083c37f3c7"
+    },
+    "EW": {
+      "backtest_id": "4145b82ed9284bc4b8d47d6317267ed4",
+      "compile_id": "1ac19082970228cac5a152feec2200c9-e71c1b173b178822543d9d5f9c650f64",
+      "input_sha256": "c81446f56c47d67a6be4fd1cc7bc92ea0c603449c583349f31f62c784b2b09ef",
+      "source_sha256": {
+        "frozen_payload_0.py": "db89acb3eba7f121230e6af31a1241da1b8de1c6e821de78acf1993853f3d7d9",
+        "frozen_payload_1.py": "e5d9dc425b06c8ee855fdd17d4c4134783503d066fcadeb34bda33ed71420e09",
+        "frozen_payload_2.py": "8634e06f1513dc3ab0773a540051eb13f6a7db118fa2601797f0236838590bfc",
+        "frozen_payload_3.py": "58dfff0ead99fd5d6568300e623946847f91e7a5ce27183bf611275d6e27df65",
+        "frozen_payload_4.py": "6e76e34a1350e220af5453f2aa44c94bff7c8c7c2721084f7f6ebe00ef2b0802",
+        "frozen_payload_5.py": "417384a15e821a1bf8b7bbe50eb8ee9c78f7a503e44d26d81e713dccd9703c0b",
+        "frozen_payload_6.py": "24770d0ca617352205e333e18ea0728cd2085e0003743828cda4c82ca348b572",
+        "frozen_payload_7.py": "c460984fe0aa9b858af3feb4e62b94a4efd59da0b815514cf00ff6dda5e98842",
+        "frozen_payload_8.py": "8f882ae18a0f56ecd179d3712a17824bbc940791665610696290ed6e4d9d1293",
+        "frozen_payload_9.py": "8ca25ebaf56c5c503665daf117fa318a45a808fdb2c0c6eda33b5fad1dc27d59",
+        "frozen_payload_10.py": "e3df5113c100bb20a23b5a97dffdbfbe33829fdc273cb4ed80ed8d6709c8b7dd",
+        "frozen_payload_11.py": "775f282c371a0c41bbae22a029bc198c5311c1505d32e54c18cc9ac4e631921b",
+        "frozen_payload_12.py": "8e602082faf913f9479bb208041b490320c29316af13d2284809cda723515bae",
+        "frozen_payload_13.py": "238bf8fc26e7a6ba4338d22424d31b4311790745e6ea152af2a8ee69b7c38f9e",
+        "frozen_payload_14.py": "121312db67bb36d98f8e59e7a6270c19aaf37f4ed04fd8571c67f8b53c595a0a",
+        "frozen_payload_15.py": "ba929ad3a573e8579516c1792a80a1a97d8b3a4825d62408c6c3a43187edcb97",
+        "execution_input.py": "3086f43fa057c5554733ee8e8e3f300c8ffae611b575af3faf2f74cdc2e4b6c9",
+        "main.py": "f193024194e8432c9d9bac41933c21cb90fbd873afe432e31d8f2585fbdb3cfd"
+      },
+      "account_sha256": "f6198b3b69ee7841d0259987b9024ffa5986ed68580ba6b043626d3738581b0f",
+      "account_hash_basis": "exact_native_archive_utf8",
+      "receipt_sha256": "eab0610943e7fc24f28555f7ea0f9e4c324daa6fd384471e36b00751116dffd2"
+    },
+    "EN": {
+      "backtest_id": "eef60d15c497ea64bbe6fdbbab8b5348",
+      "compile_id": "1ac19082970228cac5a152feec2200c9-e71c1b173b178822543d9d5f9c650f64",
+      "input_sha256": "c81446f56c47d67a6be4fd1cc7bc92ea0c603449c583349f31f62c784b2b09ef",
+      "source_sha256": {
+        "frozen_payload_0.py": "db89acb3eba7f121230e6af31a1241da1b8de1c6e821de78acf1993853f3d7d9",
+        "frozen_payload_1.py": "e5d9dc425b06c8ee855fdd17d4c4134783503d066fcadeb34bda33ed71420e09",
+        "frozen_payload_2.py": "8634e06f1513dc3ab0773a540051eb13f6a7db118fa2601797f0236838590bfc",
+        "frozen_payload_3.py": "58dfff0ead99fd5d6568300e623946847f91e7a5ce27183bf611275d6e27df65",
+        "frozen_payload_4.py": "6e76e34a1350e220af5453f2aa44c94bff7c8c7c2721084f7f6ebe00ef2b0802",
+        "frozen_payload_5.py": "417384a15e821a1bf8b7bbe50eb8ee9c78f7a503e44d26d81e713dccd9703c0b",
+        "frozen_payload_6.py": "24770d0ca617352205e333e18ea0728cd2085e0003743828cda4c82ca348b572",
+        "frozen_payload_7.py": "c460984fe0aa9b858af3feb4e62b94a4efd59da0b815514cf00ff6dda5e98842",
+        "frozen_payload_8.py": "8f882ae18a0f56ecd179d3712a17824bbc940791665610696290ed6e4d9d1293",
+        "frozen_payload_9.py": "8ca25ebaf56c5c503665daf117fa318a45a808fdb2c0c6eda33b5fad1dc27d59",
+        "frozen_payload_10.py": "e3df5113c100bb20a23b5a97dffdbfbe33829fdc273cb4ed80ed8d6709c8b7dd",
+        "frozen_payload_11.py": "775f282c371a0c41bbae22a029bc198c5311c1505d32e54c18cc9ac4e631921b",
+        "frozen_payload_12.py": "8e602082faf913f9479bb208041b490320c29316af13d2284809cda723515bae",
+        "frozen_payload_13.py": "238bf8fc26e7a6ba4338d22424d31b4311790745e6ea152af2a8ee69b7c38f9e",
+        "frozen_payload_14.py": "121312db67bb36d98f8e59e7a6270c19aaf37f4ed04fd8571c67f8b53c595a0a",
+        "frozen_payload_15.py": "ba929ad3a573e8579516c1792a80a1a97d8b3a4825d62408c6c3a43187edcb97",
+        "execution_input.py": "3086f43fa057c5554733ee8e8e3f300c8ffae611b575af3faf2f74cdc2e4b6c9",
+        "main.py": "f193024194e8432c9d9bac41933c21cb90fbd873afe432e31d8f2585fbdb3cfd"
+      },
+      "account_sha256": "142049c8800d9ea63faaf6c2bf7c5b5e4d413ad8cd72554d6cad9d449477c001",
+      "account_hash_basis": "exact_native_archive_utf8",
+      "receipt_sha256": "c97c311fd63841f5f2fb19c5dd7cad76d2f48bb0241c7bf60e8a18a499112f91"
+    }
+  },
+  "native_input_sha256": "c81446f56c47d67a6be4fd1cc7bc92ea0c603449c583349f31f62c784b2b09ef",
+  "full_input_sha256": "158106d1d80a33f4ffb1bc4a92cd6f424e23b6f6eb490aade7763823d93bcba6",
+  "results": [
+    {
+      "case": "DV",
+      "period": "full_2010_2019",
+      "first_session": "2010-01-04",
+      "last_session": "2019-12-31",
+      "sessions": 2516,
+      "anchor_date": "2010-01-01",
+      "anchor_nav": 10000000.0,
+      "final_nav": 31069324.616905633,
+      "return_pct": 210.69324616905632,
+      "cagr_252_pct": 12.02409740347945,
+      "sharpe_bil": 0.8896707151521694,
+      "daily_vol_pct": 0.8373740203588202,
+      "trade_days": 219,
+      "fills": 3545,
+      "trade_fees_usd": 832506.1588669987,
+      "funding_usd": 0.0,
+      "avg_equity_pct": 88.52413263561633,
+      "avg_bil_pct": 10.389086488513911,
+      "negative_cash_days": 0,
+      "minimum_cash_pct": 0.7446383528810586,
+      "traded_notional_usd": 832506158.867,
+      "half_turnover_annualized": 2.459591262420857,
+      "equity_half_turnover_annualized": 1.6398827740807733,
+      "ex_initial_half_turnover_annualized": 2.40997341898922,
+      "equity_ex_initial_half_turnover_annualized": 1.5902649306491357,
+      "initial_deployment_date": "2010-01-05",
+      "initial_deployment_in_period": true,
+      "maxdd_pct": 15.890535821147644,
+      "longest_calendar_days": 482,
+      "longest_peak_date": "2015-04-24",
+      "longest_end_date": "2016-08-18",
+      "longest_censored": false,
+      "terminal_underwater": true,
+      "terminal_underwater_calendar_days": 5,
+      "terminal_underwater_peak_date": "2019-12-26"
+    },
+    {
+      "case": "DV",
+      "period": "initialization_2010_2014",
+      "first_session": "2010-01-04",
+      "last_session": "2014-12-31",
+      "sessions": 1258,
+      "anchor_date": "2010-01-01",
+      "anchor_nav": 10000000.0,
+      "final_nav": 17131423.136407636,
+      "return_pct": 71.31423136407635,
+      "cagr_252_pct": 11.386620246544776,
+      "sharpe_bil": 0.8539105548628525,
+      "daily_vol_pct": 0.8698254000923243,
+      "trade_days": 116,
+      "fills": 1869,
+      "trade_fees_usd": 312177.76136499963,
+      "funding_usd": 0.0,
+      "avg_equity_pct": 87.51367679844407,
+      "avg_bil_pct": 11.369579440388165,
+      "negative_cash_days": 0,
+      "minimum_cash_pct": 0.8235043402391671,
+      "traded_notional_usd": 312177761.365,
+      "half_turnover_annualized": 2.56657253921853,
+      "equity_half_turnover_annualized": 1.6688576048963497,
+      "ex_initial_half_turnover_annualized": 2.467336852355255,
+      "equity_ex_initial_half_turnover_annualized": 1.5696219180330746,
+      "initial_deployment_date": "2010-01-05",
+      "initial_deployment_in_period": true,
+      "maxdd_pct": 15.100751228562237,
+      "longest_calendar_days": 359,
+      "longest_peak_date": "2011-02-14",
+      "longest_end_date": "2012-02-08",
+      "longest_censored": false,
+      "terminal_underwater": true,
+      "terminal_underwater_calendar_days": 35,
+      "terminal_underwater_peak_date": "2014-11-26"
+    },
+    {
+      "case": "DV",
+      "period": "primary_2015_2019_continuous",
+      "first_session": "2015-01-02",
+      "last_session": "2019-12-31",
+      "sessions": 1258,
+      "anchor_date": "2014-12-31",
+      "anchor_nav": 17131423.136407636,
+      "final_nav": 31069324.616905633,
+      "return_pct": 81.35869022391505,
+      "cagr_252_pct": 12.665222908166452,
+      "sharpe_bil": 0.9294518336771967,
+      "daily_vol_pct": 0.8039553204939311,
+      "trade_days": 103,
+      "fills": 1676,
+      "trade_fees_usd": 520328.3975019991,
+      "funding_usd": 0.0,
+      "avg_equity_pct": 89.53458847278853,
+      "avg_bil_pct": 9.408593536639655,
+      "negative_cash_days": 0,
+      "minimum_cash_pct": 0.7446383528810586,
+      "traded_notional_usd": 520328397.502,
+      "half_turnover_annualized": 2.3526099856231846,
+      "equity_half_turnover_annualized": 1.6109079432651972,
+      "ex_initial_half_turnover_annualized": 2.3526099856231846,
+      "equity_ex_initial_half_turnover_annualized": 1.6109079432651972,
+      "initial_deployment_date": "2010-01-05",
+      "initial_deployment_in_period": false,
+      "maxdd_pct": 15.890535821147644,
+      "longest_calendar_days": 482,
+      "longest_peak_date": "2015-04-24",
+      "longest_end_date": "2016-08-18",
+      "longest_censored": false,
+      "terminal_underwater": true,
+      "terminal_underwater_calendar_days": 5,
+      "terminal_underwater_peak_date": "2019-12-26"
+    },
+    {
+      "case": "DV",
+      "period": "2010",
+      "first_session": "2010-01-04",
+      "last_session": "2010-12-31",
+      "sessions": 252,
+      "anchor_date": "2010-01-01",
+      "anchor_nav": 10000000.0,
+      "final_nav": 11333690.805809999,
+      "return_pct": 13.336908058099993,
+      "cagr_252_pct": 13.336908058099993,
+      "sharpe_bil": 0.9282172606882183,
+      "daily_vol_pct": 0.9252756862299739,
+      "trade_days": 32,
+      "fills": 512,
+      "trade_fees_usd": 79139.00419000014,
+      "funding_usd": 0.0,
+      "avg_equity_pct": 80.06113436321036,
+      "avg_bil_pct": 18.553343277794383,
+      "negative_cash_days": 0,
+      "minimum_cash_pct": 0.8235043402391671,
+      "traded_notional_usd": 79139004.19,
+      "half_turnover_annualized": 3.9624892010543586,
+      "equity_half_turnover_annualized": 2.398972886528555,
+      "ex_initial_half_turnover_annualized": 3.467098351554359,
+      "equity_ex_initial_half_turnover_annualized": 1.903582037028555,
+      "initial_deployment_date": "2010-01-05",
+      "initial_deployment_in_period": true,
+      "maxdd_pct": 12.887009451189325,
+      "longest_calendar_days": 202,
+      "longest_peak_date": "2010-04-15",
+      "longest_end_date": "2010-11-03",
+      "longest_censored": false,
+      "terminal_underwater": true,
+      "terminal_underwater_calendar_days": 2,
+      "terminal_underwater_peak_date": "2010-12-29"
+    },
+    {
+      "case": "DV",
+      "period": "2011",
+      "first_session": "2011-01-03",
+      "last_session": "2011-12-30",
+      "sessions": 252,
+      "anchor_date": "2010-12-31",
+      "anchor_nav": 11333690.805809999,
+      "final_nav": 10852379.00348,
+      "return_pct": -4.246734894896398,
+      "cagr_252_pct": -4.246734894896398,
+      "sharpe_bil": -0.19113142824736448,
+      "daily_vol_pct": 1.0004426987625186,
+      "trade_days": 23,
+      "fills": 371,
+      "trade_fees_usd": 54447.40232999988,
+      "funding_usd": 0.0,
+      "avg_equity_pct": 74.65459192582425,
+      "avg_bil_pct": 24.32744509861906,
+      "negative_cash_days": 0,
+      "minimum_cash_pct": 0.8665145234311687,
+      "traded_notional_usd": 54447402.33,
+      "half_turnover_annualized": 2.4528903556890542,
+      "equity_half_turnover_annualized": 1.4422758126240147,
+      "ex_initial_half_turnover_annualized": 2.4528903556890542,
+      "equity_ex_initial_half_turnover_annualized": 1.4422758126240147,
+      "initial_deployment_date": "2010-01-05",
+      "initial_deployment_in_period": false,
+      "maxdd_pct": 15.100751228562237,
+      "longest_calendar_days": 319,
+      "longest_peak_date": "2011-02-14",
+      "longest_end_date": "2011-12-30",
+      "longest_censored": true,
+      "terminal_underwater": true,
+      "terminal_underwater_calendar_days": 319,
+      "terminal_underwater_peak_date": "2011-02-14"
+    },
+    {
+      "case": "DV",
+      "period": "2012",
+      "first_session": "2012-01-03",
+      "last_session": "2012-12-31",
+      "sessions": 250,
+      "anchor_date": "2011-12-30",
+      "anchor_nav": 10852379.00348,
+      "final_nav": 12248407.699040001,
+      "return_pct": 12.863803366177496,
+      "cagr_252_pct": 12.97311893021147,
+      "sharpe_bil": 0.9405155221847049,
+      "daily_vol_pct": 0.884193954914745,
+      "trade_days": 26,
+      "fills": 416,
+      "trade_fees_usd": 60051.4344400001,
+      "funding_usd": 0.0,
+      "avg_equity_pct": 90.60727011251691,
+      "avg_bil_pct": 8.355638945488392,
+      "negative_cash_days": 0,
+      "minimum_cash_pct": 0.9029016104526641,
+      "traded_notional_usd": 60051434.44,
+      "half_turnover_annualized": 2.525565485755714,
+      "equity_half_turnover_annualized": 1.5234037552983115,
+      "ex_initial_half_turnover_annualized": 2.525565485755714,
+      "equity_ex_initial_half_turnover_annualized": 1.5234037552983115,
+      "initial_deployment_date": "2010-01-05",
+      "initial_deployment_in_period": false,
+      "maxdd_pct": 11.150825665379127,
+      "longest_calendar_days": 164,
+      "longest_peak_date": "2012-03-27",
+      "longest_end_date": "2012-09-07",
+      "longest_censored": false,
+      "terminal_underwater": true,
+      "terminal_underwater_calendar_days": 108,
+      "terminal_underwater_peak_date": "2012-09-14"
+    },
+    {
+      "case": "DV",
+      "period": "2013",
+      "first_session": "2013-01-02",
+      "last_session": "2013-12-31",
+      "sessions": 252,
+      "anchor_date": "2012-12-31",
+      "anchor_nav": 12248407.699040001,
+      "final_nav": 15937160.271374999,
+      "return_pct": 30.116180510746005,
+      "cagr_252_pct": 30.116180510746005,
+      "sharpe_bil": 2.3005158211110235,
+      "daily_vol_pct": 0.7439131756370845,
+      "trade_days": 16,
+      "fills": 255,
+      "trade_fees_usd": 37672.25266500001,
+      "funding_usd": 0.0,
+      "avg_equity_pct": 96.14293282297123,
+      "avg_bil_pct": 2.7736766708414615,
+      "negative_cash_days": 0,
+      "minimum_cash_pct": 0.9222741733816857,
+      "traded_notional_usd": 37672252.665,
+      "half_turnover_annualized": 1.4476310994978718,
+      "equity_half_turnover_annualized": 1.037253525957697,
+      "ex_initial_half_turnover_annualized": 1.4476310994978718,
+      "equity_ex_initial_half_turnover_annualized": 1.037253525957697,
+      "initial_deployment_date": "2010-01-05",
+      "initial_deployment_in_period": false,
+      "maxdd_pct": 5.582956827342523,
+      "longest_calendar_days": 69,
+      "longest_peak_date": "2013-02-19",
+      "longest_end_date": "2013-04-29",
+      "longest_censored": false,
+      "terminal_underwater": true,
+      "terminal_underwater_calendar_days": 5,
+      "terminal_underwater_peak_date": "2013-12-26"
+    },
+    {
+      "case": "DV",
+      "period": "2014",
+      "first_session": "2014-01-02",
+      "last_session": "2014-12-31",
+      "sessions": 252,
+      "anchor_date": "2013-12-31",
+      "anchor_nav": 15937160.271374999,
+      "final_nav": 17131423.136407636,
+      "return_pct": 7.493573790417818,
+      "cagr_252_pct": 7.493573790417818,
+      "sharpe_bil": 0.6565391361650629,
+      "daily_vol_pct": 0.7717076055408154,
+      "trade_days": 19,
+      "fills": 315,
+      "trade_fees_usd": 80867.66773999951,
+      "funding_usd": 0.0,
+      "avg_equity_pct": 96.12700709558712,
+      "avg_bil_pct": 2.813873046539594,
+      "negative_cash_days": 0,
+      "minimum_cash_pct": 0.930066665260445,
+      "traded_notional_usd": 80867667.74000001,
+      "half_turnover_annualized": 2.44396110129039,
+      "equity_half_turnover_annualized": 1.9412276484414397,
+      "ex_initial_half_turnover_annualized": 2.44396110129039,
+      "equity_ex_initial_half_turnover_annualized": 1.9412276484414397,
+      "initial_deployment_date": "2010-01-05",
+      "initial_deployment_in_period": false,
+      "maxdd_pct": 7.075610564136103,
+      "longest_calendar_days": 125,
+      "longest_peak_date": "2013-12-31",
+      "longest_end_date": "2014-05-05",
+      "longest_censored": false,
+      "terminal_underwater": true,
+      "terminal_underwater_calendar_days": 35,
+      "terminal_underwater_peak_date": "2014-11-26"
+    },
+    {
+      "case": "DV",
+      "period": "2015",
+      "first_session": "2015-01-02",
+      "last_session": "2015-12-31",
+      "sessions": 252,
+      "anchor_date": "2014-12-31",
+      "anchor_nav": 17131423.136407636,
+      "final_nav": 17145493.861985635,
+      "return_pct": 0.08213401458805336,
+      "cagr_252_pct": 0.08213401458805336,
+      "sharpe_bil": 0.08800518426742132,
+      "daily_vol_pct": 0.9279649083643409,
+      "trade_days": 25,
+      "fills": 410,
+      "trade_fees_usd": 110054.94242200017,
+      "funding_usd": 0.0,
+      "avg_equity_pct": 88.92282577996001,
+      "avg_bil_pct": 10.037012245620982,
+      "negative_cash_days": 0,
+      "minimum_cash_pct": 0.7446383528810586,
+      "traded_notional_usd": 110054942.422,
+      "half_turnover_annualized": 3.2157138285567135,
+      "equity_half_turnover_annualized": 2.1699226298297143,
+      "ex_initial_half_turnover_annualized": 3.2157138285567135,
+      "equity_ex_initial_half_turnover_annualized": 2.1699226298297143,
+      "initial_deployment_date": "2010-01-05",
+      "initial_deployment_in_period": false,
+      "maxdd_pct": 14.145841905084266,
+      "longest_calendar_days": 251,
+      "longest_peak_date": "2015-04-24",
+      "longest_end_date": "2015-12-31",
+      "longest_censored": true,
+      "terminal_underwater": true,
+      "terminal_underwater_calendar_days": 251,
+      "terminal_underwater_peak_date": "2015-04-24"
+    },
+    {
+      "case": "DV",
+      "period": "2016",
+      "first_session": "2016-01-04",
+      "last_session": "2016-12-30",
+      "sessions": 252,
+      "anchor_date": "2015-12-31",
+      "anchor_nav": 17145493.861985635,
+      "final_nav": 18874805.722735636,
+      "return_pct": 10.086101191778262,
+      "cagr_252_pct": 10.086101191778262,
+      "sharpe_bil": 0.8469854193403642,
+      "daily_vol_pct": 0.7596504200787473,
+      "trade_days": 19,
+      "fills": 309,
+      "trade_fees_usd": 69444.42925000004,
+      "funding_usd": 0.0,
+      "avg_equity_pct": 89.7140853294547,
+      "avg_bil_pct": 9.193716303629321,
+      "negative_cash_days": 0,
+      "minimum_cash_pct": 0.9402145590477713,
+      "traded_notional_usd": 69444429.25,
+      "half_turnover_annualized": 2.034768278450832,
+      "equity_half_turnover_annualized": 1.3605509165404386,
+      "ex_initial_half_turnover_annualized": 2.034768278450832,
+      "equity_ex_initial_half_turnover_annualized": 1.3605509165404386,
+      "initial_deployment_date": "2010-01-05",
+      "initial_deployment_in_period": false,
+      "maxdd_pct": 9.592475150549717,
+      "longest_calendar_days": 104,
+      "longest_peak_date": "2015-12-31",
+      "longest_end_date": "2016-04-13",
+      "longest_censored": false,
+      "terminal_underwater": true,
+      "terminal_underwater_calendar_days": 10,
+      "terminal_underwater_peak_date": "2016-12-20"
+    },
+    {
+      "case": "DV",
+      "period": "2017",
+      "first_session": "2017-01-03",
+      "last_session": "2017-12-29",
+      "sessions": 251,
+      "anchor_date": "2016-12-30",
+      "anchor_nav": 18874805.722735636,
+      "final_nav": 24907693.712625634,
+      "return_pct": 31.96264946252181,
+      "cagr_252_pct": 32.10854548880522,
+      "sharpe_bil": 3.338072631426384,
+      "daily_vol_pct": 0.520605327851197,
+      "trade_days": 12,
+      "fills": 192,
+      "trade_fees_usd": 38083.73010999977,
+      "funding_usd": 0.0,
+      "avg_equity_pct": 98.93299557379086,
+      "avg_bil_pct": 0.0,
+      "negative_cash_days": 0,
+      "minimum_cash_pct": 0.9313760051261631,
+      "traded_notional_usd": 38083730.11,
+      "half_turnover_annualized": 0.9133025547773685,
+      "equity_half_turnover_annualized": 0.9133025547773685,
+      "ex_initial_half_turnover_annualized": 0.9133025547773685,
+      "equity_ex_initial_half_turnover_annualized": 0.9133025547773685,
+      "initial_deployment_date": "2010-01-05",
+      "initial_deployment_in_period": false,
+      "maxdd_pct": 2.8269407279700176,
+      "longest_calendar_days": 55,
+      "longest_peak_date": "2017-03-01",
+      "longest_end_date": "2017-04-25",
+      "longest_censored": false,
+      "terminal_underwater": true,
+      "terminal_underwater_calendar_days": 11,
+      "terminal_underwater_peak_date": "2017-12-18"
+    },
+    {
+      "case": "DV",
+      "period": "2018",
+      "first_session": "2018-01-02",
+      "last_session": "2018-12-31",
+      "sessions": 251,
+      "anchor_date": "2017-12-29",
+      "anchor_nav": 24907693.712625634,
+      "final_nav": 25579256.308015637,
+      "return_pct": 2.6962054501641353,
+      "cagr_252_pct": 2.7070914084993403,
+      "sharpe_bil": 0.1379838262652063,
+      "daily_vol_pct": 0.9704016158264667,
+      "trade_days": 24,
+      "fills": 387,
+      "trade_fees_usd": 155160.41460999905,
+      "funding_usd": 0.0,
+      "avg_equity_pct": 80.64305776116633,
+      "avg_bil_pct": 18.315417292305607,
+      "negative_cash_days": 0,
+      "minimum_cash_pct": 0.9217230392470466,
+      "traded_notional_usd": 155160414.61,
+      "half_turnover_annualized": 2.911930253695433,
+      "equity_half_turnover_annualized": 1.813310346971912,
+      "ex_initial_half_turnover_annualized": 2.911930253695433,
+      "equity_ex_initial_half_turnover_annualized": 1.813310346971912,
+      "initial_deployment_date": "2010-01-05",
+      "initial_deployment_in_period": false,
+      "maxdd_pct": 15.890535821147644,
+      "longest_calendar_days": 168,
+      "longest_peak_date": "2018-01-26",
+      "longest_end_date": "2018-07-13",
+      "longest_censored": false,
+      "terminal_underwater": true,
+      "terminal_underwater_calendar_days": 91,
+      "terminal_underwater_peak_date": "2018-10-01"
+    },
+    {
+      "case": "DV",
+      "period": "2019",
+      "first_session": "2019-01-02",
+      "last_session": "2019-12-31",
+      "sessions": 252,
+      "anchor_date": "2018-12-31",
+      "anchor_nav": 25579256.308015637,
+      "final_nav": 31069324.616905633,
+      "return_pct": 21.462970786877822,
+      "cagr_252_pct": 21.462970786877822,
+      "sharpe_bil": 1.5026458997673902,
+      "daily_vol_pct": 0.7633571146956681,
+      "trade_days": 23,
+      "fills": 378,
+      "trade_fees_usd": 147584.88111000007,
+      "funding_usd": 0.0,
+      "avg_equity_pct": 89.46198933381436,
+      "avg_bil_pct": 9.49483069171786,
+      "negative_cash_days": 0,
+      "minimum_cash_pct": 0.9294836501089502,
+      "traded_notional_usd": 147584881.10999998,
+      "half_turnover_annualized": 2.6838430000848863,
+      "equity_half_turnover_annualized": 1.7954881769971034,
+      "ex_initial_half_turnover_annualized": 2.6838430000848863,
+      "equity_ex_initial_half_turnover_annualized": 1.7954881769971034,
+      "initial_deployment_date": "2010-01-05",
+      "initial_deployment_in_period": false,
+      "maxdd_pct": 8.777978391918829,
+      "longest_calendar_days": 112,
+      "longest_peak_date": "2019-07-12",
+      "longest_end_date": "2019-11-01",
+      "longest_censored": false,
+      "terminal_underwater": true,
+      "terminal_underwater_calendar_days": 5,
+      "terminal_underwater_peak_date": "2019-12-26"
+    },
+    {
+      "case": "EW",
+      "period": "full_2010_2019",
+      "first_session": "2010-01-04",
+      "last_session": "2019-12-31",
+      "sessions": 2516,
+      "anchor_date": "2010-01-01",
+      "anchor_nav": 10000000.0,
+      "final_nav": 24738750.345870383,
+      "return_pct": 147.3875034587038,
+      "cagr_252_pct": 9.49651981112385,
+      "sharpe_bil": 0.7490422010419726,
+      "daily_vol_pct": 0.7951537267297094,
+      "trade_days": 196,
+      "fills": 3177,
+      "trade_fees_usd": 703347.1191329984,
+      "funding_usd": 0.0,
+      "avg_equity_pct": 90.31986402099201,
+      "avg_bil_pct": 8.569753723971044,
+      "negative_cash_days": 0,
+      "minimum_cash_pct": 0.7244100094449532,
+      "traded_notional_usd": 703347119.133,
+      "half_turnover_annualized": 2.250756633426839,
+      "equity_half_turnover_annualized": 1.57056829536274,
+      "ex_initial_half_turnover_annualized": 2.201140605126362,
+      "equity_ex_initial_half_turnover_annualized": 1.520952267062263,
+      "initial_deployment_date": "2010-01-05",
+      "initial_deployment_in_period": true,
+      "maxdd_pct": 15.697682898799947,
+      "longest_calendar_days": 455,
+      "longest_peak_date": "2018-09-21",
+      "longest_end_date": "2019-12-20",
+      "longest_censored": false,
+      "terminal_underwater": true,
+      "terminal_underwater_calendar_days": 5,
+      "terminal_underwater_peak_date": "2019-12-26"
+    },
+    {
+      "case": "EW",
+      "period": "initialization_2010_2014",
+      "first_session": "2010-01-04",
+      "last_session": "2014-12-31",
+      "sessions": 1258,
+      "anchor_date": "2010-01-01",
+      "anchor_nav": 10000000.0,
+      "final_nav": 16161629.76951838,
+      "return_pct": 61.616297695183796,
+      "cagr_252_pct": 10.09391651717937,
+      "sharpe_bil": 0.7949342746328247,
+      "daily_vol_pct": 0.8357663931812811,
+      "trade_days": 102,
+      "fills": 1645,
+      "trade_fees_usd": 258943.73748500014,
+      "funding_usd": 0.0,
+      "avg_equity_pct": 89.59250750525224,
+      "avg_bil_pct": 9.25787653984446,
+      "negative_cash_days": 0,
+      "minimum_cash_pct": 0.8238035656608137,
+      "traded_notional_usd": 258943737.48499998,
+      "half_turnover_annualized": 2.1863988530436465,
+      "equity_half_turnover_annualized": 1.5110777037932421,
+      "ex_initial_half_turnover_annualized": 2.087166796442693,
+      "equity_ex_initial_half_turnover_annualized": 1.4118456471922882,
+      "initial_deployment_date": "2010-01-05",
+      "initial_deployment_in_period": true,
+      "maxdd_pct": 15.38875484593678,
+      "longest_calendar_days": 325,
+      "longest_peak_date": "2011-04-29",
+      "longest_end_date": "2012-03-19",
+      "longest_censored": false,
+      "terminal_underwater": true,
+      "terminal_underwater_calendar_days": 35,
+      "terminal_underwater_peak_date": "2014-11-26"
+    },
+    {
+      "case": "EW",
+      "period": "primary_2015_2019_continuous",
+      "first_session": "2015-01-02",
+      "last_session": "2019-12-31",
+      "sessions": 1258,
+      "anchor_date": "2014-12-31",
+      "anchor_nav": 16161629.76951838,
+      "final_nav": 24738750.345870383,
+      "return_pct": 53.07088888107603,
+      "cagr_252_pct": 8.902364726728251,
+      "sharpe_bil": 0.6999476898889844,
+      "daily_vol_pct": 0.7526779113442574,
+      "trade_days": 94,
+      "fills": 1532,
+      "trade_fees_usd": 444403.38164799823,
+      "funding_usd": 0.0,
+      "avg_equity_pct": 91.04722053673177,
+      "avg_bil_pct": 7.8816309080976295,
+      "negative_cash_days": 0,
+      "minimum_cash_pct": 0.7244100094449532,
+      "traded_notional_usd": 444403381.648,
+      "half_turnover_annualized": 2.3151144138100306,
+      "equity_half_turnover_annualized": 1.6300588869322379,
+      "ex_initial_half_turnover_annualized": 2.3151144138100306,
+      "equity_ex_initial_half_turnover_annualized": 1.6300588869322379,
+      "initial_deployment_date": "2010-01-05",
+      "initial_deployment_in_period": false,
+      "maxdd_pct": 15.697682898799947,
+      "longest_calendar_days": 455,
+      "longest_peak_date": "2018-09-21",
+      "longest_end_date": "2019-12-20",
+      "longest_censored": false,
+      "terminal_underwater": true,
+      "terminal_underwater_calendar_days": 5,
+      "terminal_underwater_peak_date": "2019-12-26"
+    },
+    {
+      "case": "EW",
+      "period": "2010",
+      "first_session": "2010-01-04",
+      "last_session": "2010-12-31",
+      "sessions": 252,
+      "anchor_date": "2010-01-01",
+      "anchor_nav": 10000000.0,
+      "final_nav": 11410506.36033,
+      "return_pct": 14.105063603299994,
+      "cagr_252_pct": 14.105063603299994,
+      "sharpe_bil": 0.9927391121305065,
+      "daily_vol_pct": 0.9042986599823392,
+      "trade_days": 29,
+      "fills": 465,
+      "trade_fees_usd": 70465.85967,
+      "funding_usd": 0.0,
+      "avg_equity_pct": 82.19479105443284,
+      "avg_bil_pct": 16.394819003882496,
+      "negative_cash_days": 0,
+      "minimum_cash_pct": 0.8238035656608137,
+      "traded_notional_usd": 70465859.67,
+      "half_turnover_annualized": 3.5704399098899255,
+      "equity_half_turnover_annualized": 2.200338325064857,
+      "ex_initial_half_turnover_annualized": 3.075067182889925,
+      "equity_ex_initial_half_turnover_annualized": 1.704965598064857,
+      "initial_deployment_date": "2010-01-05",
+      "initial_deployment_in_period": true,
+      "maxdd_pct": 12.257483845993,
+      "longest_calendar_days": 176,
+      "longest_peak_date": "2010-04-15",
+      "longest_end_date": "2010-10-08",
+      "longest_censored": false,
+      "terminal_underwater": true,
+      "terminal_underwater_calendar_days": 2,
+      "terminal_underwater_peak_date": "2010-12-29"
+    },
+    {
+      "case": "EW",
+      "period": "2011",
+      "first_session": "2011-01-03",
+      "last_session": "2011-12-30",
+      "sessions": 252,
+      "anchor_date": "2010-12-31",
+      "anchor_nav": 11410506.36033,
+      "final_nav": 10894416.99105,
+      "return_pct": -4.522931349254122,
+      "cagr_252_pct": -4.522931349254122,
+      "sharpe_bil": -0.21306282139153018,
+      "daily_vol_pct": 0.9900626412839059,
+      "trade_days": 20,
+      "fills": 321,
+      "trade_fees_usd": 43547.94927999993,
+      "funding_usd": 0.0,
+      "avg_equity_pct": 76.70064193569274,
+      "avg_bil_pct": 22.23905072994046,
+      "negative_cash_days": 0,
+      "minimum_cash_pct": 0.8614337480122917,
+      "traded_notional_usd": 43547949.28,
+      "half_turnover_annualized": 1.9760591216884418,
+      "equity_half_turnover_annualized": 1.1573758521598414,
+      "ex_initial_half_turnover_annualized": 1.9760591216884418,
+      "equity_ex_initial_half_turnover_annualized": 1.1573758521598414,
+      "initial_deployment_date": "2010-01-05",
+      "initial_deployment_in_period": false,
+      "maxdd_pct": 15.38875484593678,
+      "longest_calendar_days": 245,
+      "longest_peak_date": "2011-04-29",
+      "longest_end_date": "2011-12-30",
+      "longest_censored": true,
+      "terminal_underwater": true,
+      "terminal_underwater_calendar_days": 245,
+      "terminal_underwater_peak_date": "2011-04-29"
+    },
+    {
+      "case": "EW",
+      "period": "2012",
+      "first_session": "2012-01-03",
+      "last_session": "2012-12-31",
+      "sessions": 250,
+      "anchor_date": "2011-12-30",
+      "anchor_nav": 10894416.99105,
+      "final_nav": 11668215.13115,
+      "return_pct": 7.102703529116727,
+      "cagr_252_pct": 7.161513084998905,
+      "sharpe_bil": 0.5902881225902933,
+      "daily_vol_pct": 0.83439432749498,
+      "trade_days": 22,
+      "fills": 355,
+      "trade_fees_usd": 43818.54989999988,
+      "funding_usd": 0.0,
+      "avg_equity_pct": 93.59444684591828,
+      "avg_bil_pct": 5.317448456746678,
+      "negative_cash_days": 0,
+      "minimum_cash_pct": 0.9460913958551901,
+      "traded_notional_usd": 43818549.9,
+      "half_turnover_annualized": 1.9200832934912078,
+      "equity_half_turnover_annualized": 1.197563174539043,
+      "ex_initial_half_turnover_annualized": 1.9200832934912078,
+      "equity_ex_initial_half_turnover_annualized": 1.197563174539043,
+      "initial_deployment_date": "2010-01-05",
+      "initial_deployment_in_period": false,
+      "maxdd_pct": 10.935614067040667,
+      "longest_calendar_days": 165,
+      "longest_peak_date": "2012-03-26",
+      "longest_end_date": "2012-09-07",
+      "longest_censored": false,
+      "terminal_underwater": true,
+      "terminal_underwater_calendar_days": 108,
+      "terminal_underwater_peak_date": "2012-09-14"
+    },
+    {
+      "case": "EW",
+      "period": "2013",
+      "first_session": "2013-01-02",
+      "last_session": "2013-12-31",
+      "sessions": 252,
+      "anchor_date": "2012-12-31",
+      "anchor_nav": 11668215.13115,
+      "final_nav": 14853912.041465001,
+      "return_pct": 27.30234979821653,
+      "cagr_252_pct": 27.30234979821653,
+      "sharpe_bil": 2.254070838122614,
+      "daily_vol_pct": 0.6950652400570971,
+      "trade_days": 15,
+      "fills": 239,
+      "trade_fees_usd": 28544.574685000203,
+      "funding_usd": 0.0,
+      "avg_equity_pct": 97.56746594013663,
+      "avg_bil_pct": 1.3286070248630732,
+      "negative_cash_days": 0,
+      "minimum_cash_pct": 0.9528359252796482,
+      "traded_notional_usd": 28544574.685,
+      "half_turnover_annualized": 1.1274444553184324,
+      "equity_half_turnover_annualized": 0.9180981753216837,
+      "ex_initial_half_turnover_annualized": 1.1274444553184324,
+      "equity_ex_initial_half_turnover_annualized": 0.9180981753216837,
+      "initial_deployment_date": "2010-01-05",
+      "initial_deployment_in_period": false,
+      "maxdd_pct": 6.380978384727543,
+      "longest_calendar_days": 56,
+      "longest_peak_date": "2013-05-21",
+      "longest_end_date": "2013-07-16",
+      "longest_censored": false,
+      "terminal_underwater": false,
+      "terminal_underwater_calendar_days": 0,
+      "terminal_underwater_peak_date": null
+    },
+    {
+      "case": "EW",
+      "period": "2014",
+      "first_session": "2014-01-02",
+      "last_session": "2014-12-31",
+      "sessions": 252,
+      "anchor_date": "2013-12-31",
+      "anchor_nav": 14853912.041465001,
+      "final_nav": 16161629.76951838,
+      "return_pct": 8.803860723039536,
+      "cagr_252_pct": 8.803860723039536,
+      "sharpe_bil": 0.8005461480188392,
+      "daily_vol_pct": 0.7209023837864756,
+      "trade_days": 16,
+      "fills": 265,
+      "trade_fees_usd": 72566.80395000012,
+      "funding_usd": 0.0,
+      "avg_equity_pct": 97.93695317341925,
+      "avg_bil_pct": 0.9781842450348552,
+      "negative_cash_days": 0,
+      "minimum_cash_pct": 0.8970964260829997,
+      "traded_notional_usd": 72566803.95,
+      "half_turnover_annualized": 2.3358538692782225,
+      "equity_half_turnover_annualized": 2.0795247813311493,
+      "ex_initial_half_turnover_annualized": 2.3358538692782225,
+      "equity_ex_initial_half_turnover_annualized": 2.0795247813311493,
+      "initial_deployment_date": "2010-01-05",
+      "initial_deployment_in_period": false,
+      "maxdd_pct": 7.180175899000485,
+      "longest_calendar_days": 112,
+      "longest_peak_date": "2013-12-31",
+      "longest_end_date": "2014-04-22",
+      "longest_censored": false,
+      "terminal_underwater": true,
+      "terminal_underwater_calendar_days": 35,
+      "terminal_underwater_peak_date": "2014-11-26"
+    },
+    {
+      "case": "EW",
+      "period": "2015",
+      "first_session": "2015-01-02",
+      "last_session": "2015-12-31",
+      "sessions": 252,
+      "anchor_date": "2014-12-31",
+      "anchor_nav": 16161629.76951838,
+      "final_nav": 15696809.121830381,
+      "return_pct": -2.876075335945838,
+      "cagr_252_pct": -2.876075335945838,
+      "sharpe_bil": -0.12608250420764106,
+      "daily_vol_pct": 0.891464680052628,
+      "trade_days": 22,
+      "fills": 362,
+      "trade_fees_usd": 89915.21568799988,
+      "funding_usd": 0.0,
+      "avg_equity_pct": 90.38317211094156,
+      "avg_bil_pct": 8.564560899985196,
+      "negative_cash_days": 0,
+      "minimum_cash_pct": 0.7244100094449532,
+      "traded_notional_usd": 89915215.688,
+      "half_turnover_annualized": 2.858362822894012,
+      "equity_half_turnover_annualized": 2.072000035795527,
+      "ex_initial_half_turnover_annualized": 2.858362822894012,
+      "equity_ex_initial_half_turnover_annualized": 2.072000035795527,
+      "initial_deployment_date": "2010-01-05",
+      "initial_deployment_in_period": false,
+      "maxdd_pct": 15.697682898799947,
+      "longest_calendar_days": 251,
+      "longest_peak_date": "2015-04-24",
+      "longest_end_date": "2015-12-31",
+      "longest_censored": true,
+      "terminal_underwater": true,
+      "terminal_underwater_calendar_days": 251,
+      "terminal_underwater_peak_date": "2015-04-24"
+    },
+    {
+      "case": "EW",
+      "period": "2016",
+      "first_session": "2016-01-04",
+      "last_session": "2016-12-30",
+      "sessions": 252,
+      "anchor_date": "2015-12-31",
+      "anchor_nav": 15696809.121830381,
+      "final_nav": 17622374.77014038,
+      "return_pct": 12.267242554615843,
+      "cagr_252_pct": 12.267242554615843,
+      "sharpe_bil": 0.969290734593651,
+      "daily_vol_pct": 0.796185260931294,
+      "trade_days": 22,
+      "fills": 358,
+      "trade_fees_usd": 82483.04168999975,
+      "funding_usd": 0.0,
+      "avg_equity_pct": 89.38943254144482,
+      "avg_bil_pct": 9.531478738694844,
+      "negative_cash_days": 0,
+      "minimum_cash_pct": 0.9300065883238787,
+      "traded_notional_usd": 82483041.69,
+      "half_turnover_annualized": 2.5550716061498355,
+      "equity_half_turnover_annualized": 1.6717964271686199,
+      "ex_initial_half_turnover_annualized": 2.5550716061498355,
+      "equity_ex_initial_half_turnover_annualized": 1.6717964271686199,
+      "initial_deployment_date": "2010-01-05",
+      "initial_deployment_in_period": false,
+      "maxdd_pct": 8.030996006677594,
+      "longest_calendar_days": 141,
+      "longest_peak_date": "2016-07-18",
+      "longest_end_date": "2016-12-06",
+      "longest_censored": false,
+      "terminal_underwater": true,
+      "terminal_underwater_calendar_days": 10,
+      "terminal_underwater_peak_date": "2016-12-20"
+    },
+    {
+      "case": "EW",
+      "period": "2017",
+      "first_session": "2017-01-03",
+      "last_session": "2017-12-29",
+      "sessions": 251,
+      "anchor_date": "2016-12-30",
+      "anchor_nav": 17622374.77014038,
+      "final_nav": 22023438.439920377,
+      "return_pct": 24.97429391433228,
+      "cagr_252_pct": 25.085345234114232,
+      "sharpe_bil": 3.0818290573666594,
+      "daily_vol_pct": 0.4500343379253304,
+      "trade_days": 12,
+      "fills": 191,
+      "trade_fees_usd": 36739.86022000003,
+      "funding_usd": 0.0,
+      "avg_equity_pct": 98.90832496737715,
+      "avg_bil_pct": 0.0,
+      "negative_cash_days": 0,
+      "minimum_cash_pct": 0.9102196360164442,
+      "traded_notional_usd": 36739860.22,
+      "half_turnover_annualized": 0.9953477867886656,
+      "equity_half_turnover_annualized": 0.9953477867886656,
+      "ex_initial_half_turnover_annualized": 0.9953477867886656,
+      "equity_ex_initial_half_turnover_annualized": 0.9953477867886656,
+      "initial_deployment_date": "2010-01-05",
+      "initial_deployment_in_period": false,
+      "maxdd_pct": 3.6375035135781997,
+      "longest_calendar_days": 98,
+      "longest_peak_date": "2017-03-01",
+      "longest_end_date": "2017-06-07",
+      "longest_censored": false,
+      "terminal_underwater": true,
+      "terminal_underwater_calendar_days": 1,
+      "terminal_underwater_peak_date": "2017-12-28"
+    },
+    {
+      "case": "EW",
+      "period": "2018",
+      "first_session": "2018-01-02",
+      "last_session": "2018-12-31",
+      "sessions": 251,
+      "anchor_date": "2017-12-29",
+      "anchor_nav": 22023438.439920377,
+      "final_nav": 22306011.46345038,
+      "return_pct": 1.2830558874848519,
+      "cagr_252_pct": 1.288200448695087,
+      "sharpe_bil": 0.03621161691650487,
+      "daily_vol_pct": 0.8694088274095128,
+      "trade_days": 21,
+      "fills": 339,
+      "trade_fees_usd": 116236.65646999946,
+      "funding_usd": 0.0,
+      "avg_equity_pct": 85.04578452817934,
+      "avg_bil_pct": 13.883329776316767,
+      "negative_cash_days": 0,
+      "minimum_cash_pct": 0.9374971178180856,
+      "traded_notional_usd": 116236656.47,
+      "half_turnover_annualized": 2.5644880351429316,
+      "equity_half_turnover_annualized": 1.5849718652127163,
+      "ex_initial_half_turnover_annualized": 2.5644880351429316,
+      "equity_ex_initial_half_turnover_annualized": 1.5849718652127163,
+      "initial_deployment_date": "2010-01-05",
+      "initial_deployment_in_period": false,
+      "maxdd_pct": 12.668279735578125,
+      "longest_calendar_days": 189,
+      "longest_peak_date": "2018-01-26",
+      "longest_end_date": "2018-08-03",
+      "longest_censored": false,
+      "terminal_underwater": true,
+      "terminal_underwater_calendar_days": 101,
+      "terminal_underwater_peak_date": "2018-09-21"
+    },
+    {
+      "case": "EW",
+      "period": "2019",
+      "first_session": "2019-01-02",
+      "last_session": "2019-12-31",
+      "sessions": 252,
+      "anchor_date": "2018-12-31",
+      "anchor_nav": 22306011.46345038,
+      "final_nav": 24738750.345870383,
+      "return_pct": 10.906202959709677,
+      "cagr_252_pct": 10.906202959709677,
+      "sharpe_bil": 0.840527409645861,
+      "daily_vol_pct": 0.6694463154840564,
+      "trade_days": 17,
+      "fills": 282,
+      "trade_fees_usd": 119028.60757999914,
+      "funding_usd": 0.0,
+      "avg_equity_pct": 91.51676817231167,
+      "avg_bil_pct": 7.421325077714036,
+      "negative_cash_days": 0,
+      "minimum_cash_pct": 0.7505786501710199,
+      "traded_notional_usd": 119028607.58000001,
+      "half_turnover_annualized": 2.598054226782294,
+      "equity_half_turnover_annualized": 1.823480708100965,
+      "ex_initial_half_turnover_annualized": 2.598054226782294,
+      "equity_ex_initial_half_turnover_annualized": 1.823480708100965,
+      "initial_deployment_date": "2010-01-05",
+      "initial_deployment_in_period": false,
+      "maxdd_pct": 8.436250570613923,
+      "longest_calendar_days": 227,
+      "longest_peak_date": "2019-04-05",
+      "longest_end_date": "2019-11-18",
+      "longest_censored": false,
+      "terminal_underwater": true,
+      "terminal_underwater_calendar_days": 5,
+      "terminal_underwater_peak_date": "2019-12-26"
+    },
+    {
+      "case": "EN",
+      "period": "full_2010_2019",
+      "first_session": "2010-01-04",
+      "last_session": "2019-12-31",
+      "sessions": 2516,
+      "anchor_date": "2010-01-01",
+      "anchor_nav": 10000000.0,
+      "final_nav": 25630647.56712038,
+      "return_pct": 156.30647567120383,
+      "cagr_252_pct": 9.885640394606309,
+      "sharpe_bil": 0.7721940846295856,
+      "daily_vol_pct": 0.8012055024999645,
+      "trade_days": 197,
+      "fills": 3151,
+      "trade_fees_usd": 929258.7878830008,
+      "funding_usd": 0.0,
+      "avg_equity_pct": 90.43109301979338,
+      "avg_bil_pct": 8.460479118134314,
+      "negative_cash_days": 0,
+      "minimum_cash_pct": 0.7244100094449532,
+      "traded_notional_usd": 929258787.883,
+      "half_turnover_annualized": 2.752672160808029,
+      "equity_half_turnover_annualized": 2.068791936058718,
+      "ex_initial_half_turnover_annualized": 2.703056132507552,
+      "equity_ex_initial_half_turnover_annualized": 2.019175907758241,
+      "initial_deployment_date": "2010-01-05",
+      "initial_deployment_in_period": true,
+      "maxdd_pct": 15.697682898799947,
+      "longest_calendar_days": 447,
+      "longest_peak_date": "2018-09-21",
+      "longest_end_date": "2019-12-12",
+      "longest_censored": false,
+      "terminal_underwater": true,
+      "terminal_underwater_calendar_days": 5,
+      "terminal_underwater_peak_date": "2019-12-26"
+    },
+    {
+      "case": "EN",
+      "period": "initialization_2010_2014",
+      "first_session": "2010-01-04",
+      "last_session": "2014-12-31",
+      "sessions": 1258,
+      "anchor_date": "2010-01-01",
+      "anchor_nav": 10000000.0,
+      "final_nav": 16161629.76951838,
+      "return_pct": 61.616297695183796,
+      "cagr_252_pct": 10.09391651717937,
+      "sharpe_bil": 0.7949342746328247,
+      "daily_vol_pct": 0.8357663931812811,
+      "trade_days": 102,
+      "fills": 1645,
+      "trade_fees_usd": 258943.73748500014,
+      "funding_usd": 0.0,
+      "avg_equity_pct": 89.59250750525224,
+      "avg_bil_pct": 9.25787653984446,
+      "negative_cash_days": 0,
+      "minimum_cash_pct": 0.8238035656608137,
+      "traded_notional_usd": 258943737.48499998,
+      "half_turnover_annualized": 2.1863988530436465,
+      "equity_half_turnover_annualized": 1.5110777037932421,
+      "ex_initial_half_turnover_annualized": 2.087166796442693,
+      "equity_ex_initial_half_turnover_annualized": 1.4118456471922882,
+      "initial_deployment_date": "2010-01-05",
+      "initial_deployment_in_period": true,
+      "maxdd_pct": 15.38875484593678,
+      "longest_calendar_days": 325,
+      "longest_peak_date": "2011-04-29",
+      "longest_end_date": "2012-03-19",
+      "longest_censored": false,
+      "terminal_underwater": true,
+      "terminal_underwater_calendar_days": 35,
+      "terminal_underwater_peak_date": "2014-11-26"
+    },
+    {
+      "case": "EN",
+      "period": "primary_2015_2019_continuous",
+      "first_session": "2015-01-02",
+      "last_session": "2019-12-31",
+      "sessions": 1258,
+      "anchor_date": "2014-12-31",
+      "anchor_nav": 16161629.76951838,
+      "final_nav": 25630647.56712038,
+      "return_pct": 58.58949829095226,
+      "cagr_252_pct": 9.677758289655713,
+      "sharpe_bil": 0.7486185421879855,
+      "daily_vol_pct": 0.7654172727266534,
+      "trade_days": 95,
+      "fills": 1506,
+      "trade_fees_usd": 670315.0503980006,
+      "funding_usd": 0.0,
+      "avg_equity_pct": 91.2696785343345,
+      "avg_bil_pct": 7.663081696424171,
+      "negative_cash_days": 0,
+      "minimum_cash_pct": 0.7244100094449532,
+      "traded_notional_usd": 670315050.398,
+      "half_turnover_annualized": 3.3189454685724114,
+      "equity_half_turnover_annualized": 2.6265061683241937,
+      "ex_initial_half_turnover_annualized": 3.3189454685724114,
+      "equity_ex_initial_half_turnover_annualized": 2.6265061683241937,
+      "initial_deployment_date": "2010-01-05",
+      "initial_deployment_in_period": false,
+      "maxdd_pct": 15.697682898799947,
+      "longest_calendar_days": 447,
+      "longest_peak_date": "2018-09-21",
+      "longest_end_date": "2019-12-12",
+      "longest_censored": false,
+      "terminal_underwater": true,
+      "terminal_underwater_calendar_days": 5,
+      "terminal_underwater_peak_date": "2019-12-26"
+    },
+    {
+      "case": "EN",
+      "period": "2010",
+      "first_session": "2010-01-04",
+      "last_session": "2010-12-31",
+      "sessions": 252,
+      "anchor_date": "2010-01-01",
+      "anchor_nav": 10000000.0,
+      "final_nav": 11410506.36033,
+      "return_pct": 14.105063603299994,
+      "cagr_252_pct": 14.105063603299994,
+      "sharpe_bil": 0.9927391121305065,
+      "daily_vol_pct": 0.9042986599823392,
+      "trade_days": 29,
+      "fills": 465,
+      "trade_fees_usd": 70465.85967,
+      "funding_usd": 0.0,
+      "avg_equity_pct": 82.19479105443284,
+      "avg_bil_pct": 16.394819003882496,
+      "negative_cash_days": 0,
+      "minimum_cash_pct": 0.8238035656608137,
+      "traded_notional_usd": 70465859.67,
+      "half_turnover_annualized": 3.5704399098899255,
+      "equity_half_turnover_annualized": 2.200338325064857,
+      "ex_initial_half_turnover_annualized": 3.075067182889925,
+      "equity_ex_initial_half_turnover_annualized": 1.704965598064857,
+      "initial_deployment_date": "2010-01-05",
+      "initial_deployment_in_period": true,
+      "maxdd_pct": 12.257483845993,
+      "longest_calendar_days": 176,
+      "longest_peak_date": "2010-04-15",
+      "longest_end_date": "2010-10-08",
+      "longest_censored": false,
+      "terminal_underwater": true,
+      "terminal_underwater_calendar_days": 2,
+      "terminal_underwater_peak_date": "2010-12-29"
+    },
+    {
+      "case": "EN",
+      "period": "2011",
+      "first_session": "2011-01-03",
+      "last_session": "2011-12-30",
+      "sessions": 252,
+      "anchor_date": "2010-12-31",
+      "anchor_nav": 11410506.36033,
+      "final_nav": 10894416.99105,
+      "return_pct": -4.522931349254122,
+      "cagr_252_pct": -4.522931349254122,
+      "sharpe_bil": -0.21306282139153018,
+      "daily_vol_pct": 0.9900626412839059,
+      "trade_days": 20,
+      "fills": 321,
+      "trade_fees_usd": 43547.94927999993,
+      "funding_usd": 0.0,
+      "avg_equity_pct": 76.70064193569274,
+      "avg_bil_pct": 22.23905072994046,
+      "negative_cash_days": 0,
+      "minimum_cash_pct": 0.8614337480122917,
+      "traded_notional_usd": 43547949.28,
+      "half_turnover_annualized": 1.9760591216884418,
+      "equity_half_turnover_annualized": 1.1573758521598414,
+      "ex_initial_half_turnover_annualized": 1.9760591216884418,
+      "equity_ex_initial_half_turnover_annualized": 1.1573758521598414,
+      "initial_deployment_date": "2010-01-05",
+      "initial_deployment_in_period": false,
+      "maxdd_pct": 15.38875484593678,
+      "longest_calendar_days": 245,
+      "longest_peak_date": "2011-04-29",
+      "longest_end_date": "2011-12-30",
+      "longest_censored": true,
+      "terminal_underwater": true,
+      "terminal_underwater_calendar_days": 245,
+      "terminal_underwater_peak_date": "2011-04-29"
+    },
+    {
+      "case": "EN",
+      "period": "2012",
+      "first_session": "2012-01-03",
+      "last_session": "2012-12-31",
+      "sessions": 250,
+      "anchor_date": "2011-12-30",
+      "anchor_nav": 10894416.99105,
+      "final_nav": 11668215.13115,
+      "return_pct": 7.102703529116727,
+      "cagr_252_pct": 7.161513084998905,
+      "sharpe_bil": 0.5902881225902933,
+      "daily_vol_pct": 0.83439432749498,
+      "trade_days": 22,
+      "fills": 355,
+      "trade_fees_usd": 43818.54989999988,
+      "funding_usd": 0.0,
+      "avg_equity_pct": 93.59444684591828,
+      "avg_bil_pct": 5.317448456746678,
+      "negative_cash_days": 0,
+      "minimum_cash_pct": 0.9460913958551901,
+      "traded_notional_usd": 43818549.9,
+      "half_turnover_annualized": 1.9200832934912078,
+      "equity_half_turnover_annualized": 1.197563174539043,
+      "ex_initial_half_turnover_annualized": 1.9200832934912078,
+      "equity_ex_initial_half_turnover_annualized": 1.197563174539043,
+      "initial_deployment_date": "2010-01-05",
+      "initial_deployment_in_period": false,
+      "maxdd_pct": 10.935614067040667,
+      "longest_calendar_days": 165,
+      "longest_peak_date": "2012-03-26",
+      "longest_end_date": "2012-09-07",
+      "longest_censored": false,
+      "terminal_underwater": true,
+      "terminal_underwater_calendar_days": 108,
+      "terminal_underwater_peak_date": "2012-09-14"
+    },
+    {
+      "case": "EN",
+      "period": "2013",
+      "first_session": "2013-01-02",
+      "last_session": "2013-12-31",
+      "sessions": 252,
+      "anchor_date": "2012-12-31",
+      "anchor_nav": 11668215.13115,
+      "final_nav": 14853912.041465001,
+      "return_pct": 27.30234979821653,
+      "cagr_252_pct": 27.30234979821653,
+      "sharpe_bil": 2.254070838122614,
+      "daily_vol_pct": 0.6950652400570971,
+      "trade_days": 15,
+      "fills": 239,
+      "trade_fees_usd": 28544.574685000203,
+      "funding_usd": 0.0,
+      "avg_equity_pct": 97.56746594013663,
+      "avg_bil_pct": 1.3286070248630732,
+      "negative_cash_days": 0,
+      "minimum_cash_pct": 0.9528359252796482,
+      "traded_notional_usd": 28544574.685,
+      "half_turnover_annualized": 1.1274444553184324,
+      "equity_half_turnover_annualized": 0.9180981753216837,
+      "ex_initial_half_turnover_annualized": 1.1274444553184324,
+      "equity_ex_initial_half_turnover_annualized": 0.9180981753216837,
+      "initial_deployment_date": "2010-01-05",
+      "initial_deployment_in_period": false,
+      "maxdd_pct": 6.380978384727543,
+      "longest_calendar_days": 56,
+      "longest_peak_date": "2013-05-21",
+      "longest_end_date": "2013-07-16",
+      "longest_censored": false,
+      "terminal_underwater": false,
+      "terminal_underwater_calendar_days": 0,
+      "terminal_underwater_peak_date": null
+    },
+    {
+      "case": "EN",
+      "period": "2014",
+      "first_session": "2014-01-02",
+      "last_session": "2014-12-31",
+      "sessions": 252,
+      "anchor_date": "2013-12-31",
+      "anchor_nav": 14853912.041465001,
+      "final_nav": 16161629.76951838,
+      "return_pct": 8.803860723039536,
+      "cagr_252_pct": 8.803860723039536,
+      "sharpe_bil": 0.8005461480188392,
+      "daily_vol_pct": 0.7209023837864756,
+      "trade_days": 16,
+      "fills": 265,
+      "trade_fees_usd": 72566.80395000012,
+      "funding_usd": 0.0,
+      "avg_equity_pct": 97.93695317341925,
+      "avg_bil_pct": 0.9781842450348552,
+      "negative_cash_days": 0,
+      "minimum_cash_pct": 0.8970964260829997,
+      "traded_notional_usd": 72566803.95,
+      "half_turnover_annualized": 2.3358538692782225,
+      "equity_half_turnover_annualized": 2.0795247813311493,
+      "ex_initial_half_turnover_annualized": 2.3358538692782225,
+      "equity_ex_initial_half_turnover_annualized": 2.0795247813311493,
+      "initial_deployment_date": "2010-01-05",
+      "initial_deployment_in_period": false,
+      "maxdd_pct": 7.180175899000485,
+      "longest_calendar_days": 112,
+      "longest_peak_date": "2013-12-31",
+      "longest_end_date": "2014-04-22",
+      "longest_censored": false,
+      "terminal_underwater": true,
+      "terminal_underwater_calendar_days": 35,
+      "terminal_underwater_peak_date": "2014-11-26"
+    },
+    {
+      "case": "EN",
+      "period": "2015",
+      "first_session": "2015-01-02",
+      "last_session": "2015-12-31",
+      "sessions": 252,
+      "anchor_date": "2014-12-31",
+      "anchor_nav": 16161629.76951838,
+      "final_nav": 15696809.121830381,
+      "return_pct": -2.876075335945838,
+      "cagr_252_pct": -2.876075335945838,
+      "sharpe_bil": -0.12608250420764106,
+      "daily_vol_pct": 0.891464680052628,
+      "trade_days": 22,
+      "fills": 362,
+      "trade_fees_usd": 89915.21568799988,
+      "funding_usd": 0.0,
+      "avg_equity_pct": 90.38317211094156,
+      "avg_bil_pct": 8.564560899985196,
+      "negative_cash_days": 0,
+      "minimum_cash_pct": 0.7244100094449532,
+      "traded_notional_usd": 89915215.688,
+      "half_turnover_annualized": 2.858362822894012,
+      "equity_half_turnover_annualized": 2.072000035795527,
+      "ex_initial_half_turnover_annualized": 2.858362822894012,
+      "equity_ex_initial_half_turnover_annualized": 2.072000035795527,
+      "initial_deployment_date": "2010-01-05",
+      "initial_deployment_in_period": false,
+      "maxdd_pct": 15.697682898799947,
+      "longest_calendar_days": 251,
+      "longest_peak_date": "2015-04-24",
+      "longest_end_date": "2015-12-31",
+      "longest_censored": true,
+      "terminal_underwater": true,
+      "terminal_underwater_calendar_days": 251,
+      "terminal_underwater_peak_date": "2015-04-24"
+    },
+    {
+      "case": "EN",
+      "period": "2016",
+      "first_session": "2016-01-04",
+      "last_session": "2016-12-30",
+      "sessions": 252,
+      "anchor_date": "2015-12-31",
+      "anchor_nav": 15696809.121830381,
+      "final_nav": 17622374.77014038,
+      "return_pct": 12.267242554615843,
+      "cagr_252_pct": 12.267242554615843,
+      "sharpe_bil": 0.969290734593651,
+      "daily_vol_pct": 0.796185260931294,
+      "trade_days": 22,
+      "fills": 358,
+      "trade_fees_usd": 82483.04168999975,
+      "funding_usd": 0.0,
+      "avg_equity_pct": 89.38943254144482,
+      "avg_bil_pct": 9.531478738694844,
+      "negative_cash_days": 0,
+      "minimum_cash_pct": 0.9300065883238787,
+      "traded_notional_usd": 82483041.69,
+      "half_turnover_annualized": 2.5550716061498355,
+      "equity_half_turnover_annualized": 1.6717964271686199,
+      "ex_initial_half_turnover_annualized": 2.5550716061498355,
+      "equity_ex_initial_half_turnover_annualized": 1.6717964271686199,
+      "initial_deployment_date": "2010-01-05",
+      "initial_deployment_in_period": false,
+      "maxdd_pct": 8.030996006677594,
+      "longest_calendar_days": 141,
+      "longest_peak_date": "2016-07-18",
+      "longest_end_date": "2016-12-06",
+      "longest_censored": false,
+      "terminal_underwater": true,
+      "terminal_underwater_calendar_days": 10,
+      "terminal_underwater_peak_date": "2016-12-20"
+    },
+    {
+      "case": "EN",
+      "period": "2017",
+      "first_session": "2017-01-03",
+      "last_session": "2017-12-29",
+      "sessions": 251,
+      "anchor_date": "2016-12-30",
+      "anchor_nav": 17622374.77014038,
+      "final_nav": 23019027.69704038,
+      "return_pct": 30.623868787787735,
+      "cagr_252_pct": 30.76297227863154,
+      "sharpe_bil": 3.605662133490152,
+      "daily_vol_pct": 0.46231519740692467,
+      "trade_days": 12,
+      "fills": 167,
+      "trade_fees_usd": 123559.34310000029,
+      "funding_usd": 0.0,
+      "avg_equity_pct": 98.91530275122386,
+      "avg_bil_pct": 0.0,
+      "negative_cash_days": 0,
+      "minimum_cash_pct": 0.9139828198772935,
+      "traded_notional_usd": 123559343.1,
+      "half_turnover_annualized": 3.233511080678677,
+      "equity_half_turnover_annualized": 3.233511080678677,
+      "ex_initial_half_turnover_annualized": 3.233511080678677,
+      "equity_ex_initial_half_turnover_annualized": 3.233511080678677,
+      "initial_deployment_date": "2010-01-05",
+      "initial_deployment_in_period": false,
+      "maxdd_pct": 3.7464165096362745,
+      "longest_calendar_days": 86,
+      "longest_peak_date": "2017-02-27",
+      "longest_end_date": "2017-05-24",
+      "longest_censored": false,
+      "terminal_underwater": true,
+      "terminal_underwater_calendar_days": 1,
+      "terminal_underwater_peak_date": "2017-12-28"
+    },
+    {
+      "case": "EN",
+      "period": "2018",
+      "first_session": "2018-01-02",
+      "last_session": "2018-12-31",
+      "sessions": 251,
+      "anchor_date": "2017-12-29",
+      "anchor_nav": 23019027.69704038,
+      "final_nav": 23134395.820380382,
+      "return_pct": 0.501185909580526,
+      "cagr_252_pct": 0.5031876815206227,
+      "sharpe_bil": -0.0122522816396958,
+      "daily_vol_pct": 0.9144899286064773,
+      "trade_days": 22,
+      "fills": 337,
+      "trade_fees_usd": 245827.95666000037,
+      "funding_usd": 0.0,
+      "avg_equity_pct": 86.17154944364273,
+      "avg_bil_pct": 12.769263731670488,
+      "negative_cash_days": 0,
+      "minimum_cash_pct": 0.9281966483136592,
+      "traded_notional_usd": 245827956.66,
+      "half_turnover_annualized": 5.245052277257152,
+      "equity_half_turnover_annualized": 4.252497913930059,
+      "ex_initial_half_turnover_annualized": 5.245052277257152,
+      "equity_ex_initial_half_turnover_annualized": 4.252497913930059,
+      "initial_deployment_date": "2010-01-05",
+      "initial_deployment_in_period": false,
+      "maxdd_pct": 11.52055370254601,
+      "longest_calendar_days": 210,
+      "longest_peak_date": "2018-01-29",
+      "longest_end_date": "2018-08-27",
+      "longest_censored": false,
+      "terminal_underwater": true,
+      "terminal_underwater_calendar_days": 101,
+      "terminal_underwater_peak_date": "2018-09-21"
+    },
+    {
+      "case": "EN",
+      "period": "2019",
+      "first_session": "2019-01-02",
+      "last_session": "2019-12-31",
+      "sessions": 252,
+      "anchor_date": "2018-12-31",
+      "anchor_nav": 23134395.820380382,
+      "final_nav": 25630647.56712038,
+      "return_pct": 10.790218020480612,
+      "cagr_252_pct": 10.790218020480612,
+      "sharpe_bil": 0.8279138819642673,
+      "daily_vol_pct": 0.6718984489541568,
+      "trade_days": 17,
+      "fills": 282,
+      "trade_fees_usd": 128529.49326000037,
+      "funding_usd": 0.0,
+      "avg_equity_pct": 91.49904493206321,
+      "avg_bil_pct": 7.439958684543428,
+      "negative_cash_days": 0,
+      "minimum_cash_pct": 0.7508338159773684,
+      "traded_notional_usd": 128529493.25999999,
+      "half_turnover_annualized": 2.71003381152044,
+      "equity_half_turnover_annualized": 1.9115864818971358,
+      "ex_initial_half_turnover_annualized": 2.71003381152044,
+      "equity_ex_initial_half_turnover_annualized": 1.9115864818971358,
+      "initial_deployment_date": "2010-01-05",
+      "initial_deployment_in_period": false,
+      "maxdd_pct": 8.435864407324045,
+      "longest_calendar_days": 227,
+      "longest_peak_date": "2019-04-05",
+      "longest_end_date": "2019-11-18",
+      "longest_censored": false,
+      "terminal_underwater": true,
+      "terminal_underwater_calendar_days": 5,
+      "terminal_underwater_peak_date": "2019-12-26"
+    }
+  ],
+  "effects": [
+    {
+      "period": "full_2010_2019",
+      "contrast": "EN-EW",
+      "delta_return_pct": 8.918972212500023,
+      "delta_cagr_252_pct": 0.3891205834824589,
+      "delta_sharpe_bil": 0.023151883587612998,
+      "delta_maxdd_pct": 0.0,
+      "delta_longest_calendar_days": -8.0,
+      "delta_half_turnover_annualized": 0.5019155273811902,
+      "delta_avg_equity_pct": 0.11122899880136572,
+      "delta_daily_vol_pct": 0.006051775770255063
+    },
+    {
+      "period": "full_2010_2019",
+      "contrast": "EN-DV",
+      "delta_return_pct": -54.386770497852496,
+      "delta_cagr_252_pct": -2.138457008873141,
+      "delta_sharpe_bil": -0.11747663052258384,
+      "delta_maxdd_pct": -0.19285292234769713,
+      "delta_longest_calendar_days": -35.0,
+      "delta_half_turnover_annualized": 0.293080898387172,
+      "delta_avg_equity_pct": 1.9069603841770544,
+      "delta_daily_vol_pct": -0.036168517858855775
+    },
+    {
+      "period": "initialization_2010_2014",
+      "contrast": "EN-EW",
+      "delta_return_pct": 0.0,
+      "delta_cagr_252_pct": 0.0,
+      "delta_sharpe_bil": 0.0,
+      "delta_maxdd_pct": 0.0,
+      "delta_longest_calendar_days": 0.0,
+      "delta_half_turnover_annualized": 0.0,
+      "delta_avg_equity_pct": 0.0,
+      "delta_daily_vol_pct": 0.0
+    },
+    {
+      "period": "initialization_2010_2014",
+      "contrast": "EN-DV",
+      "delta_return_pct": -9.697933668892553,
+      "delta_cagr_252_pct": -1.2927037293654067,
+      "delta_sharpe_bil": -0.05897628023002777,
+      "delta_maxdd_pct": 0.28800361737454416,
+      "delta_longest_calendar_days": -34.0,
+      "delta_half_turnover_annualized": -0.3801736861748837,
+      "delta_avg_equity_pct": 2.0788307068081764,
+      "delta_daily_vol_pct": -0.034059006911043244
+    },
+    {
+      "period": "primary_2015_2019_continuous",
+      "contrast": "EN-EW",
+      "delta_return_pct": 5.518609409876227,
+      "delta_cagr_252_pct": 0.7753935629274622,
+      "delta_sharpe_bil": 0.048670852299001144,
+      "delta_maxdd_pct": 0.0,
+      "delta_longest_calendar_days": -8.0,
+      "delta_half_turnover_annualized": 1.0038310547623808,
+      "delta_avg_equity_pct": 0.22245799760273144,
+      "delta_daily_vol_pct": 0.012739361382395953
+    },
+    {
+      "period": "primary_2015_2019_continuous",
+      "contrast": "EN-DV",
+      "delta_return_pct": -22.76919193296279,
+      "delta_cagr_252_pct": -2.9874646185107387,
+      "delta_sharpe_bil": -0.18083329148921123,
+      "delta_maxdd_pct": -0.19285292234769713,
+      "delta_longest_calendar_days": -35.0,
+      "delta_half_turnover_annualized": 0.9663354829492268,
+      "delta_avg_equity_pct": 1.735090061545975,
+      "delta_daily_vol_pct": -0.03853804776727776
+    },
+    {
+      "period": "2010",
+      "contrast": "EN-EW",
+      "delta_return_pct": 0.0,
+      "delta_cagr_252_pct": 0.0,
+      "delta_sharpe_bil": 0.0,
+      "delta_maxdd_pct": 0.0,
+      "delta_longest_calendar_days": 0.0,
+      "delta_half_turnover_annualized": 0.0,
+      "delta_avg_equity_pct": 0.0,
+      "delta_daily_vol_pct": 0.0
+    },
+    {
+      "period": "2010",
+      "contrast": "EN-DV",
+      "delta_return_pct": 0.7681555452000008,
+      "delta_cagr_252_pct": 0.7681555452000008,
+      "delta_sharpe_bil": 0.06452185144228817,
+      "delta_maxdd_pct": -0.6295256051963243,
+      "delta_longest_calendar_days": -26.0,
+      "delta_half_turnover_annualized": -0.3920492911644331,
+      "delta_avg_equity_pct": 2.133656691222484,
+      "delta_daily_vol_pct": -0.020977026247634756
+    },
+    {
+      "period": "2011",
+      "contrast": "EN-EW",
+      "delta_return_pct": 0.0,
+      "delta_cagr_252_pct": 0.0,
+      "delta_sharpe_bil": 0.0,
+      "delta_maxdd_pct": 0.0,
+      "delta_longest_calendar_days": 0.0,
+      "delta_half_turnover_annualized": 0.0,
+      "delta_avg_equity_pct": 0.0,
+      "delta_daily_vol_pct": 0.0
+    },
+    {
+      "period": "2011",
+      "contrast": "EN-DV",
+      "delta_return_pct": -0.27619645435772444,
+      "delta_cagr_252_pct": -0.27619645435772444,
+      "delta_sharpe_bil": -0.0219313931441657,
+      "delta_maxdd_pct": 0.28800361737454416,
+      "delta_longest_calendar_days": -74.0,
+      "delta_half_turnover_annualized": -0.47683123400061245,
+      "delta_avg_equity_pct": 2.0460500098684946,
+      "delta_daily_vol_pct": -0.010380057478612703
+    },
+    {
+      "period": "2012",
+      "contrast": "EN-EW",
+      "delta_return_pct": 0.0,
+      "delta_cagr_252_pct": 0.0,
+      "delta_sharpe_bil": 0.0,
+      "delta_maxdd_pct": 0.0,
+      "delta_longest_calendar_days": 0.0,
+      "delta_half_turnover_annualized": 0.0,
+      "delta_avg_equity_pct": 0.0,
+      "delta_daily_vol_pct": 0.0
+    },
+    {
+      "period": "2012",
+      "contrast": "EN-DV",
+      "delta_return_pct": -5.761099837060769,
+      "delta_cagr_252_pct": -5.811605845212565,
+      "delta_sharpe_bil": -0.3502273995944116,
+      "delta_maxdd_pct": -0.2152115983384597,
+      "delta_longest_calendar_days": 1.0,
+      "delta_half_turnover_annualized": -0.6054821922645064,
+      "delta_avg_equity_pct": 2.9871767334013697,
+      "delta_daily_vol_pct": -0.04979962741976496
+    },
+    {
+      "period": "2013",
+      "contrast": "EN-EW",
+      "delta_return_pct": 0.0,
+      "delta_cagr_252_pct": 0.0,
+      "delta_sharpe_bil": 0.0,
+      "delta_maxdd_pct": 0.0,
+      "delta_longest_calendar_days": 0.0,
+      "delta_half_turnover_annualized": 0.0,
+      "delta_avg_equity_pct": 0.0,
+      "delta_daily_vol_pct": 0.0
+    },
+    {
+      "period": "2013",
+      "contrast": "EN-DV",
+      "delta_return_pct": -2.8138307125294766,
+      "delta_cagr_252_pct": -2.8138307125294766,
+      "delta_sharpe_bil": -0.04644498298840949,
+      "delta_maxdd_pct": 0.7980215573850202,
+      "delta_longest_calendar_days": -13.0,
+      "delta_half_turnover_annualized": -0.32018664417943943,
+      "delta_avg_equity_pct": 1.4245331171653959,
+      "delta_daily_vol_pct": -0.048847935579987345
+    },
+    {
+      "period": "2014",
+      "contrast": "EN-EW",
+      "delta_return_pct": 0.0,
+      "delta_cagr_252_pct": 0.0,
+      "delta_sharpe_bil": 0.0,
+      "delta_maxdd_pct": 0.0,
+      "delta_longest_calendar_days": 0.0,
+      "delta_half_turnover_annualized": 0.0,
+      "delta_avg_equity_pct": 0.0,
+      "delta_daily_vol_pct": 0.0
+    },
+    {
+      "period": "2014",
+      "contrast": "EN-DV",
+      "delta_return_pct": 1.3102869326217181,
+      "delta_cagr_252_pct": 1.3102869326217181,
+      "delta_sharpe_bil": 0.1440070118537763,
+      "delta_maxdd_pct": 0.10456533486438158,
+      "delta_longest_calendar_days": -13.0,
+      "delta_half_turnover_annualized": -0.10810723201216765,
+      "delta_avg_equity_pct": 1.8099460778321372,
+      "delta_daily_vol_pct": -0.05080522175433977
+    },
+    {
+      "period": "2015",
+      "contrast": "EN-EW",
+      "delta_return_pct": 0.0,
+      "delta_cagr_252_pct": 0.0,
+      "delta_sharpe_bil": 0.0,
+      "delta_maxdd_pct": 0.0,
+      "delta_longest_calendar_days": 0.0,
+      "delta_half_turnover_annualized": 0.0,
+      "delta_avg_equity_pct": 0.0,
+      "delta_daily_vol_pct": 0.0
+    },
+    {
+      "period": "2015",
+      "contrast": "EN-DV",
+      "delta_return_pct": -2.9582093505338913,
+      "delta_cagr_252_pct": -2.9582093505338913,
+      "delta_sharpe_bil": -0.21408768847506238,
+      "delta_maxdd_pct": 1.5518409937156807,
+      "delta_longest_calendar_days": 0.0,
+      "delta_half_turnover_annualized": -0.3573510056627014,
+      "delta_avg_equity_pct": 1.460346330981551,
+      "delta_daily_vol_pct": -0.036500228311712846
+    },
+    {
+      "period": "2016",
+      "contrast": "EN-EW",
+      "delta_return_pct": 0.0,
+      "delta_cagr_252_pct": 0.0,
+      "delta_sharpe_bil": 0.0,
+      "delta_maxdd_pct": 0.0,
+      "delta_longest_calendar_days": 0.0,
+      "delta_half_turnover_annualized": 0.0,
+      "delta_avg_equity_pct": 0.0,
+      "delta_daily_vol_pct": 0.0
+    },
+    {
+      "period": "2016",
+      "contrast": "EN-DV",
+      "delta_return_pct": 2.1811413628375806,
+      "delta_cagr_252_pct": 2.1811413628375806,
+      "delta_sharpe_bil": 0.1223053152532868,
+      "delta_maxdd_pct": -1.5614791438721234,
+      "delta_longest_calendar_days": 37.0,
+      "delta_half_turnover_annualized": 0.5203033276990037,
+      "delta_avg_equity_pct": -0.3246527880098853,
+      "delta_daily_vol_pct": 0.03653484085254677
+    },
+    {
+      "period": "2017",
+      "contrast": "EN-EW",
+      "delta_return_pct": 5.649574873455457,
+      "delta_cagr_252_pct": 5.677627044517308,
+      "delta_sharpe_bil": 0.5238330761234926,
+      "delta_maxdd_pct": 0.1089129960580748,
+      "delta_longest_calendar_days": -12.0,
+      "delta_half_turnover_annualized": 2.2381632938900116,
+      "delta_avg_equity_pct": 0.006977783846707553,
+      "delta_daily_vol_pct": 0.012280859481594297
+    },
+    {
+      "period": "2017",
+      "contrast": "EN-DV",
+      "delta_return_pct": -1.3387806747340747,
+      "delta_cagr_252_pct": -1.3455732101736793,
+      "delta_sharpe_bil": 0.26758950206376797,
+      "delta_maxdd_pct": 0.9194757816662569,
+      "delta_longest_calendar_days": 31.0,
+      "delta_half_turnover_annualized": 2.3202085259013083,
+      "delta_avg_equity_pct": -0.017692822566999666,
+      "delta_daily_vol_pct": -0.05829013044427228
+    },
+    {
+      "period": "2018",
+      "contrast": "EN-EW",
+      "delta_return_pct": -0.7818699779043259,
+      "delta_cagr_252_pct": -0.7850127671744644,
+      "delta_sharpe_bil": -0.04846389855620067,
+      "delta_maxdd_pct": -1.1477260330321144,
+      "delta_longest_calendar_days": 21.0,
+      "delta_half_turnover_annualized": 2.68056424211422,
+      "delta_avg_equity_pct": 1.1257649154633924,
+      "delta_daily_vol_pct": 0.04508110119696451
+    },
+    {
+      "period": "2018",
+      "contrast": "EN-DV",
+      "delta_return_pct": -2.1950195405836093,
+      "delta_cagr_252_pct": -2.2039037269787176,
+      "delta_sharpe_bil": -0.1502361079049021,
+      "delta_maxdd_pct": -4.369982118601634,
+      "delta_longest_calendar_days": 42.0,
+      "delta_half_turnover_annualized": 2.3331220235617187,
+      "delta_avg_equity_pct": 5.5284916824764,
+      "delta_daily_vol_pct": -0.0559116872199894
+    },
+    {
+      "period": "2019",
+      "contrast": "EN-EW",
+      "delta_return_pct": -0.11598493922906528,
+      "delta_cagr_252_pct": -0.11598493922906528,
+      "delta_sharpe_bil": -0.01261352768159374,
+      "delta_maxdd_pct": -0.00038616328987828297,
+      "delta_longest_calendar_days": 0.0,
+      "delta_half_turnover_annualized": 0.11197958473814573,
+      "delta_avg_equity_pct": -0.017723240248457728,
+      "delta_daily_vol_pct": 0.002452133470100426
+    },
+    {
+      "period": "2019",
+      "contrast": "EN-DV",
+      "delta_return_pct": -10.67275276639721,
+      "delta_cagr_252_pct": -10.67275276639721,
+      "delta_sharpe_bil": -0.6747320178031229,
+      "delta_maxdd_pct": -0.3421139845947838,
+      "delta_longest_calendar_days": 115.0,
+      "delta_half_turnover_annualized": 0.026190811435553574,
+      "delta_avg_equity_pct": 2.0370555982488554,
+      "delta_daily_vol_pct": -0.09145866574151129
+    }
+  ],
+  "primary_sharpe_intervals": [
+    {
+      "contrast": "EN-EW",
+      "block_length": 21,
+      "delta_sharpe": 0.048670852299001144,
+      "simultaneous_lower": -0.13734481029384685,
+      "simultaneous_upper": 0.23468651489184914,
+      "bootstrap_sd": 0.08515514332745652,
+      "cutoff": 2.184432499603005,
+      "degenerate_zero_contrast": false,
+      "replicates": 2000,
+      "seed": 58510,
+      "family_size": 2
+    },
+    {
+      "contrast": "EN-DV",
+      "block_length": 21,
+      "delta_sharpe": -0.18083329148921123,
+      "simultaneous_lower": -0.5404351436656177,
+      "simultaneous_upper": 0.17876856068719527,
+      "bootstrap_sd": 0.16462026281048278,
+      "cutoff": 2.184432499603005,
+      "degenerate_zero_contrast": false,
+      "replicates": 2000,
+      "seed": 58510,
+      "family_size": 2
+    },
+    {
+      "contrast": "EN-EW",
+      "block_length": 63,
+      "delta_sharpe": 0.048670852299001144,
+      "simultaneous_lower": -0.1332117003755889,
+      "simultaneous_upper": 0.2305534049735912,
+      "bootstrap_sd": 0.08115253883048701,
+      "cutoff": 2.24124291483363,
+      "degenerate_zero_contrast": false,
+      "replicates": 2000,
+      "seed": 58510,
+      "family_size": 2
+    },
+    {
+      "contrast": "EN-DV",
+      "block_length": 63,
+      "delta_sharpe": -0.18083329148921123,
+      "simultaneous_lower": -0.5212414808547023,
+      "simultaneous_upper": 0.15957489787627982,
+      "bootstrap_sd": 0.15188366558238955,
+      "cutoff": 2.24124291483363,
+      "degenerate_zero_contrast": false,
+      "replicates": 2000,
+      "seed": 58510,
+      "family_size": 2
+    }
+  ],
+  "annual_concentration": [
+    {
+      "case": "DV",
+      "year": 2010,
+      "monthly_decisions": 12,
+      "sector_hhi": 0.15308777615226513,
+      "effective_sectors": 6.539724805627682,
+      "maximum_sector": 0.2591824862965167,
+      "positive_sectors": 9.0,
+      "selected_positive_stock_names": 15.0,
+      "stock_budget": 1.0,
+      "scale": 0.8026054276855676
+    },
+    {
+      "case": "DV",
+      "year": 2011,
+      "monthly_decisions": 12,
+      "sector_hhi": 0.1521214935523155,
+      "effective_sectors": 6.575074367864084,
+      "maximum_sector": 0.2668258546176092,
+      "positive_sectors": 9.0,
+      "selected_positive_stock_names": 15.0,
+      "stock_budget": 1.0,
+      "scale": 0.7865217654462678
+    },
+    {
+      "case": "DV",
+      "year": 2012,
+      "monthly_decisions": 12,
+      "sector_hhi": 0.15886448927137728,
+      "effective_sectors": 6.3088151388274305,
+      "maximum_sector": 0.2869918475257039,
+      "positive_sectors": 9.0,
+      "selected_positive_stock_names": 15.0,
+      "stock_budget": 1.0,
+      "scale": 0.9093824844161459
+    },
+    {
+      "case": "DV",
+      "year": 2013,
+      "monthly_decisions": 12,
+      "sector_hhi": 0.15526257632058424,
+      "effective_sectors": 6.450379304489483,
+      "maximum_sector": 0.2728721183582123,
+      "positive_sectors": 9.0,
+      "selected_positive_stock_names": 15.0,
+      "stock_budget": 1.0,
+      "scale": 0.9625780892553979
+    },
+    {
+      "case": "DV",
+      "year": 2014,
+      "monthly_decisions": 12,
+      "sector_hhi": 0.15082678520809267,
+      "effective_sectors": 6.634352586357764,
+      "maximum_sector": 0.2584516601961148,
+      "positive_sectors": 9.0,
+      "selected_positive_stock_names": 15.0,
+      "stock_budget": 1.0,
+      "scale": 0.9806136788135635
+    },
+    {
+      "case": "DV",
+      "year": 2015,
+      "monthly_decisions": 12,
+      "sector_hhi": 0.14506577998195797,
+      "effective_sectors": 6.895578166692204,
+      "maximum_sector": 0.23657575248642437,
+      "positive_sectors": 9.0,
+      "selected_positive_stock_names": 15.0,
+      "stock_budget": 1.0,
+      "scale": 0.9042871237485309
+    },
+    {
+      "case": "DV",
+      "year": 2016,
+      "monthly_decisions": 12,
+      "sector_hhi": 0.14320397029896345,
+      "effective_sectors": 6.986118395346068,
+      "maximum_sector": 0.2256112872607566,
+      "positive_sectors": 9.166666666666666,
+      "selected_positive_stock_names": 15.0,
+      "stock_budget": 1.0,
+      "scale": 0.8934716284897939
+    },
+    {
+      "case": "DV",
+      "year": 2017,
+      "monthly_decisions": 12,
+      "sector_hhi": 0.14594920002694892,
+      "effective_sectors": 6.866164464082364,
+      "maximum_sector": 0.24692401274165224,
+      "positive_sectors": 10.0,
+      "selected_positive_stock_names": 15.0,
+      "stock_budget": 1.0,
+      "scale": 1.0
+    },
+    {
+      "case": "DV",
+      "year": 2018,
+      "monthly_decisions": 12,
+      "sector_hhi": 0.1565128385789368,
+      "effective_sectors": 6.401091104564521,
+      "maximum_sector": 0.27351671797111454,
+      "positive_sectors": 10.0,
+      "selected_positive_stock_names": 15.0,
+      "stock_budget": 1.0,
+      "scale": 0.822261046321243
+    },
+    {
+      "case": "DV",
+      "year": 2019,
+      "monthly_decisions": 12,
+      "sector_hhi": 0.13708281262080232,
+      "effective_sectors": 7.320389318539398,
+      "maximum_sector": 0.23690853480281884,
+      "positive_sectors": 10.416666666666666,
+      "selected_positive_stock_names": 15.0,
+      "stock_budget": 1.0,
+      "scale": 0.8757595225483982
+    },
+    {
+      "case": "EW",
+      "year": 2010,
+      "monthly_decisions": 12,
+      "sector_hhi": 0.11111111111111112,
+      "effective_sectors": 9.0,
+      "maximum_sector": 0.11111111111111112,
+      "positive_sectors": 9.0,
+      "selected_positive_stock_names": 15.0,
+      "stock_budget": 1.0,
+      "scale": 0.8330707246206833
+    },
+    {
+      "case": "EW",
+      "year": 2011,
+      "monthly_decisions": 12,
+      "sector_hhi": 0.11111111111111112,
+      "effective_sectors": 9.0,
+      "maximum_sector": 0.11111111111111112,
+      "positive_sectors": 9.0,
+      "selected_positive_stock_names": 15.0,
+      "stock_budget": 1.0,
+      "scale": 0.8091324392680271
+    },
+    {
+      "case": "EW",
+      "year": 2012,
+      "monthly_decisions": 12,
+      "sector_hhi": 0.11111111111111112,
+      "effective_sectors": 9.0,
+      "maximum_sector": 0.11111111111111112,
+      "positive_sectors": 9.0,
+      "selected_positive_stock_names": 15.0,
+      "stock_budget": 1.0,
+      "scale": 0.9391993712975021
+    },
+    {
+      "case": "EW",
+      "year": 2013,
+      "monthly_decisions": 12,
+      "sector_hhi": 0.11111111111111112,
+      "effective_sectors": 9.0,
+      "maximum_sector": 0.11111111111111112,
+      "positive_sectors": 9.0,
+      "selected_positive_stock_names": 15.0,
+      "stock_budget": 1.0,
+      "scale": 0.9784505797335742
+    },
+    {
+      "case": "EW",
+      "year": 2014,
+      "monthly_decisions": 12,
+      "sector_hhi": 0.11111111111111112,
+      "effective_sectors": 9.0,
+      "maximum_sector": 0.11111111111111112,
+      "positive_sectors": 9.0,
+      "selected_positive_stock_names": 15.0,
+      "stock_budget": 1.0,
+      "scale": 1.0
+    },
+    {
+      "case": "EW",
+      "year": 2015,
+      "monthly_decisions": 12,
+      "sector_hhi": 0.11111111111111112,
+      "effective_sectors": 9.0,
+      "maximum_sector": 0.11111111111111112,
+      "positive_sectors": 9.0,
+      "selected_positive_stock_names": 15.0,
+      "stock_budget": 1.0,
+      "scale": 0.9166576096577591
+    },
+    {
+      "case": "EW",
+      "year": 2016,
+      "monthly_decisions": 12,
+      "sector_hhi": 0.10925925925925928,
+      "effective_sectors": 9.166666666666666,
+      "maximum_sector": 0.10925925925925928,
+      "positive_sectors": 9.166666666666666,
+      "selected_positive_stock_names": 15.0,
+      "stock_budget": 1.0,
+      "scale": 0.8864250798098605
+    },
+    {
+      "case": "EW",
+      "year": 2017,
+      "monthly_decisions": 12,
+      "sector_hhi": 0.09999999999999999,
+      "effective_sectors": 10.0,
+      "maximum_sector": 0.10000000000000002,
+      "positive_sectors": 10.0,
+      "selected_positive_stock_names": 15.0,
+      "stock_budget": 1.0,
+      "scale": 1.0
+    },
+    {
+      "case": "EW",
+      "year": 2018,
+      "monthly_decisions": 12,
+      "sector_hhi": 0.09999999999999999,
+      "effective_sectors": 10.0,
+      "maximum_sector": 0.10000000000000002,
+      "positive_sectors": 10.0,
+      "selected_positive_stock_names": 15.0,
+      "stock_budget": 1.0,
+      "scale": 0.8639692454978142
+    },
+    {
+      "case": "EW",
+      "year": 2019,
+      "monthly_decisions": 12,
+      "sector_hhi": 0.09621212121212121,
+      "effective_sectors": 10.416666666666666,
+      "maximum_sector": 0.09621212121212123,
+      "positive_sectors": 10.416666666666666,
+      "selected_positive_stock_names": 15.0,
+      "stock_budget": 1.0,
+      "scale": 0.9209273956213018
+    },
+    {
+      "case": "EN",
+      "year": 2010,
+      "monthly_decisions": 12,
+      "sector_hhi": 0.11111111111111112,
+      "effective_sectors": 9.0,
+      "maximum_sector": 0.11111111111111112,
+      "positive_sectors": 9.0,
+      "selected_positive_stock_names": 15.0,
+      "stock_budget": 1.0,
+      "scale": 0.8330707246206833
+    },
+    {
+      "case": "EN",
+      "year": 2011,
+      "monthly_decisions": 12,
+      "sector_hhi": 0.11111111111111112,
+      "effective_sectors": 9.0,
+      "maximum_sector": 0.11111111111111112,
+      "positive_sectors": 9.0,
+      "selected_positive_stock_names": 15.0,
+      "stock_budget": 1.0,
+      "scale": 0.8091324392680271
+    },
+    {
+      "case": "EN",
+      "year": 2012,
+      "monthly_decisions": 12,
+      "sector_hhi": 0.11111111111111112,
+      "effective_sectors": 9.0,
+      "maximum_sector": 0.11111111111111112,
+      "positive_sectors": 9.0,
+      "selected_positive_stock_names": 15.0,
+      "stock_budget": 1.0,
+      "scale": 0.9391993712975021
+    },
+    {
+      "case": "EN",
+      "year": 2013,
+      "monthly_decisions": 12,
+      "sector_hhi": 0.11111111111111112,
+      "effective_sectors": 9.0,
+      "maximum_sector": 0.11111111111111112,
+      "positive_sectors": 9.0,
+      "selected_positive_stock_names": 15.0,
+      "stock_budget": 1.0,
+      "scale": 0.9784505797335742
+    },
+    {
+      "case": "EN",
+      "year": 2014,
+      "monthly_decisions": 12,
+      "sector_hhi": 0.11111111111111112,
+      "effective_sectors": 9.0,
+      "maximum_sector": 0.11111111111111112,
+      "positive_sectors": 9.0,
+      "selected_positive_stock_names": 15.0,
+      "stock_budget": 1.0,
+      "scale": 1.0
+    },
+    {
+      "case": "EN",
+      "year": 2015,
+      "monthly_decisions": 12,
+      "sector_hhi": 0.11111111111111112,
+      "effective_sectors": 9.0,
+      "maximum_sector": 0.11111111111111112,
+      "positive_sectors": 9.0,
+      "selected_positive_stock_names": 15.0,
+      "stock_budget": 1.0,
+      "scale": 0.9166576096577591
+    },
+    {
+      "case": "EN",
+      "year": 2016,
+      "monthly_decisions": 12,
+      "sector_hhi": 0.10925925925925928,
+      "effective_sectors": 9.166666666666666,
+      "maximum_sector": 0.10925925925925928,
+      "positive_sectors": 9.166666666666666,
+      "selected_positive_stock_names": 15.0,
+      "stock_budget": 1.0,
+      "scale": 0.8864250798098605
+    },
+    {
+      "case": "EN",
+      "year": 2017,
+      "monthly_decisions": 12,
+      "sector_hhi": 0.14074074074074075,
+      "effective_sectors": 7.105263157894736,
+      "maximum_sector": 0.20000000000000004,
+      "positive_sectors": 9.0,
+      "selected_positive_stock_names": 12.333333333333334,
+      "stock_budget": 1.0,
+      "scale": 1.0
+    },
+    {
+      "case": "EN",
+      "year": 2018,
+      "monthly_decisions": 12,
+      "sector_hhi": 0.14074074074074075,
+      "effective_sectors": 7.105263157894737,
+      "maximum_sector": 0.20000000000000004,
+      "positive_sectors": 9.0,
+      "selected_positive_stock_names": 13.333333333333334,
+      "stock_budget": 1.0,
+      "scale": 0.868615115205015
+    },
+    {
+      "case": "EN",
+      "year": 2019,
+      "monthly_decisions": 12,
+      "sector_hhi": 0.09621212121212121,
+      "effective_sectors": 10.416666666666666,
+      "maximum_sector": 0.09621212121212123,
+      "positive_sectors": 10.416666666666666,
+      "selected_positive_stock_names": 15.0,
+      "stock_budget": 1.0,
+      "scale": 0.9209273956213018
+    }
+  ],
+  "quality_coverage": [
+    {
+      "year": 2010,
+      "sector": "XLB",
+      "candidate_stock_months": 48,
+      "valid": 43,
+      "valid_pct": 89.58333333333333,
+      "reason_counts": {
+        "valid": 43,
+        "no_dated_annual_income": 5
+      }
+    },
+    {
+      "year": 2010,
+      "sector": "XLE",
+      "candidate_stock_months": 54,
+      "valid": 53,
+      "valid_pct": 98.14814814814815,
+      "reason_counts": {
+        "valid": 53,
+        "no_dated_annual_income": 1
+      }
+    },
+    {
+      "year": 2010,
+      "sector": "XLF",
+      "candidate_stock_months": 120,
+      "valid": 120,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 120
+      }
+    },
+    {
+      "year": 2010,
+      "sector": "XLI",
+      "candidate_stock_months": 48,
+      "valid": 48,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "year": 2010,
+      "sector": "XLK",
+      "candidate_stock_months": 160,
+      "valid": 154,
+      "valid_pct": 96.25,
+      "reason_counts": {
+        "valid": 154,
+        "no_dated_annual_income": 6
+      }
+    },
+    {
+      "year": 2010,
+      "sector": "XLP",
+      "candidate_stock_months": 48,
+      "valid": 48,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "year": 2010,
+      "sector": "XLU",
+      "candidate_stock_months": 48,
+      "valid": 48,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "year": 2010,
+      "sector": "XLV",
+      "candidate_stock_months": 48,
+      "valid": 48,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "year": 2010,
+      "sector": "XLY",
+      "candidate_stock_months": 84,
+      "valid": 84,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 84
+      }
+    },
+    {
+      "year": 2011,
+      "sector": "XLB",
+      "candidate_stock_months": 48,
+      "valid": 38,
+      "valid_pct": 79.16666666666667,
+      "reason_counts": {
+        "valid": 38,
+        "no_dated_annual_income": 10
+      }
+    },
+    {
+      "year": 2011,
+      "sector": "XLE",
+      "candidate_stock_months": 75,
+      "valid": 69,
+      "valid_pct": 92.0,
+      "reason_counts": {
+        "valid": 69,
+        "no_dated_annual_income": 1,
+        "stale_annual_income": 5
+      }
+    },
+    {
+      "year": 2011,
+      "sector": "XLF",
+      "candidate_stock_months": 93,
+      "valid": 93,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 93
+      }
+    },
+    {
+      "year": 2011,
+      "sector": "XLI",
+      "candidate_stock_months": 48,
+      "valid": 47,
+      "valid_pct": 97.91666666666667,
+      "reason_counts": {
+        "valid": 47,
+        "no_dated_annual_income": 1
+      }
+    },
+    {
+      "year": 2011,
+      "sector": "XLK",
+      "candidate_stock_months": 168,
+      "valid": 167,
+      "valid_pct": 99.4047619047619,
+      "reason_counts": {
+        "valid": 167,
+        "stale_annual_income": 1
+      }
+    },
+    {
+      "year": 2011,
+      "sector": "XLP",
+      "candidate_stock_months": 48,
+      "valid": 48,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "year": 2011,
+      "sector": "XLU",
+      "candidate_stock_months": 48,
+      "valid": 48,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "year": 2011,
+      "sector": "XLV",
+      "candidate_stock_months": 48,
+      "valid": 48,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "year": 2011,
+      "sector": "XLY",
+      "candidate_stock_months": 84,
+      "valid": 81,
+      "valid_pct": 96.42857142857143,
+      "reason_counts": {
+        "valid": 81,
+        "no_dated_annual_income": 3
+      }
+    },
+    {
+      "year": 2012,
+      "sector": "XLB",
+      "candidate_stock_months": 48,
+      "valid": 46,
+      "valid_pct": 95.83333333333333,
+      "reason_counts": {
+        "valid": 46,
+        "no_dated_annual_income": 2
+      }
+    },
+    {
+      "year": 2012,
+      "sector": "XLE",
+      "candidate_stock_months": 72,
+      "valid": 53,
+      "valid_pct": 73.61111111111111,
+      "reason_counts": {
+        "valid": 53,
+        "stale_annual_income": 2,
+        "no_dated_annual_income": 7,
+        "missing_or_ambiguous_prior_assets": 10
+      }
+    },
+    {
+      "year": 2012,
+      "sector": "XLF",
+      "candidate_stock_months": 84,
+      "valid": 84,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 84
+      }
+    },
+    {
+      "year": 2012,
+      "sector": "XLI",
+      "candidate_stock_months": 48,
+      "valid": 48,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "year": 2012,
+      "sector": "XLK",
+      "candidate_stock_months": 180,
+      "valid": 180,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 180
+      }
+    },
+    {
+      "year": 2012,
+      "sector": "XLP",
+      "candidate_stock_months": 48,
+      "valid": 48,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "year": 2012,
+      "sector": "XLU",
+      "candidate_stock_months": 48,
+      "valid": 47,
+      "valid_pct": 97.91666666666667,
+      "reason_counts": {
+        "valid": 47,
+        "no_dated_annual_income": 1
+      }
+    },
+    {
+      "year": 2012,
+      "sector": "XLV",
+      "candidate_stock_months": 48,
+      "valid": 48,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "year": 2012,
+      "sector": "XLY",
+      "candidate_stock_months": 84,
+      "valid": 84,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 84
+      }
+    },
+    {
+      "year": 2013,
+      "sector": "XLB",
+      "candidate_stock_months": 48,
+      "valid": 39,
+      "valid_pct": 81.25,
+      "reason_counts": {
+        "valid": 39,
+        "no_dated_annual_income": 9
+      }
+    },
+    {
+      "year": 2013,
+      "sector": "XLE",
+      "candidate_stock_months": 48,
+      "valid": 47,
+      "valid_pct": 97.91666666666667,
+      "reason_counts": {
+        "valid": 47,
+        "missing_or_ambiguous_prior_assets": 1
+      }
+    },
+    {
+      "year": 2013,
+      "sector": "XLF",
+      "candidate_stock_months": 84,
+      "valid": 84,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 84
+      }
+    },
+    {
+      "year": 2013,
+      "sector": "XLI",
+      "candidate_stock_months": 48,
+      "valid": 48,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "year": 2013,
+      "sector": "XLK",
+      "candidate_stock_months": 174,
+      "valid": 174,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 174
+      }
+    },
+    {
+      "year": 2013,
+      "sector": "XLP",
+      "candidate_stock_months": 48,
+      "valid": 48,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "year": 2013,
+      "sector": "XLU",
+      "candidate_stock_months": 48,
+      "valid": 48,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "year": 2013,
+      "sector": "XLV",
+      "candidate_stock_months": 78,
+      "valid": 78,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 78
+      }
+    },
+    {
+      "year": 2013,
+      "sector": "XLY",
+      "candidate_stock_months": 84,
+      "valid": 80,
+      "valid_pct": 95.23809523809524,
+      "reason_counts": {
+        "valid": 80,
+        "no_dated_annual_income": 4
+      }
+    },
+    {
+      "year": 2014,
+      "sector": "XLB",
+      "candidate_stock_months": 48,
+      "valid": 43,
+      "valid_pct": 89.58333333333333,
+      "reason_counts": {
+        "valid": 43,
+        "no_dated_annual_income": 5
+      }
+    },
+    {
+      "year": 2014,
+      "sector": "XLE",
+      "candidate_stock_months": 51,
+      "valid": 51,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 51
+      }
+    },
+    {
+      "year": 2014,
+      "sector": "XLF",
+      "candidate_stock_months": 84,
+      "valid": 84,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 84
+      }
+    },
+    {
+      "year": 2014,
+      "sector": "XLI",
+      "candidate_stock_months": 48,
+      "valid": 48,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "year": 2014,
+      "sector": "XLK",
+      "candidate_stock_months": 160,
+      "valid": 160,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 160
+      }
+    },
+    {
+      "year": 2014,
+      "sector": "XLP",
+      "candidate_stock_months": 48,
+      "valid": 48,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "year": 2014,
+      "sector": "XLU",
+      "candidate_stock_months": 48,
+      "valid": 48,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "year": 2014,
+      "sector": "XLV",
+      "candidate_stock_months": 84,
+      "valid": 84,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 84
+      }
+    },
+    {
+      "year": 2014,
+      "sector": "XLY",
+      "candidate_stock_months": 87,
+      "valid": 79,
+      "valid_pct": 90.80459770114942,
+      "reason_counts": {
+        "valid": 79,
+        "no_dated_annual_income": 8
+      }
+    },
+    {
+      "year": 2015,
+      "sector": "XLB",
+      "candidate_stock_months": 48,
+      "valid": 41,
+      "valid_pct": 85.41666666666667,
+      "reason_counts": {
+        "valid": 41,
+        "no_dated_annual_income": 7
+      }
+    },
+    {
+      "year": 2015,
+      "sector": "XLE",
+      "candidate_stock_months": 57,
+      "valid": 57,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 57
+      }
+    },
+    {
+      "year": 2015,
+      "sector": "XLF",
+      "candidate_stock_months": 84,
+      "valid": 84,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 84
+      }
+    },
+    {
+      "year": 2015,
+      "sector": "XLI",
+      "candidate_stock_months": 48,
+      "valid": 48,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "year": 2015,
+      "sector": "XLK",
+      "candidate_stock_months": 148,
+      "valid": 148,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 148
+      }
+    },
+    {
+      "year": 2015,
+      "sector": "XLP",
+      "candidate_stock_months": 48,
+      "valid": 45,
+      "valid_pct": 93.75,
+      "reason_counts": {
+        "valid": 45,
+        "no_dated_annual_income": 3
+      }
+    },
+    {
+      "year": 2015,
+      "sector": "XLU",
+      "candidate_stock_months": 48,
+      "valid": 48,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "year": 2015,
+      "sector": "XLV",
+      "candidate_stock_months": 84,
+      "valid": 83,
+      "valid_pct": 98.80952380952381,
+      "reason_counts": {
+        "valid": 83,
+        "no_dated_annual_income": 1
+      }
+    },
+    {
+      "year": 2015,
+      "sector": "XLY",
+      "candidate_stock_months": 90,
+      "valid": 89,
+      "valid_pct": 98.88888888888889,
+      "reason_counts": {
+        "valid": 89,
+        "no_dated_annual_income": 1
+      }
+    },
+    {
+      "year": 2016,
+      "sector": "XLB",
+      "candidate_stock_months": 48,
+      "valid": 44,
+      "valid_pct": 91.66666666666667,
+      "reason_counts": {
+        "valid": 44,
+        "no_dated_annual_income": 4
+      }
+    },
+    {
+      "year": 2016,
+      "sector": "XLE",
+      "candidate_stock_months": 48,
+      "valid": 48,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "year": 2016,
+      "sector": "XLF",
+      "candidate_stock_months": 84,
+      "valid": 83,
+      "valid_pct": 98.80952380952381,
+      "reason_counts": {
+        "valid": 83,
+        "stale_annual_income": 1
+      }
+    },
+    {
+      "year": 2016,
+      "sector": "XLI",
+      "candidate_stock_months": 48,
+      "valid": 48,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "year": 2016,
+      "sector": "XLK",
+      "candidate_stock_months": 120,
+      "valid": 120,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 120
+      }
+    },
+    {
+      "year": 2016,
+      "sector": "XLP",
+      "candidate_stock_months": 48,
+      "valid": 48,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "year": 2016,
+      "sector": "XLRE",
+      "candidate_stock_months": 8,
+      "valid": 8,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 8
+      }
+    },
+    {
+      "year": 2016,
+      "sector": "XLU",
+      "candidate_stock_months": 48,
+      "valid": 48,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "year": 2016,
+      "sector": "XLV",
+      "candidate_stock_months": 84,
+      "valid": 84,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 84
+      }
+    },
+    {
+      "year": 2016,
+      "sector": "XLY",
+      "candidate_stock_months": 114,
+      "valid": 111,
+      "valid_pct": 97.36842105263158,
+      "reason_counts": {
+        "valid": 111,
+        "no_dated_annual_income": 3
+      }
+    },
+    {
+      "year": 2017,
+      "sector": "XLB",
+      "candidate_stock_months": 48,
+      "valid": 45,
+      "valid_pct": 93.75,
+      "reason_counts": {
+        "valid": 45,
+        "no_dated_annual_income": 3
+      }
+    },
+    {
+      "year": 2017,
+      "sector": "XLE",
+      "candidate_stock_months": 48,
+      "valid": 48,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "year": 2017,
+      "sector": "XLF",
+      "candidate_stock_months": 66,
+      "valid": 66,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 66
+      }
+    },
+    {
+      "year": 2017,
+      "sector": "XLI",
+      "candidate_stock_months": 48,
+      "valid": 48,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "year": 2017,
+      "sector": "XLK",
+      "candidate_stock_months": 144,
+      "valid": 144,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 144
+      }
+    },
+    {
+      "year": 2017,
+      "sector": "XLP",
+      "candidate_stock_months": 48,
+      "valid": 48,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "year": 2017,
+      "sector": "XLRE",
+      "candidate_stock_months": 48,
+      "valid": 48,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "year": 2017,
+      "sector": "XLU",
+      "candidate_stock_months": 48,
+      "valid": 48,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "year": 2017,
+      "sector": "XLV",
+      "candidate_stock_months": 78,
+      "valid": 78,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 78
+      }
+    },
+    {
+      "year": 2017,
+      "sector": "XLY",
+      "candidate_stock_months": 90,
+      "valid": 83,
+      "valid_pct": 92.22222222222223,
+      "reason_counts": {
+        "valid": 83,
+        "no_dated_annual_income": 7
+      }
+    },
+    {
+      "year": 2018,
+      "sector": "XLB",
+      "candidate_stock_months": 48,
+      "valid": 48,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "year": 2018,
+      "sector": "XLE",
+      "candidate_stock_months": 48,
+      "valid": 48,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "year": 2018,
+      "sector": "XLF",
+      "candidate_stock_months": 51,
+      "valid": 51,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 51
+      }
+    },
+    {
+      "year": 2018,
+      "sector": "XLI",
+      "candidate_stock_months": 48,
+      "valid": 48,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "year": 2018,
+      "sector": "XLK",
+      "candidate_stock_months": 164,
+      "valid": 164,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 164
+      }
+    },
+    {
+      "year": 2018,
+      "sector": "XLP",
+      "candidate_stock_months": 48,
+      "valid": 48,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "year": 2018,
+      "sector": "XLRE",
+      "candidate_stock_months": 48,
+      "valid": 48,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "year": 2018,
+      "sector": "XLU",
+      "candidate_stock_months": 48,
+      "valid": 48,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "year": 2018,
+      "sector": "XLV",
+      "candidate_stock_months": 63,
+      "valid": 61,
+      "valid_pct": 96.82539682539682,
+      "reason_counts": {
+        "valid": 61,
+        "missing_gross_profit_or_cashflow": 2
+      }
+    },
+    {
+      "year": 2018,
+      "sector": "XLY",
+      "candidate_stock_months": 105,
+      "valid": 96,
+      "valid_pct": 91.42857142857143,
+      "reason_counts": {
+        "valid": 96,
+        "no_dated_annual_income": 9
+      }
+    },
+    {
+      "year": 2019,
+      "sector": "XLB",
+      "candidate_stock_months": 48,
+      "valid": 48,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "year": 2019,
+      "sector": "XLC",
+      "candidate_stock_months": 24,
+      "valid": 24,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 24
+      }
+    },
+    {
+      "year": 2019,
+      "sector": "XLE",
+      "candidate_stock_months": 48,
+      "valid": 48,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "year": 2019,
+      "sector": "XLF",
+      "candidate_stock_months": 60,
+      "valid": 60,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 60
+      }
+    },
+    {
+      "year": 2019,
+      "sector": "XLI",
+      "candidate_stock_months": 54,
+      "valid": 54,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 54
+      }
+    },
+    {
+      "year": 2019,
+      "sector": "XLK",
+      "candidate_stock_months": 124,
+      "valid": 124,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 124
+      }
+    },
+    {
+      "year": 2019,
+      "sector": "XLP",
+      "candidate_stock_months": 48,
+      "valid": 48,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "year": 2019,
+      "sector": "XLRE",
+      "candidate_stock_months": 44,
+      "valid": 44,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 44
+      }
+    },
+    {
+      "year": 2019,
+      "sector": "XLU",
+      "candidate_stock_months": 48,
+      "valid": 48,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "year": 2019,
+      "sector": "XLV",
+      "candidate_stock_months": 84,
+      "valid": 83,
+      "valid_pct": 98.80952380952381,
+      "reason_counts": {
+        "valid": 83,
+        "missing_gross_profit_or_cashflow": 1
+      }
+    },
+    {
+      "year": 2019,
+      "sector": "XLY",
+      "candidate_stock_months": 84,
+      "valid": 84,
+      "valid_pct": 100.0,
+      "reason_counts": {
+        "valid": 84
+      }
+    }
+  ],
+  "source_coverage": [
+    {
+      "year": 2010,
+      "etf": "SPY",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 34,
+      "minimum_members": 497,
+      "maximum_members": 498,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2010,
+      "etf": "XLB",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 34,
+      "minimum_members": 30,
+      "maximum_members": 32,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2010,
+      "etf": "XLC",
+      "months": 12,
+      "status_counts": {
+        "unavailable": 12
+      },
+      "maximum_source_age": null,
+      "minimum_members": null,
+      "maximum_members": null,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2010,
+      "etf": "XLE",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 34,
+      "minimum_members": 38,
+      "maximum_members": 40,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2010,
+      "etf": "XLF",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 34,
+      "minimum_members": 78,
+      "maximum_members": 81,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2010,
+      "etf": "XLI",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 34,
+      "minimum_members": 55,
+      "maximum_members": 59,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2010,
+      "etf": "XLK",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 34,
+      "minimum_members": 83,
+      "maximum_members": 85,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2010,
+      "etf": "XLP",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 34,
+      "minimum_members": 41,
+      "maximum_members": 42,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2010,
+      "etf": "XLRE",
+      "months": 12,
+      "status_counts": {
+        "unavailable": 12
+      },
+      "maximum_source_age": null,
+      "minimum_members": null,
+      "maximum_members": null,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2010,
+      "etf": "XLU",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 34,
+      "minimum_members": 34,
+      "maximum_members": 36,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2010,
+      "etf": "XLV",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 34,
+      "minimum_members": 51,
+      "maximum_members": 52,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2010,
+      "etf": "XLY",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 34,
+      "minimum_members": 78,
+      "maximum_members": 80,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2011,
+      "etf": "SPY",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 33,
+      "minimum_members": 497,
+      "maximum_members": 497,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2011,
+      "etf": "XLB",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 33,
+      "minimum_members": 30,
+      "maximum_members": 31,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2011,
+      "etf": "XLC",
+      "months": 12,
+      "status_counts": {
+        "unavailable": 12
+      },
+      "maximum_source_age": null,
+      "minimum_members": null,
+      "maximum_members": null,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2011,
+      "etf": "XLE",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 33,
+      "minimum_members": 39,
+      "maximum_members": 42,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2011,
+      "etf": "XLF",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 33,
+      "minimum_members": 81,
+      "maximum_members": 82,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2011,
+      "etf": "XLI",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 33,
+      "minimum_members": 57,
+      "maximum_members": 59,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2011,
+      "etf": "XLK",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 33,
+      "minimum_members": 82,
+      "maximum_members": 85,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2011,
+      "etf": "XLP",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 33,
+      "minimum_members": 41,
+      "maximum_members": 42,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2011,
+      "etf": "XLRE",
+      "months": 12,
+      "status_counts": {
+        "unavailable": 12
+      },
+      "maximum_source_age": null,
+      "minimum_members": null,
+      "maximum_members": null,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2011,
+      "etf": "XLU",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 33,
+      "minimum_members": 33,
+      "maximum_members": 34,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2011,
+      "etf": "XLV",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 33,
+      "minimum_members": 51,
+      "maximum_members": 52,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2011,
+      "etf": "XLY",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 33,
+      "minimum_members": 76,
+      "maximum_members": 80,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2012,
+      "etf": "SPY",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 33,
+      "minimum_members": 496,
+      "maximum_members": 498,
+      "missing_weight_member_months": 497
+    },
+    {
+      "year": 2012,
+      "etf": "XLB",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 61,
+      "minimum_members": 30,
+      "maximum_members": 31,
+      "missing_weight_member_months": 30
+    },
+    {
+      "year": 2012,
+      "etf": "XLC",
+      "months": 12,
+      "status_counts": {
+        "unavailable": 12
+      },
+      "maximum_source_age": null,
+      "minimum_members": null,
+      "maximum_members": null,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2012,
+      "etf": "XLE",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 33,
+      "minimum_members": 42,
+      "maximum_members": 45,
+      "missing_weight_member_months": 42
+    },
+    {
+      "year": 2012,
+      "etf": "XLF",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 33,
+      "minimum_members": 80,
+      "maximum_members": 81,
+      "missing_weight_member_months": 81
+    },
+    {
+      "year": 2012,
+      "etf": "XLI",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 33,
+      "minimum_members": 59,
+      "maximum_members": 61,
+      "missing_weight_member_months": 60
+    },
+    {
+      "year": 2012,
+      "etf": "XLK",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 33,
+      "minimum_members": 78,
+      "maximum_members": 83,
+      "missing_weight_member_months": 78
+    },
+    {
+      "year": 2012,
+      "etf": "XLP",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 33,
+      "minimum_members": 41,
+      "maximum_members": 42,
+      "missing_weight_member_months": 42
+    },
+    {
+      "year": 2012,
+      "etf": "XLRE",
+      "months": 12,
+      "status_counts": {
+        "unavailable": 12
+      },
+      "maximum_source_age": null,
+      "minimum_members": null,
+      "maximum_members": null,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2012,
+      "etf": "XLU",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 33,
+      "minimum_members": 31,
+      "maximum_members": 33,
+      "missing_weight_member_months": 33
+    },
+    {
+      "year": 2012,
+      "etf": "XLV",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 33,
+      "minimum_members": 51,
+      "maximum_members": 52,
+      "missing_weight_member_months": 52
+    },
+    {
+      "year": 2012,
+      "etf": "XLY",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 33,
+      "minimum_members": 76,
+      "maximum_members": 81,
+      "missing_weight_member_months": 80
+    },
+    {
+      "year": 2013,
+      "etf": "SPY",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 33,
+      "minimum_members": 497,
+      "maximum_members": 499,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2013,
+      "etf": "XLB",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 33,
+      "minimum_members": 30,
+      "maximum_members": 31,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2013,
+      "etf": "XLC",
+      "months": 12,
+      "status_counts": {
+        "unavailable": 12
+      },
+      "maximum_source_age": null,
+      "minimum_members": null,
+      "maximum_members": null,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2013,
+      "etf": "XLE",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 33,
+      "minimum_members": 43,
+      "maximum_members": 44,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2013,
+      "etf": "XLF",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 33,
+      "minimum_members": 80,
+      "maximum_members": 82,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2013,
+      "etf": "XLI",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 33,
+      "minimum_members": 59,
+      "maximum_members": 63,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2013,
+      "etf": "XLK",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 33,
+      "minimum_members": 72,
+      "maximum_members": 78,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2013,
+      "etf": "XLP",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 33,
+      "minimum_members": 40,
+      "maximum_members": 42,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2013,
+      "etf": "XLRE",
+      "months": 12,
+      "status_counts": {
+        "unavailable": 12
+      },
+      "maximum_source_age": null,
+      "minimum_members": null,
+      "maximum_members": null,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2013,
+      "etf": "XLU",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 33,
+      "minimum_members": 31,
+      "maximum_members": 31,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2013,
+      "etf": "XLV",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 33,
+      "minimum_members": 52,
+      "maximum_members": 55,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2013,
+      "etf": "XLY",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 33,
+      "minimum_members": 81,
+      "maximum_members": 83,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2014,
+      "etf": "SPY",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 33,
+      "minimum_members": 497,
+      "maximum_members": 501,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2014,
+      "etf": "XLB",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 33,
+      "minimum_members": 30,
+      "maximum_members": 31,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2014,
+      "etf": "XLC",
+      "months": 12,
+      "status_counts": {
+        "unavailable": 12
+      },
+      "maximum_source_age": null,
+      "minimum_members": null,
+      "maximum_members": null,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2014,
+      "etf": "XLE",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 33,
+      "minimum_members": 43,
+      "maximum_members": 45,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2014,
+      "etf": "XLF",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 33,
+      "minimum_members": 80,
+      "maximum_members": 85,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2014,
+      "etf": "XLI",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 33,
+      "minimum_members": 63,
+      "maximum_members": 64,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2014,
+      "etf": "XLK",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 33,
+      "minimum_members": 70,
+      "maximum_members": 72,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2014,
+      "etf": "XLP",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 33,
+      "minimum_members": 39,
+      "maximum_members": 41,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2014,
+      "etf": "XLRE",
+      "months": 12,
+      "status_counts": {
+        "unavailable": 12
+      },
+      "maximum_source_age": null,
+      "minimum_members": null,
+      "maximum_members": null,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2014,
+      "etf": "XLU",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 33,
+      "minimum_members": 30,
+      "maximum_members": 31,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2014,
+      "etf": "XLV",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 33,
+      "minimum_members": 53,
+      "maximum_members": 55,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2014,
+      "etf": "XLY",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 33,
+      "minimum_members": 83,
+      "maximum_members": 85,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2015,
+      "etf": "SPY",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 36,
+      "minimum_members": 499,
+      "maximum_members": 502,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2015,
+      "etf": "XLB",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 36,
+      "minimum_members": 27,
+      "maximum_members": 30,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2015,
+      "etf": "XLC",
+      "months": 12,
+      "status_counts": {
+        "unavailable": 12
+      },
+      "maximum_source_age": null,
+      "minimum_members": null,
+      "maximum_members": null,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2015,
+      "etf": "XLE",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 36,
+      "minimum_members": 40,
+      "maximum_members": 43,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2015,
+      "etf": "XLF",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 36,
+      "minimum_members": 85,
+      "maximum_members": 89,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2015,
+      "etf": "XLI",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 36,
+      "minimum_members": 64,
+      "maximum_members": 67,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2015,
+      "etf": "XLK",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 36,
+      "minimum_members": 71,
+      "maximum_members": 75,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2015,
+      "etf": "XLP",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 36,
+      "minimum_members": 36,
+      "maximum_members": 40,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2015,
+      "etf": "XLRE",
+      "months": 12,
+      "status_counts": {
+        "unavailable": 12
+      },
+      "maximum_source_age": null,
+      "minimum_members": null,
+      "maximum_members": null,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2015,
+      "etf": "XLU",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 36,
+      "minimum_members": 29,
+      "maximum_members": 30,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2015,
+      "etf": "XLV",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 36,
+      "minimum_members": 55,
+      "maximum_members": 56,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2015,
+      "etf": "XLY",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 36,
+      "minimum_members": 84,
+      "maximum_members": 89,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2016,
+      "etf": "SPY",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 11,
+      "minimum_members": 500,
+      "maximum_members": 504,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2016,
+      "etf": "XLB",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 11,
+      "minimum_members": 26,
+      "maximum_members": 27,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2016,
+      "etf": "XLC",
+      "months": 12,
+      "status_counts": {
+        "unavailable": 12
+      },
+      "maximum_source_age": null,
+      "minimum_members": null,
+      "maximum_members": null,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2016,
+      "etf": "XLE",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 11,
+      "minimum_members": 36,
+      "maximum_members": 41,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2016,
+      "etf": "XLF",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 17,
+      "minimum_members": 64,
+      "maximum_members": 93,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2016,
+      "etf": "XLI",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 11,
+      "minimum_members": 65,
+      "maximum_members": 69,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2016,
+      "etf": "XLK",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 11,
+      "minimum_members": 72,
+      "maximum_members": 75,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2016,
+      "etf": "XLP",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 11,
+      "minimum_members": 35,
+      "maximum_members": 37,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2016,
+      "etf": "XLRE",
+      "months": 12,
+      "status_counts": {
+        "unavailable": 8,
+        "retained": 4
+      },
+      "maximum_source_age": 9,
+      "minimum_members": 28,
+      "maximum_members": 29,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2016,
+      "etf": "XLU",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 11,
+      "minimum_members": 28,
+      "maximum_members": 29,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2016,
+      "etf": "XLV",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 11,
+      "minimum_members": 56,
+      "maximum_members": 59,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2016,
+      "etf": "XLY",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 11,
+      "minimum_members": 85,
+      "maximum_members": 89,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2017,
+      "etf": "SPY",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 10,
+      "minimum_members": 503,
+      "maximum_members": 504,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2017,
+      "etf": "XLB",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 10,
+      "minimum_members": 25,
+      "maximum_members": 26,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2017,
+      "etf": "XLC",
+      "months": 12,
+      "status_counts": {
+        "unavailable": 12
+      },
+      "maximum_source_age": null,
+      "minimum_members": null,
+      "maximum_members": null,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2017,
+      "etf": "XLE",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 10,
+      "minimum_members": 32,
+      "maximum_members": 36,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2017,
+      "etf": "XLF",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 10,
+      "minimum_members": 63,
+      "maximum_members": 66,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2017,
+      "etf": "XLI",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 10,
+      "minimum_members": 67,
+      "maximum_members": 69,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2017,
+      "etf": "XLK",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 10,
+      "minimum_members": 71,
+      "maximum_members": 73,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2017,
+      "etf": "XLP",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 11,
+      "minimum_members": 34,
+      "maximum_members": 37,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2017,
+      "etf": "XLRE",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 10,
+      "minimum_members": 29,
+      "maximum_members": 33,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2017,
+      "etf": "XLU",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 10,
+      "minimum_members": 28,
+      "maximum_members": 28,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2017,
+      "etf": "XLV",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 10,
+      "minimum_members": 60,
+      "maximum_members": 62,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2017,
+      "etf": "XLY",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 10,
+      "minimum_members": 82,
+      "maximum_members": 85,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2018,
+      "etf": "SPY",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 10,
+      "minimum_members": 503,
+      "maximum_members": 504,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2018,
+      "etf": "XLB",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 10,
+      "minimum_members": 24,
+      "maximum_members": 25,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2018,
+      "etf": "XLC",
+      "months": 12,
+      "status_counts": {
+        "unavailable": 8,
+        "retained": 4
+      },
+      "maximum_source_age": 9,
+      "minimum_members": 26,
+      "maximum_members": 26,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2018,
+      "etf": "XLE",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 10,
+      "minimum_members": 29,
+      "maximum_members": 32,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2018,
+      "etf": "XLF",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 10,
+      "minimum_members": 66,
+      "maximum_members": 68,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2018,
+      "etf": "XLI",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 10,
+      "minimum_members": 69,
+      "maximum_members": 71,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2018,
+      "etf": "XLK",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 10,
+      "minimum_members": 66,
+      "maximum_members": 76,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2018,
+      "etf": "XLP",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 10,
+      "minimum_members": 32,
+      "maximum_members": 34,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2018,
+      "etf": "XLRE",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 10,
+      "minimum_members": 32,
+      "maximum_members": 33,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2018,
+      "etf": "XLU",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 10,
+      "minimum_members": 28,
+      "maximum_members": 29,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2018,
+      "etf": "XLV",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 10,
+      "minimum_members": 61,
+      "maximum_members": 64,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2018,
+      "etf": "XLY",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 12,
+      "minimum_members": 64,
+      "maximum_members": 83,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2019,
+      "etf": "SPY",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 9,
+      "minimum_members": 503,
+      "maximum_members": 504,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2019,
+      "etf": "XLB",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 9,
+      "minimum_members": 25,
+      "maximum_members": 28,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2019,
+      "etf": "XLC",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 9,
+      "minimum_members": 26,
+      "maximum_members": 27,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2019,
+      "etf": "XLE",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 9,
+      "minimum_members": 28,
+      "maximum_members": 30,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2019,
+      "etf": "XLF",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 9,
+      "minimum_members": 66,
+      "maximum_members": 67,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2019,
+      "etf": "XLI",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 9,
+      "minimum_members": 68,
+      "maximum_members": 70,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2019,
+      "etf": "XLK",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 9,
+      "minimum_members": 67,
+      "maximum_members": 69,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2019,
+      "etf": "XLP",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 9,
+      "minimum_members": 33,
+      "maximum_members": 33,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2019,
+      "etf": "XLRE",
+      "months": 12,
+      "status_counts": {
+        "retained": 11,
+        "stale": 1
+      },
+      "maximum_source_age": 42,
+      "minimum_members": 31,
+      "maximum_members": 32,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2019,
+      "etf": "XLU",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 9,
+      "minimum_members": 27,
+      "maximum_members": 29,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2019,
+      "etf": "XLV",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 9,
+      "minimum_members": 60,
+      "maximum_members": 62,
+      "missing_weight_member_months": 0
+    },
+    {
+      "year": 2019,
+      "etf": "XLY",
+      "months": 12,
+      "status_counts": {
+        "retained": 12
+      },
+      "maximum_source_age": 9,
+      "minimum_members": 62,
+      "maximum_members": 64,
+      "missing_weight_member_months": 0
+    }
+  ],
+  "en_equal_budget_months": 36,
+  "en_months": 60,
+  "pre2015_EN_EW_identical": true,
+  "primary_sessions": 1258,
+  "limitations": [
+    "2010\u20132019 was previously viewed development data, not a pristine holdout.",
+    "Two-contrast intervals do not correct historical project searches or refit model estimation.",
+    "ETF membership is a historical sector proxy; provider vintage/publication integrity is not independently proven.",
+    "Daily close funding uses the prior observed cash balance; intraday financing is not measured."
+  ]
+}

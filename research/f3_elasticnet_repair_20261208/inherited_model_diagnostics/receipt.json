@@ -1,0 +1,29 @@
+{
+  "status": "PASS_ARCHIVED_MODEL_DIAGNOSTICS_NO_REFIT",
+  "created_utc": "2026-12-08T16:59:29.855165+00:00",
+  "model_count": 20,
+  "mature_months": 58,
+  "mature_observations": 564,
+  "en_ic_defined_months": 24,
+  "zero_coefficient_quarters": 12,
+  "max_convenience_export_rounding_error": 4.999581910308023e-11,
+  "new_model_fits": 0,
+  "new_backtests": 0,
+  "source_sha256": {
+    "qc_training.json.zlib": "4f55ef5f47edcf4a7def07a7c8e6462b13b3a22565ec0186bb7131318cd7388e",
+    "input.json": "16553fc77e152f24d3b20a9a2b34ebbb1d9eda127a2cccd4753e381506d2f19d",
+    "model.py": "b079ada31ae9adca2bc7d4b01586f979927ae905dc62f0e90529f32dffbf5273",
+    "close.csv": "596afeb9491d384d7fb7f6e84a68deb57717a63eba76534391cfa325a6c7b75e",
+    "dollar_volume.csv": "47c7dc35248cb12347ebda90bb23ab8423073f6835cf8312e002212d747f7914",
+    "audit/training_audit_receipt.json": "6c0bab6053216797c8dfcc29c5a5fe543829e8dc959899aff8d3c3cb99e187d9"
+  },
+  "script_sha256": "eae7d7f5956842c8bc8410124d230a8f3fb85d4a98fc5d4f81b903344f1f0d18",
+  "output_sha256": {
+    "quarterly_coefficients.csv": "cee5050cedc009eaabdfbcc1095c926ea61e984a769dfd8ebf3396f1ace4e9b0",
+    "coefficient_stability.csv": "8f306d612a9a8e03797ecd1412eecd61678502853b9241c29fbeb99ec86c7d08",
+    "monthly_ic_mse.csv": "fe9d084143ff7455abbaaad8f539c70aaaab7a2b16280f70f51edf919cbe3caa",
+    "diagnostic_summary.csv": "d8eacc1c2ab402dfa10ef39ef74ad6814150bd5363e6a5fc9e2cf1fd9ebc6226",
+    "mature_monthly_predictions.csv": "487eaa05a97156d2c94ecb1deb80373385a80ef1a8e6ce2f98786946804b3e41",
+    "findings_zh.md": "ea94f9cd02701be53043c3fbd86914ec04ff94ecb0602dfb1c8239366d7ad2e1"
+  }
+}

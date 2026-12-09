@@ -1,0 +1,16 @@
+etf,status,months,min_age,max_age,min_members,max_members
+SPY,retained,120,7.0,36.0,496,504
+XLB,retained,120,7.0,61.0,24,32
+XLC,retained,16,7.0,9.0,26,27
+XLC,unavailable,104,,,0,0
+XLE,retained,120,7.0,36.0,28,45
+XLF,retained,120,7.0,36.0,63,93
+XLI,retained,120,7.0,36.0,55,71
+XLK,retained,120,7.0,36.0,66,85
+XLP,retained,120,7.0,36.0,32,42
+XLRE,retained,39,7.0,42.0,28,33
+XLRE,stale,1,73.0,73.0,0,0
+XLRE,unavailable,80,,,0,0
+XLU,retained,120,7.0,36.0,27,36
+XLV,retained,120,7.0,36.0,51,64
+XLY,retained,120,7.0,36.0,62,89

@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "exported_files": 20,
+  "frozen_source_files": 14,
+  "cases": 3,
+  "sessions_per_case": 2516,
+  "metrics_rows": 39,
+  "effect_rows": 26,
+  "interval_rows": 4,
+  "scope": "Export integrity, frozen source identity, accepted native receipts and complete aggregate tables."
+}

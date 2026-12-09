@@ -1,0 +1,96 @@
+year,sector,candidate_stock_months,valid,valid_pct,reason_counts
+2010,XLB,48,43,89.58333333333333,"{'valid': 43, 'no_dated_annual_income': 5}"
+2010,XLE,54,53,98.14814814814815,"{'valid': 53, 'no_dated_annual_income': 1}"
+2010,XLF,120,120,100.0,{'valid': 120}
+2010,XLI,48,48,100.0,{'valid': 48}
+2010,XLK,160,154,96.25,"{'valid': 154, 'no_dated_annual_income': 6}"
+2010,XLP,48,48,100.0,{'valid': 48}
+2010,XLU,48,48,100.0,{'valid': 48}
+2010,XLV,48,48,100.0,{'valid': 48}
+2010,XLY,84,84,100.0,{'valid': 84}
+2011,XLB,48,38,79.16666666666667,"{'valid': 38, 'no_dated_annual_income': 10}"
+2011,XLE,75,69,92.0,"{'valid': 69, 'no_dated_annual_income': 1, 'stale_annual_income': 5}"
+2011,XLF,93,93,100.0,{'valid': 93}
+2011,XLI,48,47,97.91666666666667,"{'valid': 47, 'no_dated_annual_income': 1}"
+2011,XLK,168,167,99.4047619047619,"{'valid': 167, 'stale_annual_income': 1}"
+2011,XLP,48,48,100.0,{'valid': 48}
+2011,XLU,48,48,100.0,{'valid': 48}
+2011,XLV,48,48,100.0,{'valid': 48}
+2011,XLY,84,81,96.42857142857143,"{'valid': 81, 'no_dated_annual_income': 3}"
+2012,XLB,48,46,95.83333333333333,"{'valid': 46, 'no_dated_annual_income': 2}"
+2012,XLE,72,53,73.61111111111111,"{'valid': 53, 'stale_annual_income': 2, 'no_dated_annual_income': 7, 'missing_or_ambiguous_prior_assets': 10}"
+2012,XLF,84,84,100.0,{'valid': 84}
+2012,XLI,48,48,100.0,{'valid': 48}
+2012,XLK,180,180,100.0,{'valid': 180}
+2012,XLP,48,48,100.0,{'valid': 48}
+2012,XLU,48,47,97.91666666666667,"{'valid': 47, 'no_dated_annual_income': 1}"
+2012,XLV,48,48,100.0,{'valid': 48}
+2012,XLY,84,84,100.0,{'valid': 84}
+2013,XLB,48,39,81.25,"{'valid': 39, 'no_dated_annual_income': 9}"
+2013,XLE,48,47,97.91666666666667,"{'valid': 47, 'missing_or_ambiguous_prior_assets': 1}"
+2013,XLF,84,84,100.0,{'valid': 84}
+2013,XLI,48,48,100.0,{'valid': 48}
+2013,XLK,174,174,100.0,{'valid': 174}
+2013,XLP,48,48,100.0,{'valid': 48}
+2013,XLU,48,48,100.0,{'valid': 48}
+2013,XLV,78,78,100.0,{'valid': 78}
+2013,XLY,84,80,95.23809523809524,"{'valid': 80, 'no_dated_annual_income': 4}"
+2014,XLB,48,43,89.58333333333333,"{'valid': 43, 'no_dated_annual_income': 5}"
+2014,XLE,51,51,100.0,{'valid': 51}
+2014,XLF,84,84,100.0,{'valid': 84}
+2014,XLI,48,48,100.0,{'valid': 48}
+2014,XLK,160,160,100.0,{'valid': 160}
+2014,XLP,48,48,100.0,{'valid': 48}
+2014,XLU,48,48,100.0,{'valid': 48}
+2014,XLV,84,84,100.0,{'valid': 84}
+2014,XLY,87,79,90.80459770114942,"{'valid': 79, 'no_dated_annual_income': 8}"
+2015,XLB,48,41,85.41666666666667,"{'valid': 41, 'no_dated_annual_income': 7}"
+2015,XLE,57,57,100.0,{'valid': 57}
+2015,XLF,84,84,100.0,{'valid': 84}
+2015,XLI,48,48,100.0,{'valid': 48}
+2015,XLK,148,148,100.0,{'valid': 148}
+2015,XLP,48,45,93.75,"{'valid': 45, 'no_dated_annual_income': 3}"
+2015,XLU,48,48,100.0,{'valid': 48}
+2015,XLV,84,83,98.80952380952381,"{'valid': 83, 'no_dated_annual_income': 1}"
+2015,XLY,90,89,98.88888888888889,"{'valid': 89, 'no_dated_annual_income': 1}"
+2016,XLB,48,44,91.66666666666667,"{'valid': 44, 'no_dated_annual_income': 4}"
+2016,XLE,48,48,100.0,{'valid': 48}
+2016,XLF,84,83,98.80952380952381,"{'valid': 83, 'stale_annual_income': 1}"
+2016,XLI,48,48,100.0,{'valid': 48}
+2016,XLK,120,120,100.0,{'valid': 120}
+2016,XLP,48,48,100.0,{'valid': 48}
+2016,XLRE,8,8,100.0,{'valid': 8}
+2016,XLU,48,48,100.0,{'valid': 48}
+2016,XLV,84,84,100.0,{'valid': 84}
+2016,XLY,114,111,97.36842105263158,"{'valid': 111, 'no_dated_annual_income': 3}"
+2017,XLB,48,45,93.75,"{'valid': 45, 'no_dated_annual_income': 3}"
+2017,XLE,48,48,100.0,{'valid': 48}
+2017,XLF,66,66,100.0,{'valid': 66}
+2017,XLI,48,48,100.0,{'valid': 48}
+2017,XLK,144,144,100.0,{'valid': 144}
+2017,XLP,48,48,100.0,{'valid': 48}
+2017,XLRE,48,48,100.0,{'valid': 48}
+2017,XLU,48,48,100.0,{'valid': 48}
+2017,XLV,78,78,100.0,{'valid': 78}
+2017,XLY,90,83,92.22222222222223,"{'valid': 83, 'no_dated_annual_income': 7}"
+2018,XLB,48,48,100.0,{'valid': 48}
+2018,XLE,48,48,100.0,{'valid': 48}
+2018,XLF,51,51,100.0,{'valid': 51}
+2018,XLI,48,48,100.0,{'valid': 48}
+2018,XLK,164,164,100.0,{'valid': 164}
+2018,XLP,48,48,100.0,{'valid': 48}
+2018,XLRE,48,48,100.0,{'valid': 48}
+2018,XLU,48,48,100.0,{'valid': 48}
+2018,XLV,63,61,96.82539682539682,"{'valid': 61, 'missing_gross_profit_or_cashflow': 2}"
+2018,XLY,105,96,91.42857142857143,"{'valid': 96, 'no_dated_annual_income': 9}"
+2019,XLB,48,48,100.0,{'valid': 48}
+2019,XLC,24,24,100.0,{'valid': 24}
+2019,XLE,48,48,100.0,{'valid': 48}
+2019,XLF,60,60,100.0,{'valid': 60}
+2019,XLI,54,54,100.0,{'valid': 54}
+2019,XLK,124,124,100.0,{'valid': 124}
+2019,XLP,48,48,100.0,{'valid': 48}
+2019,XLRE,44,44,100.0,{'valid': 44}
+2019,XLU,48,48,100.0,{'valid': 48}
+2019,XLV,84,83,98.80952380952381,"{'valid': 83, 'missing_gross_profit_or_cashflow': 1}"
+2019,XLY,84,84,100.0,{'valid': 84}

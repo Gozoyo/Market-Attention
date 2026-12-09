@@ -1,0 +1,10 @@
+{
+  "status": "COLLECTED_NOT_BACKTESTED",
+  "months": 120,
+  "selected_sids": 64,
+  "input_sha": "158106d1d80a33f4ffb1bc4a92cd6f424e23b6f6eb490aade7763823d93bcba6",
+  "membership_rows": 1440,
+  "quality_rows": 6604,
+  "quality_valid": 6480,
+  "same_early_books": true
+}

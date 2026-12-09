@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "months": 120,
+  "sessions": 2516,
+  "selected_sids": 64,
+  "accepted_member_sources": 1255,
+  "quality_candidates": 6604,
+  "valid_quality_candidates": 6480,
+  "minimum_common_names": 15,
+  "maximum_common_names": 15,
+  "caveat": "Provider sector-ETF membership proxy with actual record dates. Publication and full constituent completeness not independently archived."
+}

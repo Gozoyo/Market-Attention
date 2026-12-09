@@ -1,0 +1,26 @@
+{
+  "status": "PASS_NATIVE_F3_REPAIR_EN_ANALYSIS",
+  "scope": "Aggregate results and provenance only; no raw prices, provider financial rows or account ledgers.",
+  "sha256": {
+    "manifest_frozen.json": "9133744001b15c19e2eb2b64eae5d6f97a69bfe2d6e47a8314704b788b5e3a39",
+    "data_summary.json": "d12cdb27ec58f53405ff2d2ea5329b2e8b2406051dba8d490a3054765e34888d",
+    "collection_failure_v1.json": "ccf603019757828e9f1cf1ac937911200539a7f60afb0f1d45a7fa97ccbc5e17",
+    "audit/input_receipt.json": "1795d82011033fff3b3cadad5174ad3b891fe26b1090f379c25a38323eec00ab",
+    "audit/membership_coverage.csv": "936d6d1f61ab708e770d627c67ceb93b9331873677e3bcf396aa4a0980a88a19",
+    "audit/quality_coverage.csv": "cac543fb25ea30cf24339e37969043d4fb677c611e5b44a9721fd7a1bb0b3a10",
+    "audit/classification_counts.csv": "85b6d5fee94b10b11433ac0faa09e96dc76f6343188786949081a7adcb870b86",
+    "audit/monthly_selection_counts.csv": "e0c6a5bd6d0a248d7edfddd5cd55aa7269abff246da91f74a662e52af3a6f16f",
+    "audit/sector_budgets.csv": "9d4a47d345ceb0328330e14d604fd57e5ff064ed1cf3ae190ebe1a3f510ae65a",
+    "results/aggregate_analysis.json": "2a9b039a5d4a01e5535018e1db5436e36cebff89f0b154599f0ba37045ed2a95",
+    "results/results.csv": "71c3c085a2d506a9196e7018444ef1d51c869eed46f5b1e00ae396701010e8ac",
+    "results/effects.csv": "18178d881cde8fab8eb9ba16d57158150ccb37418f728ee17ffc3e54279ee029",
+    "results/primary_sharpe_intervals.csv": "a4548b1aa16ee200dd4e45385ddd6693338af7dec41530a1ceb35a1b51d993a1",
+    "results/annual_concentration.csv": "b3d6f41d8a572ebefed6069c4faa25d9d9622b40c9472e75ed89b9e7f5af460f",
+    "results/quality_coverage.csv": "4e5f7717d96816c39b2ce2683742d42c6680ef0722108c8e99324f60555e21d9",
+    "results/source_coverage.csv": "56d4338b1c2e2248b23573771a1bbb55e627d0e2eb78c586abbee56041eb14e9",
+    "audit/receipt_DV.json": "de85e796a8c942aa077844848ad2ace7d68cdff8e764f944e508466830da8744",
+    "audit/receipt_EW.json": "33bbfeae9051676598fc7e48e670b54ccac9fdfdbdee5de5a8501588ac751b2d",
+    "audit/receipt_EN.json": "b94aef4b9ce7a6043dab059fbd8c8cf66b7ec9cfc903b20db41001f0acff3e15",
+    "audit/run_ledger.json": "df65e23ed0aedaf3c560d6066e515bb288771adad7b7df5f1eaf9aef88e26184"
+  }
+}
