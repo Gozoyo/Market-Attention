@@ -15,6 +15,9 @@ DATA = ROOT / "final_f5/data"
 STYLES = {"SPY": ("#535b62", "--"), "F1": ("#a9a29b", ":"), "F3": ("#bd6c27", "-."), "F5": ("#13597b", "-")}
 
 
+LABELS = {"F1": "Single pool", "F3": "Sector slots", "SPY": "SPY", "F5": "F5"}
+
+
 def finish(fig, name):
     fig.savefig(FIGURES / name, dpi=320, facecolor="white", bbox_inches="tight")
     plt.close(fig)
@@ -35,7 +38,7 @@ def equity_drawdown():
         dd["F5"] = 100 * (growth.F5 / growth.F5.cummax() - 1)
         top, bottom = axes[:, col]
         for name, (color, style) in STYLES.items():
-            top.plot(growth.index, growth[name], style, color=color, lw=1.4, label=name)
+            top.plot(growth.index, growth[name], style, color=color, lw=1.4, label=LABELS[name])
             bottom.plot(dd.index, dd[name], style, color=color, lw=1)
         top.set_title(period, loc="left", fontweight="bold")
         top.set_yscale("log")
@@ -58,7 +61,7 @@ def annual():
     colors = ["#67717a", "#b6b1ab", "#bd6c27", "#13597b"]
     for i, (name, color) in enumerate(zip(STYLES, colors)):
         ax.bar(base.index + (i - 1.5) * .20, base[name.lower() + "_return_pct"],
-               width=.19, color=color, label=name)
+               width=.19, color=color, label=LABELS[name])
     ax.axhline(0, color="#444444", lw=.7)
     ax.set_xticks(base.index, [str(x) for x in base.index], rotation=45)
     ax.yaxis.set_major_formatter(PercentFormatter(100, decimals=0))
@@ -87,7 +90,7 @@ def selloffs():
         returns = growth.loc[start:end] / growth.loc[start] - 1
         for name in ("F5", "F3", "SPY"):
             color, style = STYLES[name]
-            top.plot(returns.index, returns[name], style, color=color, lw=1.5, label=name)
+            top.plot(returns.index, returns[name], style, color=color, lw=1.5, label=LABELS[name])
             if name in exposure:
                 invested = exposure.loc[start:end, name]
                 bottom.plot(invested.index, invested, style, color=color, lw=1.35)
@@ -103,10 +106,63 @@ def selloffs():
                            color="#dbe3e8", alpha=.55, zorder=0)
         bottom.xaxis.set_major_locator(mdates.MonthLocator(bymonth=months))
         bottom.xaxis.set_major_formatter(mdates.DateFormatter("%b"))
-    axes[0, 0].legend(loc="lower right", frameon=False, ncol=3, fontsize=8)
+    axes[0, 0].legend(loc="lower right", frameon=False, ncol=2, fontsize=8)
     axes[0, 0].set_ylabel("Cumulative return")
     axes[1, 0].set_ylabel("Share in stocks")
     finish(fig, "f5_two_selloffs.png")
+
+
+def sector_budgets():
+    df = pd.read_csv(FIGURES / "source_data/sector_budget.csv", parse_dates=["signal_day"])
+    sectors = ["utilities", "consumer_defensive", "healthcare", "communication_services", "technology"]
+    fig, ax = plt.subplots(figsize=(8, 3), layout="constrained")
+    ax.stackplot(df.signal_day, *[df[s + "_pct"] for s in sectors],
+                 labels=[s.replace("_", " ").title() for s in sectors],
+                 colors=["#b9d7ca", "#93c3b1", "#689f91", "#839fb5", "#416c88"])
+    ax.plot(df.signal_day, df.defensive_three_pct, color="#323232", lw=1.5)
+    ax.set_ylim(0, 100)
+    ax.set_ylabel("Share of sector budget")
+    ax.yaxis.set_major_formatter(PercentFormatter(100))
+    ax.legend(loc="lower center", bbox_to_anchor=(.5, 1), ncol=5, fontsize=8, frameon=False)
+    finish(fig, "sector_budgets.png")
+
+
+def covid_cap():
+    df = pd.read_csv(FIGURES / "source_data/cap_covid.csv", parse_dates=["date"])
+    fig, axes = plt.subplots(3, 1, figsize=(8, 4.5), sharex=True, layout="constrained")
+    for name, col in [("SPY", "spy_value"), ("F3", "f3_value")]:
+        color, style = STYLES[name]
+        axes[0].plot(df.date, df[col], style, color=color, label=LABELS[name])
+    axes[0].legend(frameon=False)
+    axes[0].set_ylabel("Portfolio value")
+    for ax, col, label in zip(axes[1:], ["book_volatility_21d_estimated_pct", "stock_exposure_pct"],
+                              ["Estimated volatility", "Stock exposure"]):
+        ax.plot(df.date, df[col], color="#13597b")
+        ax.set_ylabel(label)
+        ax.yaxis.set_major_formatter(PercentFormatter(100, decimals=0))
+    axes[1].axhline(15, color="#535b62", ls="--")
+    for ax in axes:
+        for day in ["2020-02-19", "2020-03-23"]:
+            ax.axvline(pd.Timestamp(day), color="#535b62", ls=":", lw=.8)
+    axes[-1].xaxis.set_major_formatter(mdates.DateFormatter("%b"))
+    finish(fig, "measured_cap.png")
+
+
+def concentration():
+    df = pd.read_csv(FIGURES / "source_data/concentration.csv", parse_dates=["rebalance_day"])
+    fig, axes = plt.subplots(1, 2, figsize=(8, 2.8), sharey=True, layout="constrained")
+    for ax, suffix, title in zip(axes, ["stock_book", "account"], ["Share of stock holdings", "Share of account"]):
+        for key in ("F1", "F3", "SPY"):
+            col = "SPY_pct" if key == "SPY" else f"{key}_{suffix}_pct"
+            color, style = STYLES[key]
+            ax.plot(df.rebalance_day, df[col], style, color=color, lw=1.2, label=LABELS[key])
+        ax.axvline(pd.Timestamp("2020-01-01"), color="#555555", ls="--", lw=.8)
+        ax.set_title(title)
+        ax.yaxis.set_major_formatter(PercentFormatter(100, decimals=0))
+        ax.xaxis.set_major_locator(mdates.YearLocator(4))
+        ax.xaxis.set_major_formatter(mdates.DateFormatter("%Y"))
+    axes[0].legend(frameon=False, fontsize=8)
+    finish(fig, "seven_stock_concentration.png")
 
 
 if __name__ == "__main__":
@@ -116,3 +172,6 @@ if __name__ == "__main__":
     equity_drawdown()
     annual()
     selloffs()
+    sector_budgets()
+    covid_cap()
+    concentration()

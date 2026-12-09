@@ -18,7 +18,7 @@ We reserve places across five sectors and rank companies against their sector pe
 
 Getting the mix of companies right still leaves two decisions about money. If several holdings tend to fall together, giving each a large weight makes the portfolio sensitive to the same shock. F5 blends weights based on trading activity with weights based on volatility and correlation. A broad selloff can move even a diversified stock portfolio, so each day we use the higher of measured and forecast portfolio volatility to decide how much to keep in stocks and how much to hold in Treasury bills.
 
-In the 2010–2019 design period, F5 earned 13.44% annually, close to the 13.46% earned by SPY, our S&P 500 benchmark. Its largest peak-to-trough loss was 13.6%, versus 19.3% for SPY. The later rally showed what that protection could cost. From 2020 through December 3, 2026, F5 beat SPY but trailed the same stock selections with dollar-volume weights and the original volatility cap by 4.76 percentage points a year as the largest holdings continued to lead. We had seen post-2020 returns when choosing the sectors, and the COVID selloff informed the final volatility rule. Those comparisons show how the strategy behaved in markets that shaped its design. Performance in a new market remains an open question. The separate F2 paper account lost 0.56% through noon on 9 December (Section 7.4).
+In the 2010–2019 design period, F5 earned 13.44% annually, close to the 13.46% earned by SPY, our S&P 500 benchmark. Its largest peak-to-trough loss was 13.6%, versus 19.3% for SPY. The later rally showed what that protection could cost. From 2020 through December 3, 2026, F5 beat SPY but trailed the same stock selections with dollar-volume weights and the original volatility cap by 4.76 percentage points a year as the largest holdings continued to lead. We had seen post-2020 returns when choosing the sectors, and the COVID selloff informed the final volatility rule. Those comparisons show how the strategy behaved in markets that shaped its design. Performance in a new market remains an open question. A separate paper account using the pooled selection and a credit-spread rule lost 0.56% through noon on 9 December (Section 7.4).
 
 ## 1. Why apply the selection rule within sectors?
 
@@ -28,7 +28,7 @@ We screened 18 factors from the literature under rules specified before the test
 
 To see why the ranking pool matters, take the 50 most heavily traded S&P 500 stocks, rank them together on those three criteria, and hold 15 weighted by dollar volume. In the 2010–2019 backtest, seven large technology stocks accounted for 51.7% of that stock portfolio on average. Healthcare received 2.8%, consumer defensive received 2.0%, and utilities never entered. A quality screen could change which companies won, yet a sector with few companies in the pool had little chance of representation.
 
-F5 gives technology, communication services, healthcare, consumer defensive and utilities at least one place each. Trading activity determines how the remaining places are distributed. This preserves room for market leaders while letting a utility compete against other utilities. In the results tables, F1 labels the single-pool comparison. F3 labels the comparison with the same sector slots and stock selections as F5, dollar-volume weights and a cap based on recent volatility.
+F5 gives technology, communication services, healthcare, consumer defensive and utilities at least one place each. Trading activity determines how the remaining places are distributed. This preserves room for market leaders while letting a utility compete against other utilities. To measure what the slots contribute, we compare ranking within sectors with ranking all candidates in a single pool. The tables call these comparisons “Sector slots” and “Single pool.” Both weight positions by dollar volume and cap exposure using trailing volatility. Comparing F5 with the sector portfolio holds the selected stocks fixed while changing the weights and the cap.
 
 ## 2. Strategy rules
 
@@ -66,15 +66,15 @@ Table 1 shows how the trading signals of 29 November determined the sector budge
 | Five sectors together | 53.3% | 100.0% | 15.00 | 15 | 51 |
 | Six other sectors | 46.7% | not held | — | — | — |
 
-*Source: month record of the F3 backtest on QuantConnect (project 40439778, run 5 December 2026).*
+*Source: month record of the sector-portfolio backtest on QuantConnect (project 40439778, run 5 December 2026).*
 
 **From a share of trading to a number of names.** Technology accounted for 21.1% of trading in the S&P 500. Dividing by the 53.3% traded in the five eligible sectors gave it a 39.5% budget. That budget bought 5.93 of the 15 slots before rounding. First take the whole-number quotas and give each represented sector at least one name. In the order shown in Table 1, that gives 5, 2, 3, 1 and 1, leaving three slots. The largest remaining fractions belong to technology, communication services and consumer defensive. Each gets one additional name. Healthcare keeps its three, while utilities keeps its minimum of one. If the minimum ever puts the total above 15, the rule takes a slot back from the sector furthest above quota that can give one up and still keep a name.
 
-The slots divide research opportunities and the budgets set the initial division of money. Communication services and healthcare each held three companies, although healthcare received more capital. The same distinction matters for a small sector. One utilities slot kept NextEra in the portfolio, while the sector’s 6.6% budget determined its F3 weight. The other companies in the index still mattered to the calculation of market trading shares, even though only the five eligible sectors could receive capital.
+The slots divide research opportunities and the budgets set the initial division of money. Communication services and healthcare each held three companies, although healthcare received more capital. The same distinction matters for a small sector. One utilities slot kept NextEra in the portfolio, while the sector’s 6.6% budget determined its weight under dollar-volume sizing. The other companies in the index still mattered to the calculation of market trading shares, even though only the five eligible sectors could receive capital.
 
-**From a candidate to a position.** Six technology slots gave the quality screen 20 candidates. Applying the pool-to-holdings ratio separately left a one-slot sector with four candidates. Choosing only as many candidates as slots would give the quality score no influence. Opening every slot to the whole sector would weaken the original focus on the stocks investors trade most heavily. The composite score decides *which* stocks are held; dollar volume determines the starting weight before F5 blends in the estimate of risk. Apple ranked seventh of the 20 on the composite score and first in the whole index on dollar volume, so it was held and received the largest attention weight, 16.8% of the F3 stock book. Qualcomm ranked third on the composite score and 36th in the index on dollar volume, and received 1.8% under F3. Apple’s rank of seventh would have missed the six places in a fresh portfolio. As an existing holding it could stay within the top twelve. All six incumbents met that condition, so no technology stock changed hands that month. The extra room matters when ranks near the cutoff swap places over small differences in the inputs. Selling and buying back the same company at a later rebalance would charge the account on both trades (Novy-Marx and Velikov, 2016).
+**From a candidate to a position.** Six technology slots gave the quality screen 20 candidates. Applying the pool-to-holdings ratio separately left a one-slot sector with four candidates. Choosing only as many candidates as slots would give the quality score no influence. Opening every slot to the whole sector would weaken the original focus on the stocks investors trade most heavily. The composite score decides *which* stocks are held; dollar volume determines the starting weight before F5 blends in the estimate of risk. Apple ranked seventh of the 20 on the composite score and first in the whole index on dollar volume, so it was held and received the largest attention weight, 16.8% of the dollar-volume-weighted stock book. Qualcomm ranked third on the composite score and 36th in the index on dollar volume, and received a 1.8% attention weight. Apple’s rank of seventh would have missed the six places in a fresh portfolio. As an existing holding it could stay within the top twelve. All six incumbents met that condition, so no technology stock changed hands that month. The extra room matters when ranks near the cutoff swap places over small differences in the inputs. Selling and buying back the same company at a later rebalance would charge the account on both trades (Novy-Marx and Velikov, 2016).
 
-The same December rebalance shows what a sector slot bought us. F1 placed 54.0% of its stock portfolio in technology and only 3.2% in healthcare, all in Johnson & Johnson. F3 placed 39.5% in technology and 23.1% in healthcare, spread across UnitedHealth, Johnson & Johnson and Merck. Utilities earned a slot for NextEra even though F1 held no utility. Nine of the fifteen names overlapped. Both accounts were essentially fully invested at the close, so this comparison isolates a change in what we held rather than a shift into Treasury bills.
+In December 2019, a market-wide ranking put 54.0% of stock capital in technology and 3.2% in healthcare, all in Johnson & Johnson. Keeping dollar-volume sizing but reserving sector places raised healthcare to 23.1% and brought in UnitedHealth and Merck. It also gave NextEra a utilities place. Nine of the 15 holdings overlapped, and both accounts were essentially fully invested. The change in healthcare exposure came from who qualified.
 
 **From the same names to different weights.** In F5, Apple went from a 16.8% attention weight to 7.4%, while Qualcomm went from 1.8% to 2.9%. The one utilities slot still belonged to NextEra, but its weight rose from 6.6% to 11.1%. The final weights across technology, communication services, healthcare, consumer defensive and utilities were 23.7%, 13.9%, 31.5%, 19.9% and 11.1%, respectively, before the daily cap. A sector can keep all its slots and receive less capital if several of its names carry the same risk.
 
@@ -105,15 +105,15 @@ Names change only on the first trading day of a month. Between those days only t
 
 *Source: monthly target weights and daily closing exposures of the F5 final-code backtests, QuantConnect project 40728674. The Micron examples use the 2010–2019 run. The exposure examples use the 2020–2026 run.*
 
-The shared selection rule changes names slowly. The 2010–2019 F3 baseline recorded 68 entries and 68 exits in ten years, and in 66 of the 119 month-to-month changes no name changed at all. In 2020–2026 there were 42 entries and 42 exits, with no change in 46 of 83 months. About half of the entries, 32 and 19, were stocks that had been held before and had left. F3 changes names more often than F1 did (24 entries in 2010–2019), because a stock now competes inside its own sector's pool, which held between 4 and 37 stocks, and not inside one pool of 50.
+The shared selection rule changes names slowly. The 2010–2019 backtest using sector slots and dollar-volume weights recorded 68 entries and 68 exits in ten years, and in 66 of the 119 month-to-month changes no name changed at all. In 2020–2026 there were 42 entries and 42 exits, with no change in 46 of 83 months. About half of the entries, 32 and 19, were stocks that had been held before and had left. The sector portfolio changes names more often than the pooled portfolio did (24 entries in 2010–2019), because a stock now competes inside its own sector's pool, which held between 4 and 37 stocks, and not inside one pool of 50.
 
 ### 2.6 Limits of the F5 trading rules
 
-F5 holds long positions without leverage. The single-name cap limits a company’s target weight and the volatility cap sizes the whole portfolio. Neither rule imposes a stop-loss on an individual stock. Section 6 tests two other ways of reducing market exposure, F2’s credit-spread switch and a short hedge. Both remained outside F5.
+F5 holds long positions without leverage. The single-name cap limits a company’s target weight and the volatility cap sizes the whole portfolio. Neither rule imposes a stop-loss on an individual stock. Section 6 tests two other ways of reducing market exposure, a credit-spread switch and a short hedge. Both remained outside F5.
 
 ## 3. Results
 
-*Table 3 measures F5 on the course windows. The two continuous runs compare it with its F3 sector baseline, the pooled F1 portfolio and SPY. The 2010–2019 design period and the post-2020 reference years were both visible during research.*
+*Table 3 compares F5 with SPY on the course windows. Tables 4 and 5 use continuous runs to test the effects of sector selection and position sizing. Both long periods were visible during research.*
 
 ### 3.1 The six course windows
 
@@ -130,66 +130,66 @@ We started each QuantConnect run with $10 million in cash and used the same rule
 | COVID · Feb–Jul 2020 | −1.9% / 2.5% | −4.4 | −3.7% / 5.1% | −8.8 | −0.14 | 14.4% |
 | Liberation Day · Jan–Jul 2025 | −1.5% / 6.0% | −7.5 | −3.1% / 12.7% | −15.8 | −0.38 | 14.6% |
 
-Table 3 uses the daily returns of each standalone F5 backtest. OOS denotes the course’s out-of-sample windows. The excess columns subtract SPY from F5, using unrounded returns. We annualize using 252 sessions. The course targets maximum drawdown below 10%, duration below four months, Sharpe of at least 0.6 and daily volatility below 1%. Duration counts consecutive sessions below a prior account high, using 21 sessions per month. F5 met 11 of the 16 checks, compared with nine for F3. F5 met the Sharpe and volatility guidelines in training, all four in A and C, and only the volatility guideline in B. Both stress-window returns cleared the separate −15% floor.
+Table 3 uses the daily returns of each standalone F5 backtest. OOS denotes the course’s out-of-sample windows. The excess columns subtract SPY from F5, using unrounded returns. We annualize using 252 sessions. The course targets maximum drawdown below 10%, duration below four months, Sharpe of at least 0.6 and daily volatility below 1%. Duration counts consecutive sessions below a prior account high, using 21 sessions per month. F5 met 11 of the 16 checks, compared with nine for the sector portfolio. F5 met the Sharpe and volatility guidelines in training, all four in A and C, and only the volatility guideline in B. Both stress-window returns cleared the separate −15% floor.
 
 The two stress windows show the cost of protecting capital in a fall and holding too little during a recovery. F5 finished behind SPY in both. The second out-of-sample window, April–September 2022, poses a different question. Here F5 beat SPY by 7.3 percentage points over the period while losing 13.0% of the account. The relative gain came during a substantial absolute loss.
 
 **Why F5 lost money in OOS B.** Heavy trading still sent eight of the 15 April slots to technology. Risk weighting brought its 52.3% starting budget down to 38.7% of the stock book. In the April-to-May rebalance interval, technology took 5.5 percentage points off the stock book and communication services another 2.8. All five sectors detracted. These contributions precede the exposure cap and fees. F5 averaged 46.6% in equities across the window. The cap responded to the size of recent moves, so a sequence of down days could still accumulate a loss. It also left less capital for the July rebound, when F5 gained 3.0% against 9.2% for SPY. Daily volatility stayed within the 1% target, even as the account spent 5.9 months below its prior high. Figure 3a shows the daily return and exposure paths.
 
-Starting from cash also matters. F5 returned −1.9% over the standalone COVID course window and +0.6% over the same dates inside the continuous 2020–2026 run. For F3 those results were +1.9% and +5.3%. A fresh account has no incumbents and must wait for a usable constituent list. A continuing account can retain stocks that a fresh selection would pass over. The course scorecard consistently uses fresh starts.
+Starting from cash also matters. F5 returned −1.9% over the standalone COVID course window and +0.6% over the same dates inside the continuous 2020–2026 run. For the sector portfolio those results were +1.9% and +5.3%. A fresh account has no incumbents and must wait for a usable constituent list. A continuing account can retain stocks that a fresh selection would pass over. The course scorecard consistently uses fresh starts.
 
 ### 3.2 The design period, 2010–2019
 
-F5 earned 13.44% a year over the ten design years, almost matching SPY’s 13.46%. Its maximum drawdown was 13.6%, compared with 17.1% for F3 and 19.3% for SPY. The F3 rows show the preceding step in the design, when sector slots changed the portfolio relative to F1. Figure 1 follows all four portfolios through the design and reference periods.
+F5 earned 13.44% annually in the design decade, close to SPY’s 13.46%, with a maximum drawdown of 13.6% versus 19.3%. To see what the sizing decisions contributed, keep the same stock selections, weight them by dollar volume, and use only trailing volatility to set equity exposure. That comparison earned 14.37% a year but drew down 17.1%. Figure 1 shows when the portfolios diverged.
 
-**Table 4. Design period, 2010–2019: F5, F3, F1 and SPY** (annualised return / Sharpe ratio / maximum drawdown)
+**Table 4. Design period, 2010–2019: F5, SPY and the two selection comparisons** (annualised return / Sharpe ratio / maximum drawdown)
 
 | Strategy | 2010–2019 | 2010–2014 | 2015–2019 | Annualised volatility | Drawdown duration (months) | Average stock exposure |
 |---|---|---|---|---|---|---|
 | F5 | 13.4% / 1.12 / 13.6% | 14.7% / 1.25 / 11.0% | 12.2% / 0.99 / 13.6% | 11.5% | 8.2 | 93.3% |
-| F3 | 14.4% / 1.07 / 17.1% | 15.2% / 1.17 / 11.4% | 13.6% / 0.98 / 17.1% | 12.9% | 13.5 | 92.2% |
-| F1 | 14.1% / 0.96 / 18.9% | 12.1% / 0.87 / 16.4% | 16.0% / 1.04 / 18.9% | 14.4% | 14.0 | 85.4% |
+| Sector slots | 14.4% / 1.07 / 17.1% | 15.2% / 1.17 / 11.4% | 13.6% / 0.98 / 17.1% | 12.9% | 13.5 | 92.2% |
+| Single pool | 14.1% / 0.96 / 18.9% | 12.1% / 0.87 / 16.4% | 16.0% / 1.04 / 18.9% | 14.4% | 14.0 | 85.4% |
 | SPY | 13.5% / 0.90 / 19.3% | 15.4% / 0.98 / 18.7% | 11.6% / 0.82 / 19.3% | 14.7% | 9.1 | 100% |
-| Sharpe, F3 minus F1 | +0.12 [−0.13, +0.38] | +0.30 [−0.04, +0.64] | −0.06 [−0.45, +0.32] |  |  |  |
-| Sharpe, F3 minus SPY | +0.17 [−0.15, +0.48] | +0.19 [−0.29, +0.65] | +0.16 [−0.28, +0.57] |  |  |  |
-| Sharpe, F1 minus SPY | +0.05 [−0.26, +0.36] | −0.11 [−0.57, +0.33] | +0.22 [−0.21, +0.66] |  |  |  |
+| Sharpe, Sector slots minus Single pool | +0.12 [−0.13, +0.38] | +0.30 [−0.04, +0.64] | −0.06 [−0.45, +0.32] |  |  |  |
+| Sharpe, Sector slots minus SPY | +0.17 [−0.15, +0.48] | +0.19 [−0.29, +0.65] | +0.16 [−0.28, +0.57] |  |  |  |
+| Sharpe, Single pool minus SPY | +0.05 [−0.26, +0.36] | −0.11 [−0.57, +0.33] | +0.22 [−0.21, +0.66] |  |  |  |
 
-*Source: continuous QuantConnect runs starting January 4, 2010 with $10 million. F5 is from final project 40728674. F3, F1 and SPY are from the December 5 baseline comparison, project 40439778. Subperiods are slices of these runs.*
+*Source: continuous QuantConnect runs starting January 4, 2010 with $10 million. F5 is from final project 40728674. The sector portfolio, the pooled portfolio and SPY are from the December 5 baseline comparison, project 40439778. Subperiods are slices of these runs.*
 
-- **Sector slots reduced volatility relative to F1.** Its annualised volatility was 12.9%, against 14.4% for F1 and 14.7% for SPY, although it held more stock: the average stock exposure was 92.2% for F3 and 85.4% for F1. A book spread over five sectors moves less than a book concentrated in one, so the volatility cap had to cut it less often.
-- **The two halves differ.** F3 was well ahead of F1 in 2010–2014 (15.2% a year against 12.1%) and behind it in 2015–2019 (13.6% against 16.0%), the years in which a few very large technology stocks led the market and F1 held more of them (Section 5.3).
-- **The differences are not statistically distinguishable.** The Sharpe ratio of F3 is 0.12 above F1's, with a 95% interval of −0.13 to +0.38, and 0.17 above SPY's, with an interval of −0.15 to +0.48 (Section 8.2). Both intervals include zero. What the sector step changes for certain is the book itself, and Sections 4 and 5 measure that.
+- **Reserving sector slots reduced concentration.** With dollar-volume weights and the same trailing-volatility rule, the sector portfolio held 92.2% in stocks on average, against 85.4% for the single pool. Yet its annualized volatility was lower, 12.9% against 14.4%. Spreading positions across sectors reduced the need to move into bills.
+- **The return trade-off depended on who led the market.** Reserving sector slots raised annual return from 12.1% to 15.2% in 2010–2014. In 2015–2019 it lowered return from 16.0% to 13.6% as a few large technology companies led and the single pool allocated more to them (Section 5.3).
+- **The holdings changed more clearly than the Sharpe ratio.** Reserving slots raised the observed Sharpe by 0.12, with a 95% interval from −0.13 to +0.38. The sector portfolio’s difference versus SPY was +0.17, with an interval from −0.15 to +0.48. Both intervals include zero (Section 8.2).
 
-![Figure 1. Growth and drawdown of F5, F3, F1 and SPY.](figures/f5_equity_drawdown.png)
+![Figure 1. Growth and drawdown of F5, SPY and the two selection comparisons.](figures/f5_equity_drawdown.png)
 
-**Figure 1. Equity and drawdown of F5, F3, F1 and SPY.** The upper panels show the growth of USD 1 on a log scale in the design period and in 2020–2026. The lower panels show the drawdown from the running peak. Each period is a separate continuous backtest that starts flat.
+**Figure 1. Equity and drawdown of F5, SPY and the two selection comparisons.** The upper panels show the growth of USD 1 on a log scale in the design period and in 2020–2026. The lower panels show the drawdown from the running peak. Each period is a separate continuous backtest that starts flat.
 
 *Source: daily closing values and daily returns of the continuous backtests identified in Tables 4 and 5.*
 
 ### 3.3 The years since 2020
 
-The eight candidate versions of the sector step were defined on 2010–2019 and then run from 2 January 2020 to 3 December 2026 with nothing changed. The team chose F3 among them on 5 December with both periods on the table. The F1 rules that F3 inherits had also been examined over these years in earlier work. We report the seven years as a reference for how a fixed rule behaved in a different market. The size of the return advantage carries less weight as evidence about future performance because we already knew which sectors had led.
+We specified eight ways to allocate sector slots and capital using 2010–2019, then tested them from January 2, 2020 to December 3, 2026. We chose the five-sector rule after seeing both periods. Those later years show how the rule behaved when technology led, but our knowledge of that leadership limits what the result says about future returns.
 
 **Table 5. Reference period, 2 January 2020 to 3 December 2026**
 
 | Strategy | Period return | Annualised return | Sharpe | Max drawdown | Drawdown duration (months) | Worst day | Daily volatility | Average stock exposure |
 |---|---|---|---|---|---|---|---|---|
 | F5 | +173.5% | 15.7% | 0.93 | 19.5% | 17.0 | −4.4% (2020-06-11) | 0.86% | 79.9% |
-| F3 | +261.3% | 20.4% | 1.07 | 20.2% | 16.5 | −4.4% (2020-06-11) | 1.01% | 71.9% |
-| F1 | +212.1% | 17.9% | 0.91 | 22.9% | 18.0 | −4.4% (2020-06-11) | 1.05% | 57.0% |
+| Sector slots | +261.3% | 20.4% | 1.07 | 20.2% | 16.5 | −4.4% (2020-06-11) | 1.01% | 71.9% |
+| Single pool | +212.1% | 17.9% | 0.91 | 22.9% | 18.0 | −4.4% (2020-06-11) | 1.05% | 57.0% |
 | SPY | +152.6% | 14.4% | 0.63 | 33.7% | 23.2 | −10.9% (2020-03-16) | 1.27% | 100% |
 
 *Source: the same projects as Table 4. Each portfolio begins on January 2, 2020 and runs for 1,740 trading days.*
 
-F3 earned 20.4% a year with a Sharpe ratio of 1.07 and a maximum drawdown of 20.2% (Table 5). F1 earned 17.9% with 0.91 and 22.9%, and SPY 14.4% with 0.63 and 33.7%. The volatility cap was far more active than before: the average stock exposure of F3 was 71.9%, against 92.2% in the design period, and that of F1 was 57.0%. The Sharpe differences point the same way as in the design period and are again inside the noise: +0.16 against F1 (95% interval −0.17 to +0.48) and +0.44 against SPY (−0.07 to +0.89).
+F5 earned 15.69% a year, 1.33 percentage points above SPY. With the same stock selections, dollar-volume weights and a cap based on trailing volatility, annual return was 20.45%. F5 actually held more stock on average (79.9% versus 71.9%). Giving less weight to the most heavily traded leaders left less capital exposed to their rally. F5 gave up 4.76 points of annual return for a 0.7-point reduction in maximum drawdown.
 
-F5 earned 15.69% annually, 1.33 points above SPY and 4.76 points below F3. F5 had more equity exposure than F3 on average, 79.9% versus 71.9%. The cost of the blend is visible in what those invested dollars owned. F3 placed more capital in the most heavily traded leaders during their rally. F5’s maximum drawdown improved by just 0.7 points relative to F3 in this period.
+The market-wide pool provides a separate comparison. Holding the stock-weighting and cap rules fixed, reserving sector slots raised annual return from 17.9% to 20.4% and reduced maximum drawdown from 22.9% to 20.2%. The observed Sharpe improvement of 0.16 had a 95% interval from −0.17 to +0.48.
 
 ### 3.4 Year by year
 
-The yearly-return figure in Appendix A covers the two continuous runs. F3 was ahead of SPY in 5 of the 10 design years and in 6 of the 7 years since, and ahead of F1 in 3 of 10 and 6 of 7. The largest leads over SPY came in 2023 and 2024 (+49.3% and +40.6%, against +26.2% and +24.9%), two years of the large technology stocks in which F1 did almost exactly as well. F3 lost money in two years, the same two as SPY: 2018 (−5.6%, SPY −4.6%) and 2022 (−16.9%, SPY −18.2%). It is a long-only stock strategy, and in a year when the market falls it falls too.
+The annual returns in Appendix A show why the choice of stock weights mattered. In 2023 and 2024, F5 gained 33.6% and 36.4%. The same sector selections with dollar-volume weights and the trailing cap gained 49.3% and 40.6%, while SPY gained 26.2% and 24.9%. F5 participated in both rallies, but smaller positions in the technology leaders limited its gains.
 
-F5 lost 4.1% in 2018 and 15.4% in 2022. It gained 33.6% in 2023 and 36.4% in 2024. In those two rally years the blend participated in the gains while trailing the larger positions that F3 held in technology. Figure 4 shows all four annual series on the same dates.
+In the two falling calendar years, F5 lost 4.1% in 2018 and 15.4% in 2022. SPY lost 4.6% and 18.2%. The controls softened both losses while leaving the account exposed to a sustained equity decline.
 
 ## 4. Why it should work
 
@@ -201,21 +201,21 @@ Dollar volume is price times shares traded, which is market value times turnover
 
 - **It defines the candidates.** In every sector the candidates are the most heavily traded stocks. They can be bought and sold at the close in size and at low cost, and they are the stocks investors are watching: individual investors are net buyers of stocks that catch their attention (Barber and Odean, 2008), and stocks with unusually high volume tend to rise over the following month (Gervais, Kaniel and Mingelgrin, 2001).
 - **It sizes the sectors.** A sector's budget is its share of dollar volume, so sectors with a larger share of trading receive a larger initial budget and generally more stock slots. Trades measure activity on both sides of the market. Turnover is higher for many months after high returns (Statman, Thorley and Vorkink, 2006; Griffin, Nardari and Stulz, 2007), so the budget leans towards the sectors that have been rising. It is a slow form of trend following that needs no prediction. Order flow between sectors also carries information that prices have not fully reflected (Beber, Brandt and Kavajecz, 2011).
-- **It sets the attention weight of each stock.** Inside a sector the more heavily traded of the selected stocks receives a larger F3 weight before F5 blends it with HRP, up to the 20% cap. Among high-turnover stocks, last month's return tends to continue, most of all among the largest and most liquid stocks (Medhat and Schmeling, 2022).
+- **It sets the attention weight of each stock.** Inside a sector the more heavily traded of the selected stocks receives a larger attention weight before F5 blends it with HRP, up to the 20% cap. Among high-turnover stocks, last month's return tends to continue, most of all among the largest and most liquid stocks (Medhat and Schmeling, 2022).
 
 **First limit: dollar volume does not tell a good company from a bad one.** Trading volume amplifies mispricing in both directions (Han, Huang, Huang and Zhou, 2022), and liquid, heavily traded stocks earn lower returns on average (Amihud, 2002; Brennan, Chordia and Subrahmanyam, 1998; Lee and Swaminathan, 2000). We do not claim that dollar volume earns a premium by itself. It gives the book its exposure to the current leaders, and a second signal has to say which of them are sound (Section 4.2).
 
-**Second limit: dollar volume does not protect the book in a fall.** It is a 63-day average, so it lags, and a stock that is being sold heavily trades more, not less. During the Nvidia fall of November 2026 its share of the F3 stock book went up from 15.0% to 19.0% between the 2 November and 1 December rebalances. The same holds for a whole sector. In our reference run on 2000–2009 the rule gave technology 76.9% of the sector budget in 2000, and F3 lost more than SPY when the bubble burst (Section 6.1). Protection has to come from the size of the position, which is the volatility cap's job.
+**Second limit: dollar volume does not protect the book in a fall.** It is a 63-day average, so it lags, and a stock that is being sold heavily trades more, not less. During the Nvidia fall of November 2026 its share of the dollar-volume-weighted stock book went up from 15.0% to 19.0% between the 2 November and 1 December rebalances. The same holds for a whole sector. In our reference run on 2000–2009 the rule gave technology 76.9% of the sector budget in 2000, and the sector portfolio lost more than SPY when the bubble burst (Section 6.1). Protection has to come from the size of the position, which is the volatility cap's job.
 
 Figure 2 shows where the budget has gone since 2010; Table 17 in Appendix A gives the numbers.
 
-![Figure 2. The F3 sector budget, February 2010 to December 2026.](templates/sector_study/figures/sector_budget.png)
+![Figure 2. The initial sector budget, February 2010 to December 2026.](figures/sector_budgets.png)
 
-**Figure 2. The F3 sector budget, February 2010 to December 2026.** Each sector's share of the five sectors' 63-day dollar volume on the monthly signal day. The bold line is the share of the three defensive sectors together.
+**Figure 2. The initial sector budget, February 2010 to December 2026.** Each sector's share of the five sectors' 63-day dollar volume on the monthly signal day. The bold line is the share of the three defensive sectors together.
 
 *Source: monthly sector dollar-volume shares recorded by the QuantConnect backtests of 5 December 2026 (project 40439778). Sector labels are today's Morningstar classification applied to all history.*
 
-The budget follows a long trend. Technology and communication services together traded 26.5% of all S&P 500 dollar volume in 2010 and 51.3% in 2026. Inside F3, the three defensive sectors received 41% of the money in 2010–2013, 48% in 2014–2017, 38% in 2018–2021 and 28% in 2022–2026. The strategy went where the trading went, which is what the rule is meant to do.
+The budget follows a long trend. Technology and communication services together traded 26.5% of all S&P 500 dollar volume in 2010 and 51.3% in 2026. Inside the sector portfolio, the three defensive sectors received 41% of the money in 2010–2013, 48% in 2014–2017, 38% in 2018–2021 and 28% in 2022–2026. The strategy went where the trading went, which is what the rule is meant to do.
 
 We checked whether the budget moved toward defensive sectors during a market decline. Across 200 month-end observations, the correlation between SPY’s 63-day return and the change in the defensive share over the same period was +0.02. After the 21 month-ends when SPY had lost more than 5%, the defensive share rose by an average of 0.53 percentage points over the next three months. A shift that small, occurring after the decline, offers little protection.
 
@@ -223,7 +223,7 @@ We checked whether the budget moved toward defensive sectors during a market dec
 
 Novy-Marx (2013) shows that firms with high gross profit relative to assets earn higher subsequent returns, and profitability later became a factor in the five-factor model of Fama and French (2015). Sloan (1996) shows that the cash part of earnings is more persistent than the accrual part, and that firms whose earnings are mostly accruals subsequently underperform. One measure asks how much the business earns on its assets; the other asks whether those earnings arrive as cash. Asness, Frazzini and Pedersen (2019) group both under "quality". The two measures can disagree. A company may report high gross profit per dollar of assets while extending credit to customers and waiting longer to collect cash. Profitability would favour it. A large gap between net income and operating cash flow would temper its accruals rank. Ranking both within a sector also gives a utility a chance to earn a place against businesses with a similar asset base.
 
-The effect to expect is small. Published anomalies lose more than half of their return after publication (McLean and Pontiff, 2016), most fail to replicate once micro-caps are removed (Hou, Xue and Zhang, 2020), and we select among the largest and most liquid stocks, where mispricing should be smallest. We use quality as a screen, not as the main source of return. Table 6 reports the information coefficient of each signal: the rank correlation, each month, between the signal and next month's return across the pool. The 50/25/25 split gives trading activity half the influence, and divides the other half between how profitably a company uses its assets and whether its earnings arrive in cash. The precise split is our judgment. Equal shares for the two accounting measures avoid declaring in advance that one kind of quality is twice as informative as the other. The factor literature motivates the measures. The team chose their weights. In the 2010–2019 test of F1’s pooled universe, equal thirds gave a Sharpe of 0.98 against 0.96 for 50/25/25. The 95% interval for the difference ran from −0.06 to +0.11. A set of weights calculated from the same decade’s signal correlations looked better on those years, but that exercise uses the same returns to set the weights and to judge them.
+The effect to expect is small. Published anomalies lose more than half of their return after publication (McLean and Pontiff, 2016), most fail to replicate once micro-caps are removed (Hou, Xue and Zhang, 2020), and we select among the largest and most liquid stocks, where mispricing should be smallest. We use quality as a screen, not as the main source of return. Table 6 reports the information coefficient of each signal: the rank correlation, each month, between the signal and next month's return across the pool. The 50/25/25 split gives trading activity half the influence, and divides the other half between how profitably a company uses its assets and whether its earnings arrive in cash. The precise split is our judgment. Equal shares for the two accounting measures avoid declaring in advance that one kind of quality is twice as informative as the other. The factor literature motivates the measures. The team chose their weights. In the 2010–2019 test of the pooled portfolio’s pooled universe, equal thirds gave a Sharpe of 0.98 against 0.96 for 50/25/25. The 95% interval for the difference ran from −0.06 to +0.11. A set of weights calculated from the same decade’s signal correlations looked better on those years, but that exercise uses the same returns to set the weights and to judge them.
 
 **Table 6. Average monthly information coefficient in the top-50 pool, 2010–2019** (t-statistic in brackets)
 
@@ -234,24 +234,24 @@ The effect to expect is small. Published anomalies lose more than half of their 
 | Low accruals | +0.035 (+2.18) | +0.030 (+1.32) | +0.040 (+1.74) |
 | Composite score 0.50 / 0.25 / 0.25 | +0.021 | −0.011 | +0.053 |
 
-*Source: read-only measurement job on QuantConnect for the F1 pool, 120 months (project 40431537, 3 December 2026).*
+*Source: read-only measurement job on QuantConnect for the market-wide pool, 120 months (project 40431537, 3 December 2026).*
 
-The two quality signals have a small positive coefficient over the ten years, +0.025 and +0.035. Dollar volume has none on average (+0.005): it was negative in 2010–2014 and positive in 2015–2019. Dollar volume is an exposure whose reward depends on the period, and quality adds a small and steadier tilt. The coefficients were measured in the single pool of F1 and not again inside the sector pools shared by F3 and F5.
+The two quality signals have a small positive coefficient over the ten years, +0.025 and +0.035. Dollar volume has none on average (+0.005): it was negative in 2010–2014 and positive in 2015–2019. Dollar volume is an exposure whose reward depends on the period, and quality adds a small and steadier tilt. The coefficients were measured in the single pool and were not re-estimated inside F5’s sector pools.
 
-The team also tested replacing the five sectors with groups inferred from stock correlations. Those versions earned design-period Sharpe ratios of 0.76–0.84 against 1.07 for F3. A model that learned to rank the next month’s returns reached 0.92 and needed 24 monthly observations before it began making selections. A six-month backtest started from cash could therefore finish without exercising that model. We kept the business and trading measures for selection and used correlations where their economic meaning is clearer, to measure the risk of holding several stocks together.
+The team also tested replacing the five sectors with groups inferred from stock correlations. Those versions earned design-period Sharpe ratios of 0.76–0.84 against 1.07 for the sector portfolio. A model that learned to rank the next month’s returns reached 0.92 and needed 24 monthly observations before it began making selections. A six-month backtest started from cash could therefore finish without exercising that model. We kept the business and trading measures for selection and used correlations where their economic meaning is clearer, to measure the risk of holding several stocks together.
 
 ### 4.3 Why these five sectors
 
-F5 and F3 use the same five of the eleven Morningstar sectors: the two where trading and market leadership have concentrated, balanced by the three that are defensive and pay dividends.
+F5 draws from five of the eleven Morningstar sectors: the two where trading and market leadership have concentrated, balanced by the three that are defensive and pay dividends.
 
 - **Offence: technology and communication services.** These two sectors hold five of the seven large technology companies and a growing share of all trading.
 - **Defence: healthcare, consumer defensive and utilities.** These three are exactly Morningstar's Defensive super sector, which Morningstar describes as the industries with betas below 1 (Morningstar, 2019). They are also the higher-yielding part of the five. On 2 December 2026 the index dividend yields of the State Street sector funds were 2.86% for utilities, 2.42% for consumer staples and 1.45% for health care, against 1.15% for SPY and 0.63% for technology.
 
-Morningstar supplies the defensive group. We chose to pair it with technology and communication services. The accounting screen gives a further reason to draw a boundary. Loans are earning assets for a bank, and a rise in oil prices can lift gross profitability across energy producers. In either case, a high gross-profit-to-assets rank can have a different economic meaning than it does for a software company. These considerations leave several reasonable sector lists. We compared the five-sector and eleven-sector versions with post-2020 results already visible. Sector-neutral construction should not be expected to raise the Sharpe ratio of a long-only portfolio (Ehsani, Harvey and Li, 2023), and holding a few chosen industries is not a flaw in itself (Kacperczyk, Sialm and Zheng, 2005). Table 7 shows what the choice changes against F1 and against the index.
+Morningstar supplies the defensive group. We chose to pair it with technology and communication services. The accounting screen gives a further reason to draw a boundary. Loans are earning assets for a bank, and a rise in oil prices can lift gross profitability across energy producers. In either case, a high gross-profit-to-assets rank can have a different economic meaning than it does for a software company. These considerations leave several reasonable sector lists. We compared the five-sector and eleven-sector versions with post-2020 results already visible. Sector-neutral construction should not be expected to raise the Sharpe ratio of a long-only portfolio (Ehsani, Harvey and Li, 2023), and holding a few chosen industries is not a flaw in itself (Kacperczyk, Sialm and Zheng, 2005). Table 7 shows what the choice changes against the pooled portfolio and against the index.
 
-**Table 7. Sector weights of SPY, F1 and F3** (share of the stock book at the monthly rebalance, averages)
+**Table 7. Sector weights of SPY, the pooled and sector portfolios** (share of the stock book at the monthly rebalance, averages)
 
-| Sector | Morningstar super sector | Share of S&P 500 dollar volume, 2010–2019 | SPY weight, 2010–2019 | F1, 2010–2019 | F3, 2010–2019 | F1, 2020–2026 | F3, 2020–2026 |
+| Sector | Morningstar super sector | Share of S&P 500 dollar volume, 2010–2019 | SPY weight, 2010–2019 | Single pool, 2010–2019 | Sector slots, 2010–2019 | Single pool, 2020–2026 | Sector slots, 2020–2026 |
 |---|---|---|---|---|---|---|---|
 | Technology | Sensitive | 19.4% | 16.5% | 40.3% | 39.0% | 54.1% | 54.0% |
 | Communication services | Sensitive | 8.5% | 8.2% | 18.4% | 17.2% | 12.3% | 16.4% |
@@ -268,9 +268,9 @@ Morningstar supplies the defensive group. We chose to pair it with technology an
 
 *Source: monthly target holdings of the QuantConnect backtests of 5 December 2026 (project 40439778); dollar-volume shares and SPY weights from the engine's monthly record of 3 December 2026.*
 
-F1 and F3 hold almost the same amount of technology and communication services: 58.7% against 56.2% of the book in 2010–2019. The difference is in the rest. F1 put 36.4% of its book into sectors outside the five, mostly into a few very large stocks such as Amazon (9.7% on average) and Bank of America (7.6%), and held 4.9% in the three defensive sectors. F3 holds 43.8% there.
+The pooled portfolio and the sector portfolio hold almost the same amount of technology and communication services: 58.7% against 56.2% of the book in 2010–2019. The difference is in the rest. The pooled portfolio put 36.4% of its book into sectors outside the five, mostly into a few very large stocks such as Amazon (9.7% on average) and Bank of America (7.6%), and held 4.9% in the three defensive sectors. The sector portfolio holds 43.8% there.
 
-F5 starts with the same sector budgets as F3. Across the design-period rebalances, technology’s final stock weight averaged 29.7% and healthcare’s 26.2%, against F3’s 39.0% and 24.1%. In the post-2020 period F5 averaged 39.8% in technology and 25.1% in healthcare. Technology remained the largest use of capital despite the reduction. Across the recorded 2010–2019 holding intervals, it contributed roughly 54 percentage points of arithmetic stock-book return. Consumer defensive and utilities together contributed about 36 points. These contributions use opening weights and exclude the cap, bills, fees and compounding.
+F5 uses the sector budgets to allocate places before adjusting individual stock weights. Across the design-period rebalances, technology’s final stock weight averaged 29.7% and healthcare’s 26.2%, against 39.0% and 24.1% under dollar-volume weighting. In the post-2020 period F5 averaged 39.8% in technology and 25.1% in healthcare. Technology remained the largest use of capital despite the reduction. Across the recorded 2010–2019 holding intervals, it contributed roughly 54 percentage points of arithmetic stock-book return. Consumer defensive and utilities together contributed about 36 points. These contributions use opening weights and exclude the cap, bills, fees and compounding.
 
 ### 4.4 How much room should stock selection have?
 
@@ -282,9 +282,9 @@ Table 8 holds the number of stocks and the sizing rule fixed so we can compare t
 
 | Period | Sector universe | Seven large technology stocks (% of stock book) | Annual return | Annual excess over SPY (pp) |
 |---|---|---:|---:|---:|
-| 2010–2019 | Five (F3) | 40.3% | 14.37% | +0.91 |
+| 2010–2019 | Five | 40.3% | 14.37% | +0.91 |
 | 2010–2019 | Eleven | 36.8% | 13.59% | +0.13 |
-| 2020–2026 | Five (F3) | 52.9% | 20.45% | +6.08 |
+| 2020–2026 | Five | 52.9% | 20.45% | +6.08 |
 | 2020–2026 | Eleven | 53.2% | 11.63% | −2.74 |
 
 The reference-period rows show why counting large technology stocks gives an incomplete picture of concentration. The two portfolios averaged almost the same weight in those seven companies, yet their annual returns differed by 8.82 percentage points. With fifteen slots, the sector rule also determines who can compete for the *rest* of the book. Table 18 shows where the eleven-sector alternative departed from SPY in the design period. Its sector gap was just 9.4%, alongside an 81.8% gap at the level of individual stocks. It resembled SPY in its industry mix while still carrying substantial company-specific risk. These are averages across months, so they do not identify which holdings earned the return difference.
@@ -293,7 +293,7 @@ Expanding from 15 names to 20 spreads the stock-specific risk further, while giv
 
 ### 4.5 How different the portfolios are from the index
 
-A strategy that selects inside every sector and weights the sectors like the market would be close to an index fund with extra costs. F3 is far from the index by every measure (Table 18, Appendix A). Its sector gap, half the sum of the absolute differences between its sector weights and SPY's, is 47.8% in 2010–2019 and 39.7% in 2020–2026, about five and four times that of the eleven-sector version (9.4% and 10.3%). Its beta to SPY is 0.75 and 0.62, and its tracking error is 7.6% and 12.5% a year. F3 is as far from the index as F1 was, in a different direction: F1's distance came from a few very large stocks, and F3's comes from holding five sectors and none of the other six.
+A strategy that selects inside every sector and weights the sectors like the market would be close to an index fund with extra costs. The sector portfolio is far from the index by every measure (Table 18, Appendix A). Its sector gap, half the sum of the absolute differences between its sector weights and SPY's, is 47.8% in 2010–2019 and 39.7% in 2020–2026, about five and four times that of the eleven-sector version (9.4% and 10.3%). Its beta to SPY is 0.75 and 0.62, and its tracking error is 7.6% and 12.5% a year. The sector portfolio is as far from the index as the pooled portfolio was, in a different direction: the pooled portfolio's distance came from a few very large stocks, and the sector portfolio's comes from holding five sectors and none of the other six.
 
 F5’s beta to SPY was 0.69 in the design period and 0.57 in the later reference run. Its annualized tracking error, the standard deviation of daily returns relative to SPY scaled to a year, was 7.0% and 11.6%. Risk weighting reduced the size of common bets and still left a portfolio with material exposure to a different mix of companies than SPY.
 
@@ -305,27 +305,27 @@ F5’s beta to SPY was 0.69 in the design period and 0.57 in the later reference
 
 Volatility clusters, so recent volatility says something about volatility in the coming days (Engle, 1982; French, Schwert and Stambaugh, 1987), and scaling a position by its recent volatility is a standard way to use this (Barroso and Santa-Clara, 2015; Moreira and Muir, 2017; Harvey et al., 2018). Later studies find that the gain in Sharpe ratio is not reliable out of sample (Cederburg, O'Doherty, Wang and Yan, 2020; Liu, Tang and Zhou, 2019). We do not use the cap to raise the Sharpe ratio. We use it to bound the risk of a concentrated book.
 
-Table 9 uses the continuous F3 and F5 backtests. The two F3 episodes had the same average equity exposure, 48.9%, and very different losses relative to SPY. F5 provides a further comparison on the same dates.
+F5 lost 14.4% through the COVID selloff and 15.4% over calendar 2022. The sector comparison averaged exactly 48.9% in equities in both episodes. Holding that average constant helps explain why the timing of exposure mattered.
 
-**Table 9. Equity exposure and losses in the continuous F5 and F3 runs**
+**Table 9. Equity exposure and losses in the continuous backtests with F5 sizing and dollar-volume sizing**
 
 | Continuous-run episode | Strategy return | SPY return | Average equity exposure | Starting exposure | Lowest exposure |
 |---|---:|---:|---:|---:|---:|
 | F5 · Feb 19–Mar 23, 2020 | −14.4% | −33.4% | 54.0% | 100.0% | 19.6% |
-| F3 · Feb 19–Mar 23, 2020 | −14.3% | −33.4% | 48.9% | 98.7% | 24.0% |
+| Sector slots · Feb 19–Mar 23, 2020 | −14.3% | −33.4% | 48.9% | 98.7% | 24.0% |
 | F5 · calendar 2022 | −15.4% | −18.2% | 59.0% | 77.5% | 45.9% |
-| F3 · calendar 2022 | −16.9% | −18.2% | 48.9% | 61.8% | 31.9% |
+| Sector slots · calendar 2022 | −16.9% | −18.2% | 48.9% | 61.8% | 31.9% |
 
 The COVID row covers the February 19–March 23 selloff within the longer course stress window. Exposure is the share of account equity held in stocks at the close.
 
 ![Figure 3. Portfolio returns and stock exposure through the COVID crash and the 2022 decline.](figures/f5_two_selloffs.png)
 
-**Figure 3. Portfolio returns and stock exposure through the COVID crash and the 2022 decline.** The top panels follow F5, F3 and SPY from the close before each episode. The bottom panels show the share invested in stocks for each strategy. The shaded band marks the COVID selloff in Table 9. Extending the left panels through June shows how long each strategy took to reinvest after prices turned. Both columns use the same vertical scales.
+**Figure 3. Portfolio returns and stock exposure through the COVID crash and the 2022 decline.** The top panels follow F5, the sector portfolio and SPY from the close before each episode. The bottom panels show the share invested in stocks for each strategy. The shaded band marks the COVID selloff in Table 9. Extending the left panels through June shows how long each strategy took to reinvest after prices turned. Both columns use the same vertical scales.
 
-*Source: daily returns and closing stock exposures from the continuous F5 and F3 runs in Table 5, with SPY on the same dates.*
+*Source: daily returns and closing stock exposures from the continuous backtests with F5 sizing and dollar-volume sizing in Table 5, with SPY on the same dates.*
 
-- **The Covid crash, February and March 2020.** SPY lost 33.4% in 24 trading days; F3 lost 14.3% and F1 13.2%. F3 entered the episode with 98.7% in stocks and was at 24.0% by 20 March. The same episode shows the cost, because the cap is slow in both directions. The lowest exposure of the year, 15.2%, came on 1 April, after the market had turned, and from the close of 23 March to the close of 30 June SPY gained 38.9% and F3 8.8%.
-- **The bear market of 2022.** SPY lost 18.2% over the year; F3 lost 16.9% with an average stock exposure of 48.9%, and F1 lost 19.4%. This is the case the cap handles least well. The cap still reacted to swings, but there was no single break like March 2020. For example, F3 had an average of 53.4% in stocks during September 2022. It lost 6.0% that month as SPY lost 9.2%. In October SPY rose 8.1%, but F3 gained only 2.7% with roughly the same average exposure. A succession of such months can leave the account underwater for a long time. The rule responds to the size of recent daily moves and has no signal for the direction of the next one.
+- **The Covid crash, February and March 2020.** SPY lost 33.4% in 24 trading days; the sector portfolio lost 14.3% and the pooled portfolio 13.2%. The sector portfolio entered the episode with 98.7% in stocks and was at 24.0% by 20 March. The same episode shows the cost, because the cap is slow in both directions. The lowest exposure of the year, 15.2%, came on 1 April, after the market had turned, and from the close of 23 March to the close of 30 June SPY gained 38.9% and the sector portfolio 8.8%.
+- **The bear market of 2022.** SPY lost 18.2% over the year; the sector portfolio lost 16.9% with an average stock exposure of 48.9%, and the pooled portfolio lost 19.4%. This is the case the cap handles least well. The cap still reacted to swings, but there was no single break like March 2020. For example, the sector portfolio had an average of 53.4% in stocks during September 2022. It lost 6.0% that month as SPY lost 9.2%. In October SPY rose 8.1%, but the sector portfolio gained only 2.7% with roughly the same average exposure. A succession of such months can leave the account underwater for a long time. The rule responds to the size of recent daily moves and has no signal for the direction of the next one.
 
 **Why F5 kept measured volatility as a safeguard.** In the separate COVID course run, a version using only the HAR forecast suffered a 26.8% drawdown. On March 20, measured volatility in the final portfolio was 83% while HAR forecast only 9%. Using the higher figure held F5 near 20% in stocks. By April 1 the stock position was 16%, and it returned to about 95% on June 3. From the March 23 close to the end of July F5 gained 10.9% against 47.1% for SPY. The rule improved crash protection and made the team wait through the early recovery. The team added the safeguard after observing the forecast-only COVID loss.
 
@@ -335,37 +335,35 @@ The COVID row covers the February 19–March 23 selloff within the longer course
 
 ### 5.2 How the portfolios behaved in calm and volatile markets
 
-The cap also decides in which kind of rising market F3 does well. Table 10 groups the 17 calendar years by what the market did. Next to F3 it shows an estimate of what F3's own stock book earned before the cap, that is, the same book held at 100% all year. The estimate is backed out of the daily returns of the backtest and the stock exposure at the previous close. It is not a separate backtest, and every figure that rests on it is marked "estimated".
+How much did moving into bills cost in a rally? Table 10 compares the sector portfolio under its trailing-volatility cap with an estimate of the same holdings at full exposure. We infer the fully invested return from the daily account return and the prior close’s stock exposure. The estimate isolates the effect of moving money between stocks and bills.
 
 **Table 10. The volatility cap in calm and volatile years** (calendar years 2010–2026; simple averages over the years of each group)
 
-| Kind of year | Years | Average stock exposure | F3, average yearly return | Same book, always fully invested (estimated) | F3 minus fully invested (pp) | SPY | F3 minus SPY (pp) | Years F3 above SPY |
+| Kind of year | Years | Average stock exposure | Sector slots, average yearly return | Same book, always fully invested (estimated) | Capped minus full exposure (pp) | SPY | Sector slots minus SPY (pp) | Years above SPY |
 |---|---|---|---|---|---|---|---|---|
 | SPY rose, SPY volatility below 15% | 9: 2012, 2013, 2014, 2016, 2017, 2019, 2021, 2023, 2024 | 92.0% | +28.1% | +33.7% | −5.6 | +22.9% | +5.2 | 6 of 9 |
 | SPY rose, SPY volatility 15% or more | 6: 2010, 2011, 2015, 2020, 2025, 2026 | 78.0% | +12.1% | +18.1% | −6.0 | +10.6% | +1.5 | 4 of 6 |
 | SPY fell | 2: 2018, 2022 | 64.5% | −11.3% | −19.7% | +8.5 | −11.4% | +0.1 | 1 of 2 |
 
-*Source: daily returns and daily stock exposure of the F3 backtests on QuantConnect (project 40439778, run 5 December 2026). A year is calm when the annualised volatility of SPY's daily returns in that year is below 15%, the target of the cap. Estimated daily return of the stock book = (F3 return − (1 − stock exposure at the previous close) × BIL return) ÷ stock exposure at the previous close.*
+*Source: daily returns and daily stock exposure of the dollar-volume-weighted sector backtests on QuantConnect (project 40439778, run 5 December 2026). A year is calm when the annualised volatility of SPY's daily returns in that year is below 15%, the target of the cap. Estimated daily return of the stock book = (the sector portfolio return − (1 − stock exposure at the previous close) × BIL return) ÷ stock exposure at the previous close.*
 
-- **A steadily rising market is where F3 is strongest.** In the nine years in which SPY rose with volatility below 15%, the average stock exposure was 92.0%. F3 earned 28.1% a year on average against 22.9% for SPY and was ahead in six of the nine years.
-- **A volatile rising market is not its strength.** In the six years in which SPY rose with volatility of 15% or more, the cap held the average exposure at 78.0%. The book rose by an estimated 18.1% a year and F3 collected 12.1%, against 10.6% for SPY.
-- **In a falling market the cap works for F3.** In the two falling years the average exposure was 64.5%. The book lost an estimated 19.7% a year and F3 lost 11.3%, about the same as SPY (11.4%).
+- **Calm rallies.** In the nine rising years when SPY volatility stayed below 15%, the comparison portfolio averaged 92.0% in equities and returned 28.1% a year, against 22.9% for SPY.
+- **Volatile rallies.** In the six rising years with SPY volatility of at least 15%, average exposure fell to 78.0%. The account gained 12.1% a year against an estimated 18.1% at full exposure.
+- **Falling markets.** Across the two falling years, the cap held average exposure to 64.5% and reduced the average loss from an estimated 19.7% fully invested to 11.3%. SPY lost 11.4% on average.
 
-We regard this profile as correct. High volatility is high risk, and holding less when risk is high is what the rule is for. The price is that F3 does not collect a volatile rally in full. Over the whole design period the cap gave up about one point of return a year (14.4% against an estimated 15.5% for the book held in full) and held the maximum drawdown at 17.1% where the book alone would have lost an estimated 25.9%. Since 2020 it has given up about six points a year (20.4% against 26.4%), with a drawdown of 20.2% against an estimated 35.7%.
+The sector comparison quantifies the cost of waiting for volatility to fall. In the design period the cap reduced annual return from an estimated 15.5% at full exposure to 14.4%, while reducing maximum drawdown from an estimated 25.9% to 17.1%. In the later period the gap in annual return grew to about six percentage points (Table 19).
 
-The cap has worked much harder since 2020. F3 was fully invested, with an exposure of 95% or more, on 69.3% of trading days in 2010–2019 and on 24.4% in 2020–2026. The market was more volatile in the second period, and the book more so: its estimated volatility went from 15.1% to 27.2%, as technology and communication services grew from 56.2% of the book to 70.5%. This is not underperformance against the index: F3 finished ahead of SPY in six of the seven years since 2020. What the cap gives up is part of the rise of F3's own book. In 2023 the book rose by an estimated 66.3% and F3 by 49.3%. Appendix A.4 gives the estimates and shows the measured volatility, exposure and account value through the 2020 recovery.
-
-In short, F3 should be expected to do best in a market that rises without much volatility, to trail its own book in a volatile rally, and to lose less than its own book in a fall.
+The cap has worked much harder since 2020. The sector portfolio was fully invested, with an exposure of 95% or more, on 69.3% of trading days in 2010–2019 and on 24.4% in 2020–2026. The market was more volatile in the second period, and the book more so: its estimated volatility went from 15.1% to 27.2%, as technology and communication services grew from 56.2% of the book to 70.5%. This is not underperformance against the index: the sector portfolio finished ahead of SPY in six of the seven years since 2020. What the cap gives up is part of the rise of the sector portfolio's own book. In 2023 the book rose by an estimated 66.3% and the sector portfolio by 49.3%. Appendix A.4 gives the estimates and shows the measured volatility, exposure and account value through the 2020 recovery.
 
 Applying the same calendar-year grouping to F5 gives average returns of +24.3%, +9.4%, −9.8% in calm rising, volatile rising and falling years, respectively. The sample contains only two falling years. These are arithmetic averages across the years in each group, including partial 2026, and the grouping uses volatility known at year end. It describes the outcome after the fact.
 
 ### 5.3 Concentration
 
-F3 is a concentrated book by design. Table 11 measures the concentration against F1.
+F5 reserves sector slots because ranking every company in one pool can leave little room for defensive holdings. Table 11 isolates that choice by keeping dollar-volume weighting in both portfolios. The comparison after the table tests how much more diversification F5 gains by changing the weights.
 
-**Table 11. Concentration of the stock book: F3 against F1** (shares of the stock book at the monthly rebalance, averages over months)
+**Table 11. Concentration of the stock book: the sector portfolio against the pooled portfolio** (shares of the stock book at the monthly rebalance, averages over months)
 
-| Measure | F3, 2010–2019 | F1, 2010–2019 | F3, 2020–2026 | F1, 2020–2026 |
+| Measure | Sector slots, 2010–2019 | Single pool, 2010–2019 | Sector slots, 2020–2026 | Single pool, 2020–2026 |
 |---|---|---|---|---|
 | Sectors held (average) | 5.0 | 6.6 | 5.0 | 5.3 |
 | Technology sector | 39.0% | 40.3% | 54.0% | 54.1% |
@@ -381,11 +379,11 @@ F3 is a concentrated book by design. Table 11 measures the concentration against
 
 *Source: monthly target holdings and daily stock exposure of the QuantConnect backtests of 5 December 2026 (project 40439778). Seven large technology stocks: Apple, Microsoft, Nvidia, Alphabet, Meta, Amazon and Tesla. Effective number of stocks = 1 ÷ the sum of squared weights.*
 
-- **The seven large technology stocks.** They made up 40.3% of the F3 stock book in 2010–2019 and 52.9% in 2020–2026, against 51.7% and 75.6% for F1 and 10.3% and 27.6% for SPY. F3 cannot hold Amazon or Tesla, which Morningstar classifies as consumer cyclical. As a share of the account, after the cap, the seven stocks were 37.2% and 37.5%.
-- **Single names.** The largest position averaged 17.9% and 18.4% of the stock book. A position stood at the 20% cap in 62 of 120 months and in 42 of 84, against 84 of 120 and 76 of 84 for F1.
-- **Breadth.** The effective number of stocks is 11.2 and 10.1, against 10.5 and 8.6 for F1, and the five largest positions hold 53.0% and 59.4% of the book.
+- **The seven large technology stocks.** They made up 40.3% of the dollar-volume-weighted stock book in 2010–2019 and 52.9% in 2020–2026, against 51.7% and 75.6% for the pooled portfolio and 10.3% and 27.6% for SPY. The sector portfolio cannot hold Amazon or Tesla, which Morningstar classifies as consumer cyclical. As a share of the account, after the cap, the seven stocks were 37.2% and 37.5%.
+- **Single names.** The largest position averaged 17.9% and 18.4% of the stock book. A position stood at the 20% cap in 62 of 120 months and in 42 of 84, against 84 of 120 and 76 of 84 for the pooled portfolio.
+- **Breadth.** The effective number of stocks is 11.2 and 10.1, against 10.5 and 8.6 for the pooled portfolio, and the five largest positions hold 53.0% and 59.4% of the book.
 
-The sector step reduced the concentration it was meant to reduce: less in the seven largest stocks, and money in three defensive sectors that F1 hardly held. It did not make F3 a diversified portfolio. About half of the book is in five stocks, and since 2020 more than half has been in one sector. That concentration is the source of the return and of the risk, and it is the reason the position is sized by the volatility cap.
+Reserving sector places reduced the weight of the seven large technology stocks and raised allocations to defensive companies. Yet five positions still accounted for about half of stock capital under dollar-volume sizing. That remaining concentration motivated the second part of F5’s monthly decision: how much capital to give companies whose returns move together.
 
 **How much diversification did F5 add?** On the same 204 monthly selections, the average largest stock weight fell from 18.1% with attention weights to 13.6% with the blend. The estimated number of independent bets, the squared ratio of weighted individual-stock volatility to the volatility of the portfolio, rose from 2.47 to 2.96. Table 11’s effective stock count measures concentration of dollars. The independent-bet measure also counts shared price movement. In the 24 months classified as panics, the largest common return component explained 48% of the variation across the 100 most-traded stocks, against 32% in calm months. The diagnostic uses a price below SPY’s 200-day average and annualized 21-day volatility above 15% at the monthly observation. It helps explain why F5 still needs a control on the whole book.
 
@@ -394,83 +392,83 @@ The sector step reduced the concentration it was meant to reduce: less in the se
 | Period | Portfolio | Annual return | Sharpe | Max drawdown | Daily volatility | 1-day 95% VaR |
 |---|---|---:|---:|---:|---:|---:|
 | 2010–2019 | F5 | 13.44% | 1.12 | 13.6% | 0.72% | 1.16% |
-| 2010–2019 | F3 | 14.37% | 1.07 | 17.1% | 0.81% | 1.31% |
+| 2010–2019 | Sector slots | 14.37% | 1.07 | 17.1% | 0.81% | 1.31% |
 | 2010–2019 | SPY | 13.46% | 0.90 | 19.3% | 0.93% | 1.54% |
 | 2020–2026 | F5 | 15.69% | 0.93 | 19.5% | 0.86% | 1.31% |
-| 2020–2026 | F3 | 20.45% | 1.07 | 20.2% | 1.01% | 1.60% |
+| 2020–2026 | Sector slots | 20.45% | 1.07 | 20.2% | 1.01% | 1.60% |
 | 2020–2026 | SPY | 14.36% | 0.63 | 33.7% | 1.27% | 1.77% |
 
 Annual returns compound daily account values on a 252-session basis. Sharpe uses daily returns in excess of the Treasury-bill ETF BIL. Historical value at risk (VaR) is the daily loss exceeded on 5% of sessions. Table 12 uses the same daily returns as the design-period and reference-period backtests in Tables 4 and 5. The reference period runs from January 2, 2020 to December 3, 2026.
 
-An investor in the design-period backtest saw a daily loss worse than 1.31% about once in twenty sessions, compared with a 1.54% threshold for SPY. Either portfolio could still lose considerably more on an individual day. In the reference period, for example, F3’s 95% threshold was 1.60% and its worst day was a 4.4% loss. Smaller daily swings and a smaller peak-to-trough loss are the two ways the control helped in this sample.
+In the design period, F5 lost more than 1.16% on roughly one trading day in twenty. The corresponding threshold was 1.31% with the same sector selections weighted by dollar volume and 1.54% for SPY. After 2020, the three thresholds rose to 1.31%, 1.60% and 1.77%. These are historical frequencies. For example, the sector comparison’s worst day in the later period was a 4.4% loss.
 
-F5’s corresponding 95% daily loss thresholds were 1.16% and 1.31%. On the worst 5% of design-period days F5 lost 1.70% on average, against 1.90% for F3 and 2.31% for SPY. F5 had average equity exposure of 93.3% to F3’s 92.2% in the design decade. The lower risk cannot be explained by a larger average cash allocation.
+On the worst 5% of design-period days, F5 lost 1.70% on average, against 1.90% with dollar-volume weights and the trailing cap, and 2.31% for SPY. F5 averaged 93.3% in stocks, slightly more than the sector comparison’s 92.2%. Holding extra cash therefore cannot explain its smaller daily losses.
 
-Time spent waiting to recover is a different risk. In the design period (Table 4), F3’s longest drawdown lasted 13.5 months against 9.1 months for SPY, despite its shallower maximum loss. Once the cap has moved money to bills, a gain on the remaining stocks repairs less of the account. For an investor who needs to withdraw money before the portfolio regains its high, a shallower drawdown can still be a long one.
+Recovery time measures a different risk. F5’s longest design-period drawdown lasted 8.2 months, against 13.5 months with dollar-volume weights and the trailing cap, and 9.1 months for SPY (Table 4). After selling stocks, the account earns the rebound on fewer shares. Someone withdrawing money before the account recovers experiences that delay even if the initial loss was relatively shallow.
 
 ## 6. Credit spreads and the earlier bear market
 
-**Why F2 used credit spreads.** When corporate borrowing becomes expensive relative to Treasuries, riskier assets can remain under pressure. F2 halved stock exposure for the next month when the Baa corporate yield less the 10-year Treasury yield exceeded its own one-year average at month end. Spreads can stay elevated into a recovery, making re-entry costly. Applied to F3, the switch reduced the loss in the late-2018 drawdown from 17.1% to 12.1%. It was still on for eight months of 2019, when F3 recovered 33.7% over the year and the version with the switch earned 27.0%. That trade-off explains why we retained the volatility control alone in F3. We had already studied the spread rule on historical data, including the earlier bear markets, so all the switch comparisons are retrospective.
+**Would a credit-spread switch help?** When corporate borrowing becomes expensive relative to Treasuries, equity prices can remain under pressure. We tested halving the following month’s stock exposure when the Baa corporate yield less the 10-year Treasury yield exceeded its one-year average at month end. On the sector portfolio, the switch reduced the late-2018 loss from 17.1% to 12.1%. But spreads stayed elevated for eight months of 2019. The switched portfolio gained 27.0% that year versus 33.7% without the switch. Selling during credit stress helped on the way down and delayed reinvestment on the way up. F5 therefore uses volatility to manage exposure. The credit-spread tests are retrospective.
 
 ### 6.1 Two prolonged declines and the tested hedges
 
-The 2000–2009 decade contains two prolonged bear markets, the dot-com decline and the global financial crisis. We ran F3, F1 and both versions with the credit-spread switch over that decade with their rules unchanged. The team used this decade as a historical reference when it tested the original F3 sector rule. Before 2010 the platform has no S&P 500 constituent list, so the universe is the 500 most traded stocks each day among those priced above $5 with fundamental data. The different stock universe limits comparison with the post-2010 backtests.
+The 2000–2009 decade contains two prolonged bear markets, the dot-com decline and the global financial crisis. We ran the sector portfolio, the pooled portfolio and both versions with the credit-spread switch over that decade with their rules unchanged. The team used this decade as a historical reference when it tested the original the five-sector rule. Before 2010 the platform has no S&P 500 constituent list, so the universe is the 500 most traded stocks each day among those priced above $5 with fundamental data. The different stock universe limits comparison with the post-2010 backtests.
 
 **Table 13. The longer-horizon comparison before the credit-spread overlay**
 
 | Portfolio | Annual return, 2000–09 | Sharpe | Max drawdown | Dot-com decline | 2007–09 decline |
 |---|---:|---:|---:|---:|---:|
 | F5 | 1.06% | 0.11 | 39.9% | −31.8% | −20.1% |
-| F3 | 0.85% | 0.10 | 48.5% | −41.4% | −19.1% |
-| F1 | 0.25% | 0.06 | 51.3% | −44.3% | −15.3% |
+| Sector slots | 0.85% | 0.10 | 48.5% | −41.4% | −19.1% |
+| Single pool | 0.25% | 0.06 | 51.3% | −44.3% | −15.3% |
 | SPY | −1.01% | 0.04 | 55.2% | −32.9% | −46.0% |
 
 Table 13 uses the 2,515 trading days in the 2000–2009 QuantConnect run. The last two columns are period returns from March 2000 through October 2002 and October 2007 through March 2009.
 
-- **When the technology bubble burst, F3 fell more than the index.** From 1 March 2000 to 31 October 2002 SPY lost 32.9% and F3 lost 41.4%, although the volatility cap held its average stock exposure at 40% in 2000 and 38% in 2001. The reason is the sector budget. Technology had 76.9% of the five sectors' dollar volume in 2000 and 70.1% in 2001, and it received 11 of the 15 names in 2000. A budget that follows the trading follows a bubble, on the way up and on the way down. F1, which has no sector step, lost 44.3%.
+- **When the technology bubble burst, the sector portfolio fell more than the index.** From 1 March 2000 to 31 October 2002 SPY lost 32.9% and the sector portfolio lost 41.4%, although the volatility cap held its average stock exposure at 40% in 2000 and 38% in 2001. The reason is the sector budget. Technology had 76.9% of the five sectors' dollar volume in 2000 and 70.1% in 2001, and it received 11 of the 15 names in 2000. A budget that follows the trading follows a bubble, on the way up and on the way down. The pooled portfolio, which has no sector step, lost 44.3%.
 
-- **The 2007–2009 decline tested a different exposure.** F3 had no direct allocation to financial services, and technology’s share of the five-sector budget averaged 49.4% in 2008, well below its share during the dot-com bubble. From October 2007 through March 2009 F3 held an average of 56.6% of the account in stocks and lost 19.1% as SPY lost 46.0%. Both the choice of industries and the money in bills affected the outcome. The comparison with SPY cannot tell us how much protection came from each.
+- **The 2007–2009 decline tested a different exposure.** The sector portfolio had no direct allocation to financial services, and technology’s share of the five-sector budget averaged 49.4% in 2008, well below its share during the dot-com bubble. From October 2007 through March 2009 the sector portfolio held an average of 56.6% of the account in stocks and lost 19.1% as SPY lost 46.0%. Both the choice of industries and the money in bills affected the outcome. The comparison with SPY cannot tell us how much protection came from each.
 
-What the two declines reveal is that the size of the cash reserve alone tells us little about the size of the loss. F3 carried *less* stock through the dot-com decline, 41.1% on average, than it did through the financial crisis, yet it lost more than twice as much. In the first episode the market sold off the industry to which F3 had assigned most of its slots. That is the vulnerability a longer test exposes.
+What the two declines reveal is that the size of the cash reserve alone tells us little about the size of the loss. The sector portfolio carried *less* stock through the dot-com decline, 41.1% on average, than it did through the financial crisis, yet it lost more than twice as much. In the first episode the market sold off the industry to which the sector portfolio had assigned most of its slots. That is the vulnerability a longer test exposes.
 
-F5 lost 31.8% through the same dot-com months, while SPY lost 32.9%. Giving smaller weights to correlated leaders reduced the damage compared with F3’s 41.4% loss, yet a third of the account was still at risk in a prolonged technology reversal. In October 2007–March 2009 the ordering changed. F5 lost 20.1% against F3’s 19.1%. F5’s smaller decade-wide drawdown did not translate into a smaller loss during every decline.
+F5 lost 31.8% through the same dot-com months, while SPY lost 32.9%. Giving smaller weights to correlated leaders reduced the damage compared with the sector portfolio’s 41.4% loss, yet a third of the account was still at risk in a prolonged technology reversal. In October 2007–March 2009 the ordering changed. F5 lost 20.1% against the sector portfolio’s 19.1%. F5’s smaller decade-wide drawdown did not translate into a smaller loss during every decline.
 
-In reconstructing the earlier universe, 27 to 30 of the 500 stocks per year lacked a sector label and could not enter F3. Before BIL’s listing in May 2007, residual cash earned no interest and Sharpe used a zero cash rate. These conventions apply to the historical comparison. The team later examined these years when assessing the F5 sizing and hedge alternatives.
+In reconstructing the earlier universe, 27 to 30 of the 500 stocks per year lacked a sector label and could not enter the sector portfolio. Before BIL’s listing in May 2007, residual cash earned no interest and Sharpe used a zero cash rate. These conventions apply to the historical comparison. The team later examined these years when assessing the F5 sizing and hedge alternatives.
 
-**Could a short hedge distinguish a panic from a bust?** We tested shorting ten heavily traded companies with weak profitability and accruals ranks. A weak business can become overpriced, but its shares can rally sharply when a rush to sell reverses. B3 maintained a 30% short against the long book. B4 hedged market exposure when SPY was below its 200-day average and 21-day annualized volatility exceeded 15%. G2 also required a majority of the 100 most-traded names to have reported lower trailing earnings than a year earlier. G2 varied sizing with earnings support and used the trailing-volatility cap, so its return reflects the entire variant. The short-basket tests assumed a 0.5% annual borrowing cost.
+**Could a short hedge distinguish a panic from a bust?** We tested shorting ten heavily traded companies with weak profitability and accruals ranks. A weak business can become overpriced, but its shares can rally sharply when a rush to sell reverses. The always-on hedge maintained a 30% short against the long book. A price trigger opened the short when SPY was below its 200-day average and 21-day annualized volatility exceeded 15%. The earnings-confirmed hedge also required a majority of the 100 most-traded names to have reported lower trailing earnings than a year earlier. The earnings-confirmed hedge varied sizing with earnings support and used the trailing-volatility cap, so its return reflects the entire variant. The short-basket tests assumed a 0.5% annual borrowing cost.
 
 **Table 13a. Hedge timing in two bear markets and the design decade**
 
 | Portfolio | When short exposure is allowed | 2002 return | 2008 return | 2010–2019 Sharpe |
 |---|---|---:|---:|---:|
 | F5 | Long only | −14.8% | −19.5% | 1.12 |
-| F3 | Long only | −15.8% | −22.8% | 1.07 |
-| B3 | Always, at 30% of the long book | −14.2% | −23.2% | 1.06 |
-| B4 | During price panics, sized to offset market exposure | −1.9% | +4.5% | 0.87 |
-| G2 | During price panics with broadly falling reported earnings | +3.2% | −22.8% | 1.08 |
+| Sector slots | Long only | −15.8% | −22.8% | 1.07 |
+| Always on | Always, at 30% of the long book | −14.2% | −23.2% | 1.06 |
+| Price trigger | During price panics, sized to offset market exposure | −1.9% | +4.5% | 0.87 |
+| Price and earnings | During price panics with broadly falling reported earnings | +3.2% | −22.8% | 1.08 |
 
 *Source: QuantConnect historical comparison runs, projects R11 and R14, and F5 research backtests. The two return columns are calendar years, unlike the multi-year declines in Table 13.*
 
-B4 gained 4.5% in 2008 against F3’s 22.8% loss, but its Sharpe fell to 0.87 across 2010–2019 as hedges remained on during recoveries. G2 caught the earnings decline in 2002, earning 3.2%. The earnings signal failed to trigger in 2008 and crossed its threshold in May 2009, after the market low. The registered screen favored G2 by 0.005 Sharpe over F5 in 2015–2019. Its daily records show a short on only one of 2,516 sessions in the full design decade, June 28, 2016, and none in the five standalone out-of-sample and stress windows. Those runs gave the team little evidence on the proposed hedge. We retained F5.
+The price-triggered hedge gained 4.5% in 2008 against the sector portfolio’s 22.8% loss, but its Sharpe fell to 0.87 across 2010–2019 as hedges remained on during recoveries. The earnings-confirmed hedge caught the earnings decline in 2002, earning 3.2%. The earnings signal failed to trigger in 2008 and crossed its threshold in May 2009, after the market low. The registered screen favored the earnings-confirmed hedge by 0.005 Sharpe over F5 in 2015–2019. Its daily records show a short on only one of 2,516 sessions in the full design decade, June 28, 2016, and none in the five standalone out-of-sample and stress windows. Those runs gave the team little evidence on the proposed hedge. We retained F5.
 
 ## 7. Implementation
 
 ### 7.1 Trading costs
 
-**How much return survives trading costs?** F3 charges 10 basis points per side on every trade, including BIL. At that rate it earned 14.37% annualized during 2010–2019. In Table 14 we reran the same strategy with only the fee changed. At 30 basis points the return fell to 13.47%, against 13.46% for buy-and-hold SPY. That nearly eliminated the design-period benchmark advantage. The large-cap universe and retention rule help control turnover, but the backtest uses a flat fee and does not measure F3’s capacity or model closing-auction market impact.
+**How much return survives trading costs?** At 10 basis points per side, F5 paid $832,001 in simulated fees on $10 million of starting capital and trailed SPY by 0.02 percentage points a year in the design decade. Holding the same names can still require trades as their risk weights change.
 
-F5’s actual fees in the design backtest totaled $832,001 on $10 million of starting capital, compared with $787,510 for F3. Even retaining the same names can require trades as their risk weights change. At the base fee F5 already trailed SPY by 0.02 percentage points annually. Table 14’s 30-basis-point result applies to F3. An equivalent higher-cost F5 test is unavailable.
+To test sensitivity to higher fees, we have a separate run with dollar-volume weights and the trailing cap. It paid $787,510 at the base fee. Raising the charge from 10 to 30 basis points per side reduced annual return from 14.37% to 13.47%, against 13.46% for SPY (Table 14). That illustrates how quickly costs can consume a small benchmark advantage. The higher-fee run used the comparison portfolio. The backtests use flat fees and do not model closing-auction market impact.
 
 **Table 14. How execution costs affect the benchmark advantage, 2010–2019**
 
 | Portfolio | Cost per side | Annual return | Excess over SPY (pp) | Sharpe | Max drawdown |
 |---|---:|---:|---:|---:|---:|
-| F3 | 10 bp | 14.37% | +0.91 | 1.07 | 17.05% |
-| F3 | 20 bp | 13.92% | +0.46 | 1.04 | 17.20% |
-| F3 | 30 bp | 13.47% | +0.01 | 1.01 | 17.36% |
+| Sector slots | 10 bp | 14.37% | +0.91 | 1.07 | 17.05% |
+| Sector slots | 20 bp | 13.92% | +0.46 | 1.04 | 17.20% |
+| Sector slots | 30 bp | 13.47% | +0.01 | 1.01 | 17.36% |
 | SPY | Buy and hold | 13.46% | — | 0.90 | 19.35% |
 
-In the base run, stock purchases and sales together amounted to 2.61 times account equity per year. That is why charging an extra 10 basis points on each trade can cost considerably more than 10 basis points of annual portfolio return. The account also traded BIL each time it transferred money between stocks and bills. Of about $788 million traded during the design decade, $264 million was in BIL. A month in which the stock list barely changes can still generate several rounds of trades as exposure moves. At the highest charge, the drawdown advantage persisted even as excess return nearly disappeared. SPY is measured without trading costs.
+In the 10-basis-point sector comparison, stock purchases and sales together amounted to 2.61 times account equity per year. That is why charging an extra 10 basis points on each trade can cost considerably more than 10 basis points of annual portfolio return. The account also traded BIL each time it transferred money between stocks and bills. Of about $788 million traded during the design decade, $264 million was in BIL. A month in which the stock list barely changes can still generate several rounds of trades as exposure moves. At the highest charge, the drawdown advantage persisted even as excess return nearly disappeared. SPY is measured without trading costs.
 
 ### 7.2 Data integrity and look-ahead control
 
@@ -478,23 +476,23 @@ In the base run, stock purchases and sales together amounted to 2.61 times accou
 - **Fundamentals and universe.** Accounting items come from the most recent annual report and enter the score only after its filing date. S&P 500 membership is taken from the platform's dated constituent lists. If the list is not available on the first day of a backtest, the book is built on the first day it is; this affects one course window (Section 3.1).
 - **Sector labels.** The Morningstar sector codes on the platform are today's classification applied to all history. A company that changed sector is placed in its present sector in every year. We cannot remove this from the data we have, and the effect on the historical weights is uncertain.
 
-- **Reproducibility.** The platform revises its price and fundamental data. We ran the F3 backtests on 5 December 2026 and compared strategy versions within the same batch. The effect was visible in F1’s in-sample period return. It was 118.0% in the earlier report and 118.9% in the common batch used here. Running the comparison on the same data helps distinguish a change in strategy from a revision to its inputs.
+- **Reproducibility.** The platform revises its price and fundamental data. We ran the dollar-volume-weighted sector backtests on 5 December 2026 and compared strategy versions within the same batch. The effect was visible in the pooled portfolio’s in-sample period return. It was 118.0% in the earlier report and 118.9% in the common batch used here. Running the comparison on the same data helps distinguish a change in strategy from a revision to its inputs.
 
 ### 7.3 Code
 
 The submitted F5 algorithm is QuantConnect project 40728674. Across seven backtests covering 4,883 run-days, its trading dates, daily account returns and stock exposure matched the research engine at the precision of the exports. The 2000–2009 historical comparison and the separate 2015–2019 training run used the research engine.
 
-### 7.4 Live paper trading with F2
+### 7.4 Paper trading of the shared execution rules
 
-We deployed F2, our earlier portfolio with a credit-spread switch, on 3 December 2026 before F5 existed. The QuantConnect paper account (project 40430674) started with USD 10 million in virtual capital. By noon ET on 9 December it held USD 9,943,701.24, a loss of 0.56% over three full trading sessions and the following morning.
+We deployed the single-pool portfolio with a credit-spread switch on 3 December 2026, before F5 was selected. The QuantConnect paper account (project 40430674) started with USD 10 million in virtual capital. By noon ET on 9 December it held USD 9,943,701.24, a loss of 0.56% over three full trading sessions and the following morning.
 
 On 4 December, the credit-spread switch was off. Elevated stock volatility limited the initial equity allocation to 19.1%. All 16 market-on-close orders filled, covering 15 stocks and the Treasury-bill fund BIL. Fees were USD 9,894.65, or 10 basis points per side. The account closed with 19.0% in stocks, 80.0% in BIL and 1.0% in cash.
 
 The value of that exposure limit was clearest on 7 December. The stock holdings fell 3.6%, led by sharp declines in SanDisk and Tesla. With only about one dollar in five exposed to stocks, the account lost 0.67% that day. It lost another 0.01% on 8 December and recovered 0.27% by noon the next day. No further trades were triggered, and the log recorded no errors or rejected orders.
 
-A backtest of the same F2 code selected the same names and target weights and filled all 16 orders. At 16:00 ET on 8 December, the paper account stood at USD 9,918,491.61, about USD 5,451 (0.05%) below the backtest. The paper account sized orders at 10:00 prices and bought more shares after prices fell overnight. The backtest sized them using the prior close. The paper broker also filled orders at the minute bar ending at 15:59, which cost about USD 950 on the stock purchases relative to the official close.
+A backtest of the deployed code selected the same names and target weights and filled all 16 orders. At 16:00 ET on 8 December, the paper account stood at USD 9,918,491.61, about USD 5,451 (0.05%) below the backtest. The paper account sized orders at 10:00 prices and bought more shares after prices fell overnight. The backtest sized them using the prior close. The paper broker also filled orders at the minute bar ending at 15:59, which cost about USD 950 on the stock purchases relative to the official close.
 
-This short record tests the order timing and cost model shared with F5. All F5 returns in this report come from backtests. The full-week F2 comparison with SPY and the blind course window were still pending at the 9 December cutoff.
+This short record tests the order timing and cost model shared with F5. All F5 returns in this report come from backtests. The full-week paper comparison with SPY and the blind course window were still pending at the 9 December cutoff.
 
 ## 8. Parameters and overfitting control
 
@@ -506,7 +504,7 @@ This short record tests the order timing and cost model shared with F5. All F5 r
 |---|---|
 | Fixed in the first protocol, before any backtest | Universe of S&P 500 constituents; 63-day dollar-volume window; composite weights 0.50 / 0.25 / 0.25; 20% cap per name; 21-day volatility window; 0.10 threshold between rebalances; monthly rebalancing |
 | Passed a screen written in advance | Gross profitability and low accruals, the two of 18 literature factors that passed |
-| Inherited from F1, where they were set on in-sample data in early rounds | 15 names (chosen from 15, 20, 25 and 30); a pool of 50 candidates for 15 names; the keep range of twice the holdings; sizing by dollar volume; the 15% volatility target |
+| Set on in-sample data using a single market-wide pool | 15 names (chosen from 15, 20, 25 and 30); a pool of 50 candidates for 15 names; the keep range of twice the holdings; sizing by dollar volume; the 15% volatility target |
 | Written in the Round 9 protocol before the backtests | Sector budget by dollar volume; slots by largest remainder, at least one per sector; a sector's pool = slots × 10 ÷ 3 |
 | Chosen by the team in Round 9 with results on the table | Five sectors and not all eleven; 15 names and not 20 in the sector versions (Sections 3.3 and 4.4) |
 
@@ -514,15 +512,15 @@ The two lookbacks serve different decisions. We give trading activity roughly a 
 
 The 20% ceiling is three times the weight of one equally sized holding in a 15-stock book. It allows leaders to matter while limiting how much one company can cost the book. The 10-percentage-point trading band deals with a different problem. Moving ten cents of each account dollar from stocks to bills trades about twenty cents across the sale and purchase together, costing roughly two basis points at the assumed fee. A small change in estimated risk would otherwise require resizing every name and trading the bill fund. Waiting saves those fees, but it also leaves the portfolio carrying its previous exposure when estimated risk has changed. The original protocol set the band at ten percentage points. The fee calculation explains why we allow some drift and leaves the precise width a judgment call. On the scheduled monthly rebalance we reset exposure even for a small difference, because we are already trading the book.
 
-We treated 15% annual volatility as an ordinary equity-market risk budget. At a measured or forecast volatility of 20%, a 10% target would put half the account in stocks, our 15% target would put three quarters in stocks, and a 20% target would keep the account fully invested. The lower target offers more protection if the decline continues and leaves less capital in the recovery if prices turn. In the original F1 comparison, raising the target from 10% to 20% moved maximum drawdown from 13.8% to 21.9%. The choice affects what an investor has to sit through, even when nearby settings produce similar Sharpe ratios. These tests used the older pooled portfolio.
+We treated 15% annual volatility as an ordinary equity-market risk budget. At a measured or forecast volatility of 20%, a 10% target would put half the account in stocks, our 15% target would put three quarters in stocks, and a 20% target would keep the account fully invested. The lower target offers more protection if the decline continues and leaves less capital in the recovery if prices turn. In the single-pool test, raising the target from 10% to 20% moved maximum drawdown from 13.8% to 21.9%. The choice affects what an investor has to sit through, even when nearby settings produce similar Sharpe ratios. These tests used the older pooled portfolio.
 
-**Sizing the same names in different ways.** The geometric mean gives attention and HRP equal proportional influence. Doubling either input changes the unnormalized weight by the same factor. This was a team judgment that a large position should have both sustained trading interest and diversification value. Pure HRP concentrated about 68% in five defensive names at the end of 2019. It earned a 1.16 design-period Sharpe but just 0.75 in 2020–2026, against F3’s 1.07. Blending preserved a meaningful stake in the leaders while limiting exposure to groups that moved together.
+**Sizing the same names in different ways.** The geometric mean gives attention and HRP equal proportional influence. Doubling either input changes the unnormalized weight by the same factor. This was a team judgment that a large position should have both sustained trading interest and diversification value. Pure HRP concentrated about 68% in five defensive names at the end of 2019. It earned a 1.16 design-period Sharpe but just 0.75 in 2020–2026, against the sector portfolio’s 1.07. Blending preserved a meaningful stake in the leaders while limiting exposure to groups that moved together.
 
 **Table 15a. Tests isolating the two F5 sizing decisions, 2010–2019**
 
 | Position sizing | Portfolio risk rule | Annual return | Sharpe | Max drawdown |
 |---|---|---:|---:|---:|
-| Dollar volume (F3) | Last 21 days | 14.37% | 1.07 | 17.1% |
+| Dollar volume | Last 21 days | 14.37% | 1.07 | 17.1% |
 | Blended HRP and attention | Last 21 days | 13.83% | 1.13 | 13.7% |
 | Dollar volume | HAR forecast alone | 14.13% | 1.00 | 19.3% |
 | Blended HRP and attention | HAR forecast alone | 14.09% | 1.10 | 16.1% |
@@ -537,31 +535,31 @@ Changing the stock weights alone reduced the design-period drawdown from 17.1% t
 1. **Rules before runs.** For each round we wrote a protocol listing the candidates and what would be reported, and only then submitted backtests. Changes were appended as dated amendments that state what had already been seen.
 2. **One design period.** The sector step was designed on 2010–2019, the period our professor allowed for training. The 20-name sector versions were tested first. We added the 15-name comparison in a dated amendment after seeing the initial design-period results. All eight combinations had been defined before they were run on 2020–2026, and the sector rules remained fixed afterwards. We chose among them with both periods on the table, which is why we call 2020–2026 a reference.
 3. **Every attempt logged.** We recorded the strategy version, test period and QuantConnect identifier for each run, including failed attempts.
-4. **Same data for every comparison.** The platform revised some price and fundamental data during the project, so we ran the original F1 and F3 comparisons together on one day. For F5, we checked the final implementation against the research engine day by day (Section 7.3).
+4. **Same data for every comparison.** The platform revised some price and fundamental data during the project, so we ran both comparison portfolios together on one day. For F5, we checked the final implementation against the research engine day by day (Section 7.3).
 5. **Differences reported with intervals.** Sharpe-ratio differences carry 95% intervals from a paired circular block bootstrap of daily returns with 21-day blocks and 5,000 draws (Künsch, 1989; Politis and Romano, 1994; Ledoit and Wolf, 2008). Sharpe ratios are estimated with considerable error (Lo, 2002), and trying many versions raises the bar for any single one (White, 2000; Harvey, Liu and Zhu, 2016; Bailey, Borwein, López de Prado and Zhu, 2016).
 
 **Table 16. Sharpe-ratio differences with 95% intervals**
 
 | Comparison | 2010–2019 | 2010–2014 | 2015–2019 | 2020–2026 (reference) |
 |---|---|---|---|---|
-| F3 minus F1 | +0.12 [−0.13, +0.38] | +0.30 [−0.04, +0.64] | −0.06 [−0.45, +0.32] | +0.16 [−0.17, +0.48] |
-| F3 minus SPY | +0.17 [−0.15, +0.48] | +0.19 [−0.29, +0.65] | +0.16 [−0.28, +0.57] | +0.44 [−0.07, +0.89] |
-| F1 minus SPY | +0.05 [−0.26, +0.36] | −0.11 [−0.57, +0.33] | +0.22 [−0.21, +0.66] | +0.28 [−0.31, +0.79] |
+| Sector slots minus Single pool | +0.12 [−0.13, +0.38] | +0.30 [−0.04, +0.64] | −0.06 [−0.45, +0.32] | +0.16 [−0.17, +0.48] |
+| Sector slots minus SPY | +0.17 [−0.15, +0.48] | +0.19 [−0.29, +0.65] | +0.16 [−0.28, +0.57] | +0.44 [−0.07, +0.89] |
+| Single pool minus SPY | +0.05 [−0.26, +0.36] | −0.11 [−0.57, +0.33] | +0.22 [−0.21, +0.66] | +0.28 [−0.31, +0.79] |
 | Five sectors minus eleven sectors (15 names, dollar-volume sizing) | +0.09 [−0.17, +0.35] | +0.19 [−0.15, +0.53] | −0.01 [−0.41, +0.38] | +0.47 [+0.17, +0.76] |
 | 15 names minus 20 names (five sectors, dollar-volume sizing) | +0.01 [−0.09, +0.11] | −0.02 [−0.14, +0.08] | +0.05 [−0.10, +0.22] | +0.17 [−0.04, +0.37] |
 | Three-indicator sizing minus dollar-volume sizing (five sectors, 15 names) | −0.05 [−0.14, +0.03] | −0.07 [−0.21, +0.06] | −0.03 [−0.13, +0.07] | −0.07 [−0.19, +0.04] |
 
 *Source: daily returns of the QuantConnect backtests of 5 December 2026 (project 40439778). An interval that includes zero means the two versions cannot be told apart.*
 
-Of the 24 intervals in Table 16, one excludes zero: five sectors against eleven in 2020–2026. Every other comparison, including F3 against F1 and F3 against SPY in the design period, is inside the noise. We therefore make no claim that F3 has a higher Sharpe ratio than F1. The claims we do make are about the book: which sectors it holds, how concentrated it is, and how it behaved in the falls of Section 5.
+Of the 24 intervals in Table 16, one excludes zero: five sectors against eleven in 2020–2026. Every other comparison, including sector slots versus a single pool and sector slots versus SPY in the design period, is inside the noise. We therefore make no claim that the sector portfolio has a higher Sharpe ratio than the pooled portfolio. The claims we do make are about the book: which sectors it holds, how concentrated it is, and how it behaved in the falls of Section 5.
 
-For F5 we repeated the paired comparison with 21-session blocks and 2,000 draws. The design-period Sharpe difference versus F3 was +0.049 (95% interval −0.120 to +0.217). In 2020–2026 it was −0.135 (−0.385 to +0.132). Against SPY the corresponding estimates were +0.22 (−0.09 to +0.48) and +0.30 (−0.16 to +0.72). Each interval includes zero. The observed reduction in concentration and drawdown is a firmer basis for the choice than a claim of superior risk-adjusted returns.
+For F5 we repeated the paired comparison with 21-session blocks and 2,000 draws. The design-period Sharpe difference versus the sector portfolio was +0.049 (95% interval −0.120 to +0.217). In 2020–2026 it was −0.135 (−0.385 to +0.132). Against SPY the corresponding estimates were +0.22 (−0.09 to +0.48) and +0.30 (−0.16 to +0.72). Each interval includes zero. The observed reduction in concentration and drawdown is a firmer basis for the choice than a claim of superior risk-adjusted returns.
 
 ## 9. Conclusion
 
-Giving each sector a budget changed which businesses we owned. F5 then changed how much money those businesses received and when the portfolio returned to stocks after a selloff. In December 2019 the six technology slots that took 39.5% in F3 received 23.7% in F5. In the design decade F5 earned roughly the benchmark return with a shallower worst loss. From 2020 it still beat SPY but gave up nearly five points of annual return to F3. Reweighting the leaders was costly precisely when they kept leading.
+F5 reserves sector slots to give companies outside the busiest part of the market a place, then sizes the holdings according to trading activity and risk. In December 2019, weighting the same six technology stocks by dollar volume alone allocated 39.5% of the stock portfolio to them. F5 allocated 23.7%. In the design decade F5 earned roughly the benchmark return with a shallower worst loss. From 2020 it still beat SPY, but reduced exposure to the leading stocks cost nearly five points of annual return relative to the dollar-volume-weighted sector portfolio.
 
-A volatility rule can soften a sudden crash and miss the rebound, or leave enough stock exposure to lose money through a quieter decline. The OOS B course window showed the latter. The hedge experiments exposed another limit: waiting for earnings can miss a fast crisis, while acting on prices alone can sell short into a recovery. We chose a long-only strategy whose two sizing decisions can be observed every month. For a prospective test, we would freeze the sector list, stock count, weight blend, volatility rule and trading band before observing new returns. We would then ask whether F5 still reduces concentration relative to F3, how much it gives up when market leaders keep rising, and how quickly it restores exposure after a selloff. Those comparisons would test the reasons we chose the rules even in a period when neither strategy beats SPY.
+A volatility rule can soften a sudden crash and miss the rebound, or leave enough stock exposure to lose money through a quieter decline. The OOS B course window showed the latter. The hedge experiments exposed another limit: waiting for earnings can miss a fast crisis, while acting on prices alone can sell short into a recovery. We chose a long-only strategy whose two sizing decisions can be observed every month. For a prospective test, we would freeze the sector list, stock count, weight blend, volatility rule and trading band before observing new returns. We would then ask whether F5 still reduces concentration relative to the sector portfolio, how much it gives up when market leaders keep rising, and how quickly it restores exposure after a selloff. Those comparisons would test the reasons we chose the rules even in a period when neither strategy beats SPY.
 
 ## Team roles
 
@@ -623,9 +621,9 @@ We used AI assistants (large language models) in three parts of this project: to
 
 Section 3.4 discusses the annual returns plotted in Figure 4.
 
-![Figure 4. Calendar-year returns of SPY, F1, F3 and F5.](figures/f5_yearly.png)
+![Figure 4. Calendar-year returns of F5, SPY and the two selection comparisons.](figures/f5_yearly.png)
 
-**Figure 4. Calendar-year returns of SPY, F1, F3 and F5, 2010–2026.** Years are cut from the two continuous backtests; 2026 ends on 3 December.
+**Figure 4. Calendar-year returns of F5, SPY and the two selection comparisons, 2010–2026.** Years are cut from the two continuous backtests; 2026 ends on 3 December.
 
 *Source: annual returns compounded from the continuous QuantConnect backtests in Tables 4 and 5.*
 
@@ -633,9 +631,9 @@ Section 3.4 discusses the annual returns plotted in Figure 4.
 
 Table 17 gives the numbers behind Figure 2.
 
-**Table 17. Dollar-volume shares of the five sectors and the split of the F3 sector budget**
+**Table 17. Dollar-volume shares of the five sectors and the split of the initial sector budget**
 
-| Period | Technology | Communication services | Healthcare | Consumer defensive | Utilities | Five sectors together | F3 budget: technology + communication | F3 budget: three defensive sectors |
+| Period | Technology | Communication services | Healthcare | Consumer defensive | Utilities | Five sectors together | Sector budget: technology + communication | Sector budget: three defensive sectors |
 |---|---|---|---|---|---|---|---|---|
 | 2010–2013 | 22.1% | 6.3% | 10.4% | 6.9% | 2.7% | 48.3% | 59% | 41% |
 | 2014–2017 | 16.3% | 9.8% | 13.6% | 7.2% | 2.9% | 49.8% | 52% | 48% |
@@ -647,29 +645,29 @@ Table 17 gives the numbers behind Figure 2.
 
 ### A.3 Distance from the index
 
-**Table 18. Distance from SPY: F3, F1 and the eleven-sector version**
+**Table 18. Distance from SPY: the sector portfolio, the pooled portfolio and the eleven-sector version**
 
 | Version | Period | Daily correlation with SPY | Beta | Tracking error | Sector gap | Stock gap | Annualised return minus SPY (pp) | Calendar years above SPY |
 |---|---|---|---|---|---|---|---|---|
-| F3 | 2010–2019 | 0.86 | 0.75 | 7.6% | 47.8% | 82.0% | +0.9 | 5 of 10 |
-| F1 | 2010–2019 | 0.86 | 0.84 | 7.8% | 42.7% | 79.0% | +0.6 | 6 of 10 |
+| Sector slots | 2010–2019 | 0.86 | 0.75 | 7.6% | 47.8% | 82.0% | +0.9 | 5 of 10 |
+| Single pool | 2010–2019 | 0.86 | 0.84 | 7.8% | 42.7% | 79.0% | +0.6 | 6 of 10 |
 | Eleven sectors, 15 names | 2010–2019 | 0.90 | 0.82 | 6.5% | 9.4% | 81.8% | +0.1 | 5 of 10 |
-| F3 | 2020–2026 | 0.78 | 0.62 | 12.5% | 39.7% | 72.0% | +6.1 | 6 of 7 |
-| F1 | 2020–2026 | 0.75 | 0.62 | 13.5% | 45.6% | 66.4% | +3.6 | 4 of 7 |
+| Sector slots | 2020–2026 | 0.78 | 0.62 | 12.5% | 39.7% | 72.0% | +6.1 | 6 of 7 |
+| Single pool | 2020–2026 | 0.75 | 0.62 | 13.5% | 45.6% | 66.4% | +3.6 | 4 of 7 |
 | Eleven sectors, 15 names | 2020–2026 | 0.79 | 0.63 | 12.3% | 10.3% | 71.3% | −2.7 | 2 of 7 |
 
 *Source: QuantConnect native backtests (project 40439778, run 5 December 2026). Sector gap = half the sum of absolute differences between the version's sector weights and SPY's; stock gap = the same over all constituents; 0 means identical to the index and 100% means no overlap.*
 
 ### A.4 The volatility cap (Section 5.2)
 
-**Table 19. F3 as run, the same book always fully invested (estimated), and SPY**
+**Table 19. Sector slots, capped, the same book always fully invested (estimated), and SPY**
 
 | Period | Series | Annualised return | Sharpe | Maximum drawdown | Annualised volatility |
 |---|---|---|---|---|---|
-| 2010–2019 | F3 as run | 14.4% | 1.07 | 17.1% | 12.9% |
+| 2010–2019 | Sector slots, capped | 14.4% | 1.07 | 17.1% | 12.9% |
 | 2010–2019 | Same book, always fully invested (estimated) | 15.5% | 1.00 | 25.9% | 15.1% |
 | 2010–2019 | SPY | 13.5% | 0.90 | 19.3% | 14.7% |
-| 2020–2026 | F3 as run | 20.4% | 1.07 | 20.2% | 16.1% |
+| 2020–2026 | Sector slots, capped | 20.4% | 1.07 | 20.2% | 16.1% |
 | 2020–2026 | Same book, always fully invested (estimated) | 26.4% | 0.90 | 35.7% | 27.2% |
 | 2020–2026 | SPY | 14.4% | 0.63 | 33.7% | 20.1% |
 
@@ -682,28 +680,28 @@ Table 17 gives the numbers behind Figure 2.
 | Average stock exposure | 92.2% | 71.9% |
 | Days with exposure of 95% or more | 69.3% | 24.4% |
 | Days with exposure below 70% | 11.2% | 45.3% |
-| Volatility of the F3 stock book, annualised (estimated) | 15.1% | 27.2% |
+| Volatility of the dollar-volume-weighted stock book, annualised (estimated) | 15.1% | 27.2% |
 | Volatility of SPY, annualised | 14.7% | 20.1% |
-| Volatility of F3 as run, annualised | 12.9% | 16.1% |
+| Volatility of Sector slots, capped, annualised | 12.9% | 16.1% |
 | Years in which the book's volatility was above 15% | 5 of 10 | 7 of 7 |
 | Technology and communication services, share of the stock book | 56.2% | 70.5% |
 | Seven large technology stocks, share of the stock book | 40.3% | 52.9% |
-| Years F3 above SPY | 5 of 10 | 6 of 7 |
+| Years above SPY | 5 of 10 | 6 of 7 |
 
 *Source: as Table 10; monthly target holdings of the same backtests. Volatility = standard deviation of daily returns × √252.*
 
-![Figure 5. The volatility cap in 2020.](templates/sector_study/figures/cap_covid.png)
+![Figure 5. The volatility cap in 2020.](figures/measured_cap.png)
 
-**Figure 5. The volatility cap in 2020.** (a) Value of SPY and F3, 2 January 2020 = 100. (b) Volatility of the F3 stock book over the past 21 trading days, annualised, estimated from the daily returns of the backtest; the dashed line is the 15% target. (c) Stock exposure of F3 at the close. Dotted vertical lines mark SPY's closing high on 19 February and its closing low on 23 March. The figure uses the continuous backtest that starts on 2 January 2020, not the stand-alone course window of Section 3.1.
+**Figure 5. The volatility cap in 2020.** The upper panel tracks SPY and the sector portfolio from a starting value of 100. The middle panel shows volatility of the dollar-volume-weighted stock book over the past 21 trading days, annualised, estimated from the daily returns of the backtest; the dashed line is the 15% target. The lower panel shows stock exposure at the close. Dotted vertical lines mark SPY's closing high on 19 February and its closing low on 23 March. The figure uses the continuous backtest that starts on 2 January 2020, not the stand-alone course window of Section 3.1.
 
-*Source: QuantConnect native backtest (project 40439778, run 5 December 2026). The rule itself looks at the past 21 days of the book held on the day (Section 2.4), so panel (b) approximates what the rule saw.*
+*Source: QuantConnect native backtest (project 40439778, run 5 December 2026). The rule itself looks at the past 21 days of the book held on the day (Section 2.4), so the middle panel approximates what the rule saw.*
 
 ### A.5 Concentration and risk measures (Section 5.3)
 
 The figure tracks the concentration of the seven large technology stocks before and after the volatility cap.
 
-![Figure 6. Weight of the seven large technology stocks, 2010–2026.](templates/sector_study/figures/concentration.png)
+![Figure 6. Weight of the seven large technology stocks, 2010–2026.](figures/seven_stock_concentration.png)
 
-**Figure 6. Weight of the seven large technology stocks, 2010–2026.** (a) Share of the stock book at each monthly rebalance. (b) Share of the account, after the volatility cap. The dashed vertical line separates the two backtests.
+**Figure 6. Weight of the seven large technology stocks, 2010–2026.** The left panel shows their share of stock holdings at each monthly rebalance. The right panel shows their share of total account equity after the volatility cap. The dashed vertical line separates the two backtests.
 
 *Source: as Table 11; SPY weights from the engine's monthly record.*
