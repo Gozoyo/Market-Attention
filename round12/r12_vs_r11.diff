@@ -1,0 +1,99 @@
+38c38,45
+< DEFAULT_V = "sel=f3;k=6;bud=dv;size=dv;rank=fixed;hedge=none;cap=on;short=0.30;hr=1.0;pvol=0.15;ptr=200;uni=sp500"
+---
+> DEFAULT_V = ("sel=f3;k=6;bud=dv;size=dv;rank=fixed;hedge=none;cap=on;short=0.30;hr=1.0;pvol=0.15;ptr=200;uni=sp500;"
+>              "pd=1;short2=0.60")
+> # Round 12 options (defaults leave the Round 11 behaviour unchanged):
+> #   size=mix   stock weights proportional to sqrt(dollar-volume weight x HRP weight), 20% cap
+> #   cap=har    the volatility estimate of the cap is a walk-forward regression forecast (log rv5, rv21, rv63
+> #              -> log realised volatility of the next 21 days), fitted on the book's own past year
+> #   pd=N       panic only after the raw panic condition has held for N consecutive sessions
+> #   hedge=junk2  junk short leg at 'short' in calm and at 'short2' in panic
+84c91
+<     for k in ("k", "ptr"):
+---
+>     for k in ("k", "ptr", "pd"):
+86c93
+<     for k in ("short", "hr", "pvol"):
+---
+>     for k in ("short", "hr", "pvol", "short2"):
+225a233,260
+> def har_forecast(r, horizon=21):
+>     """Walk-forward volatility forecast (Corsi 2009 HAR form, fitted by least squares on the series itself).
+>     r: 1-D array of daily returns (oldest first, at least 130). Returns annualised forecast volatility of the
+>     next horizon days, or None. Features at day t use returns up to t; the target is the realised volatility
+>     of t+1..t+horizon, so only days whose target has ended enter the fit."""
+>     r = np.asarray(r, dtype=float)
+>     n = len(r)
+>     if n < 130:
+>         return None
+>     sq = r * r
+> 
+>     def rv(t, w):
+>         return np.sqrt(sq[t - w + 1:t + 1].mean() + 1e-12)
+> 
+>     xs, ys = [], []
+>     for t in range(62, n - horizon):
+>         xs.append([1.0, np.log(rv(t, 5)), np.log(rv(t, 21)), np.log(rv(t, 63))])
+>         ys.append(np.log(np.sqrt(sq[t + 1:t + 1 + horizon].mean() + 1e-12)))
+>     if len(xs) < 40:
+>         return None
+>     x, y = np.array(xs), np.array(ys)
+>     beta = np.linalg.solve(x.T @ x + 1e-6 * np.eye(4), x.T @ y)
+>     resid = y - x @ beta
+>     t = n - 1
+>     now = np.array([1.0, np.log(rv(t, 5)), np.log(rv(t, 21)), np.log(rv(t, 63))])
+>     return float(np.exp(now @ beta + 0.5 * resid.var()) * np.sqrt(252))
+> 
+> 
+455a491
+>         self.panic_streak, self.panic_seen = 0, None
+517a554,557
+>         today = self.time.date()
+>         if self.panic_seen == today:          # count each session once
+>             return self.panic
+>         self.panic_seen = today
+523c563,565
+<         return bool(s.iloc[-1] < trend and vol > self.cfg["pvol"])
+---
+>         raw = bool(s.iloc[-1] < trend and vol > self.cfg["pvol"])
+>         self.panic_streak = self.panic_streak + 1 if raw else 0
+>         return self.panic_streak >= self.cfg["pd"]
+552a595,597
+>         if kind == "junk2":
+>             size = self.cfg["short2"] if self.panic else self.cfg["short"]
+>             return {s: -size * w * long_sum for s, w in self.junk.items()}
+622c667
+<         if self.cfg["hedge"] in ("junk", "junkp"):
+---
+>         if self.cfg["hedge"] in ("junk", "junkp", "junk2"):
+658c703
+<         if self.cfg["size"] == "hrp" and len(picks_all) > 1:
+---
+>         if self.cfg["size"] in ("hrp", "mix") and len(picks_all) > 1:
+660c705,709
+<             w = capped_weights(hrp_weights(r), MAX_WEIGHT)
+---
+>             h = hrp_weights(r)
+>             if self.cfg["size"] == "mix":
+>                 d = np.array([book[s] for s in picks_all])
+>                 h = np.sqrt(np.clip(h / h.sum(), 0, None) * np.clip(d / d.sum(), 0, None))
+>             w = capped_weights(h, MAX_WEIGHT)
+664c713
+<         if self.cfg["hedge"] in ("junk", "junkp"):
+---
+>         if self.cfg["hedge"] in ("junk", "junkp", "junk2"):
+838c887,888
+<         history = self.past_history(list(net), VOL_DAYS + 1)
+---
+>         bars = 253 if self.cfg["cap"] == "har" else VOL_DAYS + 1
+>         history = self.past_history(list(net), bars)
+846c896,901
+<         vol = float((returns.to_numpy() @ weights).std(ddof=1) * np.sqrt(252))
+---
+>         book_r = returns.to_numpy() @ weights
+>         vol = float(book_r[-VOL_DAYS:].std(ddof=1) * np.sqrt(252))
+>         if self.cfg["cap"] == "har":
+>             forecast = har_forecast(book_r)
+>             if forecast is not None and np.isfinite(forecast):
+>                 vol = forecast
