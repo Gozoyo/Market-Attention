@@ -128,7 +128,7 @@ s = slide("CONTENT", "Opening", "Team roles", "Roles as agreed by the team.");
 // ------------------------------------------------------------------ roadmap
 s = slide("CONTENT", "Opening", "The talk in four parts",
   "The whole talk follows one logic: pick the stocks the market's attention points to, check the business, size the risk, then discuss the opposite side and how we got here.");
-[["1", "Picking the stocks", "Dollar volume · Gross profitability · Accruals · Five sectors", "including the designs we tried"],
+[["1", "Picking the stocks", "Dollar volume · Gross profitability · Accruals · Five sectors · PCA themes", "including the designs we tried"],
  ["2", "Setting the weights", "HRP · HAR volatility forecast · 15% volatility target", "the two tools we apply, and the results"],
  ["3", "The short side", "PCA · Always-on short · Panic hedge · Bust hedge", "when shorting helps, and when it hurts"],
  ["4", "How the strategy evolved", "14 rounds of research", "what each step added and taught us"]].forEach((t, i) => {
@@ -142,7 +142,7 @@ s = slide("CONTENT", "Opening", "The talk in four parts",
 
 // ================================================================== PART 1: stocks
 divider("Part 1 · Picking the stocks", 1, "Picking the stocks",
-  "Dollar volume · Gross profitability · Accruals · Five sectors\nWhere is the money, and does the business deserve it?",
+  "Dollar volume · Gross profitability · Accruals · Five sectors · PCA themes\nWhere is the money, and does the business deserve it?",
   "Part 1 answers which 15 stocks we hold. The market's attention (dollar volume) finds the candidates; two accounting checks keep only businesses with real, cash-backed profits; five sectors keep one theme from taking every slot.");
 
 s = slide("CONTENT", "Part 1 · Picking the stocks", "Three indicators: math, market, risk",
@@ -180,7 +180,7 @@ note(s, "Technology's budget moved between " + diag.tech_min + "% and " + diag.t
 s = slide("CONTENT", "Part 1 · Picking the stocks", "What we tried for picking stocks",
   "All on 2010–2019 with the same weights and volatility cap. Sector designs from Round 9; machine-learning selection from Rounds 10–11. Learning which stocks will rise did not work; the five-sector design was the best and is what we keep. Its 2020–26 results were visible when we chose it; we disclose that.");
 const TRY = [["One pool of the 50 most traded, no sectors", 0.96], ["All 11 sectors", 0.98], ["5 sectors, 20 stocks", 1.06], ["5 sectors, sized by all 3 indicators", 1.02],
-  ["ML: clustered themes (best of 4)", 0.84], ["ML: ridge ranking of next-month returns", 0.92], [SPX, 0.90], ["Chosen: 5 sectors, 15 stocks", 1.07]];
+  ["PCA themes instead of sectors (best of 3)", 0.84], ["ML: ridge ranking of next-month returns", 0.92], [SPX, 0.90], ["Chosen: 5 sectors, 15 stocks", 1.07]];
 bars(s, [{ name: "Sharpe 2010–19", labels: TRY.map((t) => t[0]), values: TRY.map((t) => t[1]) }],
   Object.assign({ x: 0.6, y: 1.3, w: 8.2, h: 5.4, barDir: "bar", showLegend: false, dataLabelFormatCode: "0.00", catAxisLabelFontSize: 13, valAxisMinVal: 0,
     chartColors: [HEX.accent5, HEX.accent5, HEX.accent5, HEX.accent5, HEX.accent4, HEX.accent4, "C8C8C8", HEX.accent1] }, chartTitle("Sharpe ratio 2010–2019")));
@@ -192,6 +192,26 @@ s.addText([
   { text: "ML for picking failed", options: { bold: true, breakLine: true } },
   { text: "40 names a month carry little signal; an ElasticNet sector model also learned nothing", options: { color: C.text2 } },
 ], TXT({ x: 9.1, y: 1.5, w: 3.6, h: 5.0, fontSize: 16, paraSpaceAfter: 6 }));
+
+s = slide("CONTENT", "Part 1 · Picking the stocks", "A flexible alternative: PCA themes instead of fixed sectors",
+  "Round 11. We wanted sectors that adapt to the market instead of a fixed list. Take the 100 most traded stocks, remove the first principal component (the market's common move), and group what is left by co-movement into six themes (Ward clustering, refit monthly). Then pick inside each theme as before. The themes made sense (technology, healthcare, financials, energy, materials, industrials), but every budget rule did worse than five fixed sectors with dollar-volume budgets. Flexible themes drift into banks, energy and materials: the cycles our five sectors avoid.");
+[["1", "100 most traded", "all sectors, 252 days of returns"], ["2", "Remove PC1", "take out the market's common move"], ["3", "6 themes", "group what is left by co-movement"], ["4", "Budget, then pick", "3 budget rules tested; same stock ranking"]].forEach((t, i) => {
+  const y = 1.4 + i * 1.2;
+  box(s, 0.6, y, 4.3, 1.05, "pstep" + i);
+  s.addText(t[0], TXT({ x: 0.75, y: y + 0.17, w: 0.5, h: 0.7, fontSize: 26, bold: true, color: C.accent4 }));
+  s.addText([{ text: t[1], options: { bold: true, breakLine: true } }, { text: t[2], options: { color: C.text2, fontSize: 14 } }],
+    TXT({ x: 1.3, y: y + 0.12, w: 3.5, h: 0.85, fontSize: 17, objectName: "pstept" + i }));
+});
+const PV = ["PCA themes, risk budgets", "PCA themes, dollar-volume budgets", "PCA themes, √(volume × risk) budgets", "5 sectors, dollar-volume budgets (chosen)"];
+const PCOL = [HEX.accent4, HEX.accent4, HEX.accent4, HEX.accent1];
+[["Annual return, %", [9.9, 10.3, 10.3, 14.4], "0.0"], ["Sharpe", [0.76, 0.77, 0.84, 1.07], "0.00"], ["Max drawdown, %", [19.7, 17.0, 17.4, 17.1], "0.0"]].forEach((m, k) => {
+  bars(s, [{ name: m[0], labels: ["Risk", "Volume", "√(V × R)", "Sectors"], values: m[1] }],
+    Object.assign({ x: 5.2 + k * 2.55, y: 1.3, w: 2.5, h: 4.5, showLegend: false, valAxisMinVal: 0, dataLabelFormatCode: m[2], dataLabelFontSize: 11,
+      catAxisLabelFontSize: 10, valAxisLabelFontSize: 9, chartColors: PCOL, barGapWidthPct: 35 }, chartTitle(m[0])));
+});
+s.addText("2010–2019, same weights and volatility cap. Purple: budgets across PCA themes. Blue: budgets across five fixed sectors by dollar volume.",
+  TXT({ x: 5.2, y: 5.85, w: 7.5, h: 0.5, fontSize: 12, color: C.text2 }));
+note(s, "More flexible, but worse: dollar volume across five fixed sectors stayed best on return and Sharpe.", 6.45);
 
 // ================================================================== PART 2: weights
 divider("Part 2 · Setting the weights", 2, "Setting the weights",
