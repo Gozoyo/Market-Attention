@@ -1,6 +1,6 @@
 # Figures of the F3 report
 
-The revised F3 report uses `sector_budget`, `equity_drawdown`, `yearly`, `cap_covid`, and `concentration`. This directory also preserves the exhibits from the original report.
+The revised F3 report uses `sector_budget`, `equity_drawdown`, `yearly`, `cap_covid`, and `concentration`, plus a two-episode version of the original selloff exhibit. Run `python final_report_f3/figures/plot_selloffs.py` from the repository root with Matplotlib installed to rebuild `two_selloffs.png`. It uses the archived daily portfolio values and closing F3 stock exposure. Both panels show the same return and exposure scales, and the COVID panel extends through June to include the recovery. This directory also preserves the exhibits from the original report.
 
 Seven figures, all drawn by `_work/make_figs_f3.py` (Python / matplotlib) from QuantConnect output that Round 9 brought back and from the tables in `../tables/`. Nothing is simulated. One panel is an estimate and is labelled so: panel (b) of `cap_covid`, the 21-day volatility of the stock book, is backed out of the daily returns of the backtest and the stock exposure at the previous close (the formula is in the notes of `../tables/cap_effect.md`).
 
