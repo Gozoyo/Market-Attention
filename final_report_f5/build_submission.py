@@ -22,7 +22,7 @@ from docx.table import Table
 from pypdf import PdfReader
 
 HERE = Path(__file__).resolve().parent
-BASE = HERE.parent / "final_report_f3"
+BASE = HERE / "templates/sector_study"
 SECTION_START = "## Executive summary"
 INLINE = re.compile(r"(\*\*.+?\*\*|\*[^*]+?\*|`[^`]+`|https?://\S+)")
 

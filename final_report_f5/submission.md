@@ -209,7 +209,7 @@ Dollar volume is price times shares traded, which is market value times turnover
 
 Figure 2 shows where the budget has gone since 2010; Table 17 in Appendix A gives the numbers.
 
-![Figure 2. The F3 sector budget, February 2010 to December 2026.](../final_report_f3/figures/sector_budget.png)
+![Figure 2. The F3 sector budget, February 2010 to December 2026.](templates/sector_study/figures/sector_budget.png)
 
 **Figure 2. The F3 sector budget, February 2010 to December 2026.** Each sector's share of the five sectors' 63-day dollar volume on the monthly signal day. The bold line is the share of the three defensive sectors together.
 
@@ -692,7 +692,7 @@ Table 17 gives the numbers behind Figure 2.
 
 *Source: as Table 10; monthly target holdings of the same backtests. Volatility = standard deviation of daily returns × √252.*
 
-![Figure 5. The volatility cap in 2020.](../final_report_f3/figures/cap_covid.png)
+![Figure 5. The volatility cap in 2020.](templates/sector_study/figures/cap_covid.png)
 
 **Figure 5. The volatility cap in 2020.** (a) Value of SPY and F3, 2 January 2020 = 100. (b) Volatility of the F3 stock book over the past 21 trading days, annualised, estimated from the daily returns of the backtest; the dashed line is the 15% target. (c) Stock exposure of F3 at the close. Dotted vertical lines mark SPY's closing high on 19 February and its closing low on 23 March. The figure uses the continuous backtest that starts on 2 January 2020, not the stand-alone course window of Section 3.1.
 
@@ -702,7 +702,7 @@ Table 17 gives the numbers behind Figure 2.
 
 The figure tracks the concentration of the seven large technology stocks before and after the volatility cap.
 
-![Figure 6. Weight of the seven large technology stocks, 2010–2026.](../final_report_f3/figures/concentration.png)
+![Figure 6. Weight of the seven large technology stocks, 2010–2026.](templates/sector_study/figures/concentration.png)
 
 **Figure 6. Weight of the seven large technology stocks, 2010–2026.** (a) Share of the stock book at each monthly rebalance. (b) Share of the account, after the volatility cap. The dashed vertical line separates the two backtests.
 

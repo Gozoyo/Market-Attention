@@ -11,9 +11,9 @@ Set on 29 November 2026. Round 8 is the version we hand in: the strategy **F2**,
 
 | Location | Content |
 |---|---|
-| `final_report/paper.pdf`, `paper.docx`, `paper.md` | The final research report |
-| `final_report/tables/`, `final_report/figures/` | Tables of the report (T1–T16, with CSVs and source lines) and figures (F1–F8) |
-| `final_presentation/Math585_Final_Presentation.pptx` | The final presentation file (23 slides) |
+| [Archived report folder](https://github.com/nrsdjjd-spec/math-585-final-en/tree/61db7c5c1d7a8c5eb98c92da741758dc103df3fd/final_report) | The final research report |
+| [Tables](https://github.com/nrsdjjd-spec/math-585-final-en/tree/61db7c5c1d7a8c5eb98c92da741758dc103df3fd/final_report/tables) and [figures](https://github.com/nrsdjjd-spec/math-585-final-en/tree/61db7c5c1d7a8c5eb98c92da741758dc103df3fd/final_report/figures) | Tables of the report (T1–T16, with CSVs and source lines) and figures (F1–F8) |
+| [Archived presentation](https://github.com/nrsdjjd-spec/math-585-final-en/blob/61db7c5c1d7a8c5eb98c92da741758dc103df3fd/final_presentation/Math585_Final_Presentation.pptx) | The final presentation file (23 slides) |
 | `round8/code/main.py` | The delivered code, identical to the QuantConnect project `R8 F2 Final` (id 40169823); notes in `round8/code/README.md` |
 
 The day-by-day research log of Rounds 7 and 8 (protocols, every attempt including the ones that failed, the research ledger, the independent overfitting audit, the acceptance record of this round) is written in Chinese and kept in the Chinese repository. Sections 7 to 9 of the report summarise it in English.
@@ -43,7 +43,7 @@ How to read these numbers, following the independent audit:
 
 1. Open the QuantConnect project `R8 F2 Final` (40169823). Its code is `round8/code/main.py`.
 2. Change only the four project parameters, not the code: `start`, `end`, `switch` (`on` = F2, `off` = F1) and `universe` (`sp500`; use `top500` before August 2009). The dates of the six course windows and of the four long periods are in `round8/code/README.md`.
-3. Every table of the report has a source line. The backtest id, run date and LEAN version behind each table are in Appendix D of the report and in `final_report/tables/native_runs_used.csv`.
+3. Every table of the report has a source line. The backtest id, run date and LEAN version behind each table are in Appendix D of the report and in [the archived backtest catalog](https://github.com/nrsdjjd-spec/math-585-final-en/blob/61db7c5c1d7a8c5eb98c92da741758dc103df3fd/final_report/tables/native_runs_used.csv).
 4. Fundamental data on QuantConnect are revised over time. A backtest repeated a few days later can differ by one holding in a few months, which is why every result is recorded with its backtest id and run date.
 
 The delivery project was checked against the research engine: F1 and F2 on nine periods each, 18 backtests. The platform's 27 summary statistics, the equity on every calendar day and every order are identical.

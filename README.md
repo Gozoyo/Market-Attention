@@ -12,13 +12,12 @@ The sections below describe the earlier versions.
 
 **Earlier baseline: Round 9, F3 (fixed on 2026-12-05).** Five sectors (technology, communication services, consumer defensive, healthcare, utilities), 15 names, sector money and stock weights by dollar volume, a 15% volatility cap, no credit-spread switch.
 
-- Research report: `final_report_f3/` (`paper.pdf`, `paper.docx`, `paper.md`)
-- Hand-over package (rules, code, data): `round9/f3/`
-- The previous version (Round 8, F2), its report, code and slide deck remain in `final_report/`, `round8/` and `final_presentation/`. The slide deck is still the F2 version and will be updated; paper trading runs F2 until the close of 2026-12-11 and its results will be added to the report afterwards.
+- F3 rules, code and data: `round9/f3/`. [Archived F3 report](https://github.com/nrsdjjd-spec/math-585-final-en/blob/61db7c5c1d7a8c5eb98c92da741758dc103df3fd/final_report_f3/paper.pdf).
+- F2 code and research: `round8/`. Section 7.4 of the F5 submission reports the F2 paper-account results.
 
 Daily-bar backtests. The universe is each day's S&P 500 constituents at that time. Signals use the close of day t and trades fill at the close of day t+1. Parameters are set using only the 2015–2019 training period, and the strategy runs unchanged from 2020 onward.
 
-**The previous version is Round 8 F2: among the 50 most-traded large US companies, pick the 15 that are heavily traded, run a profitable business and have cash behind their profits; weight them by dollar volume and cap the portfolio's volatility (this part is Round 6 F1, unchanged); then hold half as much while the Baa credit spread is above its own one-year average.** The final research report is [final_report/paper.pdf](final_report/paper.pdf).
+**The previous version is Round 8 F2: among the 50 most-traded large US companies, pick the 15 that are heavily traded, run a profitable business and have cash behind their profits; weight them by dollar volume and cap the portfolio's volatility (this part is Round 6 F1, unchanged); then hold half as much while the Baa credit spread is above its own one-year average.**
 
 How the project got here: the main strategy of Rounds 1–3 was Round 3 Version B; Round 4 switched to choosing parameters by rules written in advance; Version 4.1 removed the per-stock switch and moved all numbers to QuantConnect backtests; Round 5 tried, on top of Version 4.1, new signals and portfolio models for the equity sleeve, futures and options hedges, trend sleeves, and a total-volatility target; Round 6 added two quality factors (gross profitability and low accruals) to Version 4.1's stock selection. Round 6.2 used the training data to check F1's composite weights and number of holdings. Round 6.3 tried to meet every risk guideline in the course instructions, did not succeed, and left the main version unchanged. Round 7 tested more than 200 further versions on top of F1 (trend lines on single stocks, market trend filters, macro switches and dynamic exposure rules) and kept one rule, the credit-spread switch. Round 8 is the hand-in version: F2 = F1 plus that switch, with the final research report and the delivered code.
 
@@ -32,7 +31,7 @@ How the project got here: the main strategy of Rounds 1–3 was Round 3 Version 
 
 ## Round 8 F2 (previous version)
 
-Round 8 was the version prepared for hand-in before Round 9: the strategy **F2**, the final research report and the code delivered to the professor. The Round 9 report in `final_report_f3/` is now the report we hand in. F1's rules and parameters are unchanged; F2 adds one rule on top.
+Round 8 was the version prepared for hand-in before Round 9: the strategy **F2**, the final research report and the code delivered to the professor. F1's rules and parameters are unchanged; F2 adds one rule on top.
 
 - **F1** (Round 6): the selection and volatility-cap rules described in the next section.
 - **F2** = F1 + a credit-spread switch. On the last trading day of each month, compare Moody's Baa corporate yield minus the 10-year Treasury yield (FRED `BAA10Y`) with its own average over the previous 365 days. If it is above that average, every stock weight is multiplied by 0.5 for the following month; otherwise nothing changes. The 50% and the one-year window were written down before the switch's first backtest.
@@ -41,9 +40,9 @@ Round 8 was the version prepared for hand-in before Round 9: the strategy **F2**
 
 | What | Where |
 |---|---|
-| Final research report | [final_report/paper.pdf](final_report/paper.pdf), `final_report/paper.docx`, `final_report/paper.md` |
-| Tables and figures of the report | `final_report/tables/` (T1–T16, with CSVs and source lines), `final_report/figures/` (F1–F8) |
-| Final presentation | `final_presentation/` |
+| Final research report | [Archived Round 8 report and source files](https://github.com/nrsdjjd-spec/math-585-final-en/tree/61db7c5c1d7a8c5eb98c92da741758dc103df3fd/final_report) |
+| Tables and figures of the report | [Tables](https://github.com/nrsdjjd-spec/math-585-final-en/tree/61db7c5c1d7a8c5eb98c92da741758dc103df3fd/final_report/tables) and [figures](https://github.com/nrsdjjd-spec/math-585-final-en/tree/61db7c5c1d7a8c5eb98c92da741758dc103df3fd/final_report/figures) |
+| Final presentation | [Archived F2 slide deck](https://github.com/nrsdjjd-spec/math-585-final-en/blob/61db7c5c1d7a8c5eb98c92da741758dc103df3fd/final_presentation/Math585_Final_Presentation.pptx) |
 | Delivered code (QuantConnect project `R8 F2 Final`, id 40169823) | `round8/code/main.py`, notes in `round8/code/README.md` |
 | Round 8 notes: results, how to reproduce, what changed since Round 7 | `round8/README.md` |
 
@@ -78,7 +77,7 @@ The pandemic-window figures in the Round 6 section below (F1 +11.0% with a 7.3% 
 
 1. Open the QuantConnect project `R8 F2 Final` (id 40169823). Its code is `round8/code/main.py`.
 2. Change only the four project parameters, not the code: `start`, `end`, `switch` (`on` = F2, `off` = F1) and `universe` (`sp500`; use `top500` before August 2009). The dates of the six course windows and of the four long periods are in `round8/code/README.md`.
-3. The backtest id, run date and LEAN version behind each table of the report are in Appendix D of the report and in `final_report/tables/native_runs_used.csv`.
+3. The backtest id, run date and LEAN version behind each table of the report are in Appendix D of the report and in [the archived backtest catalog](https://github.com/nrsdjjd-spec/math-585-final-en/blob/61db7c5c1d7a8c5eb98c92da741758dc103df3fd/final_report/tables/native_runs_used.csv).
 
 ## Round 6 F1 (the selection and volatility-cap layers of F2; main version until Round 8)
 

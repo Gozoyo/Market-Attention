@@ -10,7 +10,7 @@ from matplotlib.ticker import PercentFormatter
 
 FIGURES = Path(__file__).resolve().parent
 ROOT = FIGURES.parents[1]
-BASE = ROOT / "final_report_f3/figures/source_data"
+BASE = FIGURES.parent / "templates/sector_study/figures/source_data"
 DATA = ROOT / "final_f5/data"
 STYLES = {"SPY": ("#535b62", "--"), "F1": ("#a9a29b", ":"), "F3": ("#bd6c27", "-."), "F5": ("#13597b", "-")}
 

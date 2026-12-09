@@ -1,8 +1,0 @@
-strategy,basis,first_book,period_return,sharpe,max_drawdown,drawdown_duration_months,daily_volatility,pass_return_gt_minus_15pct,qc_backtest
-SPY,buy and hold,2020-02-03,0.025349,0.3221,0.337174,5.43,0.028038,True,
-F1,"fresh start, first book built once constituents are available (used in the paper)",2020-02-04,0.064917,0.7079,0.15628,5.38,0.01238,True,a091bf7e95466d3a281f69f05b4f2aa5
-F1,fresh start before the fix (superseded; kept as a record),2020-03-02,0.109789,1.2971,0.072556,2.52,0.0105,True,8deee079a06b63d0153a6cfc19556e06
-F1,same dates inside the continuous backtest started 2020-01-02,held throughout,0.102624,1.057,0.147888,4.67,0.012454,True,85cf46759013b1cb5217b1ef7bed51e8
-F2,"fresh start, first book built once constituents are available (used in the paper)",2020-02-04,0.014681,0.2412,0.121992,5.43,0.008352,True,571dc1caff807bb4f6fb6d329065b30a
-F2,fresh start before the fix (superseded; kept as a record),2020-03-02,0.054333,1.2374,0.035897,2.52,0.005255,True,bd4d2a46cdb27080c8468d55788cbfe4
-F2,same dates inside the continuous backtest started 2020-01-02,held throughout,0.046266,0.6934,0.116502,5.43,0.008505,True,cfba6d18e46cdb717c12dea0110fe5cf

@@ -82,6 +82,6 @@ The same window cut out of a continuous backtest gives different numbers (three 
 
 ## 5. Not finished yet
 
-- The paper rewritten around F3 (`final_report_f3/`) is being completed; it will be uploaded together with the full Round 9 records.
+- The [archived F3 report](https://github.com/nrsdjjd-spec/math-585-final-en/blob/61db7c5c1d7a8c5eb98c92da741758dc103df3fd/final_report_f3/paper.pdf) presents the Round 9 results.
 - The final slide deck is still the Round 8 (F2) version; it has to move to F3 and gain one slide on the volatility cap.
 - Capacity has not been measured for F3.
