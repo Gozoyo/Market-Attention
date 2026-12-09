@@ -18,7 +18,7 @@ Our first version, F1, applied this idea to a single pool of heavily traded S&P 
 
 Our final iteration, F5, keeps F3’s stock selections and changes how much we invest in them. Each month, we blend the dollar-volume weights with weights that account for how volatile the stocks are and how closely they move together. Each day, we also use the higher of recent and forecast portfolio volatility to decide how much to hold in stocks and how much to move into Treasury bills. Comparing F5 with F3 therefore lets us ask what these two sizing decisions contributed when both strategies selected the same companies.
 
-In the 2010–2019 design period, F5 earned 13.44% annually, close to the 13.46% earned by SPY, our S&P 500 benchmark. Its largest peak-to-trough loss was 13.6%, versus 19.3% for SPY. The later rally showed what that protection could cost. From 2020 through December 3, 2026, F5 beat SPY but trailed F3 by 4.76 percentage points a year as the largest holdings continued to lead. We had seen post-2020 returns when choosing the sectors, and the COVID selloff informed the final volatility rule. Those comparisons show how the strategy behaved in markets that shaped its design. Performance in a new market remains an open question.
+In the 2010–2019 design period, F5 earned 13.44% annually, close to the 13.46% earned by SPY, our S&P 500 benchmark. Its largest peak-to-trough loss was 13.6%, versus 19.3% for SPY. The later rally showed what that protection could cost. From 2020 through December 3, 2026, F5 beat SPY but trailed F3 by 4.76 percentage points a year as the largest holdings continued to lead. We had seen post-2020 returns when choosing the sectors, and the COVID selloff informed the final volatility rule. Those comparisons show how the strategy behaved in markets that shaped its design. Performance in a new market remains an open question. The separate F2 paper account lost 0.56% through noon on 9 December (Section 7.4).
 
 ## 1. Why apply the selection rule within sectors?
 
@@ -486,15 +486,15 @@ The submitted F5 algorithm is QuantConnect project 40728674. Across seven backte
 
 ### 7.4 Live paper trading with F2
 
-The course asks for at least one week of paper trading. Our account was deployed on QuantConnect paper trading on 3 December 2026, two days before F3 was chosen, so it runs the earlier version F2 (F1 with the credit-spread switch), and the team decided to leave it on F2 for the week (project `R8 F2 Paper`, 40430674; USD 10 million of virtual money). The week ends at the close of 11 December. This section records the account up to 5 December.
+We deployed F2, our earlier portfolio with a credit-spread switch, on 3 December 2026 before F5 existed. The QuantConnect paper account (project 40430674) started with USD 10 million in virtual capital. By noon ET on 9 December it held USD 9,943,701.24, a loss of 0.56% over three full trading sessions and the following morning.
 
-On 4 December at 10:00 the strategy built its book from the signals of 30 November. The switch was off, and the volatility cap set the stock exposure at 19.10%. The 15 names and their weights were the same as in a calculation we had made before the deployment. The strategy submitted 16 market-on-close orders, 15 stocks and BIL, and all 16 filled in full at the close. Fees were USD 9,894.65, which is 10 basis points of the USD 9,894,652.05 traded. At the end of the day the account held 19.01% in stocks, 80.03% in BIL and 0.96% in cash.
+On 4 December, the credit-spread switch was off. Elevated stock volatility limited the initial equity allocation to 19.1%. All 16 market-on-close orders filled, covering 15 stocks and the Treasury-bill fund BIL. Fees were USD 9,894.65, or 10 basis points per side. The account closed with 19.0% in stocks, 80.0% in BIL and 1.0% in cash.
 
-These fills verify the implementation up to the first close. They let us check the names chosen, actual equity exposure and fees against what the written rule called for. The first day also showed one difference from a backtest. The paper broker filled the closing orders at the price of the one-minute bar ending at 15:59, the last bar it had when the clock reached 16:00. A backtest fills at the official close. Against the bar ending at 16:00 the fills were 0.05% higher, weighted by position, so paper results and backtest results will differ by small amounts of this kind.
+The value of that exposure limit was clearest on 7 December. The stock holdings fell 3.6%, led by sharp declines in SanDisk and Tesla. With only about one dollar in five exposed to stocks, the account lost 0.67% that day. It lost another 0.01% on 8 December and recovered 0.27% by noon the next day. No further trades were triggered, and the log recorded no errors or rejected orders.
 
-The available account record covers the first trading day. The full-week F2 benchmark comparison and the blind course window remain outstanding.
+A backtest of the same F2 code selected the same names and target weights and filled all 16 orders. At 16:00 ET on 8 December, the paper account stood at USD 9,918,491.61, about USD 5,451 (0.05%) below the backtest. The paper account sized orders at 10:00 prices and bought more shares after prices fell overnight. The backtest sized them using the prior close. The paper broker also filled orders at the minute bar ending at 15:59, which cost about USD 950 on the stock purchases relative to the official close.
 
-F2’s first closing fills test a shared execution convention. All F5 return and risk figures in this report are backtests.
+This short record tests the order timing and cost model shared with F5. All F5 returns in this report come from backtests. The full-week F2 comparison with SPY and the blind course window were still pending at the 9 December cutoff.
 
 ## 8. Parameters and overfitting control
 
