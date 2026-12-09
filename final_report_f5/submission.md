@@ -1,6 +1,6 @@
 # Dollar Volume, Quality and Sector Balance
 
-## A long-only U.S. large-cap strategy with risk-based sizing (F5)
+## A long-only U.S. large-cap strategy with risk-based sizing
 
 **Math 585 Final Project Research Report**
 
@@ -12,7 +12,7 @@ December 9, 2026
 
 ## Executive summary
 
-F5 invests in 15 U.S. large-cap stocks. Each month we look for companies attracting sustained investor attention, measured by the average dollar value of shares traded each day over the past quarter. Heavy trading can accompany a selloff as easily as a rally. We therefore also ask how profitably each company uses its assets and how much of its reported earnings comes through as operating cash flow.
+Our strategy selects 15 stocks from five sectors of the S&P 500. Our premise is that companies that attract sustained investor attention may continue to lead the market. Each month we measure that attention by the average dollar value of shares traded each day over the past quarter. Heavy trading can accompany a selloff as easily as a rally, so we also look at how profitably each company uses its assets and how much of its earnings comes through as operating cash flow. We call this strategy F5.
 
 We reserve places across five sectors and rank companies against their sector peers. Think of a profitable healthcare company in a month dominated by technology trading. In a single market-wide ranking, the company could miss the portfolio even if it stood out among healthcare firms. A healthcare slot gives it a chance to qualify on its own merits, while the most heavily traded sectors can still earn more places.
 
@@ -22,7 +22,7 @@ In the 2010–2019 design period, F5 earned 13.44% annually, close to the 13.46%
 
 ## 1. Why apply the selection rule within sectors?
 
-Bessembinder (2018) finds that a small fraction of listed U.S. companies accounted for most of the net wealth created by stocks since 1926. That finding motivated our search for market leaders, but it leaves open how an investor could identify them in advance. We began with dollar volume because it measures sustained trading interest across stocks with different share prices. A struggling company can also trade heavily as investors sell, which led us to look for evidence about the underlying business.
+Our strategy gives each of the five sectors a place in the portfolio because market leadership can be narrow and difficult to identify in advance. Bessembinder (2018) finds that a small fraction of listed U.S. companies accounted for most of the net wealth created by U.S. stocks since 1926. That finding motivated our search for leaders. Dollar volume tells us which companies investors are trading heavily today, while comparisons within each sector give a company outside the busiest industry a chance to qualify.
 
 We screened 18 factors from the literature under rules specified before the test. Two passed. Gross profitability measures gross profit relative to assets (Novy-Marx, 2013). Low accruals favor companies whose operating cash flow supports reported earnings (Sloan, 1996). In F5, trading activity gets half the selection score because attention is the starting point. The two accounting measures share the other half because they answer different questions about the business attracting that attention.
 
