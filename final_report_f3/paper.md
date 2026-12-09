@@ -120,7 +120,7 @@ F3 has no stop-loss on individual stocks, no short positions, no leverage and no
 
 ### 3.1 The six course windows
 
-We started each QuantConnect run with $10 million in cash and used the same rules throughout. SPY is the buy-and-hold alternative over the same trading days. The course evaluates the total return over each stress window, so Table 3 reports actual period returns alongside annualized returns. Annualizing a six-month result magnifies that episode and should be read with its holding period in mind.
+We started each QuantConnect run with $10 million in cash and used the same rules throughout. We calculate SPY’s buy-and-hold return from adjusted closing prices over the same trading days. The course evaluates the total return over each stress window, so Table 3 reports actual period returns alongside annualized returns. Annualizing a six-month result magnifies that episode and should be read with its holding period in mind.
 
 **Table 3. Course windows, each started independently from cash**
 
@@ -133,7 +133,7 @@ We started each QuantConnect run with $10 million in cash and used the same rule
 | COVID · Feb–Jul 2020 | 1.9% / 2.5% | −0.6 | 3.8% / 5.1% | −1.3 | 0.26 | 15.0% |
 | Liberation Day · Jan–Jul 2025 | 2.7% / 6.0% | −3.4 | 5.5% / 12.7% | −7.2 | 0.15 | 13.0% |
 
-Table 3 uses the daily closing account values from each standalone QuantConnect run. OOS denotes the course’s out-of-sample windows. The two excess columns subtract SPY from F3 at the stated horizon, using unrounded returns. Annualized returns compound each period return over its trading-day count. The course targets maximum drawdown below 10%, time in drawdown under four months, Sharpe of at least 0.6, and daily volatility below 1%. F3 met nine of sixteen checks and finished above the −15% return threshold in both stress windows. Drawdown depth and duration missed in training, daily volatility narrowly exceeded 1% in the two rising out-of-sample windows, and drawdown depth, duration, and Sharpe missed in the 2022 window. Starting with existing holdings changes individual returns but gives the same guideline count.
+Table 3 uses the daily closing account values from each standalone QuantConnect run. OOS denotes the course’s out-of-sample windows. The two excess columns subtract SPY from F3 at the stated horizon, using unrounded returns. We annualize returns using 252 trading days. The course targets maximum drawdown below 10%, drawdown duration under four months, Sharpe of at least 0.6, and daily volatility below 1%. Drawdown duration counts the longest stretch below a previous account high, using 21 trading days per month. F3 met nine of sixteen checks and finished above the −15% return threshold in both stress windows. Drawdown depth and duration missed in training, daily volatility narrowly exceeded 1% in the two rising out-of-sample windows, and drawdown depth, duration, and Sharpe missed in the 2022 window. Starting with existing holdings changes individual returns but gives the same guideline count.
 
 The two stress windows are a useful check on what a risk control can accomplish. F3 passed the course’s loss threshold in both and finished behind SPY in both. A window that contains a fall and a recovery rewards both the capital protected on the way down and the capital still invested when prices turn. By contrast, in the falling 2022 window F3 finished ahead of SPY while losing 14.3% of the account. Section 5.1 follows the exposure paths that a single return for a window hides.
 
@@ -635,24 +635,3 @@ The figure tracks the concentration of the seven large technology stocks before 
 **Figure 6. Weight of the seven large technology stocks, 2010–2026.** (a) Share of the stock book at each monthly rebalance. (b) Share of the account, after the volatility cap. The dashed vertical line separates the two backtests.
 
 *Source: as Table 11; SPY weights from the engine's monthly record.*
-
-## Appendix B. Definitions
-
-- **Period return**: total return over the window, from daily closing equity.
-- **Annualised return**: (1 + period return)^(252 ÷ trading days) − 1.
-- **Sharpe ratio**: annualised mean divided by annualised standard deviation of daily returns in excess of the daily return of BIL.
-- **Maximum drawdown**: largest decline from a running peak of daily equity, the starting value included.
-- **Drawdown duration**: longest run of consecutive trading days below a previous peak, divided by 21, in months.
-- **Daily volatility**: standard deviation of daily returns. Annualised volatility is the same figure × √252.
-- **1-day VaR**: the loss exceeded on 5% (or 1%) of trading days in the period, from the empirical distribution.
-- **Hit ratio**: share of days (or months) with a positive return.
-- **Stock book**: the 15 stocks at their monthly target weights, before the volatility cap. **Stock exposure**: value of the stock holdings ÷ account equity at the close. The number of shares is set at 10:00 from the previous close and the order fills at the close, so on a day when the book rises the recorded exposure can be slightly above 100% (at most 101.7% in the two F3 backtests). F1 shows the same pattern.
-- **Seven large technology stocks**: Apple, Microsoft, Nvidia, Alphabet, Meta, Amazon and Tesla.
-- **Effective number of stocks**: 1 ÷ the sum of squared weights in the stock book.
-- **Sector gap, stock gap**: half the sum of absolute differences between the weights of a version and those of SPY, by sector and by stock; 0 means identical to the index and 100% means no overlap.
-- **Information coefficient (IC)**: cross-sectional rank correlation between a signal and the next month's return.
-- **Guideline items**: the course's four guidelines (maximum drawdown below 10%, drawdown duration below four months, Sharpe ratio of at least 0.6, daily volatility below 1%) in the in-sample window and the three out-of-sample windows, 16 items in all.
-- **Estimated**: a figure backed out of the daily returns and the daily stock exposure of a backtest (Section 5.2). It is not a separate backtest.
-- **SPY**: buy-and-hold of the SPDR S&P 500 ETF on adjusted closes over the same trading days, without costs.
-- **Design period, reference period, reference decade**: 2010–2019, on which the sector step was designed; 2 January 2020 to 3 December 2026, run afterwards with nothing changed; and 2000–2009, run as a reference on a different universe (Section 6.1).
-- **Precision**: every F3 figure is computed from the daily account values of the backtests; F1 and SPY are computed from daily returns stored to five decimals. F3's maximum drawdown in 2010–2019 is 17.051% and prints as 17.1%, the figure the platform itself shows.
