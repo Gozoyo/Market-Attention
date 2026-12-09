@@ -1,6 +1,6 @@
 # Figures of the F3 report
 
-The condensed F3 report uses `equity_drawdown`. This directory also preserves the exhibits from the original report.
+The revised F3 report uses `sector_budget` and `equity_drawdown`. This directory also preserves the exhibits from the original report.
 
 Seven figures, all drawn by `_work/make_figs_f3.py` (Python / matplotlib) from QuantConnect output that Round 9 brought back and from the tables in `../tables/`. Nothing is simulated. One panel is an estimate and is labelled so: panel (b) of `cap_covid`, the 21-day volatility of the stock book, is backed out of the daily returns of the backtest and the stock exposure at the previous close (the formula is in the notes of `../tables/cap_effect.md`).
 

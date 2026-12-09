@@ -6,10 +6,10 @@
 |---|---|
 | [Report PDF](paper.pdf) | Formatted report |
 | [Word document](paper.docx) | Editable report |
-| [Markdown source](paper.md) | Report text, tables, figure, and source links |
+| [Markdown source](paper.md) | Report text, tables, figures, and source links |
 | [Research bibliography](references.md) | Full Round 9 bibliography. The paper lists the works cited in the condensed text. |
 | [Source tables](tables/) | Backtest results, sensitivity tests, additional risk measures, and supporting calculations |
-| [Figures](figures/README.md) | The equity and drawdown figure, additional exhibits, and their underlying data |
+| [Figures](figures/README.md) | The sector-budget and equity/drawdown figures, additional exhibits, and their underlying data |
 
 The standalone [course-window scorecard](tables/course_windows.md) and the continuous [design-period](tables/perf_2010_2019.md) and [reference-period](tables/perf_2020_2026.md) results use different starting states. Each run started with $10 million. The base fee was 10 basis points per side. The 2000–2009 comparison used a different equity universe.
 
