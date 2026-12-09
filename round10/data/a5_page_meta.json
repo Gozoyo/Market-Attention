@@ -1,0 +1,566 @@
+{
+ "t": "2026-12-08T22:15:06.544Z",
+ "att": [
+  {
+   "pid": 40439778,
+   "name": "R9C M3ck ckm",
+   "id": "420a544ea182ed4da02b93df656883cc",
+   "created": "2026-12-08 21:54:48",
+   "submitted": "2026-12-08T21:54:49.433Z",
+   "status": "Completed.",
+   "error": "",
+   "label": "M3ck",
+   "win": "ckm",
+   "params": {
+    "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20@ckm",
+    "ver": "V2-0",
+    "fill": "A",
+    "sw": "none",
+    "act": "L2",
+    "label": "M3ck",
+    "sec": "S2n15eq"
+   },
+   "lean": "2.5.0.0.18319",
+   "seconds": 46.4,
+   "void": false,
+   "cid": "08891940a3be6b37dedf9424857cf205-2accc22e87f226f1243792fed8000680",
+   "nodesBefore": {
+    "all": 10,
+    "busy": 3,
+    "ours": 0,
+    "oursProjects": [],
+    "mine": 0
+   }
+  },
+  {
+   "pid": 40439778,
+   "name": "R9C M4ck ckm",
+   "id": "ea9c429e8cad9308cda2759901d665c2",
+   "created": "2026-12-08 21:55:01",
+   "submitted": "2026-12-08T21:55:02.943Z",
+   "status": "Completed.",
+   "error": "",
+   "label": "M4ck",
+   "win": "ckm",
+   "params": {
+    "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20@ckm",
+    "ver": "V2-0",
+    "fill": "A",
+    "sw": "none",
+    "act": "L2",
+    "label": "M4ck",
+    "sec": "S2n15en"
+   },
+   "lean": "2.5.0.0.18319",
+   "seconds": 56.1,
+   "void": false,
+   "cid": "08891940a3be6b37dedf9424857cf205-2accc22e87f226f1243792fed8000680",
+   "nodesBefore": {
+    "all": 10,
+    "busy": 4,
+    "ours": 1,
+    "oursProjects": [
+     40439778
+    ],
+    "mine": 1
+   }
+  },
+  {
+   "pid": 40439778,
+   "name": "R9C M1 IS",
+   "id": "18f9fabcdc09e600fab7c81d8f7ed748",
+   "created": "2026-12-08 21:57:00",
+   "submitted": "2026-12-08T21:57:01.764Z",
+   "status": "Completed.",
+   "error": "",
+   "label": "M1",
+   "win": "IS",
+   "params": {
+    "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20@IS",
+    "ver": "V2-0",
+    "fill": "A",
+    "sw": "none",
+    "act": "L2",
+    "label": "M1",
+    "sec": "S3n15"
+   },
+   "lean": "2.5.0.0.18319",
+   "seconds": 411.67,
+   "void": false,
+   "cid": "08891940a3be6b37dedf9424857cf205-2accc22e87f226f1243792fed8000680",
+   "nodesBefore": {
+    "all": 10,
+    "busy": 3,
+    "ours": 0,
+    "oursProjects": [],
+    "mine": 0
+   }
+  },
+  {
+   "pid": 40439778,
+   "name": "R9C M2 IS",
+   "id": "d0314aa468f481e946c7c8ebc32f8e17",
+   "created": "2026-12-08 21:57:12",
+   "submitted": "2026-12-08T21:57:12.863Z",
+   "status": "Completed.",
+   "error": "",
+   "label": "M2",
+   "win": "IS",
+   "params": {
+    "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20@IS",
+    "ver": "V2-0",
+    "fill": "A",
+    "sw": "none",
+    "act": "L2",
+    "label": "M2",
+    "sec": "S2n15"
+   },
+   "lean": "2.5.0.0.18319",
+   "seconds": 440.64,
+   "void": false,
+   "cid": "08891940a3be6b37dedf9424857cf205-2accc22e87f226f1243792fed8000680",
+   "nodesBefore": {
+    "all": 10,
+    "busy": 4,
+    "ours": 1,
+    "oursProjects": [
+     40439778
+    ],
+    "mine": 1
+   }
+  },
+  {
+   "pid": 40439778,
+   "name": "R9C M3 IS",
+   "id": "1f5e19d6d71760f6906e61ed6de24019",
+   "created": "2026-12-08 22:04:43",
+   "submitted": "2026-12-08T22:04:44.512Z",
+   "status": "Completed.",
+   "error": "",
+   "label": "M3",
+   "win": "IS",
+   "params": {
+    "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20@IS",
+    "ver": "V2-0",
+    "fill": "A",
+    "sw": "none",
+    "act": "L2",
+    "label": "M3",
+    "sec": "S2n15eq"
+   },
+   "lean": "2.5.0.0.18319",
+   "seconds": 536.64,
+   "void": false,
+   "cid": "08891940a3be6b37dedf9424857cf205-2accc22e87f226f1243792fed8000680",
+   "nodesBefore": {
+    "all": 10,
+    "busy": 4,
+    "ours": 1,
+    "oursProjects": [
+     40439778
+    ],
+    "mine": 1
+   }
+  },
+  {
+   "pid": 40439778,
+   "name": "R9C M4 IS",
+   "id": "ef6b05e283df0f4c1f9d7e2ee62b0698",
+   "created": "2026-12-08 22:04:56",
+   "submitted": "2026-12-08T22:04:56.820Z",
+   "status": "Completed.",
+   "error": "",
+   "label": "M4",
+   "win": "IS",
+   "params": {
+    "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20@IS",
+    "ver": "V2-0",
+    "fill": "A",
+    "sw": "none",
+    "act": "L2",
+    "label": "M4",
+    "sec": "S2n15en"
+   },
+   "lean": "2.5.0.0.18319",
+   "seconds": 581.77,
+   "void": false,
+   "cid": "08891940a3be6b37dedf9424857cf205-2accc22e87f226f1243792fed8000680",
+   "nodesBefore": {
+    "all": 10,
+    "busy": 4,
+    "ours": 1,
+    "oursProjects": [
+     40439778
+    ],
+    "mine": 1
+   }
+  }
+ ],
+ "chk": {
+  "m1_vs_f3w": {
+   "same5": {
+    "a": "M1@IS",
+    "b": "F3w@IS",
+    "days": [
+     1258,
+     1258
+    ],
+    "sameDates": true,
+    "rDifferent": 0,
+    "rMaxAbs": 0,
+    "firstR": [],
+    "months": [
+     60,
+     60
+    ],
+    "bookDifferent": 0,
+    "firstB": [],
+    "fpDifferent": 0,
+    "nav": [
+     18608282.42,
+     18608282.42
+    ],
+    "stats": [
+     [
+      "cagr",
+      0.132471,
+      0.132471
+     ],
+     [
+      "sharpe",
+      0.959252,
+      0.959252
+     ],
+     [
+      "max_dd",
+      0.170504,
+      0.170504
+     ],
+     [
+      "fees",
+      272113.708422,
+      272113.708422
+     ]
+    ]
+   },
+   "px": {
+    "a": "M1@IS",
+    "b": "F3w@IS",
+    "orders": [
+     1573,
+     1573
+    ],
+    "common": 1573,
+    "different": 0,
+    "first": []
+   },
+   "orderRowsIdentical": {
+    "inPlace": false,
+    "differentPositions": 2,
+    "sameAfterSorting": true
+   },
+   "arrays": {
+    "dates": true,
+    "r": true,
+    "rf": true,
+    "spy": true,
+    "gross": true,
+    "months": true,
+    "stats": false,
+    "shaM1": "e456f4c3ba30426ce39e2ec79889b01ea50b414ed13805af2f0fd1714d58badf",
+    "shaF3w": "310ee9839850fbf2ce383be30d365c6aeb4bc6b8c94a0362df866edf494dd67b"
+   },
+   "statsDiff": [
+    [
+     "avg_mcap_rank",
+     32.564539,
+     32.566871
+    ]
+   ]
+  },
+  "clash": {
+   "M1": {
+    "clash": 0,
+    "ex": []
+   },
+   "M2": {
+    "clash": 0,
+    "ex": []
+   },
+   "M3": {
+    "clash": 0,
+    "ex": []
+   },
+   "M4": {
+    "clash": 0,
+    "ex": []
+   }
+  },
+  "px": [
+   {
+    "a": "M1@IS",
+    "b": "M2@IS",
+    "orders": [
+     1573,
+     1753
+    ],
+    "common": 614,
+    "different": 0,
+    "first": []
+   },
+   {
+    "a": "M1@IS",
+    "b": "M3@IS",
+    "orders": [
+     1573,
+     1483
+    ],
+    "common": 416,
+    "different": 0,
+    "first": []
+   },
+   {
+    "a": "M1@IS",
+    "b": "M4@IS",
+    "orders": [
+     1573,
+     1574
+    ],
+    "common": 390,
+    "different": 0,
+    "first": []
+   },
+   {
+    "a": "M2@IS",
+    "b": "M3@IS",
+    "orders": [
+     1753,
+     1483
+    ],
+    "common": 885,
+    "different": 0,
+    "first": []
+   },
+   {
+    "a": "M2@IS",
+    "b": "M4@IS",
+    "orders": [
+     1753,
+     1574
+    ],
+    "common": 835,
+    "different": 0,
+    "first": []
+   },
+   {
+    "a": "M3@IS",
+    "b": "M4@IS",
+    "orders": [
+     1483,
+     1574
+    ],
+    "common": 1239,
+    "different": 0,
+    "first": []
+   }
+  ],
+  "etfOrders": {
+   "M3": 0,
+   "M4": 0
+  },
+  "orders": {
+   "M1": 1573,
+   "M2": 1753,
+   "M3": 1483,
+   "M4": 1574
+  },
+  "chk5": {
+   "M3": {
+    "label": "M3",
+    "win": "IS",
+    "months": 60,
+    "constM": 0,
+    "nEl": {
+     "9": 22,
+     "10": 32,
+     "11": 6
+    },
+    "nbad": 0,
+    "bad": []
+   },
+   "M4": {
+    "label": "M4",
+    "win": "IS",
+    "months": 60,
+    "constM": 36,
+    "nEl": {
+     "9": 22,
+     "10": 32,
+     "11": 6
+    },
+    "nbad": 0,
+    "bad": []
+   }
+  },
+  "same5_M4_M3": {
+   "a": "M4@IS",
+   "b": "M3@IS",
+   "days": [
+    1258,
+    1258
+   ],
+   "sameDates": true,
+   "rDifferent": 754,
+   "rMaxAbs": 0.01055611,
+   "firstR": [
+    [
+     "2017-01-03",
+     0.00676604,
+     0.00702964
+    ],
+    [
+     "2017-01-04",
+     0.01205352,
+     0.00820747
+    ],
+    [
+     "2017-01-05",
+     0.00378515,
+     -0.00024206
+    ]
+   ],
+   "months": [
+    60,
+    60
+   ],
+   "bookDifferent": 35,
+   "firstB": [
+    [
+     "2017-01-03",
+     "2017-01-03"
+    ],
+    [
+     "2017-02-01",
+     "2017-02-01"
+    ],
+    [
+     "2017-03-01",
+     "2017-03-01"
+    ]
+   ],
+   "fpDifferent": 0,
+   "nav": [
+    16853444.15,
+    17644072.86
+   ],
+   "stats": [
+    [
+     "cagr",
+     0.110222,
+     0.120465
+    ],
+    [
+     "sharpe",
+     0.86732,
+     0.953013
+    ],
+    [
+     "max_dd",
+     0.133097,
+     0.131471
+    ],
+    [
+     "fees",
+     430668.991211,
+     260265.543875
+    ]
+   ]
+  },
+  "trial": {
+   "t": "2026-12-08T21:56:48.241Z",
+   "a": {
+    "label": "M3ck",
+    "win": "ckm",
+    "months": 4,
+    "constM": 0,
+    "nEl": {
+     "9": 4
+    },
+    "nbad": 0,
+    "bad": []
+   },
+   "b": {
+    "label": "M4ck",
+    "win": "ckm",
+    "months": 4,
+    "constM": 4,
+    "nEl": {
+     "9": 4
+    },
+    "nbad": 0,
+    "bad": []
+   },
+   "same": {
+    "a": "M4ck@ckm",
+    "b": "M3ck@ckm",
+    "days": [
+     71,
+     71
+    ],
+    "sameDates": true,
+    "rDifferent": 0,
+    "rMaxAbs": 0,
+    "firstR": [],
+    "months": [
+     4,
+     4
+    ],
+    "bookDifferent": 0,
+    "firstB": [],
+    "fpDifferent": 0,
+    "nav": [
+     10379176.45,
+     10379176.45
+    ],
+    "stats": [
+     [
+      "cagr",
+      0.141213,
+      0.141213
+     ],
+     [
+      "sharpe",
+      1.101569,
+      1.101569
+     ],
+     [
+      "max_dd",
+      0.046129,
+      0.046129
+     ],
+     [
+      "fees",
+      21494.420723,
+      21494.420723
+     ]
+    ]
+   }
+  },
+  "fpMonths": 60,
+  "fpDiff": 0,
+  "m1same": {
+   "label": "F3w",
+   "win": "IS",
+   "id": "ea2998f41d051438e74cb993f2ca833e",
+   "sha": "310ee9839850fbf2ce383be30d365c6aeb4bc6b8c94a0362df866edf494dd67b",
+   "same": {
+    "dates": true,
+    "r": true,
+    "rf": true,
+    "spy": true,
+    "gross": true,
+    "months": true
+   }
+  }
+ }
+}

@@ -1,0 +1,1037 @@
+{
+ "t": "2026-12-08T23:34:00.832Z",
+ "att": [
+  {
+   "pid": 40439778,
+   "name": "R9C M3ck ck",
+   "id": "3de1effca5d6916784e856c71a3cfc3e",
+   "created": "2026-12-08 22:51:11",
+   "submitted": "2026-12-08T22:51:11.899Z",
+   "status": "Completed.",
+   "error": "",
+   "label": "M3ck",
+   "win": "ck",
+   "params": {
+    "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20@ck",
+    "ver": "V2-0",
+    "fill": "A",
+    "sw": "none",
+    "act": "L2",
+    "label": "M3ck",
+    "sec": "S2n15eq"
+   },
+   "lean": "2.5.0.0.18319",
+   "seconds": 105,
+   "void": false,
+   "cid": "ffdad45709bbee6420b74b95b27b9526-3865a6105805443b88a172a3e092292a",
+   "nodesBefore": {
+    "all": 10,
+    "busy": 3,
+    "ours": 0,
+    "oursProjects": [],
+    "mine": 0
+   }
+  },
+  {
+   "pid": 40439778,
+   "name": "R9C M4ck ck",
+   "id": "dd536824ba1b0c81b22172e1b2284a3a",
+   "created": "2026-12-08 22:51:27",
+   "submitted": "2026-12-08T22:51:28.544Z",
+   "status": "Completed.",
+   "error": "",
+   "label": "M4ck",
+   "win": "ck",
+   "params": {
+    "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20@ck",
+    "ver": "V2-0",
+    "fill": "A",
+    "sw": "none",
+    "act": "L2",
+    "label": "M4ck",
+    "sec": "S2n15en"
+   },
+   "lean": "2.5.0.0.18319",
+   "seconds": 117.81,
+   "void": false,
+   "cid": "ffdad45709bbee6420b74b95b27b9526-3865a6105805443b88a172a3e092292a",
+   "nodesBefore": {
+    "all": 10,
+    "busy": 4,
+    "ours": 1,
+    "oursProjects": [
+     40439778
+    ],
+    "mine": 1
+   }
+  },
+  {
+   "pid": 40439778,
+   "name": "R9C M4 covid",
+   "id": "62f9d8ee4d410d4facc75199b6894cad",
+   "created": "2026-12-08 22:54:06",
+   "submitted": "2026-12-08T22:54:07.345Z",
+   "status": "Completed.",
+   "error": "",
+   "label": "M4",
+   "win": "covid",
+   "params": {
+    "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20@covid",
+    "ver": "V2-0",
+    "fill": "A",
+    "sw": "none",
+    "act": "L2",
+    "label": "M4",
+    "sec": "S2n15en"
+   },
+   "lean": "2.5.0.0.18319",
+   "seconds": 85.91,
+   "void": false,
+   "cid": "ffdad45709bbee6420b74b95b27b9526-3865a6105805443b88a172a3e092292a",
+   "nodesBefore": {
+    "all": 10,
+    "busy": 3,
+    "ours": 0,
+    "oursProjects": [],
+    "mine": 0
+   }
+  },
+  {
+   "pid": 40439778,
+   "name": "R9C M3 covid",
+   "id": "104f2b616ca5c4972d02a1ff7d0120f9",
+   "created": "2026-12-08 22:54:20",
+   "submitted": "2026-12-08T22:54:21.599Z",
+   "status": "Completed.",
+   "error": "",
+   "label": "M3",
+   "win": "covid",
+   "params": {
+    "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20@covid",
+    "ver": "V2-0",
+    "fill": "A",
+    "sw": "none",
+    "act": "L2",
+    "label": "M3",
+    "sec": "S2n15eq"
+   },
+   "lean": "2.5.0.0.18319",
+   "seconds": 66.05,
+   "void": false,
+   "cid": "ffdad45709bbee6420b74b95b27b9526-3865a6105805443b88a172a3e092292a",
+   "nodesBefore": {
+    "all": 10,
+    "busy": 4,
+    "ours": 1,
+    "oursProjects": [
+     40439778
+    ],
+    "mine": 1
+   }
+  },
+  {
+   "pid": 40439778,
+   "name": "R9C M4 lday",
+   "id": "565d65283385ce74d3424f4721954b54",
+   "created": "2026-12-08 22:55:56",
+   "submitted": "2026-12-08T22:55:56.813Z",
+   "status": "Completed.",
+   "error": "",
+   "label": "M4",
+   "win": "lday",
+   "params": {
+    "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20@lday",
+    "ver": "V2-0",
+    "fill": "A",
+    "sw": "none",
+    "act": "L2",
+    "label": "M4",
+    "sec": "S2n15en"
+   },
+   "lean": "2.5.0.0.18319",
+   "seconds": 79.25,
+   "void": false,
+   "cid": "ffdad45709bbee6420b74b95b27b9526-3865a6105805443b88a172a3e092292a",
+   "nodesBefore": {
+    "all": 10,
+    "busy": 3,
+    "ours": 0,
+    "oursProjects": [],
+    "mine": 0
+   }
+  },
+  {
+   "pid": 40439778,
+   "name": "R9C M3 lday",
+   "id": "1fadefbe35f2c7c823bab070cd99a004",
+   "created": "2026-12-08 22:56:11",
+   "submitted": "2026-12-08T22:56:12.170Z",
+   "status": "Completed.",
+   "error": "",
+   "label": "M3",
+   "win": "lday",
+   "params": {
+    "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20@lday",
+    "ver": "V2-0",
+    "fill": "A",
+    "sw": "none",
+    "act": "L2",
+    "label": "M3",
+    "sec": "S2n15eq"
+   },
+   "lean": "2.5.0.0.18319",
+   "seconds": 90.2,
+   "void": false,
+   "cid": "ffdad45709bbee6420b74b95b27b9526-3865a6105805443b88a172a3e092292a",
+   "nodesBefore": {
+    "all": 10,
+    "busy": 4,
+    "ours": 1,
+    "oursProjects": [
+     40439778
+    ],
+    "mine": 1
+   }
+  },
+  {
+   "pid": 40439778,
+   "name": "R9C M1 covid",
+   "id": "f9e9c24ba4cf53d2827ec35f23dd3cdc",
+   "created": "2026-12-08 22:57:56",
+   "submitted": "2026-12-08T22:57:56.889Z",
+   "status": "Completed.",
+   "error": "",
+   "label": "M1",
+   "win": "covid",
+   "params": {
+    "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20@covid",
+    "ver": "V2-0",
+    "fill": "A",
+    "sw": "none",
+    "act": "L2",
+    "label": "M1",
+    "sec": "S3n15"
+   },
+   "lean": "2.5.0.0.18319",
+   "seconds": 72.82,
+   "void": false,
+   "cid": "ffdad45709bbee6420b74b95b27b9526-3865a6105805443b88a172a3e092292a",
+   "nodesBefore": {
+    "all": 10,
+    "busy": 5,
+    "ours": 1,
+    "oursProjects": [
+     40439778
+    ],
+    "mine": 1
+   }
+  },
+  {
+   "pid": 40439778,
+   "name": "R9C M2 covid",
+   "id": "d45b1eaf6c39de1db4caf09486b3bae3",
+   "created": "2026-12-08 22:58:11",
+   "submitted": "2026-12-08T22:58:12.086Z",
+   "status": "Completed.",
+   "error": "",
+   "label": "M2",
+   "win": "covid",
+   "params": {
+    "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20@covid",
+    "ver": "V2-0",
+    "fill": "A",
+    "sw": "none",
+    "act": "L2",
+    "label": "M2",
+    "sec": "S2n15"
+   },
+   "lean": "2.5.0.0.18319",
+   "seconds": 70.38,
+   "void": false,
+   "cid": "ffdad45709bbee6420b74b95b27b9526-3865a6105805443b88a172a3e092292a",
+   "nodesBefore": {
+    "all": 10,
+    "busy": 4,
+    "ours": 1,
+    "oursProjects": [
+     40439778
+    ],
+    "mine": 1
+   }
+  },
+  {
+   "pid": 40439778,
+   "name": "R9C M1 lday",
+   "id": "4dc60b2d6ef21ec69910c686095f47ee",
+   "created": "2026-12-08 22:59:54",
+   "submitted": "2026-12-08T22:59:55.628Z",
+   "status": "Completed.",
+   "error": "",
+   "label": "M1",
+   "win": "lday",
+   "params": {
+    "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20@lday",
+    "ver": "V2-0",
+    "fill": "A",
+    "sw": "none",
+    "act": "L2",
+    "label": "M1",
+    "sec": "S3n15"
+   },
+   "lean": "2.5.0.0.18319",
+   "seconds": 73.17,
+   "void": false,
+   "cid": "ffdad45709bbee6420b74b95b27b9526-3865a6105805443b88a172a3e092292a",
+   "nodesBefore": {
+    "all": 10,
+    "busy": 3,
+    "ours": 0,
+    "oursProjects": [],
+    "mine": 0
+   }
+  },
+  {
+   "pid": 40439778,
+   "name": "R9C M2 lday",
+   "id": "4efae35e564949d22fb6d19db8e95e44",
+   "created": "2026-12-08 23:00:09",
+   "submitted": "2026-12-08T23:00:10.109Z",
+   "status": "Completed.",
+   "error": "",
+   "label": "M2",
+   "win": "lday",
+   "params": {
+    "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20@lday",
+    "ver": "V2-0",
+    "fill": "A",
+    "sw": "none",
+    "act": "L2",
+    "label": "M2",
+    "sec": "S2n15"
+   },
+   "lean": "2.5.0.0.18319",
+   "seconds": 88.46,
+   "void": false,
+   "cid": "ffdad45709bbee6420b74b95b27b9526-3865a6105805443b88a172a3e092292a",
+   "nodesBefore": {
+    "all": 10,
+    "busy": 4,
+    "ours": 1,
+    "oursProjects": [
+     40439778
+    ],
+    "mine": 1
+   }
+  },
+  {
+   "pid": 40439778,
+   "name": "R9C M4 T10",
+   "id": "53db8bd5f363f0d28a98c421a24b122b",
+   "created": "2026-12-08 23:01:58",
+   "submitted": "2026-12-08T23:01:58.960Z",
+   "status": "Completed.",
+   "error": "",
+   "label": "M4",
+   "win": "T10",
+   "params": {
+    "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20@T10",
+    "ver": "V2-0",
+    "fill": "A",
+    "sw": "none",
+    "act": "L2",
+    "label": "M4",
+    "sec": "S2n15en"
+   },
+   "lean": "2.5.0.0.18319",
+   "seconds": 451.24,
+   "void": false,
+   "cid": "ffdad45709bbee6420b74b95b27b9526-3865a6105805443b88a172a3e092292a",
+   "nodesBefore": {
+    "all": 10,
+    "busy": 3,
+    "ours": 0,
+    "oursProjects": [],
+    "mine": 0
+   }
+  },
+  {
+   "pid": 40439778,
+   "name": "R9C M3 T10",
+   "id": "4ea25b4f9c300d57b72e991afa864709",
+   "created": "2026-12-08 23:02:10",
+   "submitted": "2026-12-08T23:02:11.312Z",
+   "status": "Completed.",
+   "error": "",
+   "label": "M3",
+   "win": "T10",
+   "params": {
+    "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20@T10",
+    "ver": "V2-0",
+    "fill": "A",
+    "sw": "none",
+    "act": "L2",
+    "label": "M3",
+    "sec": "S2n15eq"
+   },
+   "lean": "2.5.0.0.18319",
+   "seconds": 829.33,
+   "void": false,
+   "cid": "ffdad45709bbee6420b74b95b27b9526-3865a6105805443b88a172a3e092292a",
+   "nodesBefore": {
+    "all": 10,
+    "busy": 4,
+    "ours": 1,
+    "oursProjects": [
+     40439778
+    ],
+    "mine": 1
+   }
+  },
+  {
+   "pid": 40439778,
+   "name": "R9C M2 T10",
+   "id": "d628e8b495a0317c6e631fd51d9ce109",
+   "created": "2026-12-08 23:09:55",
+   "submitted": "2026-12-08T23:09:56.602Z",
+   "status": "Completed.",
+   "error": "",
+   "label": "M2",
+   "win": "T10",
+   "params": {
+    "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20@T10",
+    "ver": "V2-0",
+    "fill": "A",
+    "sw": "none",
+    "act": "L2",
+    "label": "M2",
+    "sec": "S2n15"
+   },
+   "lean": "2.5.0.0.18319",
+   "seconds": 935.79,
+   "void": false,
+   "cid": "ffdad45709bbee6420b74b95b27b9526-3865a6105805443b88a172a3e092292a",
+   "nodesBefore": {
+    "all": 10,
+    "busy": 4,
+    "ours": 1,
+    "oursProjects": [
+     40439778
+    ],
+    "mine": 1
+   }
+  },
+  {
+   "pid": 40439778,
+   "name": "R9C M1 T10",
+   "id": "9ac1538183dfbae33804ef80304910ff",
+   "created": "2026-12-08 23:16:36",
+   "submitted": "2026-12-08T23:16:36.995Z",
+   "status": "Completed.",
+   "error": "",
+   "label": "M1",
+   "win": "T10",
+   "params": {
+    "run": "F1|dv=0.5,gpa=0.25,accr=0.25|p50_k15_b30_cap20@T10",
+    "ver": "V2-0",
+    "fill": "A",
+    "sw": "none",
+    "act": "L2",
+    "label": "M1",
+    "sec": "S3n15"
+   },
+   "lean": "2.5.0.0.18319",
+   "seconds": 992.66,
+   "void": false,
+   "cid": "ffdad45709bbee6420b74b95b27b9526-3865a6105805443b88a172a3e092292a",
+   "nodesBefore": {
+    "all": 10,
+    "busy": 4,
+    "ours": 1,
+    "oursProjects": [
+     40439778
+    ],
+    "mine": 1
+   }
+  }
+ ],
+ "chk": {
+  "px": {
+   "covid": [
+    {
+     "a": "M1@covid",
+     "b": "M2@covid",
+     "common": 91,
+     "different": 0,
+     "first": []
+    },
+    {
+     "a": "M1@covid",
+     "b": "M3@covid",
+     "common": 57,
+     "different": 0,
+     "first": []
+    },
+    {
+     "a": "M1@covid",
+     "b": "M4@covid",
+     "common": 57,
+     "different": 0,
+     "first": []
+    },
+    {
+     "a": "M2@covid",
+     "b": "M3@covid",
+     "common": 203,
+     "different": 0,
+     "first": []
+    },
+    {
+     "a": "M2@covid",
+     "b": "M4@covid",
+     "common": 203,
+     "different": 0,
+     "first": []
+    },
+    {
+     "a": "M3@covid",
+     "b": "M4@covid",
+     "common": 309,
+     "different": 0,
+     "first": []
+    }
+   ],
+   "lday": [
+    {
+     "a": "M1@lday",
+     "b": "M2@lday",
+     "common": 105,
+     "different": 0,
+     "first": []
+    },
+    {
+     "a": "M1@lday",
+     "b": "M3@lday",
+     "common": 62,
+     "different": 0,
+     "first": []
+    },
+    {
+     "a": "M1@lday",
+     "b": "M4@lday",
+     "common": 62,
+     "different": 0,
+     "first": []
+    },
+    {
+     "a": "M2@lday",
+     "b": "M3@lday",
+     "common": 128,
+     "different": 0,
+     "first": []
+    },
+    {
+     "a": "M2@lday",
+     "b": "M4@lday",
+     "common": 128,
+     "different": 0,
+     "first": []
+    },
+    {
+     "a": "M3@lday",
+     "b": "M4@lday",
+     "common": 223,
+     "different": 0,
+     "first": []
+    }
+   ],
+   "T10": [
+    {
+     "a": "M1@T10",
+     "b": "M2@T10",
+     "common": 1180,
+     "different": 0,
+     "first": []
+    },
+    {
+     "a": "M1@T10",
+     "b": "M3@T10",
+     "common": 855,
+     "different": 0,
+     "first": []
+    },
+    {
+     "a": "M1@T10",
+     "b": "M4@T10",
+     "common": 847,
+     "different": 0,
+     "first": []
+    },
+    {
+     "a": "M2@T10",
+     "b": "M3@T10",
+     "common": 1791,
+     "different": 0,
+     "first": []
+    },
+    {
+     "a": "M2@T10",
+     "b": "M4@T10",
+     "common": 1713,
+     "different": 0,
+     "first": []
+    },
+    {
+     "a": "M3@T10",
+     "b": "M4@T10",
+     "common": 2165,
+     "different": 0,
+     "first": []
+    }
+   ]
+  },
+  "clash": {
+   "covid": {
+    "M1": {
+     "clash": 0,
+     "ex": []
+    },
+    "M2": {
+     "clash": 0,
+     "ex": []
+    },
+    "M3": {
+     "clash": 0,
+     "ex": []
+    },
+    "M4": {
+     "clash": 0,
+     "ex": []
+    }
+   },
+   "lday": {
+    "M1": {
+     "clash": 0,
+     "ex": []
+    },
+    "M2": {
+     "clash": 0,
+     "ex": []
+    },
+    "M3": {
+     "clash": 0,
+     "ex": []
+    },
+    "M4": {
+     "clash": 0,
+     "ex": []
+    }
+   },
+   "T10": {
+    "M1": {
+     "clash": 0,
+     "ex": []
+    },
+    "M2": {
+     "clash": 0,
+     "ex": []
+    },
+    "M3": {
+     "clash": 0,
+     "ex": []
+    },
+    "M4": {
+     "clash": 0,
+     "ex": []
+    }
+   }
+  },
+  "etfOrders": {
+   "covid": {
+    "M3": 0,
+    "M4": 0
+   },
+   "lday": {
+    "M3": 0,
+    "M4": 0
+   },
+   "T10": {
+    "M3": 0,
+    "M4": 0
+   }
+  },
+  "oldpx": [
+   {
+    "a": "M1@covid",
+    "b": "F3w@covid",
+    "orders": [
+     292,
+     292
+    ],
+    "common": 292,
+    "different": 0,
+    "first": []
+   },
+   {
+    "a": "M1@lday",
+    "b": "F3w@lday",
+    "orders": [
+     220,
+     220
+    ],
+    "common": 220,
+    "different": 0,
+    "first": []
+   },
+   {
+    "a": "M1@T10",
+    "b": "S3n15g@T10",
+    "orders": [
+     3119,
+     3119
+    ],
+    "common": 3119,
+    "different": 0,
+    "first": []
+   },
+   {
+    "a": "M2@T10",
+    "b": "S2n15g@T10",
+    "orders": [
+     3453,
+     3453
+    ],
+    "common": 3453,
+    "different": 0,
+    "first": []
+   }
+  ],
+  "orders": {
+   "covid": {
+    "M1": 292,
+    "M2": 293,
+    "M3": 309,
+    "M4": 309
+   },
+   "lday": {
+    "M1": 220,
+    "M2": 272,
+    "M3": 223,
+    "M4": 223
+   },
+   "T10": {
+    "M1": 3119,
+    "M2": 3453,
+    "M3": 3091,
+    "M4": 3300
+   }
+  }
+ },
+ "trial": {
+  "a": {
+   "label": "M3ck",
+   "win": "ck",
+   "months": 12,
+   "first": [
+    "2010-01-04",
+    "2009-12-31"
+   ],
+   "seg": [
+    [
+     9,
+     "2010-01-04",
+     "2010-12-01",
+     12
+    ]
+   ],
+   "mom": 0,
+   "fit": 0,
+   "constM": 0,
+   "kindBad": 0,
+   "events": [],
+   "boot": {
+    "built": "2010-01-04",
+    "late": 0
+   },
+   "fits": [],
+   "icErr": null,
+   "icN": 0,
+   "stats": [
+    0.181528,
+    1.223865,
+    0.121283
+   ],
+   "nav": 11815284.69,
+   "fails": [
+    0,
+    0,
+    0
+   ],
+   "secErrors": 0
+  },
+  "b": {
+   "label": "M4ck",
+   "win": "ck",
+   "months": 12,
+   "first": [
+    "2010-01-04",
+    "2009-12-31"
+   ],
+   "seg": [
+    [
+     9,
+     "2010-01-04",
+     "2010-12-01",
+     12
+    ]
+   ],
+   "mom": 12,
+   "fit": 0,
+   "constM": 0,
+   "kindBad": 0,
+   "events": [],
+   "boot": {
+    "built": "2010-01-04",
+    "late": 0
+   },
+   "fits": [],
+   "icErr": null,
+   "icN": 12,
+   "stats": [
+    0.18756,
+    1.252991,
+    0.128771
+   ],
+   "nav": 11875601,
+   "fails": [
+    0,
+    0,
+    0
+   ],
+   "secErrors": 0
+  },
+  "chk": {
+   "a": {
+    "label": "M3ck",
+    "win": "ck",
+    "months": 12,
+    "constM": 0,
+    "nEl": {
+     "9": 12
+    },
+    "nbad": 0,
+    "bad": []
+   },
+   "b": {
+    "label": "M4ck",
+    "win": "ck",
+    "months": 12,
+    "constM": 0,
+    "nEl": {
+     "9": 12
+    },
+    "nbad": 0,
+    "bad": []
+   }
+  },
+  "same": {
+   "days": [
+    252,
+    252
+   ],
+   "rDifferent": 252,
+   "bookDifferent": 12,
+   "fpDifferent": 0,
+   "nav": [
+    11815284.69,
+    11875601
+   ]
+  },
+  "px": {
+   "a": "M3ck@ck",
+   "b": "M4ck@ck",
+   "orders": [
+    481,
+    456
+   ],
+   "common": 261,
+   "different": 0,
+   "first": []
+  },
+  "etf": [
+   0,
+   0
+  ],
+  "orders": [
+   true,
+   true
+  ]
+ },
+ "cmpIS": {
+  "M3": {
+   "months": [
+    60,
+    60
+   ],
+   "dDiff": 0,
+   "elDiff": 0,
+   "scDiff": 0,
+   "scMax": 0,
+   "wDiff": 0,
+   "pDiff": 0,
+   "kDiff": 0,
+   "bookDiff": 7,
+   "fits": [
+    0,
+    0
+   ],
+   "fitsSame": true,
+   "fitRowsSame": 0,
+   "fitCoefSame": 0
+  },
+  "M4": {
+   "months": [
+    60,
+    60
+   ],
+   "dDiff": 0,
+   "elDiff": 0,
+   "scDiff": 0,
+   "scMax": 0,
+   "wDiff": 0,
+   "pDiff": 0,
+   "kDiff": 0,
+   "bookDiff": 1,
+   "fits": [
+    20,
+    20
+   ],
+   "fitsSame": true,
+   "fitRowsSame": 20,
+   "fitCoefSame": 20
+  }
+ },
+ "wins": {
+  "T10": {
+   "n": 2516,
+   "first": "2010-01-04",
+   "last": "2019-12-31",
+   "old": {
+    "M1": {
+     "label": "S3n15g",
+     "id": "4065d25a207ad4a4f6defdd04a1114c0",
+     "sha": "8d86036558c4ebbc629f631ca9aa33d1913e8a2ddb2fef1ee98ac27eee44618b",
+     "same": {
+      "dates": true,
+      "r": true,
+      "rf": true,
+      "spy": true,
+      "gross": true,
+      "months": true
+     },
+     "days": [
+      2516,
+      2516
+     ],
+     "rDifferent": 0,
+     "rMaxAbs": 0,
+     "nav": [
+      38212266.04,
+      38212266.04
+     ]
+    },
+    "M2": {
+     "label": "S2n15g",
+     "id": "882474b7561f46d21767d9eced0d022e",
+     "sha": "aa04160dd22b3ed739974c9eb2b4df6b79f7e8211392f86e1773b18ef2a62d2d",
+     "same": {
+      "dates": true,
+      "r": true,
+      "rf": true,
+      "spy": true,
+      "gross": true,
+      "months": true
+     },
+     "days": [
+      2516,
+      2516
+     ],
+     "rDifferent": 0,
+     "rMaxAbs": 0,
+     "nav": [
+      35682071.78,
+      35682071.78
+     ]
+    }
+   },
+   "fpMonths": 120,
+   "fpDiff": 0,
+   "fpMissing": 0
+  },
+  "covid": {
+   "n": 126,
+   "first": "2020-02-03",
+   "last": "2020-07-31",
+   "old": {
+    "M1": {
+     "label": "F3w",
+     "id": "1e4697e95d98ce7d20e00d54d5ba7b9a",
+     "sha": "7a3866095b2d7a090e1d11a28718bba7fffa079d87d83f5a33c535bb84e5e781",
+     "same": {
+      "dates": true,
+      "r": true,
+      "rf": true,
+      "spy": true,
+      "gross": true,
+      "months": true
+     },
+     "days": [
+      126,
+      126
+     ],
+     "rDifferent": 0,
+     "rMaxAbs": 0,
+     "nav": [
+      10190072.22,
+      10190072.22
+     ]
+    }
+   },
+   "fpMonths": 6,
+   "fpDiff": 0,
+   "fpMissing": 0
+  },
+  "lday": {
+   "n": 123,
+   "first": "2025-01-02",
+   "last": "2025-07-01",
+   "old": {
+    "M1": {
+     "label": "F3w",
+     "id": "452edbebc52fc738bc01f75464e46596",
+     "sha": "35ea8cd12a3d90a147e899557bff8e7ee8660c39369217705939bf84ae27bbda",
+     "same": {
+      "dates": true,
+      "r": true,
+      "rf": true,
+      "spy": true,
+      "gross": true,
+      "months": true
+     },
+     "days": [
+      123,
+      123
+     ],
+     "rDifferent": 0,
+     "rMaxAbs": 0,
+     "nav": [
+      10265600.04,
+      10265600.04
+     ]
+    }
+   },
+   "fpMonths": 7,
+   "fpDiff": 0,
+   "fpMissing": 0
+  }
+ }
+}
