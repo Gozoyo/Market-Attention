@@ -130,7 +130,7 @@ s = slide("CONTENT", "Opening", "The talk in four parts",
   "The whole talk follows one logic: pick the stocks the market's attention points to, check the business, size the risk, then discuss the opposite side and how we got here.");
 [["1", "Picking the stocks", "Dollar volume · Gross profitability · Accruals · Five sectors", "including the designs we tried"],
  ["2", "Setting the weights", "HRP · HAR volatility forecast · 15% volatility target", "the two tools we apply, and the results"],
- ["3", "The short side", "PCA · Always-on short · Panic hedge · Bust hedge", "why we do not use it yet"],
+ ["3", "The short side", "PCA · Always-on short · Panic hedge · Bust hedge", "when we would short, and why not yet"],
  ["4", "How the strategy evolved", "14 rounds of research", "what each step added and taught us"]].forEach((t, i) => {
   const x = 0.6 + i * 3.08;
   box(s, x, 1.5, 2.9, 4.3, "part" + i);
@@ -139,16 +139,39 @@ s = slide("CONTENT", "Opening", "The talk in four parts",
     TXT({ x: x + 0.25, y: 2.6, w: 2.45, h: 3.1, fontSize: 16, paraSpaceAfter: 10, objectName: "pt" + i }));
 });
 
+
+// ------------------------------------------------------------------ when in, out, short
+s = slide("CONTENT", "Opening", "When in, when out, when short",
+  "Two levels. Which stocks: checked once a month. How much in stocks: checked every day. The short side was tested but is not used yet; Part 3 explains why. In plain words: follow the trend when the market goes up, and short when it goes down.");
+[["When in", C.accent1, [
+   ["Stock", "ranks in its sector's top slots on 0.50 dollar volume + 0.25 profitability + 0.25 low accruals (monthly)"],
+   ["Book", "stock exposure = min(1, 15% ÷ max(HAR forecast, last month's volatility)); it rises only when both risk estimates fall (daily)"]]],
+ ["When out", C.accent2, [
+   ["Stock", "falls out of its sector's top 2 × slots (monthly); no stop-loss"],
+   ["Book", "exposure is cut as soon as either risk estimate goes above 15% (daily); the rest sits in T-bills"]]],
+ ["When short · tested, not used yet", C.accent4, [
+   ["Panic", "S&P 500 below its 200-day average AND its 21-day volatility above 15%"],
+   ["Bust", "panic AND more than half of the 100 most traded stocks report lower 12-month earnings"],
+   ["Short", "10 most traded stocks with the weakest profitability and accruals, sized to the long book's beta"]]]].forEach((c, i) => {
+  const x = 0.6 + i * 4.1;
+  s.addShape(pres.shapes.RECTANGLE, { x, y: 1.35, w: 3.9, h: 0.08, fill: { color: c[1] }, line: { color: c[1] }, objectName: "bar" + i });
+  s.addText(c[0], TXT({ x, y: 1.5, w: 3.9, h: 0.55, fontSize: i === 2 ? 18 : 21, bold: true, color: c[1], objectName: "h" + i }));
+  const runs = [];
+  c[2].forEach((r, k) => { runs.push({ text: r[0], options: { bold: true, breakLine: true } }); runs.push({ text: r[1], options: { color: C.text2, breakLine: k < c[2].length - 1 } }); });
+  s.addText(runs, TXT({ x, y: 2.15, w: 3.9, h: 4.1, fontSize: 16, paraSpaceAfter: 8, objectName: "b" + i }));
+});
+note(s, "The idea: follow the trend when the market goes up; short when it goes down.", 6.55);
+
 // ------------------------------------------------------------------ professor
 s = slide("CONTENT", "Opening", "Your questions, our answers", "Each comment from the last review and where it is answered.");
 table(s, [
   ["Question", "Answer", "Slide"],
-  ["Sectors, not the whole market?", "5 sectors; dollar volume sets each sector's budget", "8, 9"],
-  ["Justify the indicators", "math, market reason and risk role for each", "6"],
-  ["When to come back?", "only when measured and forecast risk have both fallen", "18"],
-  ["Reason from bad periods", "every in-sample drawdown traced to its cause", "17"],
-  ["Explain, not only backtest", "each change has a reason; one post-hoc rule disclosed", "14, 28"],
-  ["Consistency, not surprise", "lower drawdown in every period; 80% of years Sharpe ≥ 0.6", "15, 19"],
+  ["Sectors, not the whole market?", "5 sectors; dollar volume sets each sector's budget", "9, 10"],
+  ["Justify the indicators", "math, market reason and risk role for each", "7"],
+  ["When to come back?", "only when measured and forecast risk have both fallen", "4, 19"],
+  ["Reason from bad periods", "every in-sample drawdown traced to its cause", "18"],
+  ["Explain, not only backtest", "each change has a reason; one post-hoc rule disclosed", "15, 30"],
+  ["Consistency, not surprise", "lower drawdown in every period; 80% of years Sharpe ≥ 0.6", "16, 20"],
 ], { x: 0.6, y: 1.5, w: 12.1, colW: [4.0, 7.1, 1.0], fontSize: 17, rowH: 0.68 });
 
 // ================================================================== PART 1: stocks
@@ -335,6 +358,13 @@ table(s, [
 ], { x: 0.6, y: 1.5, w: 12.1, colW: [3.0, 5.9, 3.2], fontSize: 18, rowH: 0.8 });
 note(s, "In-sample, every short design lowers the Sharpe and raises the drawdown: 2010–19 had V-shaped sell-offs, where a short loses on the rebound.", 5.8);
 
+s = slide("CONTENT", "Part 3 · The short side", "The V-shape problem: when the short is on",
+  "Shaded: days the panic hedge was on. In 2000–09 the declines lasted, and the hedge added 36% over the long-only baseline. In 2010–19 every panic was a V: the hedge turned on near the bottom and lost on the rebound, costing 26%. The bust hedge waits for earnings to fall too: 179 days in 2000–09, 1 day in 2010–19.");
+img(s, "hedge_v", 0.6, 1.25, 9.9, 4.7, "S&P 500 with hedge-on days, and what the hedge added");
+big(s, 10.7, 1.4, 2.1, "+36%", "panic hedge vs long-only, 2000–09: long declines", C.accent3, "v1");
+big(s, 10.7, 3.4, 2.1, "−26%", "2010–19: V-shaped sell-offs, short loses on the rebound", C.accent2, "v2");
+note(s, "Shorting helps when a fall keeps going and hurts when it snaps back. The hard part is telling the two apart in time.", 6.25);
+
 s = slide("CONTENT", "Part 3 · The short side", "Perhaps it works in a bear market",
   "Perhaps it works well in a bear market, but we are not using it: our data period is dominated by V-shaped recoveries, where a short leg pays for insurance never claimed. With one bust caught (2002) and one missed (2008), we are not sure how to judge it. Future route.");
 const YR = ["2002", "2008"];
@@ -400,12 +430,14 @@ col2(6.8, "What could break it", ["A long bear market led by the most traded sto
 s.addText([{ text: "QuantConnect project 40728674", options: { bold: true } }, { text: "  ·  one main.py  ·  checked day by day against the tested runs: zero difference in " + (L00 ? "8" : "7") + " runs" + (L00 ? "" : " (2000–09 still running)") }],
   TXT({ x: 0.6, y: 5.6, w: 12.1, h: 0.6, fontSize: 16, color: C.text2 }));
 
-s = slide("COVER", "Conclusion", "Attention picks. Fundamentals check. HRP and HAR size.",
-  "Close on the one-line story and the in-sample numbers.");
+s = slide("COVER", "Conclusion", "Follow the trend up. Short the way down.",
+  "Close on the one-line story: what we want is to follow the trend when the market goes up and short when it goes down. Today the long side is built and tested; the short side is the next step.");
 s.addText([
+  { text: "Up: attention picks, fundamentals check, HRP and HAR size: built and tested", options: { breakLine: true, bold: true, color: C.accent1 } },
+  { text: "Down: short the crowd without profits in a bust: tested, timing is the next step", options: { breakLine: true, bold: true, color: C.accent4 } },
+  { text: " ", options: { breakLine: true, fontSize: 10 } },
   { text: "2010–2019: Sharpe 1.12 vs 0.90 · max drawdown 13.6% vs 19.3% · daily vol 0.72%", options: { breakLine: true } },
   { text: "Lower drawdown than our baseline in every period", options: { breakLine: true } },
-  { text: "Next: the short side, timed by a faster earnings signal", options: { breakLine: true } },
   { text: " ", options: { breakLine: true } },
   { text: "Thank you. Questions?", options: { bold: true, fontSize: 24, color: C.text1 } },
 ], { placeholder: "body" });

@@ -262,6 +262,48 @@ def sectors(b):
     save(fig, "sector_budget")
 
 
+def _raw(name):
+    p = json.load(open(os.path.join(RAW, name + ".json")))
+    return pd.DataFrame({"r": p["r"], "spy": p["spy"], "es": p["es"]}, index=pd.to_datetime(p["dates"]))
+
+
+def hedge_v():
+    """S&P 500 with the days each short design was on, and what the panic hedge added over the long-only baseline."""
+    fig, axes = plt.subplots(2, 2, figsize=(11, 5.2), sharex="col", gridspec_kw={"height_ratios": [2, 1]})
+    for j, (per, b4n, g2n, f3n, head) in enumerate([
+            ("2000-2009", "r11_B4_L00", "r14_G2_L00", "daily_F3_L00.csv", "2000-2009: long declines"),
+            ("2010-2019", "r11_B4", "r14_G2_L10", "daily_F3_L10.csv", "2010-2019: V-shaped sell-offs")]):
+        b4, g2 = _raw(b4n), _raw(g2n)
+        f3 = pd.read_csv(os.path.join(DATA, f3n), index_col=0, parse_dates=True)["r"].reindex(b4.index).fillna(0)
+        spx = (1 + b4["spy"]).cumprod() * 100
+        a1, a2 = axes[0, j], axes[1, j]
+        a1.plot(spx.index, spx, color=C["SPY"], lw=1.3)
+        top = spx.max() * 1.08
+        a1.fill_between(spx.index, 0, top, where=b4["es"].abs() > 1e-6, color=C["B4"], alpha=0.25, lw=0, step="mid",
+                        label=N["B4"] + " on (%d days)" % int((b4["es"].abs() > 1e-6).sum()))
+        on = g2["es"].abs() > 1e-6
+        a1.fill_between(spx.index, 0, top * 0.06, where=on, color=C["G2"], alpha=0.9, lw=0, step="mid",
+                        label=N["G2"] + " on (%d day%s)" % (int(on.sum()), "" if on.sum() == 1 else "s"))
+        a1.set_ylim(spx.min() * 0.85 if j else 0, top)
+        if j == 0:
+            a1.set_ylim(0, top)
+        a1.set_ylabel(N["SPY"] + " (start 100)")
+        a1.set_title(head, loc="left", fontsize=12 if DECK else 10, color=INK, fontweight="bold")
+        a1.legend(loc="upper left", fontsize=9)
+        add = ((1 + b4["r"]).cumprod() / (1 + f3).cumprod() - 1) * 100
+        a2.fill_between(add.index, 0, add, where=add >= 0, color=C["B4"], alpha=0.5, lw=0)
+        a2.fill_between(add.index, 0, add, where=add < 0, color=C["F3"], alpha=0.5, lw=0)
+        a2.plot(add.index, add, color=INK2, lw=0.8)
+        a2.axhline(0, color=INK2, lw=0.6)
+        a2.set_ylabel("hedge added, %" if DECK else "B4 minus F3, %")
+        a2.text(add.index[-1], add.iloc[-1], " %+.0f%%" % add.iloc[-1], fontsize=10, fontweight="bold", va="center",
+                color=C["B4"] if add.iloc[-1] >= 0 else C["F3"])
+        a2.xaxis.set_major_locator(mdates.YearLocator(2))
+        a2.xaxis.set_major_formatter(mdates.DateFormatter("%Y"))
+    fig.tight_layout()
+    save(fig, "hedge_v")
+
+
 if __name__ == "__main__":
     equity("L10", ["F5", "F3"], "equity_is", "In-sample 2010-2019: same return as SPY, much less risk",
            "Growth of USD 10M; F5 Sharpe 1.12 vs F3 1.07 vs SPY 0.90; max drawdown 13.6% vs 17.1% vs 19.3%")
@@ -273,6 +315,7 @@ if __name__ == "__main__":
     yearly()
     rolling()
     covid()
+    hedge_v()
     b = books_frame()
     if b is not None and len(b) > 50:
         pca_and_bets(b)
